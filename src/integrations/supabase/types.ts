@@ -36,7 +36,7 @@ export type Database = {
           form_interaction_data: Json | null
           id: string
           industry: string | null
-          ip_address: unknown | null
+          ip_address: unknown
           isp: string | null
           job_title: string | null
           last_name: string
@@ -85,7 +85,7 @@ export type Database = {
           form_interaction_data?: Json | null
           id?: string
           industry?: string | null
-          ip_address?: unknown | null
+          ip_address?: unknown
           isp?: string | null
           job_title?: string | null
           last_name: string
@@ -134,7 +134,7 @@ export type Database = {
           form_interaction_data?: Json | null
           id?: string
           industry?: string | null
-          ip_address?: unknown | null
+          ip_address?: unknown
           isp?: string | null
           job_title?: string | null
           last_name?: string
@@ -167,12 +167,18 @@ export type Database = {
       keep_alive: {
         Row: {
           id: number
+          time: string
+          value: string
         }
         Insert: {
-          id?: number
+          id?: never
+          time?: string
+          value: string
         }
         Update: {
-          id?: number
+          id?: never
+          time?: string
+          value?: string
         }
         Relationships: []
       }
@@ -181,7 +187,7 @@ export type Database = {
           changed_at: string | null
           field_name: string | null
           id: string
-          ip_address: unknown | null
+          ip_address: unknown
           lead_id: string | null
           new_value: string | null
           old_value: string | null
@@ -195,7 +201,7 @@ export type Database = {
           changed_at?: string | null
           field_name?: string | null
           id?: string
-          ip_address?: unknown | null
+          ip_address?: unknown
           lead_id?: string | null
           new_value?: string | null
           old_value?: string | null
@@ -209,7 +215,7 @@ export type Database = {
           changed_at?: string | null
           field_name?: string | null
           id?: string
-          ip_address?: unknown | null
+          ip_address?: unknown
           lead_id?: string | null
           new_value?: string | null
           old_value?: string | null
@@ -235,7 +241,7 @@ export type Database = {
           created_at: string | null
           details: Json | null
           id: string
-          ip_address: unknown | null
+          ip_address: unknown
           resource_id: string | null
           resource_type: string | null
           user_agent: string | null
@@ -247,7 +253,7 @@ export type Database = {
           created_at?: string | null
           details?: Json | null
           id?: string
-          ip_address?: unknown | null
+          ip_address?: unknown
           resource_id?: string | null
           resource_type?: string | null
           user_agent?: string | null
@@ -259,7 +265,7 @@ export type Database = {
           created_at?: string | null
           details?: Json | null
           id?: string
-          ip_address?: unknown | null
+          ip_address?: unknown
           resource_id?: string | null
           resource_type?: string | null
           user_agent?: string | null
@@ -297,26 +303,14 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
-      cleanup_old_contact_submissions: {
-        Args: Record<PropertyKey, never>
-        Returns: undefined
-      }
-      get_user_role_safe: {
-        Args: { user_uuid?: string }
-        Returns: string
-      }
+      cleanup_old_contact_submissions: { Args: never; Returns: undefined }
+      get_user_role_safe: { Args: { user_uuid?: string }; Returns: string }
       has_permission: {
         Args: { required_role: string; user_uuid?: string }
         Returns: boolean
       }
-      is_admin: {
-        Args: { user_uuid?: string }
-        Returns: boolean
-      }
-      is_admin_safe: {
-        Args: { user_uuid?: string }
-        Returns: boolean
-      }
+      is_admin: { Args: { user_uuid?: string }; Returns: boolean }
+      is_admin_safe: { Args: { user_uuid?: string }; Returns: boolean }
       log_lead_change: {
         Args: {
           p_field_name?: string
