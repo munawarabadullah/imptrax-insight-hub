@@ -38,13 +38,21 @@ const Footer = () => {
             {/* Company Info */}
             <div className="lg:col-span-1 space-y-4">
               <div>
-                <a href="/" aria-label="ImpTrax home" className="inline-block">
-                  <img 
-                    src="/ImpTrax-Footer-Logo.png" 
-                    alt="ImpTrax" 
+                <a
+                  href="/"
+                  aria-label="ImpTrax home"
+                  className="mb-3 inline-flex items-center gap-3 rounded-xl bg-white px-4 py-2.5 shadow-sm"
+                >
+                  <img
+                    src="/imptrax-emblem.png"
+                    alt="ImpTrax emblem"
                     loading="lazy"
-                    className="h-8 w-auto mb-2"
+                    className="h-9 w-9 object-contain"
                   />
+                  <span className="font-logo text-2xl leading-none">
+                    <span className="text-[#044A6E]">Imp</span>
+                    <span className="text-[#07944A]">Trax</span>
+                  </span>
                 </a>
                 <p className="text-primary-foreground/80 text-sm leading-relaxed max-w-sm">
                   Leading provider of AI, automation, and data analytics solutions for enterprise clients across America.
@@ -150,6 +158,9 @@ const Footer = () => {
               © 2024 ImpTrax Corporation. All rights reserved.
             </div>
             <div className="flex flex-wrap gap-6">
+              <a href="/brandkit" className="text-sm text-primary-foreground/80 hover:text-primary-foreground transition-colors">
+                Brand Kit
+              </a>
               <a href="/privacy-policy" className="text-sm text-primary-foreground/80 hover:text-primary-foreground transition-colors">
                 Privacy Policy
               </a>

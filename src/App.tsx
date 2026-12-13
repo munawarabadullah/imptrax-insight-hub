@@ -47,6 +47,7 @@ import Clients from "./pages/Clients";
 import Leadership from "./pages/Leadership";
 import OurHistory from "./pages/OurHistory";
 import Team from "./pages/Team";
+import BrandKit from "./pages/BrandKit";
 import Admin from "./pages/Admin";
 import Dashboard from "./pages/Dashboard";
 import Insight from "./pages/Insight";
@@ -114,6 +115,7 @@ const App = () => (
           <Route path="/leadership" element={<Leadership />} />
           <Route path="/our-history" element={<OurHistory />} />
           <Route path="/team" element={<Team />} />
+          <Route path="/brandkit" element={<BrandKit />} />
           <Route path="/admin" element={<Admin />} />
           <Route path="/dashboard" element={<Dashboard />} />
           <Route path="/insight" element={<Insight />} />

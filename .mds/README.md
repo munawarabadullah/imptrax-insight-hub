@@ -14,6 +14,7 @@ Nothing in here is imported by hand. The app reads it at build time (see `src/li
 | `conventions/` | How information is organized: where each kind of information belongs, and the metadata contract. |
 | `worklog/` | Dated session logs: what changed in the site, which files, and why. |
 | `intelligence-hub/` | Everything the Intelligence Hub pages render: hub copy, categories, articles. Its own `README.md` is the architecture source of truth. |
+| `brandkit/` | Brand system record: logo, wordmark colors, palette, tokens, typography, usage rules. The page at `/brandkit` renders `src/lib/brandKit.ts`. |
 
 ## Rules
 
@@ -30,3 +31,4 @@ Nothing in here is imported by hand. The app reads it at build time (see `src/li
 - `conventions/seo-metadata.md` - where every page's title, description, canonical, and Open Graph tags come from.
 - `worklog/20261213-consolidation-from-imptrax.md` - the record of the December 2026 consolidation, design cleanup, SEO pass, and Intelligence Hub integration.
 - `intelligence-hub/README.md` - Intelligence Hub URL architecture, taxonomy, and file contract.
+- `brandkit/README.md` - brand system: logo, palette, tokens, typography, usage.

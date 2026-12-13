@@ -210,6 +210,11 @@ const ROUTE_SEO: Record<string, RouteSEOEntry> = {
     description:
       "Two decades of technology innovation at ImpTrax: milestones, growth and the projects that shaped our AI and data practice.",
   },
+  "/brandkit": {
+    title: "Brand Kit | ImpTrax",
+    description:
+      "ImpTrax brand kit: emblem, two-tone wordmark, primary and secondary colors, typography, design tokens and usage rules.",
+  },
   "/team": {
     title: "Our Team | ImpTrax",
     description:
