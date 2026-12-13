@@ -136,7 +136,7 @@ export const ContactForm = () => {
     <div className="min-h-screen bg-gradient-to-br from-slate-50 via-white to-blue-50 py-20">
       <div className="container mx-auto px-4 max-w-4xl">
         <div className="text-center mb-12">
-          <h1 className="text-4xl md:text-5xl font-bold bg-gradient-to-r from-primary via-blue-600 to-emerald-600 bg-clip-text text-transparent mb-6">
+          <h1 className="text-4xl md:text-5xl font-bold mb-6 text-primary">
             Tell Us About Your Project
           </h1>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">

@@ -85,7 +85,7 @@ const Services = () => {
             return (
               <Card key={index} className="group hover:shadow-elegant transition-all duration-300 border-border hover:border-primary/20">
                 <CardHeader className="space-y-4">
-                  <div className="w-14 h-14 bg-gradient-primary rounded-lg flex items-center justify-center group-hover:scale-110 transition-transform">
+                  <div className="w-14 h-14 rounded-lg flex items-center justify-center group-hover:scale-110 transition-transform bg-primary">
                     <IconComponent className="w-7 h-7 text-primary-foreground" />
                   </div>
                   <div>

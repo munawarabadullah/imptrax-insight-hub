@@ -101,7 +101,7 @@ const MachineLearningDevelopment: React.FC = () => {
       description: "Advanced forecasting models that analyze historical data to predict future trends, customer behavior, and business outcomes with high accuracy."
     },
     {
-      icon: <Brain className="w-8 h-8 text-purple-600" />,
+      icon: <Brain className="w-8 h-8 text-blue-600" />,
       title: "Deep Learning",
       description: "Neural network architectures for complex pattern recognition, image classification, and sophisticated decision-making systems."
     },
@@ -111,7 +111,7 @@ const MachineLearningDevelopment: React.FC = () => {
       description: "Text analysis, sentiment analysis, language translation, and conversational AI systems that understand and process human language."
     },
     {
-      icon: <Eye className="w-8 h-8 text-orange-600" />,
+      icon: <Eye className="w-8 h-8 text-green-600" />,
       title: "Computer Vision",
       description: "Image and video analysis, object detection, facial recognition, and automated visual inspection systems for various industries."
     },
@@ -121,7 +121,7 @@ const MachineLearningDevelopment: React.FC = () => {
       description: "Voice-to-text conversion, voice commands, and audio processing solutions for hands-free applications and accessibility."
     },
     {
-      icon: <Cpu className="w-8 h-8 text-indigo-600" />,
+      icon: <Cpu className="w-8 h-8 text-blue-600" />,
       title: "Generative Models",
       description: "AI systems that create new content, generate synthetic data, and produce creative outputs for various business applications."
     }
@@ -139,12 +139,12 @@ const MachineLearningDevelopment: React.FC = () => {
       description: "Scalable cloud infrastructure deployment on AWS, Azure, and Google Cloud for enterprise-grade ML applications."
     },
     {
-      icon: <Zap className="w-6 h-6 text-purple-600" />,
+      icon: <Zap className="w-6 h-6 text-blue-600" />,
       title: "Transformer-Based Solutions",
       description: "State-of-the-art transformer architectures for advanced NLP, language models, and attention-based learning systems."
     },
     {
-      icon: <RefreshCw className="w-6 h-6 text-orange-600" />,
+      icon: <RefreshCw className="w-6 h-6 text-green-600" />,
       title: "Continual Learning",
       description: "Adaptive ML systems that continuously learn and improve from new data without forgetting previous knowledge."
     }
@@ -159,7 +159,7 @@ const MachineLearningDevelopment: React.FC = () => {
     {
       title: "Model Building and Training",
       description: "Custom model architecture design, algorithm selection, hyperparameter tuning, and training optimization for optimal performance.",
-      icon: <Brain className="w-8 h-8 text-purple-600" />
+      icon: <Brain className="w-8 h-8 text-blue-600" />
     },
     {
       title: "Model Evaluation and Validation",
@@ -169,7 +169,7 @@ const MachineLearningDevelopment: React.FC = () => {
     {
       title: "Deployment and Maintenance",
       description: "Production deployment, monitoring, continuous integration, and ongoing maintenance for sustained performance.",
-      icon: <Cloud className="w-8 h-8 text-orange-600" />
+      icon: <Cloud className="w-8 h-8 text-green-600" />
     }
   ];
 
@@ -205,7 +205,7 @@ const MachineLearningDevelopment: React.FC = () => {
       <Header />
       <div className="min-h-screen bg-gray-50">
         {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-blue-900 via-blue-800 to-purple-900 text-white py-24 md:py-32 overflow-hidden">
+      <section className="relative bg-gradient-to-br from-blue-900 via-blue-800 to-blue-900 text-white py-24 md:py-32 overflow-hidden">
         {/* Subtle background pattern */}
         <div className="absolute inset-0 opacity-10">
           <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-r from-transparent via-white to-transparent transform -skew-y-12 translate-y-32"></div>
@@ -216,7 +216,7 @@ const MachineLearningDevelopment: React.FC = () => {
             <div className="animate-fade-in-up">
               <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold mb-8 leading-tight">
                 <span className="block mb-2">Elevating Your Enterprise with</span>
-                <span className="block text-transparent bg-clip-text bg-gradient-to-r from-blue-300 via-blue-400 to-purple-400 drop-shadow-sm">
+                <span className="block drop-shadow-sm text-blue-300">
                   ImpTrax's Custom ML Services
                 </span>
               </h1>
@@ -318,7 +318,7 @@ const MachineLearningDevelopment: React.FC = () => {
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
             {developmentProcess.map((step, index) => (
               <div key={index} className="text-center">
-                <div className="bg-gradient-to-br from-blue-50 to-purple-50 border-2 border-blue-200 w-20 h-20 rounded-xl flex items-center justify-center mx-auto mb-6 hover:shadow-lg transition-all duration-300">
+                <div className="border-2 border-blue-200 w-20 h-20 rounded-xl flex items-center justify-center mx-auto mb-6 hover:shadow-lg transition-all duration-300 bg-blue-50">
                   <div className="transform scale-125">{step.icon}</div>
                 </div>
                 <h3 className="text-lg font-semibold text-gray-900 mb-3">{step.title}</h3>
@@ -350,7 +350,7 @@ const MachineLearningDevelopment: React.FC = () => {
                 ))}
               </div>
             </div>
-            <div className="bg-gradient-to-br from-blue-600 to-purple-700 p-8 rounded-2xl text-white">
+            <div className="bg-gradient-to-br from-blue-600 to-blue-700 p-8 rounded-2xl text-white">
               <h3 className="text-2xl font-bold mb-6">Ready to Get Started?</h3>
               <p className="mb-6">
                 Let's discuss how our machine learning expertise can transform your business operations and drive growth.
@@ -429,7 +429,7 @@ const MachineLearningDevelopment: React.FC = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-gradient-to-r from-blue-600 to-purple-700 text-white">
+      <section className="py-20 bg-gradient-to-r from-blue-600 to-blue-700 text-white">
         <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl md:text-4xl font-bold mb-6">
             Ready to Harness the Power of Machine Learning?

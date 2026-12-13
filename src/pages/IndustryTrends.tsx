@@ -38,7 +38,7 @@ const IndustryTrends = () => {
       icon: Zap,
       title: "Process Automation",
       description: "Automation trends transforming business operations",
-      color: "bg-yellow-500/10 text-yellow-600"
+      color: "bg-green-500/10 text-green-600"
     },
     {
       icon: BarChart3,
@@ -196,7 +196,7 @@ const IndustryTrends = () => {
   const getImpactBadgeColor = (impact: string) => {
     switch (impact) {
       case 'High': return 'bg-red-500/10 text-red-600 border-red-200';
-      case 'Medium': return 'bg-yellow-500/10 text-yellow-600 border-yellow-200';
+      case 'Medium': return 'bg-green-500/10 text-green-600 border-green-200';
       case 'Low': return 'bg-green-500/10 text-green-600 border-green-200';
       default: return 'bg-gray-500/10 text-gray-600 border-gray-200';
     }

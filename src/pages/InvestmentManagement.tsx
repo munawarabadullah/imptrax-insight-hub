@@ -110,14 +110,14 @@ const InvestmentManagement = () => {
       <div className="min-h-screen bg-gradient-to-br from-slate-50 to-blue-50">
         {/* Hero Section */}
         <section className="relative py-20 px-4 sm:px-6 lg:px-8 overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-r from-blue-600/10 to-purple-600/10" />
+        <div className="absolute inset-0 bg-blue-600/10" />
         <div className="relative max-w-7xl mx-auto text-center">
           <Badge className="mb-6 bg-blue-100 text-blue-800 hover:bg-blue-200">
             Investment Management Excellence
           </Badge>
           <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6">
             Transform Your
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-purple-600"> Investment Operations</span>
+            <span className="text-blue-600"> Investment Operations</span>
           </h1>
           <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
             Comprehensive fund management solutions for private equity, real estate, and venture capital firms. 
@@ -197,7 +197,7 @@ const InvestmentManagement = () => {
             <TabsContent value="overview" className="space-y-8">
               <div className="grid lg:grid-cols-2 gap-8 items-center">
                 <div>
-                  <Badge className="mb-4 bg-purple-100 text-purple-800">
+                  <Badge className="mb-4 bg-blue-100 text-blue-800">
                     Unified Platform
                   </Badge>
                   <h3 className="text-2xl font-bold text-gray-900 mb-4">
@@ -227,7 +227,7 @@ const InvestmentManagement = () => {
                     </div>
                   </div>
                 </div>
-                <div className="bg-gradient-to-br from-blue-50 to-purple-50 p-8 rounded-lg">
+                <div className="p-8 rounded-lg bg-blue-50">
                   <h4 className="text-lg font-semibold mb-4">Key Platform Features</h4>
                   <div className="space-y-3">
                     <div className="flex items-start">
@@ -301,7 +301,7 @@ const InvestmentManagement = () => {
                     </div>
                   </div>
                 </div>
-                <div className="bg-gradient-to-br from-blue-50 to-indigo-50 p-8 rounded-lg">
+                <div className="p-8 rounded-lg bg-blue-50">
                   <h4 className="text-lg font-semibold mb-4">Private Equity Features</h4>
                   <div className="grid grid-cols-2 gap-4">
                     <div className="text-center p-4 bg-white rounded-lg">
@@ -370,7 +370,7 @@ const InvestmentManagement = () => {
                     </div>
                   </div>
                 </div>
-                <div className="bg-gradient-to-br from-green-50 to-emerald-50 p-8 rounded-lg">
+                <div className="p-8 rounded-lg bg-green-50">
                   <h4 className="text-lg font-semibold mb-4">Real Estate Capabilities</h4>
                   <div className="space-y-4">
                     <div className="flex items-center justify-between p-3 bg-white rounded-lg">
@@ -404,7 +404,7 @@ const InvestmentManagement = () => {
             <TabsContent value="venture-capital" className="space-y-8">
               <div className="grid lg:grid-cols-2 gap-8 items-center">
                 <div>
-                  <Badge className="mb-4 bg-purple-100 text-purple-800">
+                  <Badge className="mb-4 bg-blue-100 text-blue-800">
                     Venture Capital Excellence
                   </Badge>
                   <h3 className="text-2xl font-bold text-gray-900 mb-4">
@@ -417,21 +417,21 @@ const InvestmentManagement = () => {
                   </p>
                   <div className="space-y-4">
                     <div className="flex items-start">
-                      <Zap className="h-5 w-5 text-purple-600 mr-3 mt-1" />
+                      <Zap className="h-5 w-5 text-blue-600 mr-3 mt-1" />
                       <div>
                         <span className="font-semibold">Startup Portfolio Tracking</span>
                         <p className="text-sm text-gray-600">Monitor portfolio company performance and milestones</p>
                       </div>
                     </div>
                     <div className="flex items-start">
-                      <Briefcase className="h-5 w-5 text-purple-600 mr-3 mt-1" />
+                      <Briefcase className="h-5 w-5 text-blue-600 mr-3 mt-1" />
                       <div>
                         <span className="font-semibold">Cap Table Management</span>
                         <p className="text-sm text-gray-600">Accurate equity tracking and scenario modeling</p>
                       </div>
                     </div>
                     <div className="flex items-start">
-                      <Globe className="h-5 w-5 text-purple-600 mr-3 mt-1" />
+                      <Globe className="h-5 w-5 text-blue-600 mr-3 mt-1" />
                       <div>
                         <span className="font-semibold">Deal Flow Management</span>
                         <p className="text-sm text-gray-600">Streamlined evaluation and investment processes</p>
@@ -439,23 +439,23 @@ const InvestmentManagement = () => {
                     </div>
                   </div>
                 </div>
-                <div className="bg-gradient-to-br from-purple-50 to-pink-50 p-8 rounded-lg">
+                <div className="p-8 rounded-lg bg-blue-50">
                   <h4 className="text-lg font-semibold mb-4">VC Platform Features</h4>
                   <div className="space-y-3">
                     <div className="flex items-center p-3 bg-white rounded-lg">
-                      <Star className="h-5 w-5 text-purple-600 mr-3" />
+                      <Star className="h-5 w-5 text-blue-600 mr-3" />
                       <span className="font-medium">Due Diligence Tools</span>
                     </div>
                     <div className="flex items-center p-3 bg-white rounded-lg">
-                      <Clock className="h-5 w-5 text-purple-600 mr-3" />
+                      <Clock className="h-5 w-5 text-blue-600 mr-3" />
                       <span className="font-medium">Milestone Tracking</span>
                     </div>
                     <div className="flex items-center p-3 bg-white rounded-lg">
-                      <TrendingUp className="h-5 w-5 text-purple-600 mr-3" />
+                      <TrendingUp className="h-5 w-5 text-blue-600 mr-3" />
                       <span className="font-medium">Valuation Management</span>
                     </div>
                     <div className="flex items-center p-3 bg-white rounded-lg">
-                      <Users className="h-5 w-5 text-purple-600 mr-3" />
+                      <Users className="h-5 w-5 text-blue-600 mr-3" />
                       <span className="font-medium">LP Communications</span>
                     </div>
                   </div>
@@ -491,7 +491,7 @@ const InvestmentManagement = () => {
                 <CardHeader>
                   <div className="flex items-center justify-between mb-2">
                     <Badge variant="outline">{story.industry}</Badge>
-                    <Star className="h-5 w-5 text-yellow-500 fill-current" />
+                    <Star className="h-5 w-5 text-green-500 fill-current" />
                   </div>
                   <CardTitle className="text-lg">{story.company}</CardTitle>
                 </CardHeader>
@@ -508,7 +508,7 @@ const InvestmentManagement = () => {
         </section>
 
         {/* CTA Section */}
-        <section className="py-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-blue-600 to-purple-600">
+        <section className="py-16 px-4 sm:px-6 lg:px-8 bg-blue-600">
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-3xl font-bold text-white mb-4">
             Ready to Transform Your Investment Operations?
@@ -517,13 +517,17 @@ const InvestmentManagement = () => {
             Join thousands of investment professionals who trust our platform to manage their funds efficiently and effectively.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" className="bg-white text-blue-600 hover:bg-gray-100">
-              Schedule a Demo
-              <ArrowRight className="ml-2 h-5 w-5" />
-            </Button>
-            <Button size="lg" variant="outline" className="border-gray-700 text-gray-700 hover:bg-gray-700 hover:text-white">
-              Contact Sales
-            </Button>
+            <a href="/schedule-consultation">
+              <Button size="lg" className="bg-white text-blue-600 hover:bg-gray-100">
+                Schedule a Demo
+                <ArrowRight className="ml-2 h-5 w-5" />
+              </Button>
+            </a>
+            <a href="/schedule-consultation">
+              <Button size="lg" variant="outline" className="border-gray-700 text-gray-700 hover:bg-gray-700 hover:text-white">
+                Contact Sales
+              </Button>
+            </a>
           </div>
         </div>
         </section>

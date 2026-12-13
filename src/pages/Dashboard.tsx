@@ -435,7 +435,7 @@ const Dashboard = () => {
           <div className="p-4 border-t">
             <div className="flex items-center space-x-3">
               <Avatar className="w-8 h-8">
-                <AvatarImage src="/placeholder.svg" />
+                <AvatarImage src="/placeholder.svg" alt="User avatar" />
                 <AvatarFallback>AA</AvatarFallback>
               </Avatar>
               <div className="flex-1 min-w-0">
@@ -474,7 +474,7 @@ const Dashboard = () => {
               </div>
 
               {/* Notifications */}
-              <Button variant="ghost" size="sm" className="relative">
+              <Button variant="ghost" size="sm" className="relative" aria-label="Notifications" title="Notifications" onClick={() => navigate('/dashboard')}>
                 <Bell className="w-5 h-5" />
                 <span className="absolute -top-1 -right-1 w-3 h-3 bg-red-500 rounded-full text-xs"></span>
               </Button>
@@ -482,7 +482,7 @@ const Dashboard = () => {
               {/* User Profile */}
               <div className="flex items-center space-x-2">
                 <Avatar className="w-8 h-8">
-                  <AvatarImage src="/placeholder.svg" />
+                  <AvatarImage src="/placeholder.svg" alt="User avatar" />
                   <AvatarFallback>AA</AvatarFallback>
                 </Avatar>
                 <div className="hidden md:block">

@@ -46,7 +46,7 @@ const Clients = () => {
     return `data:image/svg+xml;base64,${btoa(`
       <svg width="160" height="60" viewBox="0 0 160 60" fill="none" xmlns="http://www.w3.org/2000/svg">
         <rect width="160" height="60" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
-        <text x="80" y="35" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#6366F1" text-anchor="middle">${companyName}</text>
+        <text x="80" y="35" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#005DAA" text-anchor="middle">${companyName}</text>
       </svg>
     `)}`;
   };
@@ -56,11 +56,11 @@ const Clients = () => {
       <Header />
       <main>
         {/* Hero Section */}
-        <section className="py-20 bg-gradient-to-br from-purple-50 to-blue-50">
+        <section className="py-20 bg-blue-50">
           <div className="container mx-auto px-4">
             <div className="text-center max-w-4xl mx-auto">
               <h1 className="text-5xl font-bold text-gray-900 mb-6">
-                Trusted by <span className="text-purple-600">Global Leaders</span>
+                Trusted by <span className="text-blue-600">Global Leaders</span>
               </h1>
               <p className="text-xl text-gray-600 mb-8">
                 Join world-class organizations who have transformed their operations with ImpTrax's AI and automation solutions
@@ -94,7 +94,7 @@ const Clients = () => {
                   rel="noopener noreferrer"
                   className="block"
                 >
-                  <Card className="group hover:shadow-lg transition-all duration-300 border border-gray-200 hover:border-purple-300 cursor-pointer">
+                  <Card className="group hover:shadow-lg transition-all duration-300 border border-gray-200 hover:border-blue-300 cursor-pointer">
                     <CardContent className="p-4 text-center">
                       <img 
                         src={generateLogoSVG(company.name)} 
@@ -129,7 +129,7 @@ const Clients = () => {
                   rel="noopener noreferrer"
                   className="block"
                 >
-                  <Card className="group hover:shadow-lg transition-all duration-300 border border-gray-200 hover:border-purple-300 cursor-pointer">
+                  <Card className="group hover:shadow-lg transition-all duration-300 border border-gray-200 hover:border-blue-300 cursor-pointer">
                     <CardContent className="p-4 text-center">
                       <img 
                         src={generateLogoSVG(company.name)} 
@@ -164,7 +164,7 @@ const Clients = () => {
                   rel="noopener noreferrer"
                   className="block"
                 >
-                  <Card className="group hover:shadow-lg transition-all duration-300 border border-gray-200 hover:border-purple-300 cursor-pointer">
+                  <Card className="group hover:shadow-lg transition-all duration-300 border border-gray-200 hover:border-blue-300 cursor-pointer">
                     <CardContent className="p-4 text-center">
                       <img 
                         src={generateLogoSVG(company.name)} 
@@ -181,7 +181,7 @@ const Clients = () => {
         </section>
 
         {/* Success Metrics Section */}
-        <section className="py-16 bg-gradient-to-br from-purple-600 to-blue-600 text-white">
+        <section className="py-16 text-white bg-blue-600">
           <div className="container mx-auto px-4">
             <div className="text-center mb-12">
               <h2 className="text-3xl font-bold mb-4">Our Impact Across Industries</h2>
@@ -223,13 +223,13 @@ const Clients = () => {
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button 
                 onClick={() => navigate('/schedule-consultation')}
-                className="bg-purple-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-purple-700 transition-colors"
+                className="bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors"
               >
                 Schedule Consultation
               </button>
               <button 
                 onClick={() => navigate('/case-studies')}
-                className="border border-purple-600 text-purple-600 px-8 py-3 rounded-lg font-semibold hover:bg-purple-50 transition-colors"
+                className="border border-blue-600 text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-blue-50 transition-colors"
               >
                 Review Case Studies
               </button>

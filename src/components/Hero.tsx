@@ -50,7 +50,7 @@ const Hero = () => {
                 <span className="block mb-2">Transform Your Business with</span>
                 <span className="block" style={{color: '#B3D9FF'}}>
                   <span className="relative inline-block">
-                    <span className="absolute inset-0 bg-gradient-to-r from-[#B3D9FF] to-white bg-clip-text text-transparent animate-pulse"></span>
+                    <span className="absolute inset-0 animate-pulse text-[#B3D9FF]"></span>
                     <span className="relative z-10 drop-shadow-lg">AI & Automation</span>
                   </span>
                 </span>
@@ -83,19 +83,19 @@ const Hero = () => {
             {/* Stats */}
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6 pt-6 sm:pt-8 border-t border-primary-foreground/20 animate-fade-in-up delay-400">
               <div className="text-center group hover:scale-105 transition-all duration-300 p-2 rounded-lg hover:bg-[#DEEDFF]/10">
-                 <div className="text-2xl sm:text-3xl font-bold bg-gradient-to-r from-[#DEEDFF] to-accent bg-clip-text text-transparent">23+</div>
+                 <div className="text-2xl sm:text-3xl font-bold text-[#DEEDFF]">23+</div>
                  <div className="text-xs sm:text-sm text-primary-foreground/80 leading-tight">Years of Experience</div>
                </div>
                <div className="text-center group hover:scale-105 transition-all duration-300 p-2 rounded-lg hover:bg-[#DEEDFF]/10">
-                 <div className="text-2xl sm:text-3xl font-bold bg-gradient-to-r from-accent to-[#DEEDFF] bg-clip-text text-transparent">500+</div>
+                 <div className="text-2xl sm:text-3xl font-bold text-accent">500+</div>
                  <div className="text-xs sm:text-sm text-primary-foreground/80 leading-tight">Projects Delivered</div>
                </div>
                <div className="text-center group hover:scale-105 transition-all duration-300 p-2 rounded-lg hover:bg-[#DEEDFF]/10">
-                 <div className="text-2xl sm:text-3xl font-bold bg-gradient-to-r from-[#DEEDFF] to-accent bg-clip-text text-transparent">98%</div>
+                 <div className="text-2xl sm:text-3xl font-bold text-[#DEEDFF]">98%</div>
                  <div className="text-xs sm:text-sm text-primary-foreground/80 leading-tight">Client Satisfaction</div>
                </div>
                <div className="text-center group hover:scale-105 transition-all duration-300 p-2 rounded-lg hover:bg-[#DEEDFF]/10">
-                 <div className="text-2xl sm:text-3xl font-bold bg-gradient-to-r from-accent to-[#DEEDFF] bg-clip-text text-transparent">24/7</div>
+                 <div className="text-2xl sm:text-3xl font-bold text-accent">24/7</div>
                  <div className="text-xs sm:text-sm text-primary-foreground/80 leading-tight">Support</div>
                </div>
             </div>
@@ -162,12 +162,12 @@ const Hero = () => {
                 <div className="grid grid-cols-2 gap-3 sm:gap-4 pt-4 border-t border-[#DEEDFF]/20">
                   <div className="bg-gradient-to-br from-primary-foreground/10 to-[#DEEDFF]/10 rounded-lg sm:rounded-xl p-3 sm:p-4 hover:from-primary-foreground/15 hover:to-[#DEEDFF]/15 transition-all duration-300 border border-[#DEEDFF]/20">
                     <div className="text-xs font-mono text-[#DEEDFF]/80 mb-1">ACCURACY</div>
-                    <div className="text-xl sm:text-2xl font-bold bg-gradient-to-r from-accent to-[#DEEDFF] bg-clip-text text-transparent">98.7%</div>
+                    <div className="text-xl sm:text-2xl font-bold text-accent">98.7%</div>
                     <div className="text-xs font-mono text-accent/70">↗ +2.3%</div>
                   </div>
                   <div className="bg-gradient-to-br from-primary-foreground/10 to-[#DEEDFF]/10 rounded-lg sm:rounded-xl p-3 sm:p-4 hover:from-primary-foreground/15 hover:to-[#DEEDFF]/15 transition-all duration-300 border border-[#DEEDFF]/20">
                     <div className="text-xs font-mono text-[#DEEDFF]/80 mb-1">THROUGHPUT</div>
-                    <div className="text-xl sm:text-2xl font-bold bg-gradient-to-r from-secondary to-[#DEEDFF] bg-clip-text text-transparent">1.2K/s</div>
+                    <div className="text-xl sm:text-2xl font-bold text-secondary">1.2K/s</div>
                     <div className="text-xs font-mono text-secondary/70">↗ +15%</div>
                   </div>
                 </div>

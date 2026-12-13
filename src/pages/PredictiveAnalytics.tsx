@@ -151,7 +151,7 @@ const PredictiveAnalytics = () => {
         {/* Floating Background Elements */}
         <div className="absolute inset-0 overflow-hidden">
           <div className="absolute top-20 left-10 w-32 h-32 bg-blue-200/20 rounded-full blur-xl animate-pulse"></div>
-          <div className="absolute top-40 right-20 w-24 h-24 bg-cyan-200/20 rounded-full blur-lg animate-pulse" style={{animationDelay: '1s'}}></div>
+          <div className="absolute top-40 right-20 w-24 h-24 bg-blue-200/20 rounded-full blur-lg animate-pulse" style={{animationDelay: '1s'}}></div>
           <div className="absolute bottom-20 left-1/4 w-40 h-40 bg-blue-100/30 rounded-full blur-2xl animate-pulse" style={{animationDelay: '2s'}}></div>
         </div>
         
@@ -163,7 +163,7 @@ const PredictiveAnalytics = () => {
             </div>
             <h1 className="text-4xl lg:text-6xl font-bold text-foreground mb-6 animate-fade-in-up" style={{animationDelay: '0.2s'}}>
               Transform Your Data Into{" "}
-              <span className="bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent">
+              <span className="text-blue-600">
                 Predictive Insights
               </span>
             </h1>
@@ -206,7 +206,7 @@ const PredictiveAnalytics = () => {
           <div className="max-w-3xl mx-auto text-center mb-16">
             <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-6">
               Our Expertise in Developing{" "}
-              <span className="bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent">
+              <span className="text-blue-600">
                 Predictive Analytics Software
               </span>
             </h2>
@@ -245,7 +245,7 @@ const PredictiveAnalytics = () => {
           <div className="max-w-3xl mx-auto text-center mb-16">
             <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-6">
               Advanced Analytics{" "}
-              <span className="bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent">
+              <span className="text-blue-600">
                 Capabilities
               </span>
             </h2>
@@ -261,7 +261,7 @@ const PredictiveAnalytics = () => {
               return (
                 <div key={index} className="group animate-fade-in-up" style={{animationDelay: `${index * 0.1}s`}}>
                   <div className="bg-white/70 backdrop-blur-sm border border-blue-100/50 rounded-xl p-6 h-full hover:shadow-lg hover:shadow-blue-100/50 transition-all duration-300 hover:border-blue-200/60 hover:bg-white/80 hover:-translate-y-1">
-                    <div className="bg-gradient-to-br from-blue-100 to-cyan-100 w-12 h-12 rounded-lg flex items-center justify-center mb-4 group-hover:from-blue-200 group-hover:to-cyan-200 group-hover:scale-110 transition-all duration-300">
+                    <div className="w-12 h-12 rounded-lg flex items-center justify-center mb-4 group-hover:scale-110 transition-all duration-300 bg-blue-100 group-hover:bg-blue-200">
                       <IconComponent className="w-6 h-6 text-blue-600 group-hover:scale-110 transition-transform" />
                     </div>
                     <h3 className="text-lg font-semibold text-slate-800 mb-3">
@@ -284,7 +284,7 @@ const PredictiveAnalytics = () => {
           <div className="max-w-3xl mx-auto text-center mb-16">
             <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-6">
               Industries We{" "}
-              <span className="bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent">
+              <span className="text-blue-600">
                 Transform
               </span>
             </h2>
@@ -310,19 +310,19 @@ const PredictiveAnalytics = () => {
       </section>
 
       {/* Custom Predictive Analytics Benefits Section */}
-      <section className="py-20 lg:py-32 relative overflow-hidden" style={{backgroundColor: '#56E4C8'}}>
+      <section className="py-20 lg:py-32 relative overflow-hidden" style={{backgroundColor: '#E0F3FF'}}>
         {/* Floating Background Elements */}
         <div className="absolute inset-0 overflow-hidden">
-          <div className="absolute top-10 right-10 w-28 h-28 bg-emerald-300/20 rounded-full blur-xl animate-pulse"></div>
-          <div className="absolute bottom-20 left-20 w-36 h-36 bg-teal-200/30 rounded-full blur-2xl animate-pulse" style={{animationDelay: '1.5s'}}></div>
-          <div className="absolute top-1/2 left-1/2 w-20 h-20 bg-emerald-200/25 rounded-full blur-lg animate-pulse" style={{animationDelay: '3s'}}></div>
+          <div className="absolute top-10 right-10 w-28 h-28 bg-green-300/20 rounded-full blur-xl animate-pulse"></div>
+          <div className="absolute bottom-20 left-20 w-36 h-36 bg-green-200/30 rounded-full blur-2xl animate-pulse" style={{animationDelay: '1.5s'}}></div>
+          <div className="absolute top-1/2 left-1/2 w-20 h-20 bg-green-200/25 rounded-full blur-lg animate-pulse" style={{animationDelay: '3s'}}></div>
         </div>
         
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center mb-16">
             <h2 className="text-3xl lg:text-4xl font-bold text-slate-800 mb-6 animate-fade-in-up">
               Custom Predictive Analytics Software Can{" "}
-              <span className="bg-gradient-to-r from-slate-700 to-slate-900 bg-clip-text text-transparent">
+              <span className="text-slate-700">
                 Support Your Business in Many Ways
               </span>
             </h2>
@@ -333,9 +333,9 @@ const PredictiveAnalytics = () => {
           </div>
           
           <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-            <div className="bg-white/80 backdrop-blur-sm border border-emerald-100/50 rounded-xl p-6 hover:shadow-lg hover:shadow-emerald-100/50 transition-all duration-300 hover:border-emerald-200/60 hover:bg-white/90 hover:-translate-y-2 animate-fade-in-up" style={{animationDelay: '0.1s'}}>
-              <div className="bg-gradient-to-br from-emerald-100 to-teal-100 w-12 h-12 rounded-lg flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
-                <Target className="w-6 h-6 text-emerald-600" />
+            <div className="bg-white/80 backdrop-blur-sm border border-green-100/50 rounded-xl p-6 hover:shadow-lg hover:shadow-green-100/50 transition-all duration-300 hover:border-green-200/60 hover:bg-white/90 hover:-translate-y-2 animate-fade-in-up" style={{animationDelay: '0.1s'}}>
+              <div className="w-12 h-12 rounded-lg flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300 bg-green-100">
+                <Target className="w-6 h-6 text-green-600" />
               </div>
               <h3 className="text-lg font-semibold text-slate-800 mb-3">
                 Enhanced Customer Targeting
@@ -345,9 +345,9 @@ const PredictiveAnalytics = () => {
               </p>
             </div>
 
-            <div className="bg-white/80 backdrop-blur-sm border border-emerald-100/50 rounded-xl p-6 hover:shadow-lg hover:shadow-emerald-100/50 transition-all duration-300 hover:border-emerald-200/60 hover:bg-white/90 hover:-translate-y-2 animate-fade-in-up" style={{animationDelay: '0.2s'}}>
-              <div className="bg-gradient-to-br from-emerald-100 to-teal-100 w-12 h-12 rounded-lg flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
-                <Users className="w-6 h-6 text-emerald-600" />
+            <div className="bg-white/80 backdrop-blur-sm border border-green-100/50 rounded-xl p-6 hover:shadow-lg hover:shadow-green-100/50 transition-all duration-300 hover:border-green-200/60 hover:bg-white/90 hover:-translate-y-2 animate-fade-in-up" style={{animationDelay: '0.2s'}}>
+              <div className="w-12 h-12 rounded-lg flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300 bg-green-100">
+                <Users className="w-6 h-6 text-green-600" />
               </div>
               <h3 className="text-lg font-semibold text-slate-800 mb-3">
                 Increased Customer Retention
@@ -357,9 +357,9 @@ const PredictiveAnalytics = () => {
               </p>
             </div>
 
-            <div className="bg-white/80 backdrop-blur-sm border border-emerald-100/50 rounded-xl p-6 hover:shadow-lg hover:shadow-emerald-100/50 transition-all duration-300 hover:border-emerald-200/60 hover:bg-white/90 hover:-translate-y-2 animate-fade-in-up" style={{animationDelay: '0.3s'}}>
-              <div className="bg-gradient-to-br from-emerald-100 to-teal-100 w-12 h-12 rounded-lg flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
-                <Shield className="w-6 h-6 text-emerald-600" />
+            <div className="bg-white/80 backdrop-blur-sm border border-green-100/50 rounded-xl p-6 hover:shadow-lg hover:shadow-green-100/50 transition-all duration-300 hover:border-green-200/60 hover:bg-white/90 hover:-translate-y-2 animate-fade-in-up" style={{animationDelay: '0.3s'}}>
+              <div className="w-12 h-12 rounded-lg flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300 bg-green-100">
+                <Shield className="w-6 h-6 text-green-600" />
               </div>
               <h3 className="text-lg font-semibold text-slate-800 mb-3">
                 Advanced Fraud Detection
@@ -369,9 +369,9 @@ const PredictiveAnalytics = () => {
               </p>
             </div>
 
-            <div className="bg-white/80 backdrop-blur-sm border border-emerald-100/50 rounded-xl p-6 hover:shadow-lg hover:shadow-emerald-100/50 transition-all duration-300 hover:border-emerald-200/60 hover:bg-white/90 hover:-translate-y-2 animate-fade-in-up" style={{animationDelay: '0.4s'}}>
-              <div className="bg-gradient-to-br from-emerald-100 to-teal-100 w-12 h-12 rounded-lg flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
-                <Settings className="w-6 h-6 text-emerald-600" />
+            <div className="bg-white/80 backdrop-blur-sm border border-green-100/50 rounded-xl p-6 hover:shadow-lg hover:shadow-green-100/50 transition-all duration-300 hover:border-green-200/60 hover:bg-white/90 hover:-translate-y-2 animate-fade-in-up" style={{animationDelay: '0.4s'}}>
+              <div className="w-12 h-12 rounded-lg flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300 bg-green-100">
+                <Settings className="w-6 h-6 text-green-600" />
               </div>
               <h3 className="text-lg font-semibold text-slate-800 mb-3">
                 Optimized Operations
@@ -381,9 +381,9 @@ const PredictiveAnalytics = () => {
               </p>
             </div>
 
-            <div className="bg-white/80 backdrop-blur-sm border border-emerald-100/50 rounded-xl p-6 hover:shadow-lg hover:shadow-emerald-100/50 transition-all duration-300 hover:border-emerald-200/60 hover:bg-white/90 hover:-translate-y-2 animate-fade-in-up" style={{animationDelay: '0.5s'}}>
-              <div className="bg-gradient-to-br from-emerald-100 to-teal-100 w-12 h-12 rounded-lg flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
-                <TrendingUp className="w-6 h-6 text-emerald-600" />
+            <div className="bg-white/80 backdrop-blur-sm border border-green-100/50 rounded-xl p-6 hover:shadow-lg hover:shadow-green-100/50 transition-all duration-300 hover:border-green-200/60 hover:bg-white/90 hover:-translate-y-2 animate-fade-in-up" style={{animationDelay: '0.5s'}}>
+              <div className="w-12 h-12 rounded-lg flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300 bg-green-100">
+                <TrendingUp className="w-6 h-6 text-green-600" />
               </div>
               <h3 className="text-lg font-semibold text-slate-800 mb-3">
                 Revenue Growth Opportunities
@@ -393,9 +393,9 @@ const PredictiveAnalytics = () => {
               </p>
             </div>
 
-            <div className="bg-white/80 backdrop-blur-sm border border-emerald-100/50 rounded-xl p-6 hover:shadow-lg hover:shadow-emerald-100/50 transition-all duration-300 hover:border-emerald-200/60 hover:bg-white/90 hover:-translate-y-2 animate-fade-in-up" style={{animationDelay: '0.6s'}}>
-              <div className="bg-gradient-to-br from-emerald-100 to-teal-100 w-12 h-12 rounded-lg flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
-                <Zap className="w-6 h-6 text-emerald-600" />
+            <div className="bg-white/80 backdrop-blur-sm border border-green-100/50 rounded-xl p-6 hover:shadow-lg hover:shadow-green-100/50 transition-all duration-300 hover:border-green-200/60 hover:bg-white/90 hover:-translate-y-2 animate-fade-in-up" style={{animationDelay: '0.6s'}}>
+              <div className="w-12 h-12 rounded-lg flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300 bg-green-100">
+                <Zap className="w-6 h-6 text-green-600" />
               </div>
               <h3 className="text-lg font-semibold text-slate-800 mb-3">
                 Competitive Advantage
@@ -407,7 +407,7 @@ const PredictiveAnalytics = () => {
           </div>
 
           <div className="mt-16 text-center">
-            <div className="bg-white/60 backdrop-blur-sm border border-emerald-200/50 rounded-2xl p-8 max-w-3xl mx-auto animate-fade-in-up" style={{animationDelay: '0.8s'}}>
+            <div className="bg-white/60 backdrop-blur-sm border border-green-200/50 rounded-2xl p-8 max-w-3xl mx-auto animate-fade-in-up" style={{animationDelay: '0.8s'}}>
               <h3 className="text-2xl font-bold text-slate-800 mb-4">
                 Transform Your Business with Predictive Intelligence
               </h3>

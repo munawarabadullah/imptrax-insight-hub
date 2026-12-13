@@ -35,13 +35,13 @@ const ImpTraxHealth = () => {
       features: ["Predictive Risk Stratification", "Personalized Treatment Plans", "Drug Interaction Alerts", "Clinical Pathway Optimization"]
     },
     {
-      icon: <Target className="w-8 h-8 text-purple-600" />,
+      icon: <Target className="w-8 h-8 text-blue-600" />,
       title: "Value-Based Care Analytics",
       description: "AI-powered population health management and quality metrics optimization that drives better outcomes while reducing costs",
       features: ["Population Health Insights", "Quality Measure Tracking", "Risk Adjustment Optimization", "Outcome Prediction Models"]
     },
     {
-      icon: <Workflow className="w-8 h-8 text-orange-600" />,
+      icon: <Workflow className="w-8 h-8 text-green-600" />,
       title: "Healthcare Process Automation",
       description: "Comprehensive automation solutions that streamline workflows and eliminate manual bottlenecks across healthcare operations",
       features: ["Workflow Orchestration", "Human-AI Collaboration", "Cross-departmental Automation", "Predictive Task Routing"]
@@ -53,7 +53,7 @@ const ImpTraxHealth = () => {
       features: ["Readmission Prediction", "Disease Progression Modeling", "Resource Utilization Forecasting", "Early Warning Systems"]
     },
     {
-      icon: <Cloud className="w-8 h-8 text-teal-600" />,
+      icon: <Cloud className="w-8 h-8 text-green-600" />,
       title: "Digital Health Platforms",
       description: "Comprehensive digital transformation solutions that integrate AI across all healthcare touchpoints and operational excellence",
       features: ["Patient Portal Integration", "Telehealth Optimization", "Workflow Automation", "Data Interoperability"]
@@ -67,7 +67,7 @@ const ImpTraxHealth = () => {
       description: "Advanced denial management and appeals processing to recover lost revenue and reduce write-offs through systematic recovery strategies."
     },
     {
-      icon: <Search className="w-6 h-6 text-purple-600" />,
+      icon: <Search className="w-6 h-6 text-blue-600" />,
       title: "Insurance Discovery",
       description: "Automated insurance verification and discovery services to identify all available coverage and maximize reimbursement opportunities."
     },
@@ -77,7 +77,7 @@ const ImpTraxHealth = () => {
       description: "Real-time eligibility verification and automated benefit checks to prevent claim denials and ensure accurate patient responsibility estimates."
     },
     {
-      icon: <FileText className="w-6 h-6 text-orange-600" />,
+      icon: <FileText className="w-6 h-6 text-green-600" />,
       title: "Claims Management",
       description: "Comprehensive claims processing, denial management, and resolution workflows to optimize reimbursement and reduce administrative burden."
     }
@@ -97,13 +97,13 @@ const ImpTraxHealth = () => {
       metrics: ["40% reduction in manual work", "30% faster processing", "5,000 FTE equivalent"]
     },
     {
-      icon: <Shield className="w-6 h-6 text-purple-600" />,
+      icon: <Shield className="w-6 h-6 text-blue-600" />,
       title: "Compliance & Security",
       description: "Ensure HIPAA compliance and maintain the highest security standards",
       metrics: ["100% HIPAA compliance", "Advanced encryption", "Audit trail tracking"]
     },
     {
-      icon: <Users className="w-6 h-6 text-orange-600" />,
+      icon: <Users className="w-6 h-6 text-green-600" />,
       title: "Enhanced Patient Experience",
       description: "Improve patient satisfaction through transparent and efficient processes",
       metrics: ["95% patient satisfaction", "Real-time cost estimates", "Simplified billing"]
@@ -144,7 +144,7 @@ const ImpTraxHealth = () => {
     { label: "Revenue Increase", value: "15-30%", icon: <TrendingUp className="w-5 h-5 text-green-600" /> },
     { label: "Denial Rate Reduction", value: "30-40%", icon: <AlertCircle className="w-5 h-5 text-red-600" /> },
     { label: "Collection Time", value: "50% Faster", icon: <Clock className="w-5 h-5 text-blue-600" /> },
-    { label: "Cost Savings", value: "20-30%", icon: <Calculator className="w-5 h-5 text-purple-600" /> }
+    { label: "Cost Savings", value: "20-30%", icon: <Calculator className="w-5 h-5 text-blue-600" /> }
   ];
 
   return (
@@ -152,7 +152,7 @@ const ImpTraxHealth = () => {
       <Header />
       
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-blue-900 via-blue-800 to-purple-900 text-white py-24">
+      <section className="relative bg-gradient-to-br from-blue-900 via-blue-800 to-blue-900 text-white py-24">
         <div className="absolute inset-0 bg-black/20"></div>
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
@@ -170,7 +170,7 @@ const ImpTraxHealth = () => {
                 Explore Healthcare Solutions
                 <ArrowRight className="ml-2 w-5 h-5" />
               </Button>
-              <Button size="lg" variant="outline" className="border-blue-300 text-blue-300 hover:bg-blue-300 hover:text-blue-900 px-8 py-4 text-lg" onClick={() => handleConsultationClick('schedule-consultation')}>
+              <Button size="lg" variant="outline" className="bg-transparent border-blue-300 text-blue-300 hover:bg-blue-300 hover:text-blue-900 px-8 py-4 text-lg" onClick={() => handleConsultationClick('schedule-consultation')}>
                 Schedule Consultation
               </Button>
             </div>
@@ -522,7 +522,7 @@ const ImpTraxHealth = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-gradient-to-br from-blue-900 via-blue-800 to-purple-900 text-white">
+      <section className="py-20 bg-gradient-to-br from-blue-900 via-blue-800 to-blue-900 text-white">
         <div className="container mx-auto px-4 text-center">
           <h2 className="text-4xl font-bold mb-6">Ready to Transform Your Healthcare Operations?</h2>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
@@ -533,7 +533,7 @@ const ImpTraxHealth = () => {
               Get Started Today
               <ArrowRight className="ml-2 w-5 h-5" />
             </Button>
-            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-blue-900 px-8 py-4 text-lg" onClick={() => handleConsultationClick('schedule-demo')}>
+            <Button size="lg" variant="outline" className="bg-transparent border-white text-white hover:bg-white hover:text-blue-900 px-8 py-4 text-lg" onClick={() => handleConsultationClick('schedule-demo')}>
               Schedule a Demo
             </Button>
           </div>

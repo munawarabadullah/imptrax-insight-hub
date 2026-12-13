@@ -21,6 +21,7 @@ const Footer = () => {
 
   const companyLinks = [
     { name: "Knowledge Base", url: "/knowledge-base" },
+    { name: "Intelligence Hub", url: "/intelligence-hub" },
     { name: "Case Studies", url: "/case-studies" },
     { name: "Industry Trends", url: "/industry-trends" },
     { name: "AI Consulting", url: "/ai-consulting" },
@@ -37,11 +38,14 @@ const Footer = () => {
             {/* Company Info */}
             <div className="lg:col-span-1 space-y-4">
               <div>
-                <img 
-                  src="/ImpTrax-Footer-Logo.png" 
-                  alt="ImpTrax" 
-                  className="h-8 w-auto mb-2"
-                />
+                <a href="/" aria-label="ImpTrax home" className="inline-block">
+                  <img 
+                    src="/ImpTrax-Footer-Logo.png" 
+                    alt="ImpTrax" 
+                    loading="lazy"
+                    className="h-8 w-auto mb-2"
+                  />
+                </a>
                 <p className="text-primary-foreground/80 text-sm leading-relaxed max-w-sm">
                   Leading provider of AI, automation, and data analytics solutions for enterprise clients across America.
                 </p>

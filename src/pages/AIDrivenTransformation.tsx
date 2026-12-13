@@ -42,7 +42,7 @@ const AIDrivenTransformation = () => {
       <Header />
       
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-blue-900 via-blue-800 to-indigo-900 text-white py-20">
+      <section className="relative bg-gradient-to-br from-blue-900 via-blue-800 to-blue-900 text-white py-20">
         <div className="absolute inset-0 bg-black/20"></div>
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
@@ -124,8 +124,8 @@ const AIDrivenTransformation = () => {
 
             {/* Value-Based Care Analytics */}
             <div className="bg-white rounded-xl shadow-lg p-8 hover:shadow-xl transition-shadow">
-              <div className="bg-purple-100 w-16 h-16 rounded-lg flex items-center justify-center mb-6">
-                <Target className="h-8 w-8 text-purple-600" />
+              <div className="bg-blue-100 w-16 h-16 rounded-lg flex items-center justify-center mb-6">
+                <Target className="h-8 w-8 text-blue-600" />
               </div>
               <h3 className="text-2xl font-bold text-gray-900 mb-4">Value-Based Care Analytics</h3>
               <p className="text-gray-600 mb-6">
@@ -141,8 +141,8 @@ const AIDrivenTransformation = () => {
 
             {/* AI Financial Systems */}
             <div className="bg-white rounded-xl shadow-lg p-8 hover:shadow-xl transition-shadow">
-              <div className="bg-orange-100 w-16 h-16 rounded-lg flex items-center justify-center mb-6">
-                <BarChart3 className="h-8 w-8 text-orange-600" />
+              <div className="bg-green-100 w-16 h-16 rounded-lg flex items-center justify-center mb-6">
+                <BarChart3 className="h-8 w-8 text-green-600" />
               </div>
               <h3 className="text-2xl font-bold text-gray-900 mb-4">AI Financial Systems</h3>
               <p className="text-gray-600 mb-6">
@@ -158,8 +158,8 @@ const AIDrivenTransformation = () => {
 
             {/* Digital Health Platforms */}
             <div className="bg-white rounded-xl shadow-lg p-8 hover:shadow-xl transition-shadow">
-              <div className="bg-teal-100 w-16 h-16 rounded-lg flex items-center justify-center mb-6">
-                <Cpu className="h-8 w-8 text-teal-600" />
+              <div className="bg-green-100 w-16 h-16 rounded-lg flex items-center justify-center mb-6">
+                <Cpu className="h-8 w-8 text-green-600" />
               </div>
               <h3 className="text-2xl font-bold text-gray-900 mb-4">Digital Health Platforms</h3>
               <p className="text-gray-600 mb-6">
@@ -236,8 +236,8 @@ const AIDrivenTransformation = () => {
                 </div>
 
                 <div className="flex items-start space-x-4">
-                  <div className="bg-purple-100 p-3 rounded-lg">
-                    <Zap className="h-6 w-6 text-purple-600" />
+                  <div className="bg-blue-100 p-3 rounded-lg">
+                    <Zap className="h-6 w-6 text-blue-600" />
                   </div>
                   <div>
                     <h4 className="text-xl font-semibold text-gray-900 mb-2">Real-Time Eligibility Verification</h4>
@@ -250,7 +250,7 @@ const AIDrivenTransformation = () => {
               </div>
             </div>
 
-            <div className="bg-gradient-to-br from-blue-50 to-indigo-100 rounded-2xl p-8">
+            <div className="bg-gradient-to-br from-blue-50 to-blue-100 rounded-2xl p-8">
               <h4 className="text-2xl font-bold text-gray-900 mb-6">RCM Performance Metrics</h4>
               <div className="grid grid-cols-2 gap-6">
                 <div className="text-center">
@@ -262,11 +262,11 @@ const AIDrivenTransformation = () => {
                   <div className="text-sm text-gray-600">Increase in Coder Productivity</div>
                 </div>
                 <div className="text-center">
-                  <div className="text-3xl font-bold text-purple-600 mb-2">22%</div>
+                  <div className="text-3xl font-bold text-blue-600 mb-2">22%</div>
                   <div className="text-sm text-gray-600">Decrease in Prior Auth Denials</div>
                 </div>
                 <div className="text-center">
-                  <div className="text-3xl font-bold text-orange-600 mb-2">98%</div>
+                  <div className="text-3xl font-bold text-green-600 mb-2">98%</div>
                   <div className="text-sm text-gray-600">Coding Accuracy Rate</div>
                 </div>
               </div>
@@ -324,8 +324,8 @@ const AIDrivenTransformation = () => {
             </div>
 
             <div className="bg-white rounded-xl shadow-lg p-8">
-              <div className="bg-purple-100 w-16 h-16 rounded-lg flex items-center justify-center mb-6">
-                <Clock className="h-8 w-8 text-purple-600" />
+              <div className="bg-blue-100 w-16 h-16 rounded-lg flex items-center justify-center mb-6">
+                <Clock className="h-8 w-8 text-blue-600" />
               </div>
               <h3 className="text-2xl font-bold text-gray-900 mb-4">Real-Time Alerts</h3>
               <p className="text-gray-600 mb-6">
@@ -357,7 +357,7 @@ const AIDrivenTransformation = () => {
           </div>
 
           <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <div className="bg-gradient-to-br from-green-50 to-teal-100 rounded-2xl p-8">
+            <div className="bg-gradient-to-br from-green-50 to-green-100 rounded-2xl p-8">
               <h4 className="text-2xl font-bold text-gray-900 mb-6">Population Health Insights</h4>
               <div className="space-y-4">
                 <div className="flex justify-between items-center">
@@ -378,10 +378,10 @@ const AIDrivenTransformation = () => {
                 
                 <div className="flex justify-between items-center">
                   <span className="text-gray-700">Preventive Care Completion</span>
-                  <span className="text-2xl font-bold text-purple-600">95%</span>
+                  <span className="text-2xl font-bold text-blue-600">95%</span>
                 </div>
                 <div className="w-full bg-gray-200 rounded-full h-2">
-                  <div className="bg-purple-600 h-2 rounded-full" style={{width: '95%'}}></div>
+                  <div className="bg-blue-600 h-2 rounded-full" style={{width: '95%'}}></div>
                 </div>
               </div>
             </div>
@@ -416,8 +416,8 @@ const AIDrivenTransformation = () => {
                 </div>
 
                 <div className="flex items-start space-x-4">
-                  <div className="bg-purple-100 p-3 rounded-lg">
-                    <TrendingUp className="h-6 w-6 text-purple-600" />
+                  <div className="bg-blue-100 p-3 rounded-lg">
+                    <TrendingUp className="h-6 w-6 text-blue-600" />
                   </div>
                   <div>
                     <h4 className="text-xl font-semibold text-gray-900 mb-2">Outcome Prediction & Analytics</h4>
@@ -448,8 +448,8 @@ const AIDrivenTransformation = () => {
 
           <div className="grid lg:grid-cols-3 gap-8">
             <div className="bg-white rounded-xl shadow-lg p-8">
-              <div className="bg-orange-100 w-16 h-16 rounded-lg flex items-center justify-center mb-6">
-                <BarChart3 className="h-8 w-8 text-orange-600" />
+              <div className="bg-green-100 w-16 h-16 rounded-lg flex items-center justify-center mb-6">
+                <BarChart3 className="h-8 w-8 text-green-600" />
               </div>
               <h3 className="text-2xl font-bold text-gray-900 mb-4">Revenue Forecasting</h3>
               <p className="text-gray-600 mb-6">
@@ -538,8 +538,8 @@ const AIDrivenTransformation = () => {
             </div>
 
             <div className="text-center">
-              <div className="bg-purple-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
-                <span className="text-2xl font-bold text-purple-600">3</span>
+              <div className="bg-blue-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                <span className="text-2xl font-bold text-blue-600">3</span>
               </div>
               <h3 className="text-xl font-bold text-gray-900 mb-4">Scaled Deployment</h3>
               <p className="text-gray-600">
@@ -549,8 +549,8 @@ const AIDrivenTransformation = () => {
             </div>
 
             <div className="text-center">
-              <div className="bg-orange-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
-                <span className="text-2xl font-bold text-orange-600">4</span>
+              <div className="bg-green-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                <span className="text-2xl font-bold text-green-600">4</span>
               </div>
               <h3 className="text-xl font-bold text-gray-900 mb-4">Optimization & Growth</h3>
               <p className="text-gray-600">
@@ -596,7 +596,7 @@ const AIDrivenTransformation = () => {
                 </div>
                 <div className="flex justify-between">
                   <span className="text-gray-700">Case Mix Index</span>
-                  <span className="font-bold text-purple-600">+4.6%</span>
+                  <span className="font-bold text-blue-600">+4.6%</span>
                 </div>
               </div>
             </div>
@@ -621,14 +621,14 @@ const AIDrivenTransformation = () => {
                 </div>
                 <div className="flex justify-between">
                   <span className="text-gray-700">Write-off Decisions</span>
-                  <span className="font-bold text-purple-600">Predictive</span>
+                  <span className="font-bold text-blue-600">Predictive</span>
                 </div>
               </div>
             </div>
 
             <div className="bg-white rounded-xl shadow-lg p-8">
               <div className="flex items-center mb-6">
-                <Globe className="h-8 w-8 text-purple-600 mr-3" />
+                <Globe className="h-8 w-8 text-blue-600 mr-3" />
                 <h3 className="text-xl font-bold text-gray-900">Community Health Network</h3>
               </div>
               <p className="text-gray-600 mb-6">
@@ -646,7 +646,7 @@ const AIDrivenTransformation = () => {
                 </div>
                 <div className="flex justify-between">
                   <span className="text-gray-700">Claims Accuracy</span>
-                  <span className="font-bold text-purple-600">+35%</span>
+                  <span className="font-bold text-blue-600">+35%</span>
                 </div>
               </div>
             </div>
@@ -655,7 +655,7 @@ const AIDrivenTransformation = () => {
       </section>
 
       {/* Call to Action */}
-      <section className="py-20 bg-gradient-to-br from-blue-900 via-blue-800 to-indigo-900 text-white">
+      <section className="py-20 bg-gradient-to-br from-blue-900 via-blue-800 to-blue-900 text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-4xl md:text-5xl font-bold mb-6">
             Transform Your Healthcare Organization with AI

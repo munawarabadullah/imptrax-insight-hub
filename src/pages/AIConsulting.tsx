@@ -143,9 +143,9 @@ const AIConsulting = () => {
         {/* Floating Background Elements */}
         <div className="absolute inset-0 overflow-hidden">
           <div className="absolute top-20 left-10 w-20 h-20 bg-blue-200/30 rounded-full animate-bounce" style={{animationDelay: '0s', animationDuration: '3s'}}></div>
-          <div className="absolute top-40 right-20 w-16 h-16 bg-cyan-200/30 rounded-full animate-bounce" style={{animationDelay: '1s', animationDuration: '4s'}}></div>
+          <div className="absolute top-40 right-20 w-16 h-16 bg-blue-200/30 rounded-full animate-bounce" style={{animationDelay: '1s', animationDuration: '4s'}}></div>
           <div className="absolute bottom-20 left-1/4 w-12 h-12 bg-blue-300/30 rounded-full animate-bounce" style={{animationDelay: '2s', animationDuration: '5s'}}></div>
-          <div className="absolute top-1/3 right-1/3 w-8 h-8 bg-cyan-300/30 rounded-full animate-pulse" style={{animationDelay: '0.5s'}}></div>
+          <div className="absolute top-1/3 right-1/3 w-8 h-8 bg-blue-300/30 rounded-full animate-pulse" style={{animationDelay: '0.5s'}}></div>
         </div>
         
         <div className="container mx-auto px-4 relative z-10">
@@ -156,7 +156,7 @@ const AIConsulting = () => {
             </div>
             <h1 className="text-4xl lg:text-6xl font-bold text-foreground mb-6 hover:scale-105 transition-transform duration-300">
               Artificial Intelligence{" "}
-              <span className="bg-gradient-primary bg-clip-text text-transparent animate-pulse">
+              <span className="animate-pulse text-primary">
                 Consulting Services
               </span>
             </h1>
@@ -234,7 +234,7 @@ const AIConsulting = () => {
         {/* Floating Background Elements */}
         <div className="absolute inset-0 overflow-hidden">
           <div className="absolute top-10 right-10 w-24 h-24 bg-blue-300/20 rounded-full animate-pulse" style={{animationDelay: '0s', animationDuration: '4s'}}></div>
-          <div className="absolute bottom-20 left-20 w-16 h-16 bg-cyan-300/20 rounded-full animate-bounce" style={{animationDelay: '1s', animationDuration: '6s'}}></div>
+          <div className="absolute bottom-20 left-20 w-16 h-16 bg-blue-300/20 rounded-full animate-bounce" style={{animationDelay: '1s', animationDuration: '6s'}}></div>
           <div className="absolute top-1/2 left-10 w-12 h-12 bg-blue-400/20 rounded-full animate-ping" style={{animationDelay: '2s'}}></div>
         </div>
         
@@ -242,7 +242,7 @@ const AIConsulting = () => {
           <div className={`max-w-3xl mx-auto text-center mb-16 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`} style={{transitionDelay: '300ms'}}>
             <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-6 hover:scale-105 transition-transform duration-300">
               AI Software and Capabilities We{" "}
-              <span className="bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent animate-pulse">
+              <span className="animate-pulse text-blue-600">
                 Specialize In
               </span>
             </h2>
@@ -258,7 +258,7 @@ const AIConsulting = () => {
               return (
                 <div key={index} className={`group transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`} style={{transitionDelay: `${500 + index * 100}ms`}}>
                   <div className="bg-white/70 backdrop-blur-sm border border-blue-100/50 rounded-xl p-6 h-full hover:shadow-xl hover:shadow-blue-200/30 transition-all duration-500 hover:border-blue-300/60 hover:bg-white/90 hover:-translate-y-3 hover:scale-105">
-                    <div className="bg-gradient-to-br from-blue-100 to-cyan-100 w-12 h-12 rounded-lg flex items-center justify-center mb-4 group-hover:from-blue-200 group-hover:to-cyan-200 group-hover:scale-110 group-hover:rotate-12 transition-all duration-300">
+                    <div className="w-12 h-12 rounded-lg flex items-center justify-center mb-4 group-hover:scale-110 group-hover:rotate-12 transition-all duration-300 bg-blue-100 group-hover:bg-blue-200">
                       <IconComponent className="w-6 h-6 text-blue-600 group-hover:scale-110 group-hover:text-blue-700 transition-all duration-300" />
                     </div>
                     <h3 className="text-lg font-semibold text-slate-800 mb-3 group-hover:text-blue-700 transition-colors duration-300">
@@ -281,7 +281,7 @@ const AIConsulting = () => {
           <div className={`max-w-3xl mx-auto text-center mb-16 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`} style={{transitionDelay: '400ms'}}>
             <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-6 hover:scale-105 transition-transform duration-300">
               Industries We{" "}
-              <span className="bg-gradient-primary bg-clip-text text-transparent animate-pulse">
+              <span className="animate-pulse text-primary">
                 Transform
               </span>
             </h2>
@@ -332,7 +332,7 @@ const AIConsulting = () => {
                 Schedule Consultation
                 <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform duration-300" />
               </Button>
-              <Button variant="outline" size="lg" className="border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary hover:scale-105 transition-all duration-300" onClick={handleDownloadAIGuideClick}>
+              <Button variant="outline" size="lg" className="bg-transparent border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary hover:scale-105 transition-all duration-300" onClick={handleDownloadAIGuideClick}>
                 Download AI Guide
               </Button>
             </div>

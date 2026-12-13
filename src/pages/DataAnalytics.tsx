@@ -234,7 +234,7 @@ const DataAnalytics = () => {
             {/* Enhanced Heading with Gradient Text and Subtle Effects */}
             <h1 className="text-4xl lg:text-7xl font-bold text-foreground mb-8 animate-fade-in-up tracking-wide leading-tight">
               Data Analytics Services<br/>
-              <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent animate-gradient-x drop-shadow-sm animate-pulse-subtle">
+              <span className="drop-shadow-sm animate-pulse-subtle text-primary">
                 Transform Data into Strategic Insights
               </span>
             </h1>
@@ -335,7 +335,7 @@ const DataAnalytics = () => {
             
             <h2 className="text-3xl lg:text-5xl font-bold text-foreground mb-8 animate-fade-in-up tracking-wide">
               Challenges We{' '}
-              <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
+              <span className="text-primary">
                 Solve
               </span>
             </h2>
@@ -435,7 +435,7 @@ const DataAnalytics = () => {
             
             <h2 className="text-3xl lg:text-5xl font-bold text-foreground mb-8 animate-fade-in-up tracking-wide">
               Our Data Analytics{' '}
-              <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
+              <span className="text-primary">
                 Services
               </span>
             </h2>
@@ -562,7 +562,7 @@ const DataAnalytics = () => {
             
             <h2 className="text-3xl lg:text-5xl font-bold text-foreground mb-8 animate-fade-in-up tracking-wide">
               Analytics{' '}
-              <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
+              <span className="text-primary">
                 Solutions
               </span>
             </h2>
@@ -645,9 +645,9 @@ const DataAnalytics = () => {
       <section className="relative py-20 overflow-hidden">
         {/* Background Pattern */}
         <div className="absolute inset-0 opacity-30">
-          <div className="absolute top-20 left-10 w-32 h-32 bg-gradient-to-br from-blue-500/20 to-purple-600/20 rounded-full blur-3xl animate-float"></div>
-          <div className="absolute bottom-20 right-10 w-40 h-40 bg-gradient-to-br from-purple-500/20 to-pink-600/20 rounded-full blur-3xl animate-float" style={{animationDelay: '2s'}}></div>
-          <div className="absolute top-1/2 left-1/3 w-24 h-24 bg-gradient-to-br from-cyan-500/20 to-blue-600/20 rounded-full blur-2xl animate-float" style={{animationDelay: '4s'}}></div>
+          <div className="absolute top-20 left-10 w-32 h-32 bg-gradient-to-br from-blue-500/20 to-blue-600/20 rounded-full blur-3xl animate-float"></div>
+          <div className="absolute bottom-20 right-10 w-40 h-40 bg-gradient-to-br from-blue-500/20 to-blue-600/20 rounded-full blur-3xl animate-float" style={{animationDelay: '2s'}}></div>
+          <div className="absolute top-1/2 left-1/3 w-24 h-24 bg-gradient-to-br from-blue-500/20 to-blue-600/20 rounded-full blur-2xl animate-float" style={{animationDelay: '4s'}}></div>
         </div>
         
         {/* Gradient Background */}
@@ -662,7 +662,7 @@ const DataAnalytics = () => {
             </div>
             
             <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-6 animate-fade-in-up delay-100 tracking-wide">
-              Industries We <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">Serve</span>
+              Industries We <span className="text-primary">Serve</span>
             </h2>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto animate-fade-in-up delay-150 leading-relaxed">
               Specialized data analytics solutions tailored for <span className="text-primary font-medium">industry-specific challenges</span> and opportunities.
@@ -742,9 +742,9 @@ const DataAnalytics = () => {
         {/* Background Pattern */}
         <div className="absolute inset-0 opacity-20">
           <div className="absolute top-10 left-20 w-28 h-28 bg-gradient-to-br from-green-500/30 to-blue-600/30 rounded-full blur-3xl animate-float"></div>
-          <div className="absolute bottom-10 right-20 w-36 h-36 bg-gradient-to-br from-purple-500/30 to-pink-600/30 rounded-full blur-3xl animate-float" style={{animationDelay: '3s'}}></div>
-          <div className="absolute top-1/3 right-1/4 w-20 h-20 bg-gradient-to-br from-cyan-500/30 to-teal-600/30 rounded-full blur-2xl animate-float" style={{animationDelay: '1.5s'}}></div>
-          <div className="absolute bottom-1/3 left-1/4 w-24 h-24 bg-gradient-to-br from-orange-500/30 to-red-600/30 rounded-full blur-2xl animate-float" style={{animationDelay: '4.5s'}}></div>
+          <div className="absolute bottom-10 right-20 w-36 h-36 bg-gradient-to-br from-blue-500/30 to-blue-600/30 rounded-full blur-3xl animate-float" style={{animationDelay: '3s'}}></div>
+          <div className="absolute top-1/3 right-1/4 w-20 h-20 bg-gradient-to-br from-blue-500/30 to-green-600/30 rounded-full blur-2xl animate-float" style={{animationDelay: '1.5s'}}></div>
+          <div className="absolute bottom-1/3 left-1/4 w-24 h-24 bg-gradient-to-br from-green-500/30 to-red-600/30 rounded-full blur-2xl animate-float" style={{animationDelay: '4.5s'}}></div>
         </div>
         
         {/* Gradient Overlay */}
@@ -759,7 +759,7 @@ const DataAnalytics = () => {
             </div>
             
             <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-6 animate-fade-in-up delay-100 tracking-wide">
-              Benefits of Our Data Analytics <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">Solutions</span>
+              Benefits of Our Data Analytics <span className="text-primary">Solutions</span>
             </h2>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto animate-fade-in-up delay-150 leading-relaxed">
               Unlock <span className="text-primary font-medium">measurable business value</span> through advanced data analytics and intelligent insights.
@@ -838,10 +838,10 @@ const DataAnalytics = () => {
       <section className="relative py-20 overflow-hidden">
         {/* Background Pattern */}
         <div className="absolute inset-0 opacity-20">
-          <div className="absolute top-10 left-20 w-32 h-32 bg-gradient-to-br from-blue-500/30 to-purple-600/30 rounded-full blur-3xl animate-float"></div>
-          <div className="absolute bottom-10 right-20 w-40 h-40 bg-gradient-to-br from-cyan-500/30 to-teal-600/30 rounded-full blur-3xl animate-float" style={{animationDelay: '3s'}}></div>
-          <div className="absolute top-1/3 right-1/4 w-24 h-24 bg-gradient-to-br from-indigo-500/30 to-blue-600/30 rounded-full blur-2xl animate-float" style={{animationDelay: '1.5s'}}></div>
-          <div className="absolute bottom-1/3 left-1/4 w-28 h-28 bg-gradient-to-br from-purple-500/30 to-pink-600/30 rounded-full blur-2xl animate-float" style={{animationDelay: '4.5s'}}></div>
+          <div className="absolute top-10 left-20 w-32 h-32 bg-gradient-to-br from-blue-500/30 to-blue-600/30 rounded-full blur-3xl animate-float"></div>
+          <div className="absolute bottom-10 right-20 w-40 h-40 bg-gradient-to-br from-blue-500/30 to-green-600/30 rounded-full blur-3xl animate-float" style={{animationDelay: '3s'}}></div>
+          <div className="absolute top-1/3 right-1/4 w-24 h-24 bg-gradient-to-br from-blue-500/30 to-blue-600/30 rounded-full blur-2xl animate-float" style={{animationDelay: '1.5s'}}></div>
+          <div className="absolute bottom-1/3 left-1/4 w-28 h-28 bg-gradient-to-br from-blue-500/30 to-blue-600/30 rounded-full blur-2xl animate-float" style={{animationDelay: '4.5s'}}></div>
         </div>
         
         {/* Gradient Overlay */}
@@ -850,13 +850,13 @@ const DataAnalytics = () => {
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
             {/* Section Badge */}
-            <div className="inline-flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-blue-500/10 to-purple-600/10 rounded-full border border-blue-500/20 mb-6 animate-fade-in-up">
+            <div className="inline-flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-blue-500/10 to-blue-600/10 rounded-full border border-blue-500/20 mb-6 animate-fade-in-up">
               <Award className="w-4 h-4 text-blue-600" />
               <span className="text-sm font-medium text-blue-600">Excellence</span>
             </div>
             
             <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-6 animate-fade-in-up delay-100 tracking-wide">
-              Why Choose ImpTrax for Data <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">Analytics?</span>
+              Why Choose ImpTrax for Data <span className="text-primary">Analytics?</span>
             </h2>
             <p className="text-xl text-muted-foreground mb-12 animate-fade-in-up delay-150 leading-relaxed">
               Partner with ImpTrax to transform your data into a <span className="text-primary font-medium">strategic asset</span> that drives business growth and innovation.
@@ -866,23 +866,23 @@ const DataAnalytics = () => {
             <div className="flex items-center justify-center mb-16 animate-fade-in-up delay-300">
               <div className="h-px bg-gradient-to-r from-transparent via-blue-500/50 to-transparent w-32"></div>
               <div className="mx-4 w-2 h-2 bg-blue-500 rounded-full"></div>
-              <div className="h-px bg-gradient-to-r from-transparent via-purple-500/50 to-transparent w-32"></div>
+              <div className="h-px bg-gradient-to-r from-transparent via-blue-500/50 to-transparent w-32"></div>
             </div>
             
             <div className="grid md:grid-cols-2 gap-8 mb-12">
               <Card className="group relative overflow-hidden bg-background/90 backdrop-blur-sm border border-border/50 hover:border-primary/30 hover:shadow-2xl hover:shadow-primary/10 transition-all duration-500 text-left animate-fade-in-up delay-300">
                 {/* Background Effects */}
-                <div className="absolute inset-0 bg-gradient-to-br from-blue-500/5 via-transparent to-purple-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                <div className="absolute -top-4 -right-4 w-20 h-20 bg-gradient-to-br from-blue-500/10 to-purple-500/10 rounded-full blur-xl group-hover:scale-150 transition-transform duration-700"></div>
+                <div className="absolute inset-0 bg-gradient-to-br from-blue-500/5 via-transparent to-blue-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                <div className="absolute -top-4 -right-4 w-20 h-20 rounded-full blur-xl group-hover:scale-150 transition-transform duration-700 bg-blue-500/10"></div>
                 
                 <CardHeader className="relative z-10 p-8">
                   {/* Expert Team */}
                   <div className="mb-8">
                     <div className="flex items-center gap-3 mb-4">
                       <div className="relative w-12 h-12 group-hover:scale-110 transition-transform duration-300">
-                        <div className="absolute inset-0 bg-gradient-to-br from-blue-500 to-purple-600 rounded-xl rotate-3 group-hover:rotate-6 transition-transform duration-500"></div>
+                        <div className="absolute inset-0 bg-gradient-to-br from-blue-500 to-blue-600 rounded-xl rotate-3 group-hover:rotate-6 transition-transform duration-500"></div>
                         <div className="relative w-full h-full bg-background rounded-xl flex items-center justify-center shadow-lg">
-                          <Users className="w-6 h-6 text-blue-600 group-hover:text-purple-600 transition-colors duration-300" />
+                          <Users className="w-6 h-6 text-blue-600 group-hover:text-blue-600 transition-colors duration-300" />
                         </div>
                       </div>
                       <h3 className="text-xl font-bold text-foreground group-hover:text-blue-600 transition-colors duration-300">Expert Team</h3>
@@ -897,9 +897,9 @@ const DataAnalytics = () => {
                   <div>
                     <div className="flex items-center gap-3 mb-4">
                       <div className="relative w-12 h-12 group-hover:scale-110 transition-transform duration-300">
-                        <div className="absolute inset-0 bg-gradient-to-br from-blue-500 to-purple-600 rounded-xl rotate-3 group-hover:rotate-6 transition-transform duration-500"></div>
+                        <div className="absolute inset-0 bg-gradient-to-br from-blue-500 to-blue-600 rounded-xl rotate-3 group-hover:rotate-6 transition-transform duration-500"></div>
                         <div className="relative w-full h-full bg-background rounded-xl flex items-center justify-center shadow-lg">
-                          <Target className="w-6 h-6 text-blue-600 group-hover:text-purple-600 transition-colors duration-300" />
+                          <Target className="w-6 h-6 text-blue-600 group-hover:text-blue-600 transition-colors duration-300" />
                         </div>
                       </div>
                       <h3 className="text-xl font-bold text-foreground group-hover:text-blue-600 transition-colors duration-300">Proven Methodology</h3>
@@ -911,7 +911,7 @@ const DataAnalytics = () => {
                   </div>
                   
                   {/* Bottom Accent Line */}
-                  <div className="mt-8 w-0 h-0.5 bg-gradient-to-r from-blue-500 to-purple-600 group-hover:w-full transition-all duration-700"></div>
+                  <div className="mt-8 w-0 h-0.5 bg-gradient-to-r from-blue-500 to-blue-600 group-hover:w-full transition-all duration-700"></div>
                 </CardHeader>
                 
                 {/* Hover Shimmer Effect */}
@@ -922,20 +922,20 @@ const DataAnalytics = () => {
               
               <Card className="group relative overflow-hidden bg-background/90 backdrop-blur-sm border border-border/50 hover:border-accent/30 hover:shadow-2xl hover:shadow-accent/10 transition-all duration-500 text-left animate-fade-in-up delay-400">
                 {/* Background Effects */}
-                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/5 via-transparent to-blue-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                <div className="absolute -top-4 -right-4 w-20 h-20 bg-gradient-to-br from-purple-500/10 to-blue-500/10 rounded-full blur-xl group-hover:scale-150 transition-transform duration-700"></div>
+                <div className="absolute inset-0 bg-gradient-to-br from-blue-500/5 via-transparent to-blue-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                <div className="absolute -top-4 -right-4 w-20 h-20 rounded-full blur-xl group-hover:scale-150 transition-transform duration-700 bg-blue-500/10"></div>
                 
                 <CardHeader className="relative z-10 p-8">
                   {/* Scalable Solutions */}
                   <div className="mb-8">
                     <div className="flex items-center gap-3 mb-4">
                       <div className="relative w-12 h-12 group-hover:scale-110 transition-transform duration-300">
-                        <div className="absolute inset-0 bg-gradient-to-br from-purple-500 to-blue-600 rounded-xl rotate-3 group-hover:rotate-6 transition-transform duration-500"></div>
+                        <div className="absolute inset-0 bg-gradient-to-br from-blue-500 to-blue-600 rounded-xl rotate-3 group-hover:rotate-6 transition-transform duration-500"></div>
                         <div className="relative w-full h-full bg-background rounded-xl flex items-center justify-center shadow-lg">
-                          <Zap className="w-6 h-6 text-purple-600 group-hover:text-blue-600 transition-colors duration-300" />
+                          <Zap className="w-6 h-6 text-blue-600 group-hover:text-blue-600 transition-colors duration-300" />
                         </div>
                       </div>
-                      <h3 className="text-xl font-bold text-foreground group-hover:text-purple-600 transition-colors duration-300">Scalable Solutions</h3>
+                      <h3 className="text-xl font-bold text-foreground group-hover:text-blue-600 transition-colors duration-300">Scalable Solutions</h3>
                     </div>
                     <p className="text-muted-foreground leading-relaxed group-hover:text-foreground/80 transition-colors duration-300">
                       Our analytics solutions are designed to scale with your business, 
@@ -947,12 +947,12 @@ const DataAnalytics = () => {
                   <div>
                     <div className="flex items-center gap-3 mb-4">
                       <div className="relative w-12 h-12 group-hover:scale-110 transition-transform duration-300">
-                        <div className="absolute inset-0 bg-gradient-to-br from-purple-500 to-blue-600 rounded-xl rotate-3 group-hover:rotate-6 transition-transform duration-500"></div>
+                        <div className="absolute inset-0 bg-gradient-to-br from-blue-500 to-blue-600 rounded-xl rotate-3 group-hover:rotate-6 transition-transform duration-500"></div>
                         <div className="relative w-full h-full bg-background rounded-xl flex items-center justify-center shadow-lg">
-                          <Shield className="w-6 h-6 text-purple-600 group-hover:text-blue-600 transition-colors duration-300" />
+                          <Shield className="w-6 h-6 text-blue-600 group-hover:text-blue-600 transition-colors duration-300" />
                         </div>
                       </div>
-                      <h3 className="text-xl font-bold text-foreground group-hover:text-purple-600 transition-colors duration-300">Ongoing Support</h3>
+                      <h3 className="text-xl font-bold text-foreground group-hover:text-blue-600 transition-colors duration-300">Ongoing Support</h3>
                     </div>
                     <p className="text-muted-foreground leading-relaxed group-hover:text-foreground/80 transition-colors duration-300">
                       We provide comprehensive support and maintenance to ensure your 
@@ -961,7 +961,7 @@ const DataAnalytics = () => {
                   </div>
                   
                   {/* Bottom Accent Line */}
-                  <div className="mt-8 w-0 h-0.5 bg-gradient-to-r from-purple-500 to-blue-600 group-hover:w-full transition-all duration-700"></div>
+                  <div className="mt-8 w-0 h-0.5 bg-gradient-to-r from-blue-500 to-blue-600 group-hover:w-full transition-all duration-700"></div>
                 </CardHeader>
                 
                 {/* Hover Shimmer Effect */}
@@ -975,7 +975,7 @@ const DataAnalytics = () => {
               <Button 
                 variant="corporate" 
                 size="xl"
-                className="group bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white border-0 shadow-lg hover:shadow-xl hover:shadow-blue-500/25 transition-all duration-300"
+                className="group hover:from-blue-700 hover:to-blue-700 text-white border-0 shadow-lg hover:shadow-xl hover:shadow-blue-500/25 transition-all duration-300 bg-blue-600"
                 onClick={() => handleConsultationClick('why-choose-cta')}
               >
                 Start Your Analytics Journey

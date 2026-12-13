@@ -294,11 +294,11 @@ const Team = () => {
       <Header />
       <main>
         {/* Hero Section */}
-        <section className="py-20 bg-gradient-to-br from-blue-50 via-white to-purple-50 relative overflow-hidden">
+        <section className="py-20 bg-gradient-to-br from-blue-50 via-white to-blue-50 relative overflow-hidden">
           <div className="absolute inset-0 opacity-20">
             <div className="absolute top-20 left-10 w-64 h-64 bg-blue-200 rounded-full mix-blend-multiply filter blur-xl animate-pulse"></div>
-            <div className="absolute top-40 right-10 w-64 h-64 bg-purple-200 rounded-full mix-blend-multiply filter blur-xl animate-pulse delay-1000"></div>
-            <div className="absolute bottom-20 left-1/2 w-64 h-64 bg-cyan-200 rounded-full mix-blend-multiply filter blur-xl animate-pulse delay-2000"></div>
+            <div className="absolute top-40 right-10 w-64 h-64 bg-blue-200 rounded-full mix-blend-multiply filter blur-xl animate-pulse delay-1000"></div>
+            <div className="absolute bottom-20 left-1/2 w-64 h-64 bg-blue-200 rounded-full mix-blend-multiply filter blur-xl animate-pulse delay-2000"></div>
           </div>
           
           <div className="container mx-auto px-4 relative z-10">
@@ -306,7 +306,7 @@ const Team = () => {
               <div className="inline-flex items-center justify-center p-2 bg-blue-100 rounded-full mb-6">
                 <span className="text-blue-600 font-semibold text-sm px-4 py-1 bg-white rounded-full shadow-sm">OUR TEAM</span>
               </div>
-              <h1 className="text-5xl lg:text-6xl font-bold bg-gradient-to-r from-gray-900 via-blue-900 to-gray-900 bg-clip-text text-transparent mb-6 leading-tight">
+              <h1 className="text-5xl lg:text-6xl font-bold mb-6 leading-tight text-gray-900">
                 Meet Our <span className="text-blue-600">Expert Team</span>
               </h1>
               <p className="text-xl text-gray-600 mb-8 leading-relaxed max-w-3xl mx-auto">
@@ -359,8 +359,8 @@ const Team = () => {
                       {/* Member Profile Header */}
                       <div className={`${selectedMember === 'munawar-abadullah' ? 'grid lg:grid-cols-2 gap-8 items-center' : 'block'}`}>
                         <div>
-                          <h1 className="text-4xl font-bold text-gray-900 mb-2">{currentMember.name}</h1>
-                          <h2 className="text-xl font-semibold text-blue-600 mb-2">{currentMember.title}</h2>
+                          <h2 className="text-4xl font-bold text-gray-900 mb-2">{currentMember.name}</h2>
+                          <h3 className="text-xl font-semibold text-blue-600 mb-2">{currentMember.title}</h3>
                           <p className="text-sm text-gray-500 uppercase tracking-wide mb-4">{currentMember.subtitle}</p>
                           <p className="text-gray-600 leading-relaxed">{currentMember.description}</p>
                         </div>
@@ -368,16 +368,17 @@ const Team = () => {
                         {selectedMember === 'munawar-abadullah' && (
                           <div className="relative">
                             <div className="w-full max-w-sm mx-auto">
-                              <div className="relative bg-gradient-to-br from-blue-100 to-purple-100 rounded-2xl p-6 shadow-xl">
+                              <div className="relative rounded-2xl p-6 shadow-xl bg-blue-100">
                                 <div className="w-full h-80 rounded-xl overflow-hidden">
                                   <img 
+                                    loading="lazy"
                                     src={currentMember.image} 
                                     alt={`${currentMember.name} - ${currentMember.title}`} 
                                     className="w-full h-full object-cover object-center"
                                   />
                                 </div>
                                 <div className="absolute -top-3 -right-3 w-6 h-6 bg-blue-500 rounded-full"></div>
-                                <div className="absolute -bottom-3 -left-3 w-4 h-4 bg-purple-500 rounded-full"></div>
+                                <div className="absolute -bottom-3 -left-3 w-4 h-4 bg-blue-500 rounded-full"></div>
                               </div>
                             </div>
                           </div>
@@ -429,7 +430,7 @@ const Team = () => {
                       {currentMember.globalExperience && currentMember.globalExperience.length > 0 && (
                         <div>
                           <h3 className="text-2xl font-bold text-gray-900 mb-6">Global Experience</h3>
-                          <Card className="bg-gradient-to-br from-blue-50 to-purple-50 border-blue-200">
+                          <Card className="border-blue-200 bg-blue-50">
                             <CardContent className="p-6">
                               <div className="flex items-center gap-3 mb-4">
                                 <Globe className="w-6 h-6 text-blue-600" />
@@ -454,7 +455,7 @@ const Team = () => {
                           <h3 className="text-2xl font-bold text-gray-900 mb-6">Core Specialties</h3>
                           <div className="grid md:grid-cols-2 gap-4">
                             {currentMember.specialties.map((specialty, index) => (
-                              <div key={index} className="bg-gradient-to-r from-blue-50 to-purple-50 rounded-lg p-4 border border-blue-100">
+                              <div key={index} className="rounded-lg p-4 border border-blue-100 bg-blue-50">
                                 <div className="flex items-center gap-3">
                                   <div className="w-2 h-2 bg-blue-600 rounded-full"></div>
                                   <span className="font-semibold text-gray-900">{specialty}</span>

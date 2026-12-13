@@ -146,7 +146,7 @@ const FinancialWorkflowProcess = () => {
                 <FileText className="w-4 h-4 mr-2" />
                 Financial Workflow Processes
               </Badge>
-              <h1 className="text-5xl md:text-6xl font-bold mb-6 bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
+              <h1 className="text-5xl md:text-6xl font-bold mb-6 text-primary">
                 What is a Financial Workflow Process?
               </h1>
               <p className="text-xl text-muted-foreground mb-8 leading-relaxed max-w-3xl mx-auto">
@@ -291,7 +291,7 @@ const FinancialWorkflowProcess = () => {
               {challenges.map((challenge, index) => (
                 <Card key={index} className="hover:shadow-lg transition-shadow">
                   <CardHeader>
-                    <div className="mx-auto w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center text-orange-600 mb-4">
+                    <div className="mx-auto w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center text-green-600 mb-4">
                       {challenge.icon}
                     </div>
                     <CardTitle className="text-xl">{challenge.title}</CardTitle>
@@ -382,7 +382,7 @@ const FinancialWorkflowProcess = () => {
                 size="lg" 
                 variant="outline" 
                 onClick={handleScheduleConsultationClick}
-                className="text-lg px-8 py-6 border-white text-white hover:bg-white/10"
+                className="bg-transparent text-lg px-8 py-6 border-white text-white hover:bg-white/10"
               >
                 Schedule Free Consultation
               </Button>

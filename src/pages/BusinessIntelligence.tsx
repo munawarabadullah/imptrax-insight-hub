@@ -223,9 +223,9 @@ const BusinessIntelligence = () => {
               </Badge>
               
               {/* Enhanced Title with Better Typography */}
-              <h1 className="text-6xl md:text-7xl lg:text-8xl font-bold mb-8 bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent leading-[1.2] pb-4">
+              <h1 className="text-6xl md:text-7xl lg:text-8xl font-bold mb-8 leading-[1.2] pb-4 text-primary">
                 Business Intelligence Services
-                <span className="block bg-gradient-to-r from-accent to-primary bg-clip-text text-transparent">
+                <span className="block text-accent">
                   Transform Data into Strategic Advantage
                 </span>
               </h1>
@@ -353,7 +353,7 @@ const BusinessIntelligence = () => {
                 <AlertTriangle className="w-4 h-4 mr-2 text-primary" />
                 Business Challenges
               </Badge>
-              <h2 className="text-4xl md:text-5xl font-bold mb-8 bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
+              <h2 className="text-4xl md:text-5xl font-bold mb-8 text-primary">
                 Challenges We Solve
               </h2>
               <p className="text-xl md:text-2xl text-muted-foreground max-w-4xl mx-auto leading-relaxed">
@@ -373,7 +373,7 @@ const BusinessIntelligence = () => {
                   
                   <CardHeader className="relative z-10 pb-4">
                     {/* Enhanced Icon */}
-                    <div className="mx-auto w-16 h-16 bg-gradient-to-br from-primary/10 to-accent/10 rounded-2xl flex items-center justify-center text-primary mb-6 group-hover:scale-110 group-hover:bg-gradient-to-br group-hover:from-primary/20 group-hover:to-accent/20 transition-all duration-500 shadow-lg">
+                    <div className="mx-auto w-16 h-16 rounded-2xl flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-all duration-500 shadow-lg bg-primary/10 group-hover:bg-primary/20">
                       <div className="w-8 h-8 flex items-center justify-center">
                         {challenge.icon}
                       </div>
@@ -425,7 +425,7 @@ const BusinessIntelligence = () => {
                 <Database className="w-4 h-4 mr-2 text-accent" />
                 BI Services Portfolio
               </Badge>
-              <h2 className="text-4xl md:text-5xl font-bold mb-8 bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
+              <h2 className="text-4xl md:text-5xl font-bold mb-8 text-primary">
                 Our Business Intelligence Services
               </h2>
               <p className="text-xl md:text-2xl text-muted-foreground max-w-4xl mx-auto leading-relaxed">
@@ -447,7 +447,7 @@ const BusinessIntelligence = () => {
                   <CardHeader className="relative z-10 pb-6">
                     {/* Enhanced Header with Icon */}
                     <div className="flex items-start mb-6">
-                      <div className="w-16 h-16 bg-gradient-to-br from-primary/10 to-accent/10 rounded-2xl flex items-center justify-center text-primary mr-6 group-hover:scale-110 group-hover:bg-gradient-to-br group-hover:from-primary/20 group-hover:to-accent/20 transition-all duration-500 shadow-lg flex-shrink-0">
+                      <div className="w-16 h-16 rounded-2xl flex items-center justify-center text-primary mr-6 group-hover:scale-110 transition-all duration-500 shadow-lg flex-shrink-0 bg-primary/10 group-hover:bg-primary/20">
                         <div className="w-8 h-8 flex items-center justify-center">
                           {service.icon}
                         </div>
@@ -493,10 +493,12 @@ const BusinessIntelligence = () => {
               <p className="text-lg text-muted-foreground max-w-3xl mx-auto mb-6">
                 Need a custom BI solution? Our team can design and implement tailored business intelligence systems that perfectly match your unique requirements.
               </p>
-              <Button variant="outline" className="px-6 py-3 border-primary/30 hover:bg-primary/5">
-                Discuss Custom Solutions
-                <ArrowRight className="ml-2 w-4 h-4" />
-              </Button>
+              <a href="/schedule-consultation">
+                <Button variant="outline" className="px-6 py-3 border-primary/30 hover:bg-primary/5">
+                  Discuss Custom Solutions
+                  <ArrowRight className="ml-2 w-4 h-4" />
+                </Button>
+              </a>
             </div>
           </div>
         </section>
@@ -515,7 +517,7 @@ const BusinessIntelligence = () => {
                 <Brain className="w-4 h-4 mr-2 text-primary" />
                 Technical Excellence
               </Badge>
-              <h2 className="text-4xl md:text-5xl font-bold mb-8 bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
+              <h2 className="text-4xl md:text-5xl font-bold mb-8 text-primary">
                 Our BI Expertise
               </h2>
               <p className="text-xl md:text-2xl text-muted-foreground max-w-4xl mx-auto leading-relaxed">
@@ -536,7 +538,7 @@ const BusinessIntelligence = () => {
                   
                   <CardHeader className="relative z-10 pb-6">
                     {/* Enhanced Icon */}
-                    <div className="w-16 h-16 bg-gradient-to-br from-primary/10 to-accent/10 rounded-2xl flex items-center justify-center text-primary mb-6 group-hover:scale-110 group-hover:bg-gradient-to-br group-hover:from-primary/20 group-hover:to-accent/20 transition-all duration-500 shadow-lg">
+                    <div className="w-16 h-16 rounded-2xl flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-all duration-500 shadow-lg bg-primary/10 group-hover:bg-primary/20">
                       <Database className="w-8 h-8" />
                     </div>
                     
@@ -575,10 +577,12 @@ const BusinessIntelligence = () => {
               <p className="text-lg text-muted-foreground max-w-3xl mx-auto mb-6">
                 Ready to leverage our expertise for your business intelligence transformation? Let's discuss how our technical capabilities can drive your success.
               </p>
-              <Button variant="outline" className="px-6 py-3 border-primary/30 hover:bg-primary/5">
-                Explore Our Technical Capabilities
-                <ArrowRight className="ml-2 w-4 h-4" />
-              </Button>
+              <a href="/knowledge-base">
+                <Button variant="outline" className="px-6 py-3 border-primary/30 hover:bg-primary/5">
+                  Explore Our Technical Capabilities
+                  <ArrowRight className="ml-2 w-4 h-4" />
+                </Button>
+              </a>
             </div>
           </div>
         </section>
@@ -586,9 +590,9 @@ const BusinessIntelligence = () => {
         {/* Benefits Section */}
         <section className="py-24 relative overflow-hidden">
           {/* Background Elements */}
-          <div className="absolute inset-0 bg-gradient-to-br from-white via-blue-50/30 to-purple-50/30"></div>
-          <div className="absolute top-1/4 left-0 w-72 h-72 bg-gradient-to-r from-blue-200/20 to-purple-200/20 rounded-full blur-3xl"></div>
-          <div className="absolute bottom-1/4 right-0 w-72 h-72 bg-gradient-to-l from-purple-200/20 to-blue-200/20 rounded-full blur-3xl"></div>
+          <div className="absolute inset-0 bg-gradient-to-br from-white via-blue-50/30 to-blue-50/30"></div>
+          <div className="absolute top-1/4 left-0 w-72 h-72 rounded-full blur-3xl bg-blue-200/20"></div>
+          <div className="absolute bottom-1/4 right-0 w-72 h-72 rounded-full blur-3xl bg-blue-200/20"></div>
           
           <div className="container mx-auto px-4 relative">
             {/* Enhanced Section Header */}
@@ -598,7 +602,7 @@ const BusinessIntelligence = () => {
                 Business Value
               </Badge>
               <h2 className="text-4xl md:text-5xl font-bold mb-6">
-                <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent">
+                <span className="text-primary">
                   Benefits of Our BI Solutions
                 </span>
               </h2>
@@ -621,7 +625,7 @@ const BusinessIntelligence = () => {
                     {/* Enhanced Icon with Floating Effect */}
                     <div className="relative mb-6">
                       <div className="absolute inset-0 bg-gradient-to-r from-primary to-accent rounded-2xl blur-lg opacity-20 group-hover:opacity-40 transition-opacity group-hover:scale-110 duration-300"></div>
-                      <div className="relative mx-auto w-16 h-16 bg-gradient-to-br from-primary/10 to-accent/10 rounded-2xl flex items-center justify-center text-primary group-hover:scale-110 group-hover:rotate-3 transition-all duration-500 shadow-lg group-hover:bg-gradient-to-br group-hover:from-primary/20 group-hover:to-accent/20">
+                      <div className="relative mx-auto w-16 h-16 rounded-2xl flex items-center justify-center text-primary group-hover:scale-110 group-hover:rotate-3 transition-all duration-500 shadow-lg bg-primary/10 group-hover:bg-primary/20">
                         <div className="w-8 h-8 flex items-center justify-center">
                           {benefit.icon}
                         </div>
@@ -705,7 +709,7 @@ const BusinessIntelligence = () => {
                 Industry Expertise
               </Badge>
               <h2 className="text-4xl md:text-5xl font-bold mb-6">
-                <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent">
+                <span className="text-primary">
                   Industries We Serve
                 </span>
               </h2>
@@ -725,7 +729,7 @@ const BusinessIntelligence = () => {
                   
                   <CardHeader className="relative z-10">
                     {/* Enhanced Icon */}
-                    <div className="w-12 h-12 bg-gradient-to-br from-primary/10 to-accent/10 rounded-xl flex items-center justify-center text-primary mb-4 group-hover:scale-110 group-hover:rotate-3 transition-all duration-500 shadow-lg group-hover:bg-gradient-to-br group-hover:from-primary/20 group-hover:to-accent/20">
+                    <div className="w-12 h-12 rounded-xl flex items-center justify-center text-primary mb-4 group-hover:scale-110 group-hover:rotate-3 transition-all duration-500 shadow-lg bg-primary/10 group-hover:bg-primary/20">
                       <Database className="w-6 h-6" />
                     </div>
                     
@@ -761,14 +765,16 @@ const BusinessIntelligence = () => {
                   We adapt our BI solutions to meet the unique challenges of any industry. Let's discuss your specific requirements.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                  <Button 
-                    size="lg" 
-                    variant="corporate" 
-                    className="px-8 py-4 bg-gradient-to-r from-primary to-accent hover:shadow-lg transition-all duration-300 hover:scale-105"
-                  >
-                    Discuss Your Industry
-                    <ArrowRight className="ml-2 w-5 h-5" />
-                  </Button>
+                  <a href="/schedule-consultation">
+                    <Button 
+                      size="lg" 
+                      variant="corporate" 
+                      className="px-8 py-4 bg-gradient-to-r from-primary to-accent hover:shadow-lg transition-all duration-300 hover:scale-105"
+                    >
+                      Discuss Your Industry
+                      <ArrowRight className="ml-2 w-5 h-5" />
+                    </Button>
+                  </a>
                   <Button 
                     size="lg" 
                     variant="outline" 
@@ -798,7 +804,7 @@ const BusinessIntelligence = () => {
                 Why ImpTrax
               </Badge>
               <h2 className="text-4xl md:text-5xl font-bold mb-6">
-                <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent">
+                <span className="text-primary">
                   Why Choose ImpTrax for Business Intelligence?
                 </span>
               </h2>
@@ -816,7 +822,7 @@ const BusinessIntelligence = () => {
                 <CardHeader className="relative z-10">
                   <div className="relative mb-6">
                     <div className="absolute inset-0 bg-gradient-to-r from-primary to-accent rounded-2xl blur-lg opacity-20 group-hover:opacity-40 transition-opacity group-hover:scale-110 duration-300"></div>
-                    <div className="relative w-16 h-16 bg-gradient-to-br from-primary/10 to-accent/10 rounded-2xl flex items-center justify-center text-primary group-hover:scale-110 group-hover:rotate-3 transition-all duration-500 shadow-lg group-hover:bg-gradient-to-br group-hover:from-primary/20 group-hover:to-accent/20">
+                    <div className="relative w-16 h-16 rounded-2xl flex items-center justify-center text-primary group-hover:scale-110 group-hover:rotate-3 transition-all duration-500 shadow-lg bg-primary/10 group-hover:bg-primary/20">
                       <CheckCircle className="w-8 h-8" />
                     </div>
                     <div className="absolute -top-1 -right-1 w-3 h-3 bg-accent rounded-full opacity-0 group-hover:opacity-100 group-hover:animate-bounce transition-opacity duration-300"></div>
@@ -846,7 +852,7 @@ const BusinessIntelligence = () => {
                 <CardHeader className="relative z-10">
                   <div className="relative mb-6">
                     <div className="absolute inset-0 bg-gradient-to-r from-accent to-primary rounded-2xl blur-lg opacity-20 group-hover:opacity-40 transition-opacity group-hover:scale-110 duration-300"></div>
-                    <div className="relative w-16 h-16 bg-gradient-to-br from-accent/10 to-primary/10 rounded-2xl flex items-center justify-center text-accent group-hover:scale-110 group-hover:rotate-3 transition-all duration-500 shadow-lg group-hover:bg-gradient-to-br group-hover:from-accent/20 group-hover:to-primary/20">
+                    <div className="relative w-16 h-16 rounded-2xl flex items-center justify-center text-accent group-hover:scale-110 group-hover:rotate-3 transition-all duration-500 shadow-lg bg-accent/10 group-hover:bg-accent/20">
                       <Zap className="w-8 h-8" />
                     </div>
                     <div className="absolute -top-1 -right-1 w-3 h-3 bg-primary rounded-full opacity-0 group-hover:opacity-100 group-hover:animate-bounce transition-opacity duration-300"></div>
@@ -876,7 +882,7 @@ const BusinessIntelligence = () => {
                 <CardHeader className="relative z-10">
                   <div className="relative mb-6">
                     <div className="absolute inset-0 bg-gradient-to-r from-primary to-accent rounded-2xl blur-lg opacity-20 group-hover:opacity-40 transition-opacity group-hover:scale-110 duration-300"></div>
-                    <div className="relative w-16 h-16 bg-gradient-to-br from-primary/10 to-accent/10 rounded-2xl flex items-center justify-center text-primary group-hover:scale-110 group-hover:rotate-3 transition-all duration-500 shadow-lg group-hover:bg-gradient-to-br group-hover:from-primary/20 group-hover:to-accent/20">
+                    <div className="relative w-16 h-16 rounded-2xl flex items-center justify-center text-primary group-hover:scale-110 group-hover:rotate-3 transition-all duration-500 shadow-lg bg-primary/10 group-hover:bg-primary/20">
                       <Shield className="w-8 h-8" />
                     </div>
                     <div className="absolute -top-1 -right-1 w-3 h-3 bg-accent rounded-full opacity-0 group-hover:opacity-100 group-hover:animate-bounce transition-opacity duration-300"></div>
@@ -967,7 +973,7 @@ const BusinessIntelligence = () => {
               
               <h2 className="text-4xl md:text-6xl font-bold mb-8 text-white">
                 <span className="block mb-2">Ready to Transform Your Data</span>
-                <span className="bg-gradient-to-r from-white via-blue-100 to-white bg-clip-text text-transparent">
+                <span className="text-white">
                   into Strategic Advantage?
                 </span>
               </h2>
@@ -995,7 +1001,7 @@ const BusinessIntelligence = () => {
                 size="lg" 
                 variant="outline" 
                 onClick={handleScheduleConsultationClick}
-                className="group text-lg px-10 py-6 border-2 border-white/50 text-white hover:bg-white/10 hover:border-white transition-all duration-300 hover:scale-105 backdrop-blur-sm font-semibold"
+                className="bg-transparent group text-lg px-10 py-6 border-2 border-white/50 text-white hover:bg-white/10 hover:border-white transition-all duration-300 hover:scale-105 backdrop-blur-sm font-semibold"
               >
                 <Calendar className="mr-3 w-5 h-5" />
                 Schedule Free Consultation

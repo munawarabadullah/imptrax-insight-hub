@@ -24,7 +24,7 @@ const SoftwareDevelopmentServices = () => {
       features: ["Business Analysis", "Technical Architecture", "Product Roadmap", "Market Strategy"]
     },
     {
-      icon: <Monitor className="w-8 h-8 text-purple-600" />,
+      icon: <Monitor className="w-8 h-8 text-blue-600" />,
       title: "Custom Web and Mobile App Development",
       description: "We build fully customized web and mobile apps for B2B and B2C enterprises. From architecture and UIs to tech stack and sprint workflows, you maintain full control over the project.",
       features: ["Full-Stack Development", "Mobile Applications", "Progressive Web Apps", "Cross-Platform Solutions"]
@@ -42,13 +42,13 @@ const SoftwareDevelopmentServices = () => {
       features: ["System Modernization", "API Integration", "Data Migration", "Performance Optimization"]
     },
     {
-      icon: <Layers className="w-8 h-8 text-indigo-600" />,
+      icon: <Layers className="w-8 h-8 text-blue-600" />,
       title: "Cloud and DevOps Implementation",
       description: "Implementing cloud-agnostic and mature DevOps practices through infrastructure automation, CI/CD pipeline orchestration, containerization, and proactive monitoring across environments.",
       features: ["Infrastructure Automation", "CI/CD Pipelines", "Container Orchestration", "Monitoring & Analytics"]
     },
     {
-      icon: <Brain className="w-8 h-8 text-orange-600" />,
+      icon: <Brain className="w-8 h-8 text-green-600" />,
       title: "Data Intelligence and Analytics",
       description: "We build agile data pipelines, apply advanced analytics, and use ML models and visualization tools to process enterprise-scale data and deliver insights that drive strategic decision-making.",
       features: ["Data Pipeline Development", "Machine Learning Models", "Business Intelligence", "Predictive Analytics"]
@@ -62,7 +62,7 @@ const SoftwareDevelopmentServices = () => {
       description: "End-to-end custom software solutions tailored to your business needs"
     },
     {
-      icon: <Users className="w-6 h-6 text-purple-600" />,
+      icon: <Users className="w-6 h-6 text-blue-600" />,
       title: "Software Consulting Services",
       description: "Strategic guidance and technical expertise for your software initiatives"
     },
@@ -77,22 +77,22 @@ const SoftwareDevelopmentServices = () => {
       description: "Native and cross-platform mobile applications for iOS and Android"
     },
     {
-      icon: <Database className="w-6 h-6 text-indigo-600" />,
+      icon: <Database className="w-6 h-6 text-blue-600" />,
       title: "Enterprise Software Development Services",
       description: "Scalable enterprise solutions for large organizations"
     },
     {
-      icon: <Target className="w-6 h-6 text-orange-600" />,
+      icon: <Target className="w-6 h-6 text-green-600" />,
       title: "Software Product Development Services",
       description: "Complete product development lifecycle from concept to market"
     },
     {
-      icon: <Cloud className="w-6 h-6 text-teal-600" />,
+      icon: <Cloud className="w-6 h-6 text-green-600" />,
       title: "SaaS Development Services",
       description: "Cloud-native SaaS platforms with multi-tenant architecture"
     },
     {
-      icon: <Workflow className="w-6 h-6 text-pink-600" />,
+      icon: <Workflow className="w-6 h-6 text-blue-600" />,
       title: "Legacy Software Modernization Services",
       description: "Transform legacy systems into modern, efficient applications"
     }
@@ -110,12 +110,12 @@ const SoftwareDevelopmentServices = () => {
       description: "Agile development methodologies ensure rapid delivery and deployment"
     },
     {
-      icon: <DollarSign className="w-6 h-6 text-purple-600" />,
+      icon: <DollarSign className="w-6 h-6 text-blue-600" />,
       title: "Cost Optimization",
       description: "Reduce operational costs through automation and efficient architecture"
     },
     {
-      icon: <Shield className="w-6 h-6 text-orange-600" />,
+      icon: <Shield className="w-6 h-6 text-green-600" />,
       title: "Enhanced Security & Compliance",
       description: "Enterprise-grade security and regulatory compliance built-in"
     }
@@ -205,7 +205,7 @@ const SoftwareDevelopmentServices = () => {
       <Header />
       
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-blue-900 via-blue-800 to-purple-900 text-white py-24">
+      <section className="relative bg-gradient-to-br from-blue-900 via-blue-800 to-blue-900 text-white py-24">
         <div className="absolute inset-0 bg-black/20"></div>
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
@@ -219,20 +219,24 @@ const SoftwareDevelopmentServices = () => {
               23 years of software excellence from the heart of Manhattan. We deliver enterprise-grade custom software, SaaS platforms, mobile applications, and digital transformation solutions that drive real business results.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button size="lg" className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 text-lg">
-                Explore Our Services
-                <ArrowRight className="ml-2 w-5 h-5" />
-              </Button>
-              <Button size="lg" variant="outline" className="border-blue-300 text-blue-300 hover:bg-blue-300 hover:text-blue-900 px-8 py-4 text-lg">
-                Schedule Consultation
-              </Button>
+              <a href="#solutions">
+                <Button size="lg" className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 text-lg">
+                  Explore Our Services
+                  <ArrowRight className="ml-2 w-5 h-5" />
+                </Button>
+              </a>
+              <a href="/schedule-consultation">
+                <Button size="lg" variant="outline" className="bg-transparent border-blue-300 text-blue-300 hover:bg-blue-300 hover:text-blue-900 px-8 py-4 text-lg">
+                  Schedule Consultation
+                </Button>
+              </a>
             </div>
           </div>
         </div>
       </section>
 
       {/* Core Engineering Capabilities */}
-      <section className="py-20 bg-gray-50">
+      <section id="solutions" className="py-20 bg-gray-50 scroll-mt-24">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-gray-900 mb-6">Our Core Engineering Capabilities</h2>
@@ -334,7 +338,7 @@ const SoftwareDevelopmentServices = () => {
                     ))}
                   </div>
                 </div>
-                <div className="bg-gradient-to-br from-blue-50 to-purple-50 p-8 rounded-2xl">
+                <div className="p-8 rounded-2xl bg-blue-50">
                   <h4 className="text-2xl font-bold text-gray-900 mb-6">Key Technologies</h4>
                   <div className="grid grid-cols-1 gap-4">
                     {technologies.map((tech, index) => (
@@ -360,7 +364,7 @@ const SoftwareDevelopmentServices = () => {
                       <h4 className="text-xl font-semibold text-gray-900 mb-2">Multi-Tenant Architecture</h4>
                       <p className="text-gray-600">Scalable, secure architecture supporting multiple customers with data isolation and customization.</p>
                     </div>
-                    <div className="border-l-4 border-purple-600 pl-6">
+                    <div className="border-l-4 border-blue-600 pl-6">
                       <h4 className="text-xl font-semibold text-gray-900 mb-2">Subscription Management</h4>
                       <p className="text-gray-600">Comprehensive billing, subscription tiers, usage tracking, and payment processing integration.</p>
                     </div>
@@ -382,11 +386,11 @@ const SoftwareDevelopmentServices = () => {
                       <span className="text-gray-900">Enterprise Security & Compliance</span>
                     </div>
                     <div className="flex items-center space-x-3">
-                      <BarChart3 className="w-6 h-6 text-purple-600" />
+                      <BarChart3 className="w-6 h-6 text-blue-600" />
                       <span className="text-gray-900">Analytics & Reporting</span>
                     </div>
                     <div className="flex items-center space-x-3">
-                      <Users className="w-6 h-6 text-orange-600" />
+                      <Users className="w-6 h-6 text-green-600" />
                       <span className="text-gray-900">User Management & SSO</span>
                     </div>
                   </div>
@@ -406,9 +410,9 @@ const SoftwareDevelopmentServices = () => {
                       <h4 className="font-semibold text-blue-900 mb-2">Data Pipeline Development</h4>
                       <p className="text-blue-700">Automated ETL processes, real-time data streaming, and data quality management.</p>
                     </div>
-                    <div className="bg-purple-50 p-4 rounded-lg">
-                      <h4 className="font-semibold text-purple-900 mb-2">Machine Learning Models</h4>
-                      <p className="text-purple-700">Predictive analytics, recommendation engines, and intelligent automation.</p>
+                    <div className="bg-blue-50 p-4 rounded-lg">
+                      <h4 className="font-semibold text-blue-900 mb-2">Machine Learning Models</h4>
+                      <p className="text-blue-700">Predictive analytics, recommendation engines, and intelligent automation.</p>
                     </div>
                     <div className="bg-green-50 p-4 rounded-lg">
                       <h4 className="font-semibold text-green-900 mb-2">Business Intelligence</h4>
@@ -429,13 +433,13 @@ const SoftwareDevelopmentServices = () => {
                       <h5 className="font-semibold text-gray-900">AI/ML</h5>
                       <p className="text-sm text-gray-600">Intelligent insights</p>
                     </div>
-                    <div className="text-center p-4 bg-purple-50 rounded-lg">
-                      <BarChart3 className="w-8 h-8 text-purple-600 mx-auto mb-2" />
+                    <div className="text-center p-4 bg-blue-50 rounded-lg">
+                      <BarChart3 className="w-8 h-8 text-blue-600 mx-auto mb-2" />
                       <h5 className="font-semibold text-gray-900">Visualization</h5>
                       <p className="text-sm text-gray-600">Interactive dashboards</p>
                     </div>
-                    <div className="text-center p-4 bg-orange-50 rounded-lg">
-                      <Zap className="w-8 h-8 text-orange-600 mx-auto mb-2" />
+                    <div className="text-center p-4 bg-green-50 rounded-lg">
+                      <Zap className="w-8 h-8 text-green-600 mx-auto mb-2" />
                       <h5 className="font-semibold text-gray-900">Real-Time</h5>
                       <p className="text-sm text-gray-600">Live data streaming</p>
                     </div>
@@ -460,7 +464,7 @@ const SoftwareDevelopmentServices = () => {
                       </div>
                     </div>
                     <div className="flex items-start space-x-4">
-                      <Workflow className="w-6 h-6 text-purple-600 mt-1" />
+                      <Workflow className="w-6 h-6 text-blue-600 mt-1" />
                       <div>
                         <h4 className="font-semibold text-gray-900">CI/CD Automation</h4>
                         <p className="text-gray-600">Automated testing, deployment, and release management pipelines.</p>
@@ -488,11 +492,11 @@ const SoftwareDevelopmentServices = () => {
                     </div>
                     <div className="flex items-center justify-between p-3 bg-white rounded-lg">
                       <span className="font-medium text-gray-900">Terraform</span>
-                      <Badge className="bg-purple-100 text-purple-800">Infrastructure as Code</Badge>
+                      <Badge className="bg-blue-100 text-blue-800">Infrastructure as Code</Badge>
                     </div>
                     <div className="flex items-center justify-between p-3 bg-white rounded-lg">
                       <span className="font-medium text-gray-900">Prometheus & Grafana</span>
-                      <Badge className="bg-orange-100 text-orange-800">Monitoring</Badge>
+                      <Badge className="bg-green-100 text-green-800">Monitoring</Badge>
                     </div>
                   </div>
                 </div>
@@ -511,7 +515,7 @@ const SoftwareDevelopmentServices = () => {
                       <h4 className="text-xl font-semibold text-gray-900 mb-2">Natural Language Processing</h4>
                       <p className="text-gray-600">Chatbots, document analysis, sentiment analysis, and language translation.</p>
                     </div>
-                    <div className="border-l-4 border-purple-600 pl-6">
+                    <div className="border-l-4 border-blue-600 pl-6">
                       <h4 className="text-xl font-semibold text-gray-900 mb-2">Computer Vision</h4>
                       <p className="text-gray-600">Image recognition, object detection, and automated visual inspection.</p>
                     </div>
@@ -533,11 +537,11 @@ const SoftwareDevelopmentServices = () => {
                       <span className="text-gray-900">OpenAI GPT Integration</span>
                     </div>
                     <div className="flex items-center space-x-3">
-                      <BarChart3 className="w-6 h-6 text-purple-600" />
+                      <BarChart3 className="w-6 h-6 text-blue-600" />
                       <span className="text-gray-900">Scikit-learn & Pandas</span>
                     </div>
                     <div className="flex items-center space-x-3">
-                      <Zap className="w-6 h-6 text-orange-600" />
+                      <Zap className="w-6 h-6 text-green-600" />
                       <span className="text-gray-900">MLOps & Model Deployment</span>
                     </div>
                   </div>
@@ -604,21 +608,21 @@ const SoftwareDevelopmentServices = () => {
                   <div className="text-3xl font-bold text-green-600 mb-2">500+</div>
                   <div className="text-gray-700">Projects Delivered</div>
                 </div>
-                <div className="text-center p-4 bg-purple-50 rounded-lg">
-                  <div className="text-3xl font-bold text-purple-600 mb-2">50+</div>
+                <div className="text-center p-4 bg-blue-50 rounded-lg">
+                  <div className="text-3xl font-bold text-blue-600 mb-2">50+</div>
                   <div className="text-gray-700">Expert Developers</div>
                 </div>
-                <div className="text-center p-4 bg-orange-50 rounded-lg">
-                  <div className="text-3xl font-bold text-orange-600 mb-2">98%</div>
+                <div className="text-center p-4 bg-green-50 rounded-lg">
+                  <div className="text-3xl font-bold text-green-600 mb-2">98%</div>
                   <div className="text-gray-700">Client Satisfaction</div>
                 </div>
               </div>
             </div>
-            <div className="bg-gradient-to-br from-blue-900 to-purple-900 text-white p-8 rounded-2xl">
+            <div className="text-white p-8 rounded-2xl bg-blue-900">
               <h3 className="text-2xl font-bold mb-6">Why Choose ImpTrax?</h3>
               <div className="space-y-4">
                 <div className="flex items-start space-x-3">
-                  <Award className="w-6 h-6 text-yellow-400 mt-1" />
+                  <Award className="w-6 h-6 text-green-400 mt-1" />
                   <div>
                     <h4 className="font-semibold">Proven Track Record</h4>
                     <p className="text-blue-100">Two decades of successful software delivery across industries</p>
@@ -632,7 +636,7 @@ const SoftwareDevelopmentServices = () => {
                   </div>
                 </div>
                 <div className="flex items-start space-x-3">
-                  <Globe className="w-6 h-6 text-purple-400 mt-1" />
+                  <Globe className="w-6 h-6 text-blue-400 mt-1" />
                   <div>
                     <h4 className="font-semibold">Manhattan Location</h4>
                     <p className="text-blue-100">Right in the heart of New York's business district</p>

@@ -146,7 +146,7 @@ const KnowledgeBase: React.FC = () => {
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
           <div className="absolute top-20 left-10 w-32 h-32 bg-primary/5 rounded-full blur-xl animate-pulse" style={{ animationDelay: '0s' }}></div>
           <div className="absolute top-40 right-20 w-24 h-24 bg-blue-500/5 rounded-full blur-lg animate-pulse" style={{ animationDelay: '2s' }}></div>
-          <div className="absolute bottom-40 left-1/4 w-40 h-40 bg-purple-500/5 rounded-full blur-2xl animate-pulse" style={{ animationDelay: '4s' }}></div>
+          <div className="absolute bottom-40 left-1/4 w-40 h-40 bg-blue-500/5 rounded-full blur-2xl animate-pulse" style={{ animationDelay: '4s' }}></div>
           <div className="absolute bottom-20 right-1/3 w-28 h-28 bg-green-500/5 rounded-full blur-xl animate-pulse" style={{ animationDelay: '6s' }}></div>
         </div>
 
@@ -154,7 +154,7 @@ const KnowledgeBase: React.FC = () => {
         <section className="py-20 px-4 relative">
           <div className="container mx-auto text-center">
             <div className={`transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
-              <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-6 bg-gradient-to-r from-primary via-blue-600 to-purple-600 bg-clip-text text-transparent hover:scale-105 transition-transform duration-300 leading-tight px-4">
+              <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-6 hover:scale-105 transition-transform duration-300 leading-tight px-4 text-primary">
                 AI Consulting Excellence
               </h1>
               <p className="text-xl text-muted-foreground mb-8 max-w-3xl mx-auto hover:text-foreground transition-colors duration-300">
@@ -218,7 +218,7 @@ const KnowledgeBase: React.FC = () => {
             
             {/* AI Consulting Featured Tile */}
             <div className="mb-16">
-              <Card className={`group hover:shadow-elegant transition-all duration-500 hover:scale-105 border-border/50 hover:border-primary/20 bg-gradient-to-r from-primary/5 via-blue-500/5 to-purple-500/5 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
+              <Card className={`group hover:shadow-elegant transition-all duration-500 hover:scale-105 border-border/50 hover:border-primary/20 bg-gradient-to-r from-primary/5 via-blue-500/5 to-blue-500/5 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
                 <CardHeader>
                   <div className="flex items-start justify-between">
                     <div className="flex items-center gap-4 mb-4">
@@ -360,7 +360,7 @@ const KnowledgeBase: React.FC = () => {
           {/* Floating Background Elements */}
           <div className="absolute inset-0 overflow-hidden pointer-events-none">
             <div className="absolute top-10 right-10 w-20 h-20 bg-blue-500/5 rounded-full blur-lg animate-pulse" style={{ animationDelay: '1s' }}></div>
-            <div className="absolute bottom-10 left-10 w-16 h-16 bg-purple-500/5 rounded-full blur-md animate-pulse" style={{ animationDelay: '3s' }}></div>
+            <div className="absolute bottom-10 left-10 w-16 h-16 bg-blue-500/5 rounded-full blur-md animate-pulse" style={{ animationDelay: '3s' }}></div>
           </div>
           
           <div className="container mx-auto relative">
@@ -442,7 +442,7 @@ const KnowledgeBase: React.FC = () => {
         </section>
 
         {/* CTA Section */}
-        <section className="py-20 px-4 bg-gradient-to-r from-primary/10 via-blue-500/10 to-purple-500/10 relative">
+        <section className="py-20 px-4 bg-gradient-to-r from-primary/10 via-blue-500/10 to-blue-500/10 relative">
           {/* Floating Background Elements */}
           <div className="absolute inset-0 overflow-hidden pointer-events-none">
             <div className="absolute top-10 left-1/4 w-24 h-24 bg-primary/5 rounded-full blur-xl animate-pulse" style={{ animationDelay: '0s' }}></div>

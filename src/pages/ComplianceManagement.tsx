@@ -18,7 +18,7 @@ const ComplianceManagement = () => {
       features: ["Multi-jurisdictional Compliance", "Regulatory Change Management", "Policy Automation", "Compliance Monitoring"]
     },
     {
-      icon: <Eye className="w-8 h-8 text-purple-600" />,
+      icon: <Eye className="w-8 h-8 text-blue-600" />,
       title: "AML & KYC Solutions",
       description: "Advanced anti-money laundering and know-your-customer compliance systems",
       features: ["Real-time Transaction Monitoring", "Customer Due Diligence", "Sanctions Screening", "Suspicious Activity Reporting"]
@@ -36,13 +36,13 @@ const ComplianceManagement = () => {
       features: ["Regulatory Reporting", "Audit Trail Management", "Performance Dashboards", "Compliance Metrics"]
     },
     {
-      icon: <Lock className="w-8 h-8 text-indigo-600" />,
+      icon: <Lock className="w-8 h-8 text-blue-600" />,
       title: "Data Privacy & Protection",
       description: "GDPR, CCPA, and global data privacy compliance solutions",
       features: ["Data Mapping", "Consent Management", "Privacy Impact Assessments", "Data Subject Rights"]
     },
     {
-      icon: <Workflow className="w-8 h-8 text-orange-600" />,
+      icon: <Workflow className="w-8 h-8 text-green-600" />,
       title: "Governance & Controls",
       description: "Enterprise governance frameworks and internal control systems",
       features: ["Policy Management", "Control Testing", "Governance Frameworks", "Compliance Training"]
@@ -61,12 +61,12 @@ const ComplianceManagement = () => {
       description: "Streamline compliance processes through automation and intelligent workflows"
     },
     {
-      icon: <DollarSign className="w-6 h-6 text-purple-600" />,
+      icon: <DollarSign className="w-6 h-6 text-blue-600" />,
       title: "Cost Optimization",
       description: "Reduce compliance costs through centralized management and automated processes"
     },
     {
-      icon: <Users className="w-6 h-6 text-orange-600" />,
+      icon: <Users className="w-6 h-6 text-green-600" />,
       title: "Enhanced Transparency",
       description: "Improve stakeholder confidence through transparent compliance reporting and governance"
     }
@@ -166,7 +166,7 @@ const ComplianceManagement = () => {
       <Header />
       
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-blue-900 via-blue-800 to-purple-900 text-white py-24">
+      <section className="relative bg-gradient-to-br from-blue-900 via-blue-800 to-blue-900 text-white py-24">
         <div className="absolute inset-0 bg-black/20"></div>
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
@@ -180,20 +180,24 @@ const ComplianceManagement = () => {
               Navigate complex regulatory landscapes with comprehensive compliance management solutions designed for banking, fund management, and financial services institutions.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button size="lg" className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 text-lg">
-                Explore Solutions
-                <ArrowRight className="ml-2 w-5 h-5" />
-              </Button>
-              <Button size="lg" variant="outline" className="border-blue-300 text-blue-300 hover:bg-blue-300 hover:text-blue-900 px-8 py-4 text-lg">
-                Schedule Assessment
-              </Button>
+              <a href="#solutions">
+                <Button size="lg" className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 text-lg">
+                  Explore Solutions
+                  <ArrowRight className="ml-2 w-5 h-5" />
+                </Button>
+              </a>
+              <a href="/schedule-consultation">
+                <Button size="lg" variant="outline" className="bg-transparent border-blue-300 text-blue-300 hover:bg-blue-300 hover:text-blue-900 px-8 py-4 text-lg">
+                  Schedule Assessment
+                </Button>
+              </a>
             </div>
           </div>
         </div>
       </section>
 
       {/* Solutions Overview */}
-      <section className="py-20 bg-gray-50">
+      <section id="solutions" className="py-20 bg-gray-50 scroll-mt-24">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-gray-900 mb-6">Comprehensive Compliance Solutions</h2>
@@ -253,7 +257,7 @@ const ComplianceManagement = () => {
                 <div>
                   <h3 className="text-3xl font-bold text-gray-900 mb-6">Compliance Excellence at Scale</h3>
                   <p className="text-lg text-gray-600 mb-6">
-                    COMPANY delivers comprehensive compliance management solutions that address the full spectrum of regulatory challenges facing financial institutions today.
+                    ImpTrax delivers comprehensive compliance management solutions that address the full spectrum of regulatory challenges facing financial institutions today.
                   </p>
                   <div className="space-y-4">
                     <div className="flex items-start space-x-3">
@@ -271,7 +275,7 @@ const ComplianceManagement = () => {
                       </div>
                     </div>
                     <div className="flex items-start space-x-3">
-                      <BarChart3 className="w-6 h-6 text-purple-600 mt-1" />
+                      <BarChart3 className="w-6 h-6 text-blue-600 mt-1" />
                       <div>
                         <h4 className="font-semibold text-gray-900">Advanced Analytics</h4>
                         <p className="text-gray-600">Gain insights with AI-powered compliance analytics and reporting</p>
@@ -279,7 +283,7 @@ const ComplianceManagement = () => {
                     </div>
                   </div>
                 </div>
-                <div className="bg-gradient-to-br from-blue-50 to-purple-50 p-8 rounded-2xl">
+                <div className="p-8 rounded-2xl bg-blue-50">
                   <h4 className="text-xl font-bold text-gray-900 mb-6">Key Benefits</h4>
                   <div className="grid grid-cols-2 gap-4">
                     {benefits.map((benefit, index) => (
@@ -312,7 +316,7 @@ const ComplianceManagement = () => {
                       <h4 className="font-semibold text-gray-900 mb-2">Policy Automation</h4>
                       <p className="text-gray-600">Automate policy implementation and enforcement across your organization.</p>
                     </div>
-                    <div className="border-l-4 border-purple-600 pl-6">
+                    <div className="border-l-4 border-blue-600 pl-6">
                       <h4 className="font-semibold text-gray-900 mb-2">Compliance Monitoring</h4>
                       <p className="text-gray-600">Real-time monitoring and alerting for compliance violations and risks.</p>
                     </div>
@@ -363,7 +367,7 @@ const ComplianceManagement = () => {
                     </Card>
                     <Card className="p-4">
                       <div className="flex items-center space-x-3 mb-3">
-                        <Search className="w-6 h-6 text-purple-600" />
+                        <Search className="w-6 h-6 text-blue-600" />
                         <h4 className="font-semibold text-gray-900">Sanctions Screening</h4>
                       </div>
                       <p className="text-gray-600 text-sm">Real-time screening against global sanctions lists, PEP databases, and adverse media sources.</p>
@@ -426,7 +430,7 @@ const ComplianceManagement = () => {
                       <p className="text-sm text-gray-600">Price volatility, interest rate, currency risk</p>
                     </Card>
                     <Card className="p-4 text-center">
-                      <DollarSign className="w-8 h-8 text-purple-600 mx-auto mb-3" />
+                      <DollarSign className="w-8 h-8 text-blue-600 mx-auto mb-3" />
                       <h4 className="font-semibold text-gray-900 mb-2">Liquidity Risk</h4>
                       <p className="text-sm text-gray-600">Cash flow analysis, funding risk, stress testing</p>
                     </Card>
@@ -447,7 +451,7 @@ const ComplianceManagement = () => {
                       <h5 className="font-semibold text-gray-900 mb-2">Regulatory Capital Management</h5>
                       <p className="text-gray-600 text-sm">Basel III/IV compliance, capital adequacy calculations, and regulatory reporting automation.</p>
                     </div>
-                    <div className="bg-purple-50 p-4 rounded-lg border-l-4 border-purple-600">
+                    <div className="bg-blue-50 p-4 rounded-lg border-l-4 border-blue-600">
                       <h5 className="font-semibold text-gray-900 mb-2">Risk Appetite Framework</h5>
                       <p className="text-gray-600 text-sm">Define, monitor, and manage risk appetite across business lines and risk categories.</p>
                     </div>
@@ -483,8 +487,8 @@ const ComplianceManagement = () => {
                       </div>
                     </div>
                     <div className="flex items-start space-x-4">
-                      <div className="bg-purple-100 p-2 rounded-lg">
-                        <FileText className="w-6 h-6 text-purple-600" />
+                      <div className="bg-blue-100 p-2 rounded-lg">
+                        <FileText className="w-6 h-6 text-blue-600" />
                       </div>
                       <div>
                         <h4 className="font-semibold text-gray-900 mb-2">Data Subject Rights</h4>
@@ -493,7 +497,7 @@ const ComplianceManagement = () => {
                     </div>
                   </div>
                 </div>
-                <div className="bg-gradient-to-br from-purple-50 to-blue-50 p-8 rounded-2xl">
+                <div className="p-8 rounded-2xl bg-blue-50">
                   <h4 className="text-xl font-bold text-gray-900 mb-6">Privacy Compliance Features</h4>
                   <div className="space-y-3">
                     <div className="flex items-center space-x-3">
@@ -564,14 +568,14 @@ const ComplianceManagement = () => {
                   <div className="space-y-4">
                     <Card className="p-4">
                       <div className="flex items-center space-x-3 mb-3">
-                        <Gavel className="w-6 h-6 text-purple-600" />
+                        <Gavel className="w-6 h-6 text-blue-600" />
                         <h5 className="font-semibold text-gray-900">Board Governance</h5>
                       </div>
                       <p className="text-gray-600 text-sm">Board reporting, committee management, and governance documentation.</p>
                     </Card>
                     <Card className="p-4">
                       <div className="flex items-center space-x-3 mb-3">
-                        <Award className="w-6 h-6 text-orange-600" />
+                        <Award className="w-6 h-6 text-green-600" />
                         <h5 className="font-semibold text-gray-900">Compliance Training</h5>
                       </div>
                       <p className="text-gray-600 text-sm">Role-based training programs with tracking and certification management.</p>
@@ -706,20 +710,24 @@ const ComplianceManagement = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-gradient-to-br from-blue-900 via-blue-800 to-purple-900 text-white">
+      <section className="py-20 bg-gradient-to-br from-blue-900 via-blue-800 to-blue-900 text-white">
         <div className="container mx-auto px-4 text-center">
           <h2 className="text-4xl font-bold mb-6">Ready to Transform Your Compliance Management?</h2>
           <p className="text-xl mb-8 max-w-3xl mx-auto text-blue-100">
-            Partner with COMPANY to build a comprehensive compliance management framework that protects your institution and enables sustainable growth.
+            Partner with ImpTrax to build a comprehensive compliance management framework that protects your institution and enables sustainable growth.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" className="bg-white text-blue-900 hover:bg-blue-50 px-8 py-4 text-lg">
-              Start Your Compliance Assessment
-              <ArrowRight className="ml-2 w-5 h-5" />
-            </Button>
-            <Button size="lg" variant="outline" className="border-blue-300 text-blue-300 hover:bg-blue-300 hover:text-blue-900 px-8 py-4 text-lg">
-              Download Compliance Guide
-            </Button>
+            <a href="/schedule-consultation">
+              <Button size="lg" className="bg-white text-blue-900 hover:bg-blue-50 px-8 py-4 text-lg">
+                Start Your Compliance Assessment
+                <ArrowRight className="ml-2 w-5 h-5" />
+              </Button>
+            </a>
+            <a href="/knowledge-base">
+              <Button size="lg" variant="outline" className="bg-transparent border-blue-300 text-blue-300 hover:bg-blue-300 hover:text-blue-900 px-8 py-4 text-lg">
+                Download Compliance Guide
+              </Button>
+            </a>
           </div>
         </div>
       </section>

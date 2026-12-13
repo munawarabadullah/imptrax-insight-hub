@@ -38,7 +38,7 @@ const RealEstateMarketAnalysis = () => {
       features: ["Predictive Analytics", "Trend Forecasting", "Market Timing", "Competitive Intelligence"]
     },
     {
-      icon: <Brain className="w-8 h-8 text-purple-600" />,
+      icon: <Brain className="w-8 h-8 text-blue-600" />,
       title: "Real Customer Intelligence",
       description: "Deep insights into buyer behavior and preferences",
       features: ["Buyer Profiling", "Behavioral Analytics", "Preference Mapping", "Journey Analysis"]
@@ -56,13 +56,13 @@ const RealEstateMarketAnalysis = () => {
       features: ["Sector Analysis", "Performance Metrics", "Risk Assessment", "Growth Opportunities"]
     },
     {
-      icon: <Eye className="w-8 h-8 text-indigo-600" />,
+      icon: <Eye className="w-8 h-8 text-blue-600" />,
       title: "Market Opportunities",
       description: "Identify and capitalize on emerging market opportunities",
       features: ["Opportunity Mapping", "Investment Analysis", "ROI Forecasting", "Market Entry Strategy"]
     },
     {
-      icon: <Zap className="w-8 h-8 text-orange-600" />,
+      icon: <Zap className="w-8 h-8 text-green-600" />,
       title: "Market Drivers & Challenges",
       description: "Understand key factors driving market changes and potential obstacles",
       features: ["Driver Analysis", "Challenge Assessment", "Impact Modeling", "Mitigation Strategies"]
@@ -81,12 +81,12 @@ const RealEstateMarketAnalysis = () => {
       description: "Maximize investment returns through precise market timing and opportunity identification"
     },
     {
-      icon: <Shield className="w-6 h-6 text-purple-600" />,
+      icon: <Shield className="w-6 h-6 text-blue-600" />,
       title: "Risk Mitigation",
       description: "Reduce investment risks through comprehensive market analysis and forecasting"
     },
     {
-      icon: <Clock className="w-6 h-6 text-orange-600" />,
+      icon: <Clock className="w-6 h-6 text-green-600" />,
       title: "Faster Decision Making",
       description: "Make informed decisions quickly with real-time market intelligence and analytics"
     }
@@ -197,12 +197,12 @@ const RealEstateMarketAnalysis = () => {
       <Header />
       
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-blue-900 via-indigo-800 to-purple-900 text-white py-24 overflow-hidden">
+      <section className="relative bg-gradient-to-br from-blue-900 via-blue-800 to-blue-900 text-white py-24 overflow-hidden">
         {/* Animated Background Elements */}
         <div className="absolute inset-0">
           <div className="absolute top-20 left-10 w-32 h-32 bg-blue-400/10 rounded-full animate-pulse"></div>
-          <div className="absolute top-40 right-20 w-24 h-24 bg-purple-400/10 rounded-full animate-bounce"></div>
-          <div className="absolute bottom-20 left-1/4 w-40 h-40 bg-indigo-400/10 rounded-full animate-pulse delay-1000"></div>
+          <div className="absolute top-40 right-20 w-24 h-24 bg-blue-400/10 rounded-full animate-bounce"></div>
+          <div className="absolute bottom-20 left-1/4 w-40 h-40 bg-blue-400/10 rounded-full animate-pulse delay-1000"></div>
           <div className="absolute top-1/3 right-1/3 w-16 h-16 bg-blue-300/10 rounded-full animate-bounce delay-500"></div>
         </div>
         
@@ -230,7 +230,7 @@ const RealEstateMarketAnalysis = () => {
                 <span className="text-sm font-medium">AI-Powered Analytics</span>
               </div>
               <div className="flex items-center bg-white/10 backdrop-blur-sm rounded-full px-4 py-2">
-                <Eye className="w-5 h-5 mr-2 text-purple-300" />
+                <Eye className="w-5 h-5 mr-2 text-blue-300" />
                 <span className="text-sm font-medium">Predictive Insights</span>
               </div>
               <div className="flex items-center bg-white/10 backdrop-blur-sm rounded-full px-4 py-2">
@@ -256,7 +256,7 @@ const RealEstateMarketAnalysis = () => {
       <section className="py-20 bg-gray-50 relative overflow-hidden">
         {/* Background Elements */}
         <div className="absolute inset-0">
-          <div className="absolute top-10 right-10 w-64 h-64 bg-gradient-to-br from-blue-100 to-purple-100 rounded-full opacity-30 animate-pulse"></div>
+          <div className="absolute top-10 right-10 w-64 h-64 rounded-full opacity-30 animate-pulse bg-blue-100"></div>
           <div className="absolute bottom-10 left-10 w-48 h-48 bg-gradient-to-br from-green-100 to-blue-100 rounded-full opacity-30 animate-pulse delay-1000"></div>
         </div>
         
@@ -278,7 +278,7 @@ const RealEstateMarketAnalysis = () => {
                 <div className="text-sm text-gray-600">Data Sources</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-purple-600 mb-2">92%</div>
+                <div className="text-3xl font-bold text-blue-600 mb-2">92%</div>
                 <div className="text-sm text-gray-600">Prediction Accuracy</div>
               </div>
               <div className="text-center">
@@ -286,7 +286,7 @@ const RealEstateMarketAnalysis = () => {
                 <div className="text-sm text-gray-600">Trend Lead Time</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-orange-600 mb-2">24/7</div>
+                <div className="text-3xl font-bold text-green-600 mb-2">24/7</div>
                 <div className="text-sm text-gray-600">Real-time Updates</div>
               </div>
             </div>
@@ -321,7 +321,7 @@ const RealEstateMarketAnalysis = () => {
           
           {/* Bottom CTA */}
           <div className="text-center mt-16">
-            <Button className="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white px-8 py-4 text-lg transform hover:scale-105 transition-all duration-300" onClick={() => navigate('/knowledge-base')}>
+            <Button className="hover:from-blue-700 hover:to-blue-700 text-white px-8 py-4 text-lg transform hover:scale-105 transition-all duration-300 bg-blue-600" onClick={() => navigate('/knowledge-base')}>
               Knowledge Base
               <ArrowRight className="ml-2 w-5 h-5" />
             </Button>
@@ -370,7 +370,7 @@ const RealEstateMarketAnalysis = () => {
                     ))}
                   </div>
                 </div>
-                <div className="bg-gradient-to-br from-blue-50 to-purple-50 p-8 rounded-2xl">
+                <div className="p-8 rounded-2xl bg-blue-50">
                   <h4 className="text-2xl font-bold text-gray-900 mb-6">Core Technologies</h4>
                   <div className="grid grid-cols-2 gap-4">
                     {technologies.map((tech, index) => (
@@ -396,7 +396,7 @@ const RealEstateMarketAnalysis = () => {
                       <h4 className="text-xl font-semibold text-gray-900 mb-2">Predictive Analytics</h4>
                       <p className="text-gray-600">Advanced machine learning models that forecast market movements 3-6 months in advance with 85-92% accuracy.</p>
                     </div>
-                    <div className="border-l-4 border-purple-600 pl-6">
+                    <div className="border-l-4 border-blue-600 pl-6">
                       <h4 className="text-xl font-semibold text-gray-900 mb-2">Trend Identification</h4>
                       <p className="text-gray-600">Real-time analysis of market signals to identify emerging trends before they impact pricing and availability.</p>
                     </div>
@@ -418,11 +418,11 @@ const RealEstateMarketAnalysis = () => {
                       <span className="text-gray-900">Market Cycle Analysis</span>
                     </div>
                     <div className="flex items-center space-x-3">
-                      <Target className="w-6 h-6 text-purple-600" />
+                      <Target className="w-6 h-6 text-blue-600" />
                       <span className="text-gray-900">Opportunity Timing</span>
                     </div>
                     <div className="flex items-center space-x-3">
-                      <AlertTriangle className="w-6 h-6 text-orange-600" />
+                      <AlertTriangle className="w-6 h-6 text-green-600" />
                       <span className="text-gray-900">Risk Early Warning</span>
                     </div>
                   </div>
@@ -442,9 +442,9 @@ const RealEstateMarketAnalysis = () => {
                       <h4 className="font-semibold text-blue-900 mb-2">Buyer Behavior Analysis</h4>
                       <p className="text-blue-700">Track and analyze customer journey patterns, preferences, and decision-making processes.</p>
                     </div>
-                    <div className="bg-purple-50 p-4 rounded-lg">
-                      <h4 className="font-semibold text-purple-900 mb-2">Preference Mapping</h4>
-                      <p className="text-purple-700">Identify customer preferences for locations, property types, amenities, and pricing.</p>
+                    <div className="bg-blue-50 p-4 rounded-lg">
+                      <h4 className="font-semibold text-blue-900 mb-2">Preference Mapping</h4>
+                      <p className="text-blue-700">Identify customer preferences for locations, property types, amenities, and pricing.</p>
                     </div>
                     <div className="bg-green-50 p-4 rounded-lg">
                       <h4 className="font-semibold text-green-900 mb-2">Segmentation Analytics</h4>
@@ -463,7 +463,7 @@ const RealEstateMarketAnalysis = () => {
                       </div>
                     </div>
                     <div className="flex items-start space-x-4">
-                      <div className="bg-purple-600 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold">2</div>
+                      <div className="bg-blue-600 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold">2</div>
                       <div>
                         <h5 className="font-semibold text-gray-900">Behavioral Analysis</h5>
                         <p className="text-gray-600">Apply AI algorithms to identify patterns and preferences in customer behavior.</p>
@@ -477,7 +477,7 @@ const RealEstateMarketAnalysis = () => {
                       </div>
                     </div>
                     <div className="flex items-start space-x-4">
-                      <div className="bg-orange-600 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold">4</div>
+                      <div className="bg-green-600 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold">4</div>
                       <div>
                         <h5 className="font-semibold text-gray-900">Strategy Implementation</h5>
                         <p className="text-gray-600">Apply insights to improve marketing, sales, and customer experience strategies.</p>
@@ -506,13 +506,13 @@ const RealEstateMarketAnalysis = () => {
                       <h4 className="font-semibold text-gray-900">Demand Modeling</h4>
                       <p className="text-sm text-gray-600">Buyer demand forecasting</p>
                     </div>
-                    <div className="text-center p-4 bg-purple-50 rounded-lg">
-                      <DollarSign className="w-8 h-8 text-purple-600 mx-auto mb-2" />
+                    <div className="text-center p-4 bg-blue-50 rounded-lg">
+                      <DollarSign className="w-8 h-8 text-blue-600 mx-auto mb-2" />
                       <h4 className="font-semibold text-gray-900">Price Analytics</h4>
                       <p className="text-sm text-gray-600">Pricing optimization</p>
                     </div>
-                    <div className="text-center p-4 bg-orange-50 rounded-lg">
-                      <MapPin className="w-8 h-8 text-orange-600 mx-auto mb-2" />
+                    <div className="text-center p-4 bg-green-50 rounded-lg">
+                      <MapPin className="w-8 h-8 text-green-600 mx-auto mb-2" />
                       <h4 className="font-semibold text-gray-900">Location Intelligence</h4>
                       <p className="text-sm text-gray-600">Geographic analysis</p>
                     </div>
@@ -528,7 +528,7 @@ const RealEstateMarketAnalysis = () => {
                           <p className="text-sm text-gray-600">{driver.drivers.join(", ")}</p>
                         </div>
                         <div className="text-right">
-                          <Badge className={`${driver.impact === 'High' ? 'bg-red-100 text-red-800' : 'bg-yellow-100 text-yellow-800'}`}>
+                          <Badge className={`${driver.impact === 'High' ? 'bg-red-100 text-red-800' : 'bg-green-100 text-green-800'}`}>
                             {driver.impact}
                           </Badge>
                         </div>
@@ -555,7 +555,7 @@ const RealEstateMarketAnalysis = () => {
                       </div>
                     </div>
                     <div className="flex items-start space-x-4">
-                      <Target className="w-6 h-6 text-purple-600 mt-1" />
+                      <Target className="w-6 h-6 text-blue-600 mt-1" />
                       <div>
                         <h4 className="font-semibold text-gray-900 mb-2">Investment Analysis</h4>
                         <p className="text-gray-600">Comprehensive ROI analysis and risk assessment for identified opportunities.</p>
@@ -605,9 +605,9 @@ const RealEstateMarketAnalysis = () => {
                       <h4 className="font-semibold text-green-900 mb-2">Growth Drivers</h4>
                       <p className="text-green-700">Population growth, economic expansion, infrastructure development, and technology adoption.</p>
                     </div>
-                    <div className="bg-yellow-50 p-4 rounded-lg border-l-4 border-yellow-500">
-                      <h4 className="font-semibold text-yellow-900 mb-2">Market Challenges</h4>
-                      <p className="text-yellow-700">Regulatory changes, interest rate fluctuations, supply constraints, and economic uncertainties.</p>
+                    <div className="bg-green-50 p-4 rounded-lg border-l-4 border-green-500">
+                      <h4 className="font-semibold text-green-900 mb-2">Market Challenges</h4>
+                      <p className="text-green-700">Regulatory changes, interest rate fluctuations, supply constraints, and economic uncertainties.</p>
                     </div>
                     <div className="bg-blue-50 p-4 rounded-lg border-l-4 border-blue-500">
                       <h4 className="font-semibold text-blue-900 mb-2">Mitigation Strategies</h4>
@@ -615,7 +615,7 @@ const RealEstateMarketAnalysis = () => {
                     </div>
                   </div>
                 </div>
-                <div className="bg-gradient-to-br from-gray-50 to-purple-50 p-8 rounded-2xl">
+                <div className="bg-gradient-to-br from-gray-50 to-blue-50 p-8 rounded-2xl">
                   <h4 className="text-2xl font-bold text-gray-900 mb-6">Impact Analysis</h4>
                   <div className="space-y-4">
                     <div className="flex items-center justify-between p-3 bg-white rounded-lg">
@@ -628,7 +628,7 @@ const RealEstateMarketAnalysis = () => {
                     <div className="flex items-center justify-between p-3 bg-white rounded-lg">
                       <span className="font-medium text-gray-900">Demographic Shifts</span>
                       <div className="flex items-center">
-                        <div className="w-3 h-3 bg-yellow-500 rounded-full mr-2"></div>
+                        <div className="w-3 h-3 bg-green-500 rounded-full mr-2"></div>
                         <span className="text-sm text-gray-600">Medium Impact</span>
                       </div>
                     </div>
@@ -642,7 +642,7 @@ const RealEstateMarketAnalysis = () => {
                     <div className="flex items-center justify-between p-3 bg-white rounded-lg">
                       <span className="font-medium text-gray-900">Regulatory Changes</span>
                       <div className="flex items-center">
-                        <div className="w-3 h-3 bg-yellow-500 rounded-full mr-2"></div>
+                        <div className="w-3 h-3 bg-green-500 rounded-full mr-2"></div>
                         <span className="text-sm text-gray-600">Medium Impact</span>
                       </div>
                     </div>
@@ -659,8 +659,8 @@ const RealEstateMarketAnalysis = () => {
         {/* Background Elements */}
         <div className="absolute inset-0">
           <div className="absolute top-20 left-20 w-32 h-32 bg-blue-200/20 rounded-full animate-pulse"></div>
-          <div className="absolute bottom-20 right-20 w-40 h-40 bg-purple-200/20 rounded-full animate-pulse delay-1000"></div>
-          <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-gradient-to-br from-blue-100/30 to-purple-100/30 rounded-full animate-pulse delay-500"></div>
+          <div className="absolute bottom-20 right-20 w-40 h-40 bg-blue-200/20 rounded-full animate-pulse delay-1000"></div>
+          <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-64 h-64 rounded-full animate-pulse delay-500 bg-blue-100/30"></div>
         </div>
         
         <div className="container mx-auto px-4 relative z-10">
@@ -704,7 +704,7 @@ const RealEstateMarketAnalysis = () => {
           
           {/* Still Have Questions CTA */}
           <div className="text-center mt-16">
-            <div className="bg-gradient-to-r from-blue-600 to-purple-600 rounded-2xl p-8 text-white">
+            <div className="rounded-2xl p-8 text-white bg-blue-600">
               <h3 className="text-2xl font-bold mb-4">Still Have Questions?</h3>
               <p className="text-blue-100 mb-6 max-w-2xl mx-auto">
                 Our market intelligence experts are here to help you understand how our platform can transform your real estate business.
@@ -722,7 +722,7 @@ const RealEstateMarketAnalysis = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-gradient-to-br from-blue-900 via-indigo-800 to-purple-900 text-white relative overflow-hidden">
+      <section className="py-20 bg-gradient-to-br from-blue-900 via-blue-800 to-blue-900 text-white relative overflow-hidden">
         {/* Background Elements */}
         <div className="absolute inset-0">
           <div className="absolute top-10 left-10 w-32 h-32 bg-white/5 rounded-full animate-pulse"></div>
@@ -747,7 +747,7 @@ const RealEstateMarketAnalysis = () => {
             <Button 
               size="lg" 
               variant="outline" 
-              className="border-white text-white hover:bg-white hover:text-blue-900 px-8 py-4 text-lg transform hover:scale-105 transition-all duration-300"
+              className="bg-transparent border-white text-white hover:bg-white hover:text-blue-900 px-8 py-4 text-lg transform hover:scale-105 transition-all duration-300"
               onClick={() => handleConsultationClick('Tell Us About Your Project')}
             >
               Tell Us About Your Project

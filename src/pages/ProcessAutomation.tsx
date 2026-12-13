@@ -212,7 +212,7 @@ const ProcessAutomation = () => {
                 Process Automation Solutions
                 <Sparkles className="w-4 h-4 ml-2 animate-spin" style={{animationDuration: '3s'}} />
               </Badge>
-              <h1 className="text-5xl md:text-6xl font-bold mb-6 bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent animate-gradient-x">
+              <h1 className="text-5xl md:text-6xl font-bold mb-6 text-primary">
                 Process Automation Solutions - Transform Your Business with Intelligent Automation
               </h1>
               <p className={`text-xl text-muted-foreground mb-8 leading-relaxed transition-all duration-1000 delay-300 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-5'}`}>
@@ -404,7 +404,7 @@ const ProcessAutomation = () => {
                   { step: "5", title: "Deploy", desc: "Implement solutions with minimal disruption to operations" }
                 ].map((phase, index) => (
                   <div key={index} className="text-center group">
-                    <div className="w-16 h-16 bg-gradient-to-br from-primary to-accent text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4 transform group-hover:scale-110 group-hover:rotate-12 transition-all duration-500 shadow-lg group-hover:shadow-xl relative">
+                    <div className="w-16 h-16 text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4 transform group-hover:scale-110 group-hover:rotate-12 transition-all duration-500 shadow-lg group-hover:shadow-xl relative bg-primary">
                       <div className="absolute inset-0 bg-gradient-to-br from-accent to-primary rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                       <span className="relative z-10">{phase.step}</span>
                     </div>

@@ -1911,7 +1911,7 @@ const ArticleTemplate = () => {
     return (
       <>
         <Header />
-        <main className="min-h-screen bg-gradient-to-br from-blue-50 via-white to-purple-50 py-20">
+        <main className="min-h-screen bg-gradient-to-br from-blue-50 via-white to-blue-50 py-20">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center">
               <h1 className="text-4xl font-bold text-gray-900 mb-4">Article Not Found</h1>
@@ -1936,7 +1936,7 @@ const ArticleTemplate = () => {
       
       <main className="min-h-screen bg-white" itemScope itemType="https://schema.org/Article">
         {/* Article Header */}
-        <section className="py-20 bg-gradient-to-br from-blue-50 via-white to-purple-50">
+        <section className="py-20 bg-gradient-to-br from-blue-50 via-white to-blue-50">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
               {/* Breadcrumb - SEO Optimized */}
@@ -2008,7 +2008,7 @@ const ArticleTemplate = () => {
               </div>
               
               {/* Featured Image - SEO Optimized */}
-              <div className="aspect-video bg-gradient-to-br from-blue-100 to-purple-100 rounded-2xl overflow-hidden mb-8">
+              <div className="aspect-video rounded-2xl overflow-hidden mb-8 bg-blue-100">
                 <img 
                   src={article.image} 
                   alt={`${article.title} - ${article.category} insights from ${article.author} at ImpTrax`}
@@ -2128,7 +2128,7 @@ const ArticleTemplate = () => {
                     .slice(0, 3)
                     .map(([key, relatedArticle]) => (
                     <article key={key} className="bg-white rounded-lg border border-gray-200 overflow-hidden hover:shadow-lg transition-shadow" itemScope itemType="https://schema.org/Article">
-                      <div className="aspect-video bg-gradient-to-br from-blue-100 to-purple-100 relative">
+                      <div className="aspect-video relative bg-blue-100">
                         <img 
                           src={relatedArticle.image} 
                           alt={`${relatedArticle.title} - ${relatedArticle.category} insights from ${relatedArticle.author} at ImpTrax`}

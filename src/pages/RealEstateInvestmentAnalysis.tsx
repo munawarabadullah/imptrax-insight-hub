@@ -31,7 +31,7 @@ const RealEstateInvestmentAnalysis = () => {
       features: ["Automated Valuation Models", "Market Trend Analysis", "Comparable Property Matching", "Price Prediction Algorithms"]
     },
     {
-      icon: <Users className="w-8 h-8 text-purple-600" />,
+      icon: <Users className="w-8 h-8 text-blue-600" />,
       title: "Demographic Insights Data",
       description: "Comprehensive demographic analysis for informed investment decisions",
       features: ["Population Growth Trends", "Income Distribution Analysis", "Employment Statistics", "Migration Patterns"]
@@ -49,13 +49,13 @@ const RealEstateInvestmentAnalysis = () => {
       features: ["Diversification Analysis", "Asset Allocation", "Performance Benchmarking", "Rebalancing Recommendations"]
     },
     {
-      icon: <MapPin className="w-8 h-8 text-indigo-600" />,
+      icon: <MapPin className="w-8 h-8 text-blue-600" />,
       title: "Location Intelligence",
       description: "Geographic analysis and location-based investment insights",
       features: ["Neighborhood Scoring", "Proximity Analysis", "Development Pipeline", "Infrastructure Assessment"]
     },
     {
-      icon: <Calculator className="w-8 h-8 text-orange-600" />,
+      icon: <Calculator className="w-8 h-8 text-green-600" />,
       title: "Financial Modeling",
       description: "Advanced financial models and investment calculators",
       features: ["DCF Analysis", "IRR Calculations", "NPV Modeling", "Sensitivity Analysis"]
@@ -74,12 +74,12 @@ const RealEstateInvestmentAnalysis = () => {
       description: "Comprehensive risk assessment to protect your investment capital"
     },
     {
-      icon: <Clock className="w-6 h-6 text-purple-600" />,
+      icon: <Clock className="w-6 h-6 text-blue-600" />,
       title: "Save Time",
       description: "Automated analysis and reporting to accelerate decision-making"
     },
     {
-      icon: <Target className="w-6 h-6 text-orange-600" />,
+      icon: <Target className="w-6 h-6 text-green-600" />,
       title: "Make Informed Decisions",
       description: "Access to comprehensive market data and predictive analytics"
     }
@@ -163,7 +163,7 @@ const RealEstateInvestmentAnalysis = () => {
       <Header />
       
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-blue-900 via-blue-800 to-purple-900 text-white py-24">
+      <section className="relative bg-gradient-to-br from-blue-900 via-blue-800 to-blue-900 text-white py-24">
         <div className="absolute inset-0 bg-black/20"></div>
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
@@ -181,7 +181,7 @@ const RealEstateInvestmentAnalysis = () => {
                 Start Analysis
                 <ArrowRight className="ml-2 w-5 h-5" />
               </Button>
-              <Button size="lg" variant="outline" className="border-blue-300 text-blue-300 hover:bg-blue-300 hover:text-blue-900 px-8 py-4 text-lg" onClick={() => handleConsultationClick('Tell Us About Your Project')}>
+              <Button size="lg" variant="outline" className="bg-transparent border-blue-300 text-blue-300 hover:bg-blue-300 hover:text-blue-900 px-8 py-4 text-lg" onClick={() => handleConsultationClick('Tell Us About Your Project')}>
                 Tell Us About Your Project
               </Button>
             </div>
@@ -266,7 +266,7 @@ const RealEstateInvestmentAnalysis = () => {
                     ))}
                   </div>
                 </div>
-                <div className="bg-gradient-to-br from-blue-50 to-purple-50 p-8 rounded-2xl">
+                <div className="p-8 rounded-2xl bg-blue-50">
                   <h4 className="text-2xl font-bold text-gray-900 mb-6">Core Technologies</h4>
                   <div className="grid grid-cols-2 gap-4">
                     {technologies.map((tech, index) => (
@@ -292,7 +292,7 @@ const RealEstateInvestmentAnalysis = () => {
                       <h4 className="text-xl font-semibold text-gray-900 mb-2">Automated Valuation Models</h4>
                       <p className="text-gray-600">AI-powered AVMs with 95%+ accuracy, processing millions of data points for precise property valuations.</p>
                     </div>
-                    <div className="border-l-4 border-purple-600 pl-6">
+                    <div className="border-l-4 border-blue-600 pl-6">
                       <h4 className="text-xl font-semibold text-gray-900 mb-2">Market Trend Analysis</h4>
                       <p className="text-gray-600">Comprehensive trend analysis with predictive modeling for price movements and market cycles.</p>
                     </div>
@@ -314,11 +314,11 @@ const RealEstateInvestmentAnalysis = () => {
                       <span className="text-gray-900">Machine Learning Algorithms</span>
                     </div>
                     <div className="flex items-center space-x-3">
-                      <Database className="w-6 h-6 text-purple-600" />
+                      <Database className="w-6 h-6 text-blue-600" />
                       <span className="text-gray-900">MLS Integration</span>
                     </div>
                     <div className="flex items-center space-x-3">
-                      <Globe className="w-6 h-6 text-orange-600" />
+                      <Globe className="w-6 h-6 text-green-600" />
                       <span className="text-gray-900">Nationwide Coverage</span>
                     </div>
                   </div>
@@ -338,9 +338,9 @@ const RealEstateInvestmentAnalysis = () => {
                       <h4 className="font-semibold text-blue-900 mb-2">Population Dynamics</h4>
                       <p className="text-blue-700">Growth trends, age distribution, household formation, and migration patterns.</p>
                     </div>
-                    <div className="bg-purple-50 p-4 rounded-lg">
-                      <h4 className="font-semibold text-purple-900 mb-2">Economic Indicators</h4>
-                      <p className="text-purple-700">Income levels, employment rates, job growth, and economic diversity analysis.</p>
+                    <div className="bg-blue-50 p-4 rounded-lg">
+                      <h4 className="font-semibold text-blue-900 mb-2">Economic Indicators</h4>
+                      <p className="text-blue-700">Income levels, employment rates, job growth, and economic diversity analysis.</p>
                     </div>
                     <div className="bg-green-50 p-4 rounded-lg">
                       <h4 className="font-semibold text-green-900 mb-2">Lifestyle Factors</h4>
@@ -359,7 +359,7 @@ const RealEstateInvestmentAnalysis = () => {
                       </div>
                     </div>
                     <div className="flex items-start space-x-4">
-                      <div className="bg-purple-600 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold">2</div>
+                      <div className="bg-blue-600 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold">2</div>
                       <div>
                         <h5 className="font-semibold text-gray-900">Bureau of Labor Statistics</h5>
                         <p className="text-gray-600">Employment data and economic indicators.</p>
@@ -373,7 +373,7 @@ const RealEstateInvestmentAnalysis = () => {
                       </div>
                     </div>
                     <div className="flex items-start space-x-4">
-                      <div className="bg-orange-600 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold">4</div>
+                      <div className="bg-green-600 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold">4</div>
                       <div>
                         <h5 className="font-semibold text-gray-900">Third-Party Providers</h5>
                         <p className="text-gray-600">Crime data, school ratings, and lifestyle metrics.</p>
@@ -402,13 +402,13 @@ const RealEstateInvestmentAnalysis = () => {
                       <h4 className="font-semibold text-gray-900">Performance</h4>
                       <p className="text-sm text-gray-600">ROI tracking</p>
                     </div>
-                    <div className="text-center p-4 bg-purple-50 rounded-lg">
-                      <BarChart3 className="w-8 h-8 text-purple-600 mx-auto mb-2" />
+                    <div className="text-center p-4 bg-blue-50 rounded-lg">
+                      <BarChart3 className="w-8 h-8 text-blue-600 mx-auto mb-2" />
                       <h4 className="font-semibold text-gray-900">Analytics</h4>
                       <p className="text-sm text-gray-600">Predictive models</p>
                     </div>
-                    <div className="text-center p-4 bg-orange-50 rounded-lg">
-                      <AlertTriangle className="w-8 h-8 text-orange-600 mx-auto mb-2" />
+                    <div className="text-center p-4 bg-green-50 rounded-lg">
+                      <AlertTriangle className="w-8 h-8 text-green-600 mx-auto mb-2" />
                       <h4 className="font-semibold text-gray-900">Alerts</h4>
                       <p className="text-sm text-gray-600">Risk monitoring</p>
                     </div>
@@ -423,11 +423,11 @@ const RealEstateInvestmentAnalysis = () => {
                     </div>
                     <div className="flex items-center justify-between p-3 bg-white rounded-lg">
                       <span className="font-medium text-gray-900">Location Risk</span>
-                      <Badge className="bg-orange-100 text-orange-800">Medium Impact</Badge>
+                      <Badge className="bg-green-100 text-green-800">Medium Impact</Badge>
                     </div>
                     <div className="flex items-center justify-between p-3 bg-white rounded-lg">
                       <span className="font-medium text-gray-900">Liquidity Risk</span>
-                      <Badge className="bg-yellow-100 text-yellow-800">Variable</Badge>
+                      <Badge className="bg-green-100 text-green-800">Variable</Badge>
                     </div>
                     <div className="flex items-center justify-between p-3 bg-white rounded-lg">
                       <span className="font-medium text-gray-900">Financing Risk</span>
@@ -458,7 +458,7 @@ const RealEstateInvestmentAnalysis = () => {
                       </div>
                     </div>
                     <div className="flex items-start space-x-4">
-                      <Target className="w-6 h-6 text-purple-600 mt-1" />
+                      <Target className="w-6 h-6 text-blue-600 mt-1" />
                       <div>
                         <h4 className="font-semibold text-gray-900">Performance Benchmarking</h4>
                         <p className="text-gray-600">Compare portfolio performance against market indices and peer groups.</p>
@@ -522,10 +522,10 @@ const RealEstateInvestmentAnalysis = () => {
                       <h4 className="font-semibold text-blue-900">DCF Analysis</h4>
                       <p className="text-blue-700">Discounted cash flow models with customizable assumptions and sensitivity analysis.</p>
                     </div>
-                    <div className="bg-purple-50 p-4 rounded-lg">
-                      <LineChart className="w-6 h-6 text-purple-600 mb-2" />
-                      <h4 className="font-semibold text-purple-900">IRR Calculations</h4>
-                      <p className="text-purple-700">Internal rate of return analysis with multiple scenarios and exit strategies.</p>
+                    <div className="bg-blue-50 p-4 rounded-lg">
+                      <LineChart className="w-6 h-6 text-blue-600 mb-2" />
+                      <h4 className="font-semibold text-blue-900">IRR Calculations</h4>
+                      <p className="text-blue-700">Internal rate of return analysis with multiple scenarios and exit strategies.</p>
                     </div>
                     <div className="bg-green-50 p-4 rounded-lg">
                       <DollarSign className="w-6 h-6 text-green-600 mb-2" />
@@ -534,7 +534,7 @@ const RealEstateInvestmentAnalysis = () => {
                     </div>
                   </div>
                 </div>
-                <div className="bg-gradient-to-br from-blue-50 to-purple-50 p-8 rounded-2xl">
+                <div className="p-8 rounded-2xl bg-blue-50">
                   <h4 className="text-2xl font-bold text-gray-900 mb-6">Financial Metrics</h4>
                   <div className="grid grid-cols-2 gap-4">
                     <div className="bg-white p-4 rounded-lg text-center">
@@ -542,7 +542,7 @@ const RealEstateInvestmentAnalysis = () => {
                       <div className="text-sm text-gray-600">Yield Analysis</div>
                     </div>
                     <div className="bg-white p-4 rounded-lg text-center">
-                      <div className="text-2xl font-bold text-purple-600">Cash-on-Cash</div>
+                      <div className="text-2xl font-bold text-blue-600">Cash-on-Cash</div>
                       <div className="text-sm text-gray-600">Return Metrics</div>
                     </div>
                     <div className="bg-white p-4 rounded-lg text-center">
@@ -550,7 +550,7 @@ const RealEstateInvestmentAnalysis = () => {
                       <div className="text-sm text-gray-600">Coverage Ratio</div>
                     </div>
                     <div className="bg-white p-4 rounded-lg text-center">
-                      <div className="text-2xl font-bold text-orange-600">LTV</div>
+                      <div className="text-2xl font-bold text-green-600">LTV</div>
                       <div className="text-sm text-gray-600">Loan-to-Value</div>
                     </div>
                   </div>
@@ -635,7 +635,7 @@ const RealEstateInvestmentAnalysis = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-gradient-to-r from-blue-600 to-purple-600 text-white">
+      <section className="py-20 text-white bg-blue-600">
         <div className="container mx-auto px-4 text-center">
           <h2 className="text-4xl font-bold mb-6">Ready to Maximize Your Real Estate Returns?</h2>
           <p className="text-xl mb-8 max-w-3xl mx-auto text-blue-100">
@@ -646,7 +646,7 @@ const RealEstateInvestmentAnalysis = () => {
               Start Free Analysis
               <ArrowRight className="ml-2 w-5 h-5" />
             </Button>
-            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-blue-600 px-8 py-4 text-lg" onClick={() => handleConsultationClick('schedule-consultation')}>
+            <Button size="lg" variant="outline" className="bg-transparent border-white text-white hover:bg-white hover:text-blue-600 px-8 py-4 text-lg" onClick={() => handleConsultationClick('schedule-consultation')}>
               Schedule Consultation
             </Button>
           </div>

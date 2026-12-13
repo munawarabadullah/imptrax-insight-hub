@@ -29,7 +29,7 @@ const ImpTraxTechnology = () => {
       features: ["Generative AI", "Machine Learning Models", "Deep Learning", "MLOps & AIOps"]
     },
     {
-      icon: <BarChart3 className="w-8 h-8 text-purple-600" />,
+      icon: <BarChart3 className="w-8 h-8 text-blue-600" />,
       title: "Predictive Analytics & Intelligence",
       description: "Transform data into actionable insights with advanced forecasting and business intelligence",
       features: ["Demand Forecasting", "Risk Assessment", "Customer Analytics", "Market Intelligence"]
@@ -47,13 +47,13 @@ const ImpTraxTechnology = () => {
       features: ["Business Process Automation", "Robotic Process Automation", "Workflow Optimization", "Intelligent Automation"]
     },
     {
-      icon: <Activity className="w-8 h-8 text-indigo-600" />,
+      icon: <Activity className="w-8 h-8 text-blue-600" />,
       title: "Real-time Analytics & Monitoring",
       description: "Live data processing and instant insights for immediate decision-making capabilities",
       features: ["Live Data Streaming", "Real-time Dashboards", "Instant Alerts", "Predictive Monitoring"]
     },
     {
-      icon: <Eye className="w-8 h-8 text-orange-600" />,
+      icon: <Eye className="w-8 h-8 text-green-600" />,
       title: "Computer Vision & Cognitive Services",
       description: "Advanced visual intelligence and cognitive computing for enhanced user experiences",
       features: ["Image Recognition", "Object Detection", "Facial Recognition", "Visual Inspection"]
@@ -72,12 +72,12 @@ const ImpTraxTechnology = () => {
       description: "Streamline operations and eliminate bottlenecks through intelligent automation and optimization"
     },
     {
-      icon: <DollarSign className="w-6 h-6 text-purple-600" />,
+      icon: <DollarSign className="w-6 h-6 text-blue-600" />,
       title: "Cost Optimization",
       description: "Reduce operational costs through automation, predictive maintenance, and resource optimization"
     },
     {
-      icon: <Target className="w-6 h-6 text-orange-600" />,
+      icon: <Target className="w-6 h-6 text-green-600" />,
       title: "Competitive Advantage",
       description: "Stay ahead with advanced technology solutions that transform how you operate and engage customers"
     }
@@ -154,7 +154,7 @@ const ImpTraxTechnology = () => {
       <Header />
       
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-slate-900 via-blue-900 to-purple-900 text-white py-24">
+      <section className="relative bg-gradient-to-br from-slate-900 via-blue-900 to-blue-900 text-white py-24">
         <div className="absolute inset-0 bg-black/20"></div>
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
@@ -172,7 +172,7 @@ const ImpTraxTechnology = () => {
                 Explore Technology Solutions
                 <ArrowRight className="ml-2 w-5 h-5" />
               </Button>
-              <Button size="lg" variant="outline" className="border-blue-300 text-blue-300 hover:bg-blue-300 hover:text-blue-900 px-8 py-4 text-lg" onClick={() => handleConsultationClick('schedule-consultation')}>
+              <Button size="lg" variant="outline" className="bg-transparent border-blue-300 text-blue-300 hover:bg-blue-300 hover:text-blue-900 px-8 py-4 text-lg" onClick={() => handleConsultationClick('schedule-consultation')}>
                 Schedule Technology Consultation
               </Button>
             </div>
@@ -298,7 +298,7 @@ const ImpTraxTechnology = () => {
                         Generative AI and Large Language Models
                       </li>
                       <li className="flex items-center text-gray-700">
-                        <Cpu className="w-5 h-5 text-purple-600 mr-3" />
+                        <Cpu className="w-5 h-5 text-blue-600 mr-3" />
                         Deep Learning and Neural Networks
                       </li>
                       <li className="flex items-center text-gray-700">
@@ -306,7 +306,7 @@ const ImpTraxTechnology = () => {
                         Computer Vision and Image Processing
                       </li>
                       <li className="flex items-center text-gray-700">
-                        <MessageSquare className="w-5 h-5 text-orange-600 mr-3" />
+                        <MessageSquare className="w-5 h-5 text-green-600 mr-3" />
                         Natural Language Processing
                       </li>
                     </ul>
@@ -319,7 +319,7 @@ const ImpTraxTechnology = () => {
                         MLOps and Model Lifecycle Management
                       </li>
                       <li className="flex items-center text-gray-700">
-                        <RefreshCw className="w-5 h-5 text-indigo-600 mr-3" />
+                        <RefreshCw className="w-5 h-5 text-blue-600 mr-3" />
                         Continuous Learning and Adaptation
                       </li>
                       <li className="flex items-center text-gray-700">
@@ -348,7 +348,7 @@ const ImpTraxTechnology = () => {
                         Demand Forecasting and Planning
                       </li>
                       <li className="flex items-center text-gray-700">
-                        <Target className="w-5 h-5 text-purple-600 mr-3" />
+                        <Target className="w-5 h-5 text-blue-600 mr-3" />
                         Risk Assessment and Management
                       </li>
                       <li className="flex items-center text-gray-700">
@@ -356,7 +356,7 @@ const ImpTraxTechnology = () => {
                         Customer Analytics and Segmentation
                       </li>
                       <li className="flex items-center text-gray-700">
-                        <Globe className="w-5 h-5 text-orange-600 mr-3" />
+                        <Globe className="w-5 h-5 text-green-600 mr-3" />
                         Market Intelligence and Trends
                       </li>
                     </ul>
@@ -369,11 +369,11 @@ const ImpTraxTechnology = () => {
                         Live Data Streaming and Processing
                       </li>
                       <li className="flex items-center text-gray-700">
-                        <Gauge className="w-5 h-5 text-indigo-600 mr-3" />
+                        <Gauge className="w-5 h-5 text-blue-600 mr-3" />
                         Real-time Dashboards and Monitoring
                       </li>
                       <li className="flex items-center text-gray-700">
-                        <Zap className="w-5 h-5 text-yellow-600 mr-3" />
+                        <Zap className="w-5 h-5 text-green-600 mr-3" />
                         Instant Alerts and Notifications
                       </li>
                       <li className="flex items-center text-gray-700">
@@ -398,7 +398,7 @@ const ImpTraxTechnology = () => {
                         Robotic Process Automation (RPA)
                       </li>
                       <li className="flex items-center text-gray-700">
-                        <Settings className="w-5 h-5 text-purple-600 mr-3" />
+                        <Settings className="w-5 h-5 text-blue-600 mr-3" />
                         Business Process Automation
                       </li>
                       <li className="flex items-center text-gray-700">
@@ -406,7 +406,7 @@ const ImpTraxTechnology = () => {
                         Intelligent Process Automation
                       </li>
                       <li className="flex items-center text-gray-700">
-                        <Zap className="w-5 h-5 text-orange-600 mr-3" />
+                        <Zap className="w-5 h-5 text-green-600 mr-3" />
                         Workflow Optimization
                       </li>
                     </ul>
@@ -427,7 +427,7 @@ const ImpTraxTechnology = () => {
                         95% Error Reduction
                       </li>
                       <li className="flex items-center text-gray-700">
-                        <TrendingUp className="w-5 h-5 text-purple-600 mr-3" />
+                        <TrendingUp className="w-5 h-5 text-blue-600 mr-3" />
                         Improved Quality and Consistency
                       </li>
                     </ul>
@@ -460,7 +460,7 @@ const ImpTraxTechnology = () => {
                   <Card key={index} className="h-full">
                     <CardHeader>
                       <div className="flex items-center mb-2">
-                        <Award className="w-6 h-6 text-yellow-600 mr-2" />
+                        <Award className="w-6 h-6 text-green-600 mr-2" />
                         <Badge variant="secondary">Success Story</Badge>
                       </div>
                       <CardTitle className="text-xl font-bold text-gray-900">{story.title}</CardTitle>
@@ -495,7 +495,7 @@ const ImpTraxTechnology = () => {
       </section>
 
       {/* Call to Action */}
-      <section className="py-20 bg-gradient-to-r from-blue-600 to-purple-600 text-white">
+      <section className="py-20 text-white bg-blue-600">
         <div className="container mx-auto px-4 text-center">
           <h2 className="text-4xl font-bold mb-6">Ready to Transform Your Business with Technology?</h2>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
@@ -506,7 +506,7 @@ const ImpTraxTechnology = () => {
               Start Your Digital Transformation
               <ArrowRight className="ml-2 w-5 h-5" />
             </Button>
-            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-blue-600 px-8 py-4 text-lg" onClick={() => handleConsultationClick('schedule-consultation')}>
+            <Button size="lg" variant="outline" className="bg-transparent border-white text-white hover:bg-white hover:text-blue-600 px-8 py-4 text-lg" onClick={() => handleConsultationClick('schedule-consultation')}>
               Schedule Technology Consultation
             </Button>
           </div>

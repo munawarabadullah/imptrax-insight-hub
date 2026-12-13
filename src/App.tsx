@@ -53,6 +53,9 @@ import Insight from "./pages/Insight";
 import ArticleTemplate from "./pages/articles/ArticleTemplate";
 import ImpTraxHealth from "./pages/ImpTraxHealth";
 import ImpTraxTechnology from "./pages/ImpTraxTechnology";
+import Plan from "./pages/Plan";
+import IntelligenceHub from "./pages/IntelligenceHub";
+import RouteSEO from "./components/RouteSEO";
 
 import NotFound from "./pages/NotFound";
 
@@ -65,6 +68,7 @@ const App = () => (
         <Toaster />
         <Sonner />
         <BrowserRouter>
+        <RouteSEO />
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/ai-development-services" element={<AIDevelopmentServices />} />
@@ -113,9 +117,12 @@ const App = () => (
           <Route path="/admin" element={<Admin />} />
           <Route path="/dashboard" element={<Dashboard />} />
           <Route path="/insight" element={<Insight />} />
+          <Route path="/intelligence-hub" element={<IntelligenceHub />} />
+          <Route path="/intelligence-hub/:slug" element={<IntelligenceHub />} />
           <Route path="/insight/articles/:slug" element={<ArticleTemplate />} />
           <Route path="/imptrax-health" element={<ImpTraxHealth />} />
           <Route path="/imptrax-technology" element={<ImpTraxTechnology />} />
+          <Route path="/plan" element={<Plan />} />
 
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />

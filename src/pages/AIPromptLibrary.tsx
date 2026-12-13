@@ -128,7 +128,7 @@ Make all content professional, compelling, and results-focused.`,
       <Header />
       
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-blue-50 via-white to-purple-50 py-20">
+      <section className="bg-gradient-to-br from-blue-50 via-white to-blue-50 py-20">
         <div className="container mx-auto px-4">
           <div className="text-center max-w-4xl mx-auto">
             <div className="inline-flex items-center px-4 py-2 bg-blue-100 border border-blue-200 rounded-full text-blue-700 text-sm font-medium mb-6">
@@ -137,7 +137,7 @@ Make all content professional, compelling, and results-focused.`,
             </div>
             <h1 className="text-5xl lg:text-7xl font-bold text-slate-900 mb-6">
               AI Prompt{" "}
-              <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+              <span className="text-blue-600">
                 Library
               </span>
             </h1>
@@ -165,7 +165,7 @@ Make all content professional, compelling, and results-focused.`,
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-slate-900 mb-4">
               Business Development{" "}
-              <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+              <span className="text-blue-600">
                 AI Prompts
               </span>
             </h2>
@@ -180,7 +180,7 @@ Make all content professional, compelling, and results-focused.`,
                 <CardHeader className="pb-4">
                   <div className="flex items-start justify-between">
                     <div className="flex items-center gap-4">
-                      <div className="bg-gradient-to-br from-blue-500 to-purple-600 p-3 rounded-xl text-white group-hover:scale-110 transition-transform duration-300">
+                      <div className="bg-gradient-to-br from-blue-500 to-blue-600 p-3 rounded-xl text-white group-hover:scale-110 transition-transform duration-300">
                         {prompt.icon}
                       </div>
                       <div>
@@ -238,7 +238,7 @@ Make all content professional, compelling, and results-focused.`,
           </div>
 
           {/* Usage Tips */}
-          <div className="mt-16 bg-gradient-to-r from-blue-50 to-purple-50 rounded-2xl p-8 border border-blue-100">
+          <div className="mt-16 rounded-2xl p-8 border border-blue-100 bg-blue-50">
             <h3 className="text-2xl font-bold text-slate-900 mb-6 text-center">
               How to Use These Prompts
             </h3>
@@ -253,8 +253,8 @@ Make all content professional, compelling, and results-focused.`,
                 </p>
               </div>
               <div className="text-center">
-                <div className="bg-purple-100 w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <span className="text-purple-600 font-bold text-lg">2</span>
+                <div className="bg-blue-100 w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <span className="text-blue-600 font-bold text-lg">2</span>
                 </div>
                 <h4 className="font-semibold text-slate-900 mb-2">Execute</h4>
                 <p className="text-slate-600 text-sm">

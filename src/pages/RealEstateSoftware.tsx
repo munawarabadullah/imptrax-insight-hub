@@ -257,7 +257,7 @@ const RealEstateSoftware = () => {
               </div>
               <h1 className="text-4xl lg:text-7xl font-bold leading-tight tracking-tight">
                 <span className="block mb-2">Real Estate Software</span>
-                <span className="bg-gradient-light bg-clip-text text-transparent block">Development Services</span>
+                <span className="block text-primary">Development Services</span>
               </h1>
             </div>
             
@@ -331,7 +331,7 @@ const RealEstateSoftware = () => {
             </div>
             <h2 className="text-3xl lg:text-6xl font-bold text-foreground leading-tight">
               <span className="block mb-2">Our Real Estate</span>
-              <span className="bg-gradient-primary bg-clip-text text-transparent">Software Solutions</span>
+              <span className="text-primary">Software Solutions</span>
             </h2>
             <div className="max-w-4xl mx-auto">
               <p className="text-xl lg:text-2xl text-muted-foreground leading-relaxed font-light">
@@ -411,7 +411,7 @@ const RealEstateSoftware = () => {
           <div className="text-center space-y-4 mb-16">
             <h2 className="text-3xl lg:text-5xl font-bold text-foreground">
               Advanced{" "}
-              <span className="bg-gradient-primary bg-clip-text text-transparent">Features</span>
+              <span className="text-primary">Features</span>
             </h2>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
               Our real estate software solutions come equipped with cutting-edge features designed to meet the evolving needs of modern property professionals.
@@ -423,7 +423,7 @@ const RealEstateSoftware = () => {
               const IconComponent = feature.icon;
               return (
                 <div key={index} className="group bg-card rounded-2xl p-8 shadow-elegant hover:shadow-2xl transition-all duration-300 border border-border hover:border-primary/20">
-                  <div className="w-16 h-16 bg-gradient-primary rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                  <div className="w-16 h-16 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform bg-primary">
                     <IconComponent className="w-8 h-8 text-primary-foreground" />
                   </div>
                   <h3 className="text-2xl font-bold text-card-foreground mb-4">{feature.title}</h3>
@@ -441,7 +441,7 @@ const RealEstateSoftware = () => {
           <div className="text-center space-y-4 mb-16">
             <h2 className="text-3xl lg:text-5xl font-bold text-foreground">
               Benefits of ImpTrax{" "}
-              <span className="bg-gradient-primary bg-clip-text text-transparent">Real Estate Software</span>
+              <span className="text-primary">Real Estate Software</span>
             </h2>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
               Transform your real estate business with our innovative software solutions that deliver measurable results and competitive advantages.
@@ -453,7 +453,7 @@ const RealEstateSoftware = () => {
               const IconComponent = benefit.icon;
               return (
                 <div key={index} className="group bg-card rounded-2xl p-8 shadow-elegant hover:shadow-2xl transition-all duration-300 border border-border hover:border-primary/20">
-                  <div className="w-16 h-16 bg-gradient-primary rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                  <div className="w-16 h-16 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform bg-primary">
                     <IconComponent className="w-8 h-8 text-primary-foreground" />
                   </div>
                   <h3 className="text-2xl font-bold text-card-foreground mb-4">{benefit.title}</h3>
@@ -471,7 +471,7 @@ const RealEstateSoftware = () => {
           <div className="text-center space-y-4 mb-16">
             <h2 className="text-3xl lg:text-5xl font-bold text-foreground">
               Industries We{" "}
-              <span className="bg-gradient-primary bg-clip-text text-transparent">Serve</span>
+              <span className="text-primary">Serve</span>
             </h2>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
               Our real estate software solutions cater to diverse segments of the property industry, delivering specialized functionality for each sector.
@@ -483,7 +483,7 @@ const RealEstateSoftware = () => {
               const IconComponent = industry.icon;
               return (
                 <div key={index} className="group bg-card rounded-2xl p-8 shadow-elegant hover:shadow-2xl transition-all duration-300 border border-border hover:border-primary/20 text-center">
-                  <div className="w-20 h-20 bg-gradient-primary rounded-2xl flex items-center justify-center mb-6 mx-auto group-hover:scale-110 transition-transform">
+                  <div className="w-20 h-20 rounded-2xl flex items-center justify-center mb-6 mx-auto group-hover:scale-110 transition-transform bg-primary">
                     <IconComponent className="w-10 h-10 text-primary-foreground" />
                   </div>
                   <h3 className="text-2xl font-bold text-card-foreground mb-4">{industry.name}</h3>
@@ -511,7 +511,7 @@ const RealEstateSoftware = () => {
             </div>
             <h2 className="text-3xl lg:text-5xl font-bold text-foreground leading-tight">
               <span className="block mb-2">Common Questions About</span>
-              <span className="bg-gradient-primary bg-clip-text text-transparent">Real Estate Software Development</span>
+              <span className="text-primary">Real Estate Software Development</span>
             </h2>
             <div className="max-w-3xl mx-auto">
               <p className="text-xl text-muted-foreground leading-relaxed">
@@ -535,7 +535,7 @@ const RealEstateSoftware = () => {
                   className="w-full px-8 py-6 text-left flex items-center justify-between hover:bg-primary/5 transition-all duration-300 group"
                 >
                   <div className="flex items-center gap-4 flex-1">
-                    <div className="w-12 h-12 bg-gradient-primary rounded-2xl flex items-center justify-center group-hover:scale-110 transition-all duration-300 shadow-lg">
+                    <div className="w-12 h-12 rounded-2xl flex items-center justify-center group-hover:scale-110 transition-all duration-300 shadow-lg bg-primary">
                       <HelpCircle className="w-6 h-6 text-primary-foreground" />
                     </div>
                     <h3 className="text-lg font-semibold text-card-foreground pr-4 group-hover:text-primary transition-colors duration-300 leading-relaxed">

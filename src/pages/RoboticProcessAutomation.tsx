@@ -50,12 +50,12 @@ const RoboticProcessAutomation = () => {
       description: "Advanced scheduling capabilities enable operations beyond traditional scope. RPA systems automatically trigger processes from emails, documents, or other signals without human intervention."
     },
     {
-      icon: <TrendingUp className="h-8 w-8 text-purple-600" />,
+      icon: <TrendingUp className="h-8 w-8 text-blue-600" />,
       title: "Cost Savings & Fast ROI",
       description: "Reduce operational costs by up to 30% through code-free automation environments. RPA tools provide cost-effective solutions with rapid return on investment."
     },
     {
-      icon: <Users className="h-8 w-8 text-orange-600" />,
+      icon: <Users className="h-8 w-8 text-green-600" />,
       title: "Enhanced Customer Experience",
       description: "Enable agents to interact more effectively with customers while eliminating costly mistakes that lead to poor analytics and decision-making."
     }
@@ -151,15 +151,15 @@ const RoboticProcessAutomation = () => {
         <section className="relative py-20 px-4 sm:px-6 lg:px-8 overflow-hidden">
           {/* Animated Background Elements */}
           <div className="absolute inset-0 overflow-hidden">
-            <div className="absolute -top-40 -right-40 w-80 h-80 bg-gradient-to-br from-blue-400/20 to-purple-400/20 rounded-full blur-3xl animate-pulse"></div>
-            <div className="absolute -bottom-40 -left-40 w-80 h-80 bg-gradient-to-tr from-purple-400/20 to-pink-400/20 rounded-full blur-3xl animate-pulse delay-1000"></div>
-            <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-gradient-to-r from-blue-300/10 to-purple-300/10 rounded-full blur-3xl animate-spin-slow"></div>
+            <div className="absolute -top-40 -right-40 w-80 h-80 rounded-full blur-3xl animate-pulse bg-blue-400/20"></div>
+            <div className="absolute -bottom-40 -left-40 w-80 h-80 rounded-full blur-3xl animate-pulse delay-1000 bg-blue-400/20"></div>
+            <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-96 h-96 rounded-full blur-3xl animate-spin-slow bg-blue-300/10"></div>
           </div>
           
           {/* Floating Elements */}
           <div className="absolute top-20 left-10 w-4 h-4 bg-blue-500/30 rounded-full animate-float"></div>
-          <div className="absolute top-40 right-20 w-6 h-6 bg-purple-500/30 rounded-full animate-float-delayed"></div>
-          <div className="absolute bottom-20 left-20 w-3 h-3 bg-pink-500/30 rounded-full animate-float"></div>
+          <div className="absolute top-40 right-20 w-6 h-6 bg-blue-500/30 rounded-full animate-float-delayed"></div>
+          <div className="absolute bottom-20 left-20 w-3 h-3 bg-blue-500/30 rounded-full animate-float"></div>
           <div className="absolute bottom-40 right-10 w-5 h-5 bg-blue-400/30 rounded-full animate-float-delayed"></div>
           
         <div className="max-w-7xl mx-auto relative z-10">
@@ -169,7 +169,7 @@ const RoboticProcessAutomation = () => {
             </Badge>
             <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6 animate-fade-in-up">
               Robotic Process
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 animate-gradient-x"> Automation</span>
+              <span className="text-blue-600"> Automation</span>
             </h1>
             <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto animate-fade-in-up delay-200 leading-relaxed">
               Speed up business operations with ImpTrax's best-in-class RPA solutions. Our streamlined and personalized automation processes transform repetitive tasks into intelligent, efficient workflows.
@@ -177,7 +177,7 @@ const RoboticProcessAutomation = () => {
             <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up delay-400">
               <Button 
                 size="lg" 
-                className="bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 hover:from-blue-700 hover:via-purple-700 hover:to-pink-700 shadow-2xl hover:shadow-blue-500/25 transform hover:scale-105 transition-all duration-300 backdrop-blur-sm"
+                className="hover:from-blue-700 hover:via-blue-700 hover:to-blue-700 shadow-2xl hover:shadow-blue-500/25 transform hover:scale-105 transition-all duration-300 backdrop-blur-sm bg-blue-600"
                 onClick={() => handleCTAClick('hero', 'get-started')}
               >
                 Tell Us About Your Project
@@ -197,10 +197,10 @@ const RoboticProcessAutomation = () => {
         </section>
 
         {/* Benefits Section */}
-        <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-white via-blue-50/30 to-purple-50/30 relative overflow-hidden">
+        <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-white via-blue-50/30 to-blue-50/30 relative overflow-hidden">
           {/* Background Pattern */}
           <div className="absolute inset-0 opacity-5">
-            <div className="absolute top-0 left-0 w-full h-full" style={{backgroundImage: 'radial-gradient(circle at 25% 25%, #3b82f6 2px, transparent 2px), radial-gradient(circle at 75% 75%, #8b5cf6 2px, transparent 2px)', backgroundSize: '50px 50px'}}></div>
+            <div className="absolute top-0 left-0 w-full h-full" style={{backgroundImage: 'radial-gradient(circle at 25% 25%, #005DAA 2px, transparent 2px), radial-gradient(circle at 75% 75%, #07944A 2px, transparent 2px)', backgroundSize: '50px 50px'}}></div>
           </div>
           
         <div className="max-w-7xl mx-auto relative z-10">
@@ -233,10 +233,10 @@ const RoboticProcessAutomation = () => {
         </section>
 
         {/* Capabilities Section */}
-        <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-blue-50 to-purple-50 relative overflow-hidden">
+        <section className="py-20 px-4 sm:px-6 lg:px-8 relative overflow-hidden bg-blue-50">
           {/* Floating Elements */}
           <div className="absolute top-20 left-10 w-20 h-20 bg-blue-200/30 rounded-full blur-xl animate-float"></div>
-          <div className="absolute bottom-20 right-10 w-32 h-32 bg-purple-200/30 rounded-full blur-xl animate-float-delayed"></div>
+          <div className="absolute bottom-20 right-10 w-32 h-32 bg-blue-200/30 rounded-full blur-xl animate-float-delayed"></div>
           <div className="absolute top-1/2 left-1/4 w-16 h-16 bg-green-200/30 rounded-full blur-xl animate-float delay-1000"></div>
           
         <div className="max-w-7xl mx-auto relative z-10">
@@ -293,7 +293,7 @@ const RoboticProcessAutomation = () => {
                 ))}
               </div>
             </div>
-            <div className="bg-gradient-to-br from-blue-100 to-purple-100 p-8 rounded-2xl">
+            <div className="p-8 rounded-2xl bg-blue-100">
               <div className="text-center">
                 <Shield className="h-16 w-16 text-blue-600 mx-auto mb-4" />
                 <h3 className="text-2xl font-bold text-gray-900 mb-4">Scalable & Secure</h3>
@@ -306,7 +306,7 @@ const RoboticProcessAutomation = () => {
                     <div className="text-sm text-gray-600">Cost Reduction</div>
                   </div>
                   <div>
-                    <div className="text-3xl font-bold text-purple-600">24/7</div>
+                    <div className="text-3xl font-bold text-blue-600">24/7</div>
                     <div className="text-sm text-gray-600">Operation</div>
                   </div>
                 </div>
@@ -330,7 +330,7 @@ const RoboticProcessAutomation = () => {
           <div className="grid md:grid-cols-5 gap-8">
             {implementationSteps.map((step, index) => (
               <div key={index} className="text-center">
-                <div className="w-16 h-16 bg-gradient-to-r from-blue-600 to-purple-600 text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4">
+                <div className="w-16 h-16 text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4 bg-blue-600">
                   {step.step}
                 </div>
                 <h3 className="text-lg font-semibold text-gray-900 mb-2">{step.title}</h3>
@@ -342,7 +342,7 @@ const RoboticProcessAutomation = () => {
         </section>
 
         {/* CTA Section */}
-        <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-blue-600 to-purple-600">
+        <section className="py-20 px-4 sm:px-6 lg:px-8 bg-blue-600">
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
             Ready to Transform Your Business Operations?
@@ -374,10 +374,10 @@ const RoboticProcessAutomation = () => {
         </section>
 
         {/* FAQ Section */}
-        <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-blue-50/50 via-white to-purple-50/30 relative overflow-hidden">
+        <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-blue-50/50 via-white to-blue-50/30 relative overflow-hidden">
           {/* Background Elements */}
-          <div className="absolute top-10 right-10 w-24 h-24 bg-gradient-to-br from-blue-400/20 to-purple-400/20 rounded-full blur-2xl animate-pulse"></div>
-          <div className="absolute bottom-10 left-10 w-32 h-32 bg-gradient-to-br from-purple-400/20 to-pink-400/20 rounded-full blur-2xl animate-pulse delay-1000"></div>
+          <div className="absolute top-10 right-10 w-24 h-24 rounded-full blur-2xl animate-pulse bg-blue-400/20"></div>
+          <div className="absolute bottom-10 left-10 w-32 h-32 rounded-full blur-2xl animate-pulse delay-1000 bg-blue-400/20"></div>
           
           <div className="max-w-4xl mx-auto relative z-10">
             <div className="text-center mb-16">
@@ -420,15 +420,15 @@ const RoboticProcessAutomation = () => {
         </section>
 
         {/* Final CTA Section */}
-        <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-blue-600 via-purple-600 to-indigo-700 relative overflow-hidden">
+        <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-blue-600 via-blue-600 to-blue-700 relative overflow-hidden">
           {/* Animated Background Elements */}
           <div className="absolute inset-0">
             <div className="absolute top-0 left-0 w-full h-full opacity-10">
               <div className="absolute top-20 left-20 w-40 h-40 bg-white rounded-full blur-3xl animate-float"></div>
               <div className="absolute bottom-20 right-20 w-60 h-60 bg-primary/20 rounded-full blur-3xl animate-float-delayed"></div>
-              <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-80 h-80 bg-pink-300 rounded-full blur-3xl animate-pulse"></div>
+              <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-80 h-80 bg-blue-300 rounded-full blur-3xl animate-pulse"></div>
             </div>
-            <div className="absolute inset-0 bg-gradient-to-r from-blue-600/90 to-purple-600/90"></div>
+            <div className="absolute inset-0 bg-blue-600/90"></div>
           </div>
           
           <div className="max-w-4xl mx-auto text-center relative z-10">

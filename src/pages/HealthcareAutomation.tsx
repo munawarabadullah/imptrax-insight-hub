@@ -199,12 +199,12 @@ const HealthcareAutomation = () => {
   ];
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-white to-indigo-50">
+    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-white to-blue-50">
       <Header />
       
       {/* Hero Section */}
       <section className="relative pt-32 pb-20 overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-r from-blue-600/10 to-indigo-600/10" />
+        <div className="absolute inset-0 bg-blue-600/10" />
         <div className="container mx-auto px-6 relative">
           <div className="max-w-4xl mx-auto text-center">
             <Badge className="mb-6 bg-blue-100 text-blue-800 border-blue-200">
@@ -261,7 +261,7 @@ const HealthcareAutomation = () => {
                       <div>
                         <CardTitle className="text-xl text-gray-900">{process.title}</CardTitle>
                         {process.title === "ImpTrax FlowMaster™ Engine" && (
-                          <Badge className="mt-1 bg-orange-100 text-orange-800 border-orange-200 text-xs">
+                          <Badge className="mt-1 bg-green-100 text-green-800 border-green-200 text-xs">
                             TRADEMARK™
                         </Badge>
                       )}
@@ -360,7 +360,7 @@ const HealthcareAutomation = () => {
             {benefits.map((benefit, index) => {
               const IconComponent = benefit.icon;
               return (
-                <Card key={index} className="text-center border-0 bg-gradient-to-br from-blue-50 to-indigo-50 hover:shadow-lg transition-all duration-300">
+                <Card key={index} className="text-center border-0 hover:shadow-lg transition-all duration-300 bg-blue-50">
                   <CardHeader className="text-center">
                     <div className="p-4 bg-blue-100 rounded-full w-16 h-16 mx-auto mb-4 flex items-center justify-center">
                       <IconComponent className="h-8 w-8 text-blue-600" />
@@ -455,7 +455,7 @@ const HealthcareAutomation = () => {
             </TabsList>
             
             <TabsContent value="assessment" className="mt-8">
-              <Card className="border-0 bg-gradient-to-br from-blue-50 to-indigo-50">
+              <Card className="border-0 bg-blue-50">
                 <CardHeader>
                   <div className="flex items-center mb-4">
                     <Target className="h-8 w-8 text-blue-600 mr-3" />
@@ -490,7 +490,7 @@ const HealthcareAutomation = () => {
             </TabsContent>
             
             <TabsContent value="design" className="mt-8">
-              <Card className="border-0 bg-gradient-to-br from-blue-50 to-indigo-50">
+              <Card className="border-0 bg-blue-50">
                 <CardHeader>
                   <div className="flex items-center mb-4">
                     <Lightbulb className="h-8 w-8 text-blue-600 mr-3" />
@@ -525,7 +525,7 @@ const HealthcareAutomation = () => {
             </TabsContent>
             
             <TabsContent value="implementation" className="mt-8">
-              <Card className="border-0 bg-gradient-to-br from-blue-50 to-indigo-50">
+              <Card className="border-0 bg-blue-50">
                 <CardHeader>
                   <div className="flex items-center mb-4">
                     <Settings className="h-8 w-8 text-blue-600 mr-3" />
@@ -560,7 +560,7 @@ const HealthcareAutomation = () => {
             </TabsContent>
             
             <TabsContent value="optimization" className="mt-8">
-              <Card className="border-0 bg-gradient-to-br from-blue-50 to-indigo-50">
+              <Card className="border-0 bg-blue-50">
                 <CardHeader>
                   <div className="flex items-center mb-4">
                     <Zap className="h-8 w-8 text-blue-600 mr-3" />
@@ -598,7 +598,7 @@ const HealthcareAutomation = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-gradient-to-r from-blue-600 to-indigo-600">
+      <section className="py-20 bg-blue-600">
         <div className="container mx-auto px-6 text-center">
           <h2 className="text-4xl font-bold text-white mb-6">
             Ready to Transform Your Healthcare Operations?
@@ -612,7 +612,7 @@ const HealthcareAutomation = () => {
               Schedule Consultation
               <ArrowRight className="ml-2 h-5 w-5" />
             </Button>
-            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-blue-600" onClick={() => navigate('/case-studies')}>
+            <Button size="lg" variant="outline" className="bg-transparent border-white text-white hover:bg-white hover:text-blue-600" onClick={() => navigate('/case-studies')}>
               Review Case Studies
             </Button>
           </div>

@@ -157,7 +157,7 @@ const WhyToPredictiveAnalytics = () => {
             </div>
             <h1 className="text-4xl lg:text-6xl font-bold text-foreground mb-6">
               Why Use{" "}
-              <span className="bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent">
+              <span className="text-blue-600">
                 Predictive Analytics
               </span>
               ?
@@ -182,7 +182,7 @@ const WhyToPredictiveAnalytics = () => {
           <div className="max-w-3xl mx-auto text-center mb-16">
             <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-6">
               Key Benefits of{" "}
-              <span className="bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent">
+              <span className="text-blue-600">
                 Predictive Analytics
               </span>
             </h2>
@@ -221,7 +221,7 @@ const WhyToPredictiveAnalytics = () => {
           <div className="max-w-3xl mx-auto text-center mb-16">
             <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-6">
               Strategic Business{" "}
-              <span className="bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent">
+              <span className="text-blue-600">
                 Advantages
               </span>
             </h2>
@@ -262,7 +262,7 @@ const WhyToPredictiveAnalytics = () => {
             <div className="text-center mb-16">
               <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-6">
                 Why Predictive Analytics{" "}
-                <span className="bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent">
+                <span className="text-blue-600">
                   Now?
                 </span>
               </h2>
@@ -290,7 +290,7 @@ const WhyToPredictiveAnalytics = () => {
           <div className="max-w-3xl mx-auto text-center mb-16">
             <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-6">
               Industry{" "}
-              <span className="bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent">
+              <span className="text-blue-600">
                 Applications
               </span>
             </h2>
@@ -326,7 +326,7 @@ const WhyToPredictiveAnalytics = () => {
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-6">
               Ready to Transform Your Business with{" "}
-              <span className="bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent">
+              <span className="text-blue-600">
                 Predictive Analytics?
               </span>
             </h2>

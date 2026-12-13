@@ -298,7 +298,7 @@ const RealTimeAnalytics = () => {
             {/* Enhanced Heading with Better Typography */}
             <h1 className="text-5xl md:text-6xl lg:text-8xl font-extrabold text-foreground mb-12 animate-fade-in-up tracking-tight leading-normal relative overflow-visible">
               <span className="block mb-4">Harness the Power of</span>
-              <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent animate-gradient-x drop-shadow-2xl relative inline-block pb-4 pt-2 overflow-visible">
+              <span className="drop-shadow-2xl relative inline-block pb-4 pt-2 overflow-visible text-primary">
                 Real-time Insights
                 <div className="absolute -inset-4 bg-gradient-to-r from-primary/10 to-accent/10 blur-2xl opacity-30 animate-pulse"></div>
               </span>
@@ -374,7 +374,7 @@ const RealTimeAnalytics = () => {
             
             <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-foreground mb-8 animate-fade-in-up delay-200 leading-tight">
               Why Real-time Analytics{' '}
-              <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent animate-gradient-x">
+              <span className="text-primary">
                 Matters
               </span>
             </h2>
@@ -453,7 +453,7 @@ const RealTimeAnalytics = () => {
             
             <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-foreground mb-8 animate-fade-in-up delay-200 leading-tight">
               Our Real-time Analytics{' '}
-              <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent animate-gradient-x">
+              <span className="text-primary">
                 Services
               </span>
             </h2>
@@ -508,7 +508,7 @@ const RealTimeAnalytics = () => {
                     </div>
                     
                     {/* Service Number Badge */}
-                    <div className="absolute top-4 right-4 w-8 h-8 bg-gradient-to-br from-primary/20 to-accent/20 rounded-full flex items-center justify-center text-primary font-bold text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                    <div className="absolute top-4 right-4 w-8 h-8 rounded-full flex items-center justify-center text-primary font-bold text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-primary/20">
                       {String(index + 1).padStart(2, '0')}
                     </div>
                     
@@ -561,7 +561,7 @@ const RealTimeAnalytics = () => {
             
             <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-foreground mb-8 animate-fade-in-up delay-200 leading-tight">
               Transform Your Business with{' '}
-              <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent animate-gradient-x">
+              <span className="text-primary">
                 Real-time Insights
               </span>
             </h2>
@@ -607,7 +607,7 @@ const RealTimeAnalytics = () => {
                     </Badge>
                     
                     {/* Number Badge */}
-                    <div className="absolute top-3 right-3 w-6 h-6 bg-gradient-to-br from-primary/20 to-accent/20 rounded-full flex items-center justify-center text-primary font-bold text-xs opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                    <div className="absolute top-3 right-3 w-6 h-6 rounded-full flex items-center justify-center text-primary font-bold text-xs opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-primary/20">
                       {index + 1}
                     </div>
                     
@@ -667,7 +667,7 @@ const RealTimeAnalytics = () => {
             
             <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-foreground mb-8 animate-fade-in-up delay-200 leading-tight">
               Real-world{' '}
-              <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent animate-gradient-x">
+              <span className="text-primary">
                 Applications
               </span>
             </h2>
@@ -710,7 +710,7 @@ const RealTimeAnalytics = () => {
                     </CardDescription>
                     
                     {/* Use Case Number */}
-                    <div className="absolute top-4 right-4 w-8 h-8 bg-gradient-to-br from-primary/20 to-accent/20 rounded-full flex items-center justify-center text-primary font-bold text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                    <div className="absolute top-4 right-4 w-8 h-8 rounded-full flex items-center justify-center text-primary font-bold text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-primary/20">
                       {String(index + 1).padStart(2, '0')}
                     </div>
                     
@@ -764,7 +764,7 @@ const RealTimeAnalytics = () => {
             
             <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-foreground mb-8 animate-fade-in-up delay-200 leading-tight">
               Advanced{' '}
-              <span className="bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent animate-gradient-x">
+              <span className="text-primary">
                 Features
               </span>
             </h2>
@@ -805,7 +805,7 @@ const RealTimeAnalytics = () => {
                     </p>
                     
                     {/* Feature Number */}
-                    <div className="absolute top-4 right-4 w-8 h-8 bg-gradient-to-br from-primary/20 to-accent/20 rounded-full flex items-center justify-center text-primary font-bold text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                    <div className="absolute top-4 right-4 w-8 h-8 rounded-full flex items-center justify-center text-primary font-bold text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-primary/20">
                       {String(index + 1).padStart(2, '0')}
                     </div>
                     
@@ -875,7 +875,7 @@ const RealTimeAnalytics = () => {
             
             <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-foreground mb-8 animate-fade-in-up delay-200 leading-tight">
               Industry{' '}
-              <span className="bg-gradient-to-r from-accent via-primary to-accent bg-clip-text text-transparent animate-gradient-x">
+              <span className="text-accent">
                 Solutions
               </span>
             </h2>
@@ -913,7 +913,7 @@ const RealTimeAnalytics = () => {
                     </CardTitle>
                     
                     {/* Industry Number */}
-                    <div className="absolute top-4 right-4 w-8 h-8 bg-gradient-to-br from-accent/20 to-primary/20 rounded-full flex items-center justify-center text-accent font-bold text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                    <div className="absolute top-4 right-4 w-8 h-8 rounded-full flex items-center justify-center text-accent font-bold text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-accent/20">
                       {String(index + 1).padStart(2, '0')}
                     </div>
                     

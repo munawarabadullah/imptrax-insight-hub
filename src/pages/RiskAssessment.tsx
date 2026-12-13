@@ -29,13 +29,13 @@ const RiskAssessment = () => {
       features: ["Value-at-Risk (VaR) Modeling", "Stress Testing", "Scenario Analysis", "Market Volatility Tracking"]
     },
     {
-      icon: <Users className="w-8 h-8 text-orange-600" />,
+      icon: <Users className="w-8 h-8 text-green-600" />,
       title: "Credit Risk Evaluation",
       description: "Advanced credit risk modeling and borrower assessment frameworks",
       features: ["Credit Scoring Models", "Default Probability Analysis", "Portfolio Risk Assessment", "Counterparty Risk Management"]
     },
     {
-      icon: <Activity className="w-8 h-8 text-purple-600" />,
+      icon: <Activity className="w-8 h-8 text-blue-600" />,
       title: "Operational Risk Management",
       description: "Identification and mitigation of operational failures and process risks",
       features: ["Process Risk Analysis", "Fraud Detection", "System Failure Assessment", "Human Error Mitigation"]
@@ -53,7 +53,7 @@ const RiskAssessment = () => {
       features: ["Regulatory Change Tracking", "Compliance Gap Analysis", "AML/KYC Risk Assessment", "Audit Trail Management"]
     },
     {
-      icon: <Globe className="w-8 h-8 text-indigo-600" />,
+      icon: <Globe className="w-8 h-8 text-blue-600" />,
       title: "ESG Risk Assessment",
       description: "Environmental, Social, and Governance risk evaluation and reporting",
       features: ["ESG Scoring Models", "Climate Risk Analysis", "Social Impact Assessment", "Governance Risk Evaluation"]
@@ -67,7 +67,7 @@ const RiskAssessment = () => {
       description: "Sophisticated mathematical models for comprehensive risk quantification"
     },
     {
-      icon: <Brain className="w-6 h-6 text-purple-600" />,
+      icon: <Brain className="w-6 h-6 text-blue-600" />,
       title: "AI-Powered Analytics",
       description: "Machine learning algorithms for predictive risk assessment and pattern recognition"
     },
@@ -77,7 +77,7 @@ const RiskAssessment = () => {
       description: "Continuous risk surveillance with automated alerts and threshold management"
     },
     {
-      icon: <FileText className="w-6 h-6 text-orange-600" />,
+      icon: <FileText className="w-6 h-6 text-green-600" />,
       title: "Regulatory Reporting",
       description: "Automated compliance reporting and regulatory submission management"
     }
@@ -127,7 +127,7 @@ const RiskAssessment = () => {
       <Header />
       
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-red-900 via-red-800 to-orange-900 text-white py-24">
+      <section className="relative bg-gradient-to-br from-red-900 via-red-800 to-green-900 text-white py-24">
         <div className="absolute inset-0 bg-black/20"></div>
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
@@ -135,7 +135,7 @@ const RiskAssessment = () => {
               Risk Assessment Solutions
             </Badge>
             <h1 className="text-5xl md:text-6xl font-bold mb-6 leading-tight">
-              Comprehensive <span className="text-orange-300">Risk Assessment</span> for Financial Excellence
+              Comprehensive <span className="text-green-300">Risk Assessment</span> for Financial Excellence
             </h1>
             <p className="text-xl md:text-2xl mb-8 text-red-100 leading-relaxed">
               Advanced risk management solutions combining regulatory compliance, sophisticated analytics, and real-time monitoring to protect your financial institution from emerging threats and ensure sustainable growth.
@@ -223,7 +223,7 @@ const RiskAssessment = () => {
                 <div>
                   <h3 className="text-3xl font-bold text-gray-900 mb-6">Enterprise Risk Assessment Framework</h3>
                   <p className="text-lg text-gray-600 mb-6">
-                    COMPANY delivers comprehensive risk assessment solutions that address the full spectrum of financial risks facing modern institutions. Our framework combines regulatory compliance with advanced analytics to provide actionable insights.
+                    ImpTrax delivers comprehensive risk assessment solutions that address the full spectrum of financial risks facing modern institutions. Our framework combines regulatory compliance with advanced analytics to provide actionable insights.
                   </p>
                   <div className="space-y-4">
                     {assessmentTools.map((tool, index) => (
@@ -239,7 +239,7 @@ const RiskAssessment = () => {
                     ))}
                   </div>
                 </div>
-                <div className="bg-gradient-to-br from-red-50 to-orange-50 p-8 rounded-2xl">
+                <div className="bg-gradient-to-br from-red-50 to-green-50 p-8 rounded-2xl">
                   <h4 className="text-2xl font-bold text-gray-900 mb-6">Risk Assessment Methodologies</h4>
                   <div className="grid grid-cols-1 gap-4">
                     {methodologies.map((methodology, index) => (
@@ -265,11 +265,11 @@ const RiskAssessment = () => {
                       <h4 className="text-xl font-semibold text-gray-900 mb-2">Value-at-Risk Modeling</h4>
                       <p className="text-gray-600">Sophisticated VaR calculations using historical simulation, parametric, and Monte Carlo methods for accurate risk quantification.</p>
                     </div>
-                    <div className="border-l-4 border-orange-600 pl-6">
+                    <div className="border-l-4 border-green-600 pl-6">
                       <h4 className="text-xl font-semibold text-gray-900 mb-2">Stress Testing Framework</h4>
                       <p className="text-gray-600">Comprehensive stress testing scenarios including historical events, hypothetical scenarios, and regulatory-prescribed tests.</p>
                     </div>
-                    <div className="border-l-4 border-yellow-600 pl-6">
+                    <div className="border-l-4 border-green-600 pl-6">
                       <h4 className="text-xl font-semibold text-gray-900 mb-2">Scenario Analysis</h4>
                       <p className="text-gray-600">Forward-looking scenario analysis incorporating macroeconomic factors and market correlations for strategic planning.</p>
                     </div>
@@ -301,9 +301,9 @@ const RiskAssessment = () => {
                       <h4 className="font-semibold text-blue-900 mb-2">Credit Scoring Models</h4>
                       <p className="text-blue-700">Advanced statistical models for credit scoring, probability of default estimation, and loss given default calculations.</p>
                     </div>
-                    <div className="bg-purple-50 p-4 rounded-lg">
-                      <h4 className="font-semibold text-purple-900 mb-2">Portfolio Risk Analysis</h4>
-                      <p className="text-purple-700">Comprehensive portfolio-level credit risk assessment including concentration risk and correlation analysis.</p>
+                    <div className="bg-blue-50 p-4 rounded-lg">
+                      <h4 className="font-semibold text-blue-900 mb-2">Portfolio Risk Analysis</h4>
+                      <p className="text-blue-700">Comprehensive portfolio-level credit risk assessment including concentration risk and correlation analysis.</p>
                     </div>
                     <div className="bg-green-50 p-4 rounded-lg">
                       <h4 className="font-semibold text-green-900 mb-2">Counterparty Risk Management</h4>
@@ -322,7 +322,7 @@ const RiskAssessment = () => {
                       </div>
                     </div>
                     <div className="flex items-start space-x-4">
-                      <div className="bg-purple-600 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold">2</div>
+                      <div className="bg-blue-600 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold">2</div>
                       <div>
                         <h5 className="font-semibold text-gray-900">Risk Modeling & Scoring</h5>
                         <p className="text-gray-600">Application of statistical models and machine learning algorithms for risk assessment.</p>
@@ -336,7 +336,7 @@ const RiskAssessment = () => {
                       </div>
                     </div>
                     <div className="flex items-start space-x-4">
-                      <div className="bg-orange-600 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold">4</div>
+                      <div className="bg-green-600 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold">4</div>
                       <div>
                         <h5 className="font-semibold text-gray-900">Risk Mitigation</h5>
                         <p className="text-gray-600">Implementation of risk mitigation strategies and portfolio optimization.</p>
@@ -360,13 +360,13 @@ const RiskAssessment = () => {
                       <h4 className="font-semibold text-gray-900">Process Risk</h4>
                       <p className="text-sm text-gray-600">Workflow analysis</p>
                     </div>
-                    <div className="text-center p-4 bg-orange-50 rounded-lg">
-                      <Users className="w-8 h-8 text-orange-600 mx-auto mb-2" />
+                    <div className="text-center p-4 bg-green-50 rounded-lg">
+                      <Users className="w-8 h-8 text-green-600 mx-auto mb-2" />
                       <h4 className="font-semibold text-gray-900">People Risk</h4>
                       <p className="text-sm text-gray-600">Human error mitigation</p>
                     </div>
-                    <div className="text-center p-4 bg-purple-50 rounded-lg">
-                      <Settings className="w-8 h-8 text-purple-600 mx-auto mb-2" />
+                    <div className="text-center p-4 bg-blue-50 rounded-lg">
+                      <Settings className="w-8 h-8 text-blue-600 mx-auto mb-2" />
                       <h4 className="font-semibold text-gray-900">System Risk</h4>
                       <p className="text-sm text-gray-600">Technology failures</p>
                     </div>
@@ -428,7 +428,7 @@ const RiskAssessment = () => {
                       </div>
                     </div>
                     <div className="flex items-start space-x-4">
-                      <Search className="w-6 h-6 text-purple-600 mt-1" />
+                      <Search className="w-6 h-6 text-blue-600 mt-1" />
                       <div>
                         <h4 className="font-semibold text-gray-900">Gap Analysis</h4>
                         <p className="text-gray-600">Comprehensive compliance gap analysis and remediation planning for regulatory requirements.</p>
@@ -485,9 +485,9 @@ const RiskAssessment = () => {
                       <h4 className="font-semibold text-blue-900">Machine Learning Models</h4>
                       <p className="text-blue-700">Advanced ML algorithms for pattern recognition, anomaly detection, and predictive risk modeling.</p>
                     </div>
-                    <div className="bg-purple-50 p-4 rounded-lg">
-                      <h4 className="font-semibold text-purple-900 mb-2">Real-Time Analytics</h4>
-                      <p className="text-purple-700">Continuous risk monitoring with real-time data processing and instant alert generation.</p>
+                    <div className="bg-blue-50 p-4 rounded-lg">
+                      <h4 className="font-semibold text-blue-900 mb-2">Real-Time Analytics</h4>
+                      <p className="text-blue-700">Continuous risk monitoring with real-time data processing and instant alert generation.</p>
                     </div>
                     <div className="bg-green-50 p-4 rounded-lg">
                       <h4 className="font-semibold text-green-900 mb-2">Predictive Modeling</h4>
@@ -495,7 +495,7 @@ const RiskAssessment = () => {
                     </div>
                   </div>
                 </div>
-                <div className="bg-gradient-to-br from-blue-50 to-purple-50 p-8 rounded-2xl">
+                <div className="p-8 rounded-2xl bg-blue-50">
                   <h4 className="text-2xl font-bold text-gray-900 mb-6">Analytics Capabilities</h4>
                   <div className="grid grid-cols-2 gap-4">
                     <div className="bg-white p-4 rounded-lg text-center">
@@ -503,7 +503,7 @@ const RiskAssessment = () => {
                       <div className="text-sm text-gray-600">Risk Monitoring</div>
                     </div>
                     <div className="bg-white p-4 rounded-lg text-center">
-                      <div className="text-2xl font-bold text-purple-600">AI-Powered</div>
+                      <div className="text-2xl font-bold text-blue-600">AI-Powered</div>
                       <div className="text-sm text-gray-600">Insights</div>
                     </div>
                     <div className="bg-white p-4 rounded-lg text-center">
@@ -511,7 +511,7 @@ const RiskAssessment = () => {
                       <div className="text-sm text-gray-600">Analytics</div>
                     </div>
                     <div className="bg-white p-4 rounded-lg text-center">
-                      <div className="text-2xl font-bold text-orange-600">Automated</div>
+                      <div className="text-2xl font-bold text-green-600">Automated</div>
                       <div className="text-sm text-gray-600">Reporting</div>
                     </div>
                   </div>
@@ -598,8 +598,8 @@ const RiskAssessment = () => {
               <p className="text-gray-600">Automated compliance monitoring and reporting that ensures adherence to all applicable regulatory requirements.</p>
             </div>
             <div className="text-center">
-              <div className="bg-purple-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-                <Brain className="w-8 h-8 text-purple-600" />
+              <div className="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Brain className="w-8 h-8 text-blue-600" />
               </div>
               <h3 className="text-xl font-bold text-gray-900 mb-2">Strategic Insights</h3>
               <p className="text-gray-600">Advanced analytics and AI-powered insights that transform risk data into strategic competitive advantages.</p>
@@ -609,11 +609,11 @@ const RiskAssessment = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-gradient-to-r from-red-600 to-orange-600 text-white">
+      <section className="py-20 bg-gradient-to-r from-red-600 to-green-600 text-white">
         <div className="container mx-auto px-4 text-center">
           <h2 className="text-4xl font-bold mb-6">Ready to Transform Your Risk Management?</h2>
           <p className="text-xl mb-8 max-w-3xl mx-auto text-red-100">
-            Partner with COMPANY to implement comprehensive risk assessment solutions that protect your institution, ensure regulatory compliance, and drive sustainable growth in today's complex financial landscape.
+            Partner with ImpTrax to implement comprehensive risk assessment solutions that protect your institution, ensure regulatory compliance, and drive sustainable growth in today's complex financial landscape.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button 

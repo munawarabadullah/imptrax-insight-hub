@@ -252,7 +252,7 @@ const WorkflowOptimization = () => {
                 <Workflow className="w-4 h-4 mr-2 animate-pulse" />
                 Workflow Optimization Solutions
               </Badge>
-              <h1 className="text-5xl md:text-6xl font-bold mb-6 bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent animate-gradient-x">
+              <h1 className="text-5xl md:text-6xl font-bold mb-6 text-primary">
                 Optimize Your Business Workflows with Intelligent Automation
               </h1>
               <p className="text-xl text-muted-foreground mb-8 leading-relaxed max-w-3xl mx-auto opacity-90">
@@ -289,7 +289,7 @@ const WorkflowOptimization = () => {
           {/* Enhanced Animated Background */}
           <div className="absolute inset-0">
             {/* Gradient Overlay */}
-            <div className="absolute inset-0 bg-gradient-to-br from-blue-500/20 via-purple-500/10 to-green-500/20" />
+            <div className="absolute inset-0 bg-gradient-to-br from-blue-500/20 via-blue-500/10 to-green-500/20" />
             
             {/* Floating Geometric Shapes */}
             {[...Array(8)].map((_, i) => (
@@ -341,7 +341,7 @@ const WorkflowOptimization = () => {
                      
                      {/* Animated Number */}
                      <div className="relative">
-                       <div className="text-3xl sm:text-4xl font-bold mb-2 text-white group-hover:text-yellow-200 transition-all duration-500 transform group-hover:scale-105">
+                       <div className="text-3xl sm:text-4xl font-bold mb-2 text-white group-hover:text-green-200 transition-all duration-500 transform group-hover:scale-105">
                          <span className="inline-block animate-fade-in-up" style={{ animationDelay: `${index * 200}ms` }}>
                            {stat.number}
                          </span>
@@ -352,14 +352,14 @@ const WorkflowOptimization = () => {
                      </div>
                      
                      {/* Label */}
-                     <div className="text-sm font-medium opacity-90 group-hover:opacity-100 group-hover:text-yellow-100 transition-all duration-300">
+                     <div className="text-sm font-medium opacity-90 group-hover:opacity-100 group-hover:text-green-100 transition-all duration-300">
                        {stat.label}
                      </div>
                      
                      {/* Progress Bar */}
                      <div className="mt-3 h-0.5 bg-white/20 rounded-full overflow-hidden">
                        <div 
-                         className="h-full bg-gradient-to-r from-yellow-400 to-white rounded-full transform origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-1000"
+                         className="h-full bg-gradient-to-r from-green-400 to-white rounded-full transform origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-1000"
                          style={{ transitionDelay: `${index * 200}ms` }}
                        />
                      </div>
@@ -379,7 +379,7 @@ const WorkflowOptimization = () => {
           {/* Subtle Background Pattern */}
           <div className="absolute inset-0 opacity-5">
             <div className="absolute inset-0 bg-gradient-to-br from-primary/10 to-accent/10" />
-            <div className="absolute top-10 right-10 w-64 h-64 bg-gradient-to-r from-red-400/20 to-orange-400/20 rounded-full blur-3xl animate-pulse" />
+            <div className="absolute top-10 right-10 w-64 h-64 bg-gradient-to-r from-red-400/20 to-green-400/20 rounded-full blur-3xl animate-pulse" />
           </div>
           
           <div className="container mx-auto px-4 relative">
@@ -404,7 +404,7 @@ const WorkflowOptimization = () => {
                       <CardDescription className="text-base group-hover:text-gray-700 transition-colors duration-300">{challenge.description}</CardDescription>
                     </CardHeader>
                     <CardContent>
-                      <div className="bg-gradient-to-r from-red-50 to-orange-50 border-l-4 border-red-400 p-4 rounded-lg group-hover:from-red-100 group-hover:to-orange-100 transition-all duration-300">
+                      <div className="bg-gradient-to-r from-red-50 to-green-50 border-l-4 border-red-400 p-4 rounded-lg group-hover:from-red-100 group-hover:to-green-100 transition-all duration-300">
                         <p className="text-sm text-red-700 font-medium flex items-center">
                           <Shield className="w-4 h-4 mr-2 text-red-500" />
                           Impact: {challenge.impact}
@@ -437,7 +437,7 @@ const WorkflowOptimization = () => {
               {benefits.map((benefit, index) => (
                 <Card key={index} className="text-center hover:shadow-xl transition-all duration-500 transform hover:-translate-y-3 hover:scale-105 group bg-white/80 backdrop-blur-sm border-0 shadow-lg animate-fade-in-up" style={{ animationDelay: `${400 + index * 150}ms` }}>
                   <CardHeader>
-                    <div className="mx-auto w-16 h-16 bg-gradient-to-br from-primary/20 to-accent/20 rounded-xl flex items-center justify-center text-primary mb-4 group-hover:from-primary/30 group-hover:to-accent/30 transition-all duration-300 group-hover:rotate-6 group-hover:scale-110">
+                    <div className="mx-auto w-16 h-16 rounded-xl flex items-center justify-center text-primary mb-4 transition-all duration-300 group-hover:rotate-6 group-hover:scale-110 bg-primary/20 group-hover:bg-primary/30">
                       <div className="transform group-hover:scale-110 transition-transform duration-300">
                         {benefit.icon}
                       </div>
@@ -459,7 +459,7 @@ const WorkflowOptimization = () => {
           {/* Animated Background */}
           <div className="absolute inset-0 opacity-5">
             <div className="absolute inset-0 bg-gradient-to-r from-primary/10 to-accent/10" />
-            <div className="absolute top-1/4 left-1/4 w-48 h-48 bg-gradient-to-r from-blue-400/20 to-purple-400/20 rounded-full blur-3xl animate-pulse" />
+            <div className="absolute top-1/4 left-1/4 w-48 h-48 rounded-full blur-3xl animate-pulse bg-blue-400/20" />
             <div className="absolute bottom-1/4 right-1/4 w-56 h-56 bg-gradient-to-l from-green-400/20 to-blue-400/20 rounded-full blur-3xl animate-pulse delay-1000" />
           </div>
           
@@ -557,8 +557,8 @@ const WorkflowOptimization = () => {
           {/* Animated Background */}
           <div className="absolute inset-0 opacity-5">
             <div className="absolute inset-0 bg-gradient-to-r from-accent/10 to-primary/10" />
-            <div className="absolute top-1/3 left-1/3 w-64 h-64 bg-gradient-to-r from-purple-400/20 to-blue-400/20 rounded-full blur-3xl animate-pulse" />
-            <div className="absolute bottom-1/3 right-1/3 w-72 h-72 bg-gradient-to-l from-green-400/20 to-purple-400/20 rounded-full blur-3xl animate-pulse delay-2000" />
+            <div className="absolute top-1/3 left-1/3 w-64 h-64 rounded-full blur-3xl animate-pulse bg-blue-400/20" />
+            <div className="absolute bottom-1/3 right-1/3 w-72 h-72 bg-gradient-to-l from-green-400/20 to-blue-400/20 rounded-full blur-3xl animate-pulse delay-2000" />
           </div>
           
           <div className="container mx-auto px-4 relative">
@@ -572,7 +572,7 @@ const WorkflowOptimization = () => {
               <div className="animate-fade-in-up" style={{ animationDelay: '400ms' }}>
                 <div className="bg-gradient-to-br from-white to-primary/5 p-8 rounded-2xl border-2 border-primary/20 hover:border-primary/40 transition-all duration-500 hover:shadow-xl group">
                   <h3 className="text-2xl font-bold mb-6 text-primary flex items-center group-hover:text-accent transition-colors duration-300">
-                    <Settings className="w-6 h-6 mr-3 group-hover:text-yellow-500 group-hover:rotate-12 transition-all duration-300" />
+                    <Settings className="w-6 h-6 mr-3 group-hover:text-green-500 group-hover:rotate-12 transition-all duration-300" />
                     Planning Phase
                   </h3>
                   <div className="space-y-4">
@@ -595,7 +595,7 @@ const WorkflowOptimization = () => {
               <div className="animate-fade-in-up" style={{ animationDelay: '600ms' }}>
                 <div className="bg-gradient-to-br from-white to-accent/5 p-8 rounded-2xl border-2 border-accent/20 hover:border-accent/40 transition-all duration-500 hover:shadow-xl group">
                   <h3 className="text-2xl font-bold mb-6 text-primary flex items-center group-hover:text-accent transition-colors duration-300">
-                    <Zap className="w-6 h-6 mr-3 group-hover:text-orange-500 group-hover:rotate-12 transition-all duration-300" />
+                    <Zap className="w-6 h-6 mr-3 group-hover:text-green-500 group-hover:rotate-12 transition-all duration-300" />
                     Execution Phase
                   </h3>
                   <div className="space-y-4">
@@ -644,9 +644,9 @@ const WorkflowOptimization = () => {
           <div className="container mx-auto px-4 text-center relative">
             <div className="animate-fade-in-up">
               <h2 className="text-4xl font-bold mb-6 flex items-center justify-center">
-                <Sparkles className="w-8 h-8 mr-3 animate-pulse text-yellow-300" />
+                <Sparkles className="w-8 h-8 mr-3 animate-pulse text-green-300" />
                 Ready to Optimize Your Workflows?
-                <Sparkles className="w-8 h-8 ml-3 animate-pulse text-yellow-300" />
+                <Sparkles className="w-8 h-8 ml-3 animate-pulse text-green-300" />
               </h2>
             </div>
             <p className="text-xl mb-8 max-w-3xl mx-auto opacity-90 animate-fade-in-up" style={{ animationDelay: '200ms' }}>

@@ -53,7 +53,7 @@ const KnowledgeBase = () => {
       icon: Zap,
       title: "Solutions",
       description: "Innovative technology solutions",
-      color: "bg-yellow-500/10 text-yellow-600",
+      color: "bg-green-500/10 text-green-600",
       items: [
         { name: "Process Automation", url: "/process-automation", description: "Streamline operations with intelligent automation" },
         { name: "Robotic Process Automation", url: "/robotic-process-automation", description: "Automate repetitive tasks with RPA technology" },
@@ -81,7 +81,7 @@ const KnowledgeBase = () => {
       icon: DollarSign,
       title: "Financial Services",
       description: "Financial technology and banking solutions",
-      color: "bg-emerald-500/10 text-emerald-600",
+      color: "bg-green-500/10 text-green-600",
       items: [
         { name: "Financial Services", url: "/financial-workflow-process", description: "Financial workflow optimization and automation" },
         { name: "Banking Solutions", url: "/banking-solutions", description: "Comprehensive banking technology solutions" },
@@ -105,7 +105,7 @@ const KnowledgeBase = () => {
       icon: Home,
       title: "Real Estate",
       description: "Real estate technology and market analysis",
-      color: "bg-orange-500/10 text-orange-600",
+      color: "bg-green-500/10 text-green-600",
       items: [
         { name: "Real Estate Software", url: "/real-estate-software", description: "Property management and real estate software" },
         { name: "Real Estate Market Analysis", url: "/real-estate-market-analysis", description: "Advanced market analysis for real estate professionals" },
@@ -117,7 +117,7 @@ const KnowledgeBase = () => {
       icon: GraduationCap,
       title: "Knowledge Sharing",
       description: "Educational resources and insights",
-      color: "bg-purple-500/10 text-purple-600",
+      color: "bg-blue-500/10 text-blue-600",
       items: [
         { name: "Case Studies", url: "/case-studies", description: "Real-world success stories and implementations" },
         { name: "Industry Trends", url: "/industry-trends", description: "Latest insights and market developments" },
@@ -138,12 +138,12 @@ const KnowledgeBase = () => {
   ];
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50/30 to-indigo-50/20 relative overflow-hidden">
+    <div className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50/30 to-blue-50/20 relative overflow-hidden">
       {/* Floating Background Elements */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <div className="absolute -top-40 -right-40 w-80 h-80 bg-blue-400/10 rounded-full blur-3xl"></div>
-        <div className="absolute top-1/3 -left-32 w-64 h-64 bg-indigo-400/10 rounded-full blur-3xl"></div>
-        <div className="absolute bottom-1/4 right-1/4 w-48 h-48 bg-purple-400/10 rounded-full blur-3xl"></div>
+        <div className="absolute top-1/3 -left-32 w-64 h-64 bg-blue-400/10 rounded-full blur-3xl"></div>
+        <div className="absolute bottom-1/4 right-1/4 w-48 h-48 bg-blue-400/10 rounded-full blur-3xl"></div>
       </div>
 
       <Header />
@@ -228,7 +228,7 @@ const KnowledgeBase = () => {
           </div>
 
           {/* Featured Resources */}
-          <div className="bg-gradient-to-r from-blue-600 to-indigo-700 rounded-2xl p-8 md:p-12 text-white text-center">
+          <div className="bg-gradient-to-r from-blue-600 to-blue-700 rounded-2xl p-8 md:p-12 text-white text-center">
             <div className="max-w-3xl mx-auto">
               <div className="inline-flex items-center gap-2 bg-white/20 text-white px-4 py-2 rounded-full text-sm font-medium mb-6">
                 <Lightbulb className="w-4 h-4" />
@@ -253,7 +253,7 @@ const KnowledgeBase = () => {
                 <Button 
                   asChild
                   variant="outline" 
-                  className="border-white/30 text-white hover:bg-white/10 px-8 py-3 text-lg"
+                  className="bg-transparent border-white/30 text-white hover:bg-white/10 px-8 py-3 text-lg"
                 >
                   <Link to="/case-studies">
                     <FileText className="mr-2 w-5 h-5" />

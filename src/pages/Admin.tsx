@@ -79,7 +79,7 @@ const Admin = () => {
       <div className="min-h-screen bg-gradient-to-br from-slate-50 to-blue-50 flex items-center justify-center">
         <Card className="w-full max-w-md">
           <CardHeader>
-            <CardTitle className="text-2xl text-center">Admin Login</CardTitle>
+            <h1 className="text-2xl font-semibold tracking-tight text-center">Admin Login</h1>
             <CardDescription className="text-center">
               Access the ImpTrax CRM Dashboard
             </CardDescription>

@@ -155,43 +155,43 @@ const NaturalLanguageProcessing: React.FC = () => {
         {/* Premium corporate background */}
         <div className="absolute inset-0">
           {/* Primary gradient foundation */}
-          <div className="absolute inset-0 bg-gradient-to-br from-slate-50 via-blue-50/90 to-indigo-100/80" />
+          <div className="absolute inset-0 bg-gradient-to-br from-slate-50 via-blue-50/90 to-blue-100/80" />
           
           {/* Corporate radial highlights */}
           <div className="absolute -top-40 -left-40 w-[600px] h-[600px] bg-gradient-radial from-blue-100/40 via-blue-50/20 to-transparent rounded-full blur-3xl" />
-          <div className="absolute -bottom-40 -right-40 w-[500px] h-[500px] bg-gradient-radial from-indigo-100/35 via-purple-50/15 to-transparent rounded-full blur-3xl" />
+          <div className="absolute -bottom-40 -right-40 w-[500px] h-[500px] bg-gradient-radial from-blue-100/35 via-blue-50/15 to-transparent rounded-full blur-3xl" />
           <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[800px] h-[400px] bg-gradient-radial from-white/30 to-transparent rounded-full blur-3xl" />
           
           {/* Sophisticated grid pattern */}
           <div className="absolute inset-0 bg-[linear-gradient(rgba(59,130,246,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(59,130,246,0.03)_1px,transparent_1px)] bg-[size:60px_60px]" />
           
           {/* Premium floating elements */}
-          <div className="absolute top-32 left-16 w-3 h-3 bg-gradient-to-r from-blue-300/60 to-indigo-300/40 rounded-full animate-float" />
-          <div className="absolute top-48 right-24 w-2 h-2 bg-gradient-to-r from-indigo-300/50 to-purple-300/30 rounded-full animate-float animation-delay-1000" />
-          <div className="absolute bottom-40 left-1/4 w-4 h-4 bg-gradient-to-r from-blue-200/40 to-indigo-200/20 rounded-full animate-float animation-delay-2000" />
-          <div className="absolute top-1/3 right-1/3 w-1.5 h-1.5 bg-gradient-to-r from-purple-300/60 to-blue-300/40 rounded-full animate-pulse-subtle animation-delay-3000" />
+          <div className="absolute top-32 left-16 w-3 h-3 bg-gradient-to-r from-blue-300/60 to-blue-300/40 rounded-full animate-float" />
+          <div className="absolute top-48 right-24 w-2 h-2 bg-gradient-to-r from-blue-300/50 to-blue-300/30 rounded-full animate-float animation-delay-1000" />
+          <div className="absolute bottom-40 left-1/4 w-4 h-4 bg-gradient-to-r from-blue-200/40 to-blue-200/20 rounded-full animate-float animation-delay-2000" />
+          <div className="absolute top-1/3 right-1/3 w-1.5 h-1.5 bg-gradient-to-r from-blue-300/60 to-blue-300/40 rounded-full animate-pulse-subtle animation-delay-3000" />
           
           {/* Corporate accent lines */}
           <div className="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-blue-200/50 to-transparent" />
-          <div className="absolute bottom-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-indigo-200/40 to-transparent" />
+          <div className="absolute bottom-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-blue-200/40 to-transparent" />
         </div>
         
         <div className="relative max-w-8xl mx-auto text-center">
           {/* Corporate badge */}
           <div className="animate-fade-in-up mb-8">
             <div className="inline-flex items-center px-6 py-3 rounded-full bg-white/60 backdrop-blur-md border border-blue-100/50 shadow-lg">
-              <div className="w-2 h-2 bg-gradient-to-r from-blue-500 to-indigo-500 rounded-full mr-3 animate-pulse" />
+              <div className="w-2 h-2 rounded-full mr-3 animate-pulse bg-blue-500" />
               <span className="text-sm font-semibold text-gray-700 tracking-wide uppercase">Enterprise NLP Solutions</span>
             </div>
           </div>
           
           <div className="animate-fade-in-up animation-delay-200">
             <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold mb-10 leading-[0.9] tracking-tight">
-              <span className="bg-gradient-to-r from-slate-900 via-blue-900 to-indigo-900 bg-clip-text text-transparent">
+              <span className="text-slate-900">
                 Natural Language
               </span>
               <br />
-              <span className="bg-gradient-to-r from-blue-700 via-indigo-700 to-purple-700 bg-clip-text text-transparent">
+              <span className="text-blue-700">
                 Processing
               </span>
               <br />
@@ -213,7 +213,7 @@ const NaturalLanguageProcessing: React.FC = () => {
             <div className="flex flex-col lg:flex-row gap-8 justify-center items-center mb-12">
               <Button 
                 size="lg" 
-                className="bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 hover:from-blue-700 hover:via-indigo-700 hover:to-purple-700 text-white px-12 py-5 rounded-2xl text-xl font-semibold shadow-2xl hover:shadow-3xl transform hover:scale-105 transition-all duration-500 group relative overflow-hidden"
+                className="hover:from-blue-700 hover:via-blue-700 hover:to-blue-700 text-white px-12 py-5 rounded-2xl text-xl font-semibold shadow-2xl hover:shadow-3xl transform hover:scale-105 transition-all duration-500 group relative overflow-hidden bg-blue-600"
                 onClick={handleStartNLPProjectClick}
               >
                 <span className="relative z-10">Start Your NLP Journey</span>
@@ -241,7 +241,7 @@ const NaturalLanguageProcessing: React.FC = () => {
                 <span>99.9% Uptime SLA</span>
               </div>
               <div className="flex items-center gap-2">
-                <div className="w-2 h-2 bg-purple-500 rounded-full" />
+                <div className="w-2 h-2 bg-blue-500 rounded-full" />
                 <span>24/7 Expert Support</span>
               </div>
             </div>
@@ -263,12 +263,12 @@ const NaturalLanguageProcessing: React.FC = () => {
           <div className="absolute inset-0 bg-[linear-gradient(rgba(59,130,246,0.02)_1px,transparent_1px),linear-gradient(90deg,rgba(59,130,246,0.02)_1px,transparent_1px)] bg-[size:80px_80px]" />
           
           {/* Elegant floating elements */}
-          <div className="absolute top-20 left-1/4 w-64 h-64 bg-gradient-radial from-blue-100/30 via-indigo-50/20 to-transparent rounded-full blur-3xl animate-float" />
-          <div className="absolute bottom-20 right-1/4 w-80 h-80 bg-gradient-radial from-purple-100/25 via-blue-50/15 to-transparent rounded-full blur-3xl animate-float animation-delay-2000" />
+          <div className="absolute top-20 left-1/4 w-64 h-64 bg-gradient-radial from-blue-100/30 via-blue-50/20 to-transparent rounded-full blur-3xl animate-float" />
+          <div className="absolute bottom-20 right-1/4 w-80 h-80 bg-gradient-radial from-blue-100/25 via-blue-50/15 to-transparent rounded-full blur-3xl animate-float animation-delay-2000" />
           
           {/* Premium accent lines */}
           <div className="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-blue-200/60 to-transparent" />
-          <div className="absolute bottom-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-indigo-200/50 to-transparent" />
+          <div className="absolute bottom-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-blue-200/50 to-transparent" />
         </div>
         
         <div className="relative max-w-8xl mx-auto">
@@ -277,18 +277,18 @@ const NaturalLanguageProcessing: React.FC = () => {
             {/* Corporate badge */}
             <div className="animate-fade-in-up mb-8">
               <div className="inline-flex items-center px-6 py-3 rounded-full bg-white/80 backdrop-blur-md border border-blue-100/60 shadow-lg">
-                <div className="w-2 h-2 bg-gradient-to-r from-blue-500 to-indigo-500 rounded-full mr-3 animate-pulse" />
+                <div className="w-2 h-2 rounded-full mr-3 animate-pulse bg-blue-500" />
                 <span className="text-sm font-semibold text-gray-700 tracking-wide uppercase">Comprehensive Solutions</span>
               </div>
             </div>
             
             <div className="animate-fade-in-up animation-delay-200">
               <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-8 leading-tight">
-                <span className="bg-gradient-to-r from-slate-900 via-blue-900 to-indigo-900 bg-clip-text text-transparent">
+                <span className="text-slate-900">
                   Enterprise-Grade
                 </span>
                 <br />
-                <span className="bg-gradient-to-r from-blue-700 via-indigo-700 to-purple-700 bg-clip-text text-transparent">
+                <span className="text-blue-700">
                   NLP Services
                 </span>
               </h2>
@@ -305,7 +305,7 @@ const NaturalLanguageProcessing: React.FC = () => {
             <div className="animate-fade-in-up animation-delay-600 mt-12">
               <div className="flex flex-wrap justify-center items-center gap-8 text-sm text-gray-500 font-medium">
                 <div className="flex items-center gap-2">
-                  <div className="w-2 h-2 bg-emerald-500 rounded-full animate-pulse" />
+                  <div className="w-2 h-2 bg-green-500 rounded-full animate-pulse" />
                   <span>ISO 27001 Certified</span>
                 </div>
                 <div className="flex items-center gap-2">
@@ -313,11 +313,11 @@ const NaturalLanguageProcessing: React.FC = () => {
                   <span>GDPR Compliant</span>
                 </div>
                 <div className="flex items-center gap-2">
-                  <div className="w-2 h-2 bg-purple-500 rounded-full animate-pulse" />
+                  <div className="w-2 h-2 bg-blue-500 rounded-full animate-pulse" />
                   <span>Enterprise SLA</span>
                 </div>
                 <div className="flex items-center gap-2">
-                  <div className="w-2 h-2 bg-amber-500 rounded-full animate-pulse" />
+                  <div className="w-2 h-2 bg-green-500 rounded-full animate-pulse" />
                   <span>24/7 Monitoring</span>
                 </div>
               </div>
@@ -342,11 +342,11 @@ const NaturalLanguageProcessing: React.FC = () => {
                     <div className="relative z-10">
                       {/* Enhanced icon */}
                       <div className="relative mb-8">
-                        <div className="w-16 h-16 bg-gradient-to-br from-blue-500 via-indigo-500 to-purple-600 rounded-2xl flex items-center justify-center shadow-lg group-hover:shadow-xl transition-all duration-500 group-hover:scale-110">
+                        <div className="w-16 h-16 rounded-2xl flex items-center justify-center shadow-lg group-hover:shadow-xl transition-all duration-500 group-hover:scale-110 bg-blue-500">
                           <IconComponent className="w-8 h-8 text-white" />
                         </div>
                         {/* Subtle glow effect */}
-                        <div className="absolute inset-0 w-16 h-16 bg-gradient-to-br from-blue-400/30 to-purple-500/30 rounded-2xl blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                        <div className="absolute inset-0 w-16 h-16 bg-gradient-to-br from-blue-400/30 to-blue-500/30 rounded-2xl blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                       </div>
                       
                       {/* Enhanced typography */}
@@ -371,10 +371,10 @@ const NaturalLanguageProcessing: React.FC = () => {
           
           {/* Corporate call-to-action */}
           <div className="animate-fade-in-up animation-delay-1000 text-center mt-20">
-            <div className="inline-flex items-center px-8 py-4 rounded-2xl bg-gradient-to-r from-blue-600/10 via-indigo-600/10 to-purple-600/10 backdrop-blur-md border border-blue-200/30">
+            <div className="inline-flex items-center px-8 py-4 rounded-2xl backdrop-blur-md border border-blue-200/30 bg-blue-600/10">
               <span className="text-lg font-medium text-gray-700 mr-4">Ready to transform your text data?</span>
               <Button 
-                className="bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 hover:from-blue-700 hover:via-indigo-700 hover:to-purple-700 text-white px-8 py-3 rounded-xl font-semibold shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300"
+                className="hover:from-blue-700 hover:via-blue-700 hover:to-blue-700 text-white px-8 py-3 rounded-xl font-semibold shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300 bg-blue-600"
                 onClick={() => navigate('/schedule-consultation', {
                   state: {
                     source: 'Natural Language Processing',
@@ -397,9 +397,9 @@ const NaturalLanguageProcessing: React.FC = () => {
       <section className="relative py-24 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-slate-50 via-white to-blue-50/30 overflow-hidden">
         {/* Sophisticated background elements */}
         <div className="absolute inset-0">
-          <div className="absolute top-0 left-1/4 w-96 h-96 bg-gradient-to-br from-blue-100/40 to-purple-100/40 rounded-full blur-3xl opacity-60" />
-          <div className="absolute bottom-0 right-1/4 w-80 h-80 bg-gradient-to-br from-indigo-100/40 to-cyan-100/40 rounded-full blur-3xl opacity-60" />
-          <div className="absolute top-1/2 left-0 w-64 h-64 bg-gradient-to-br from-emerald-100/30 to-blue-100/30 rounded-full blur-3xl opacity-50" />
+          <div className="absolute top-0 left-1/4 w-96 h-96 rounded-full blur-3xl opacity-60 bg-blue-100/40" />
+          <div className="absolute bottom-0 right-1/4 w-80 h-80 rounded-full blur-3xl opacity-60 bg-blue-100/40" />
+          <div className="absolute top-1/2 left-0 w-64 h-64 bg-gradient-to-br from-green-100/30 to-blue-100/30 rounded-full blur-3xl opacity-50" />
         </div>
         
         {/* Geometric pattern overlay */}
@@ -413,18 +413,18 @@ const NaturalLanguageProcessing: React.FC = () => {
           {/* Premium header section */}
           <div className="text-center mb-20">
             {/* Corporate badge */}
-            <div className="inline-flex items-center px-6 py-3 rounded-full bg-gradient-to-r from-blue-600/10 via-indigo-600/10 to-purple-600/10 backdrop-blur-md border border-blue-200/30 mb-8">
-              <div className="w-2 h-2 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full mr-3 animate-pulse" />
+            <div className="inline-flex items-center px-6 py-3 rounded-full backdrop-blur-md border border-blue-200/30 mb-8 bg-blue-600/10">
+              <div className="w-2 h-2 rounded-full mr-3 animate-pulse bg-blue-500" />
               <span className="text-sm font-semibold text-gray-700 tracking-wide uppercase">Enterprise-Grade Capabilities</span>
             </div>
             
             <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
-              <span className="bg-gradient-to-r from-gray-900 via-blue-900 to-purple-900 bg-clip-text text-transparent">
+              <span className="text-gray-900">
                 Key Features &{' '}
               </span>
               <span className="relative text-gray-900">
                 Capabilities
-                <div className="absolute -bottom-2 left-0 right-0 h-1 bg-gradient-to-r from-blue-500 via-indigo-500 to-purple-500 rounded-full opacity-30" />
+                <div className="absolute -bottom-2 left-0 right-0 h-1 rounded-full opacity-30 bg-blue-500" />
               </span>
             </h2>
             
@@ -437,7 +437,7 @@ const NaturalLanguageProcessing: React.FC = () => {
             {/* Performance metrics */}
             <div className="mt-12 flex flex-wrap justify-center items-center gap-8 text-sm text-gray-500 font-medium">
               <div className="flex items-center gap-2">
-                <div className="w-2 h-2 bg-emerald-500 rounded-full animate-pulse" />
+                <div className="w-2 h-2 bg-green-500 rounded-full animate-pulse" />
                 <span>99.9% Uptime SLA</span>
               </div>
               <div className="flex items-center gap-2">
@@ -445,11 +445,11 @@ const NaturalLanguageProcessing: React.FC = () => {
                 <span>Sub-100ms Response</span>
               </div>
               <div className="flex items-center gap-2">
-                <div className="w-2 h-2 bg-purple-500 rounded-full animate-pulse" />
+                <div className="w-2 h-2 bg-blue-500 rounded-full animate-pulse" />
                 <span>Multi-Language Support</span>
               </div>
               <div className="flex items-center gap-2">
-                <div className="w-2 h-2 bg-amber-500 rounded-full animate-pulse" />
+                <div className="w-2 h-2 bg-green-500 rounded-full animate-pulse" />
                 <span>Real-time Processing</span>
               </div>
             </div>
@@ -467,18 +467,18 @@ const NaturalLanguageProcessing: React.FC = () => {
                 <div className="absolute inset-0 bg-gradient-to-br from-transparent via-transparent to-blue-100/30 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                 
                 {/* Floating elements */}
-                <div className="absolute -top-2 -right-2 w-6 h-6 bg-gradient-to-br from-blue-400/20 to-purple-500/20 rounded-full opacity-0 group-hover:opacity-100 transition-all duration-500 animate-float" />
-                <div className="absolute -bottom-1 -left-1 w-4 h-4 bg-gradient-to-br from-indigo-400/20 to-cyan-500/20 rounded-full opacity-0 group-hover:opacity-100 transition-all duration-700 animate-float animation-delay-300" />
+                <div className="absolute -top-2 -right-2 w-6 h-6 bg-gradient-to-br from-blue-400/20 to-blue-500/20 rounded-full opacity-0 group-hover:opacity-100 transition-all duration-500 animate-float" />
+                <div className="absolute -bottom-1 -left-1 w-4 h-4 bg-gradient-to-br from-blue-400/20 to-blue-500/20 rounded-full opacity-0 group-hover:opacity-100 transition-all duration-700 animate-float animation-delay-300" />
                 
                 {/* Content */}
                 <div className="relative z-10 text-center">
                   {/* Enhanced icon */}
                   <div className="relative mb-8">
-                    <div className="w-20 h-20 bg-gradient-to-br from-blue-500 via-indigo-500 to-purple-600 rounded-2xl flex items-center justify-center mx-auto shadow-lg group-hover:shadow-xl transition-all duration-500 group-hover:scale-110 group-hover:rotate-3">
+                    <div className="w-20 h-20 rounded-2xl flex items-center justify-center mx-auto shadow-lg group-hover:shadow-xl transition-all duration-500 group-hover:scale-110 group-hover:rotate-3 bg-blue-500">
                       <Brain className="w-10 h-10 text-white" />
                     </div>
                     {/* Glow effect */}
-                    <div className="absolute inset-0 w-20 h-20 mx-auto bg-gradient-to-br from-blue-400/30 to-purple-500/30 rounded-2xl blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                    <div className="absolute inset-0 w-20 h-20 mx-auto bg-gradient-to-br from-blue-400/30 to-blue-500/30 rounded-2xl blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                     {/* Accent ring */}
                     <div className="absolute inset-0 w-20 h-20 mx-auto border-2 border-blue-200/50 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 animate-pulse" />
                   </div>
@@ -493,7 +493,7 @@ const NaturalLanguageProcessing: React.FC = () => {
                   
                   {/* Progress indicator */}
                   <div className="mt-6 w-full bg-gray-100 rounded-full h-1 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-                    <div className="bg-gradient-to-r from-blue-500 to-purple-500 h-1 rounded-full transition-all duration-1000 group-hover:w-full w-0" />
+                    <div className="h-1 rounded-full transition-all duration-1000 group-hover:w-full w-0 bg-blue-500" />
                   </div>
                 </div>
                 
@@ -501,17 +501,17 @@ const NaturalLanguageProcessing: React.FC = () => {
                 <div className="absolute top-0 right-0 w-16 h-16 bg-gradient-to-br from-blue-100/50 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                 
                 {/* Subtle border glow */}
-                <div className="absolute inset-0 rounded-2xl bg-gradient-to-r from-blue-500/20 via-indigo-500/20 to-purple-500/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 blur-sm" />
+                <div className="absolute inset-0 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 blur-sm bg-blue-500/20" />
               </div>
             ))}
           </div>
           
           {/* Corporate trust section */}
           <div className="mt-20 text-center">
-            <div className="inline-flex items-center px-8 py-4 rounded-2xl bg-gradient-to-r from-emerald-600/10 via-blue-600/10 to-purple-600/10 backdrop-blur-md border border-emerald-200/30">
+            <div className="inline-flex items-center px-8 py-4 rounded-2xl bg-gradient-to-r from-green-600/10 via-blue-600/10 to-blue-600/10 backdrop-blur-md border border-green-200/30">
               <div className="flex items-center gap-6">
                 <div className="flex items-center gap-2">
-                  <div className="w-3 h-3 bg-emerald-500 rounded-full animate-pulse" />
+                  <div className="w-3 h-3 bg-green-500 rounded-full animate-pulse" />
                   <span className="text-sm font-semibold text-gray-700">Trusted by Fortune 500</span>
                 </div>
                 <div className="w-px h-6 bg-gray-300" />
@@ -521,7 +521,7 @@ const NaturalLanguageProcessing: React.FC = () => {
                 </div>
                 <div className="w-px h-6 bg-gray-300" />
                 <div className="flex items-center gap-2">
-                  <div className="w-3 h-3 bg-purple-500 rounded-full animate-pulse" />
+                  <div className="w-3 h-3 bg-blue-500 rounded-full animate-pulse" />
                   <span className="text-sm font-semibold text-gray-700">24/7 Expert Support</span>
                 </div>
               </div>
@@ -547,7 +547,7 @@ const NaturalLanguageProcessing: React.FC = () => {
           
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {benefits.map((benefit, index) => (
-              <div key={index} className="bg-gradient-to-br from-blue-50 to-purple-50 rounded-xl p-8 border border-blue-100">
+              <div key={index} className="rounded-xl p-8 border border-blue-100 bg-blue-50">
                 <h3 className="text-xl font-semibold text-gray-900 mb-4">{benefit.title}</h3>
                 <p className="text-gray-600 leading-relaxed">{benefit.description}</p>
               </div>
@@ -580,7 +580,7 @@ const NaturalLanguageProcessing: React.FC = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-blue-600 to-purple-600">
+      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-blue-600">
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
             Ready to Harness the Power of Natural Language Processing?

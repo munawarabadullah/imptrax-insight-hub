@@ -63,19 +63,19 @@ const RevenueCycleManagement = () => {
       features: ["Denial Management", "Appeals Processing", "Write-off Recovery", "Bad Debt Management"]
     },
     {
-      icon: <Search className="w-8 h-8 text-purple-600" />,
+      icon: <Search className="w-8 h-8 text-blue-600" />,
       title: "Demographic Information Discovery",
       description: "Comprehensive patient demographic verification and data enrichment to ensure accurate billing and reduce claim denials.",
       features: ["Patient Verification", "Address Validation", "Contact Information Updates", "Demographic Analytics"]
     },
     {
-      icon: <Shield className="w-8 h-8 text-orange-600" />,
+      icon: <Shield className="w-8 h-8 text-green-600" />,
       title: "Insurance Discovery",
       description: "Automated insurance verification and discovery services to identify all available coverage and maximize reimbursement opportunities.",
       features: ["Coverage Discovery", "Benefit Verification", "Prior Authorization", "Secondary Insurance Identification"]
     },
     {
-      icon: <CheckCircle className="w-8 h-8 text-teal-600" />,
+      icon: <CheckCircle className="w-8 h-8 text-green-600" />,
       title: "Eligibility Automation",
       description: "Real-time eligibility verification and automated benefit checks to prevent claim denials and ensure accurate patient responsibility estimates.",
       features: ["Real-time Verification", "Benefit Estimation", "Copay Calculation", "Deductible Tracking"]
@@ -100,7 +100,7 @@ const RevenueCycleManagement = () => {
       description: "Advanced analytics to identify missed revenue opportunities and optimize financial performance."
     },
     {
-      icon: <BarChart3 className="w-6 h-6 text-purple-600" />,
+      icon: <BarChart3 className="w-6 h-6 text-blue-600" />,
       title: "Analytics & Reporting",
       description: "Comprehensive financial analytics and reporting tools for data-driven decision making."
     }
@@ -118,12 +118,12 @@ const RevenueCycleManagement = () => {
       description: "Accelerate payment cycles and improve cash flow with automated processes."
     },
     {
-      icon: <AlertCircle className="w-6 h-6 text-orange-600" />,
+      icon: <AlertCircle className="w-6 h-6 text-green-600" />,
       title: "Reduced Denials",
       description: "Minimize claim denials through proactive eligibility verification and accurate coding."
     },
     {
-      icon: <Calculator className="w-6 h-6 text-purple-600" />,
+      icon: <Calculator className="w-6 h-6 text-blue-600" />,
       title: "Cost Reduction",
       description: "Lower administrative costs through automation and streamlined workflows."
     }
@@ -152,13 +152,13 @@ const RevenueCycleManagement = () => {
     { label: "Revenue Increase", value: "15-25%", icon: <TrendingUp className="w-5 h-5 text-green-600" /> },
     { label: "Denial Rate Reduction", value: "30-40%", icon: <AlertCircle className="w-5 h-5 text-red-600" /> },
     { label: "Collection Time", value: "50% Faster", icon: <Clock className="w-5 h-5 text-blue-600" /> },
-    { label: "Cost Savings", value: "20-30%", icon: <Calculator className="w-5 h-5 text-purple-600" /> }
+    { label: "Cost Savings", value: "20-30%", icon: <Calculator className="w-5 h-5 text-blue-600" /> }
   ];
 
   return (
     <div className="min-h-screen">
       <Header />
-      <div className="bg-gradient-to-br from-blue-50 via-white to-purple-50">
+      <div className="bg-gradient-to-br from-blue-50 via-white to-blue-50">
         {/* Hero Section */}
         <section className="relative py-20 px-4 sm:px-6 lg:px-8">
           <div className="max-w-7xl mx-auto">
@@ -168,7 +168,7 @@ const RevenueCycleManagement = () => {
               </Badge>
               <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6">
                 Revenue Cycle
-                <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent"> Management</span>
+                <span className="text-blue-600"> Management</span>
               </h1>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-8">
                 Comprehensive healthcare revenue cycle management solutions that optimize financial performance, 
@@ -312,7 +312,7 @@ const RevenueCycleManagement = () => {
                       ))}
                     </div>
                   </div>
-                  <div className="bg-gradient-to-br from-blue-50 to-purple-50 p-8 rounded-2xl">
+                  <div className="p-8 rounded-2xl bg-blue-50">
                     <h4 className="text-2xl font-bold text-gray-900 mb-6">Optimization Features</h4>
                     <div className="space-y-4">
                       <div className="flex items-center justify-between p-3 bg-white rounded-lg">
@@ -329,7 +329,7 @@ const RevenueCycleManagement = () => {
                       </div>
                       <div className="flex items-center justify-between p-3 bg-white rounded-lg">
                         <span className="font-medium text-gray-900">Contract Management</span>
-                        <Badge className="bg-purple-100 text-purple-800">Automated</Badge>
+                        <Badge className="bg-blue-100 text-blue-800">Automated</Badge>
                       </div>
                     </div>
                   </div>
@@ -349,7 +349,7 @@ const RevenueCycleManagement = () => {
                         <h4 className="text-xl font-semibold text-gray-900 mb-2">Claims Processing</h4>
                         <p className="text-gray-600">Automated claims submission with real-time validation and error checking.</p>
                       </div>
-                      <div className="border-l-4 border-purple-600 pl-6">
+                      <div className="border-l-4 border-blue-600 pl-6">
                         <h4 className="text-xl font-semibold text-gray-900 mb-2">Denial Management</h4>
                         <p className="text-gray-600">Systematic denial analysis and resolution with automated appeals processing.</p>
                       </div>
@@ -375,7 +375,7 @@ const RevenueCycleManagement = () => {
                         <span className="text-gray-900">Automated Appeals Processing</span>
                       </div>
                       <div className="flex items-center space-x-3">
-                        <BarChart3 className="w-6 h-6 text-purple-600" />
+                        <BarChart3 className="w-6 h-6 text-blue-600" />
                         <span className="text-gray-900">Performance Reporting</span>
                       </div>
                     </div>
@@ -396,9 +396,9 @@ const RevenueCycleManagement = () => {
                         <h4 className="font-semibold text-blue-900 mb-2">Eligibility Automation</h4>
                         <p className="text-blue-700">Real-time eligibility verification and benefit estimation.</p>
                       </div>
-                      <div className="bg-purple-50 p-4 rounded-lg">
-                        <h4 className="font-semibold text-purple-900 mb-2">Payment Posting</h4>
-                        <p className="text-purple-700">Automated payment posting with intelligent matching algorithms.</p>
+                      <div className="bg-blue-50 p-4 rounded-lg">
+                        <h4 className="font-semibold text-blue-900 mb-2">Payment Posting</h4>
+                        <p className="text-blue-700">Automated payment posting with intelligent matching algorithms.</p>
                       </div>
                       <div className="bg-green-50 p-4 rounded-lg">
                         <h4 className="font-semibold text-green-900 mb-2">Workflow Management</h4>
@@ -417,7 +417,7 @@ const RevenueCycleManagement = () => {
                         </div>
                       </div>
                       <div className="flex items-start space-x-4">
-                        <div className="bg-purple-600 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold">2</div>
+                        <div className="bg-blue-600 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold">2</div>
                         <div>
                           <h5 className="font-semibold text-gray-900">Improved Accuracy</h5>
                           <p className="text-gray-600">Reduce errors and improve data quality through automation.</p>
@@ -431,7 +431,7 @@ const RevenueCycleManagement = () => {
                         </div>
                       </div>
                       <div className="flex items-start space-x-4">
-                        <div className="bg-orange-600 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold">4</div>
+                        <div className="bg-green-600 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold">4</div>
                         <div>
                           <h5 className="font-semibold text-gray-900">Cost Savings</h5>
                           <p className="text-gray-600">Reduce operational costs and improve efficiency.</p>
@@ -461,13 +461,13 @@ const RevenueCycleManagement = () => {
                         <h4 className="font-semibold text-gray-900">KPI Dashboards</h4>
                         <p className="text-sm text-gray-600">Real-time metrics</p>
                       </div>
-                      <div className="text-center p-4 bg-purple-50 rounded-lg">
-                        <TrendingUp className="w-8 h-8 text-purple-600 mx-auto mb-2" />
+                      <div className="text-center p-4 bg-blue-50 rounded-lg">
+                        <TrendingUp className="w-8 h-8 text-blue-600 mx-auto mb-2" />
                         <h4 className="font-semibold text-gray-900">Trend Analysis</h4>
                         <p className="text-sm text-gray-600">Predictive insights</p>
                       </div>
-                      <div className="text-center p-4 bg-orange-50 rounded-lg">
-                        <Target className="w-8 h-8 text-orange-600 mx-auto mb-2" />
+                      <div className="text-center p-4 bg-green-50 rounded-lg">
+                        <Target className="w-8 h-8 text-green-600 mx-auto mb-2" />
                         <h4 className="font-semibold text-gray-900">Benchmarking</h4>
                         <p className="text-sm text-gray-600">Industry comparisons</p>
                       </div>
@@ -486,11 +486,11 @@ const RevenueCycleManagement = () => {
                       </div>
                       <div className="flex items-center justify-between p-3 bg-white rounded-lg">
                         <span className="font-medium text-gray-900">Denial Analytics</span>
-                        <Badge className="bg-purple-100 text-purple-800">Predictive</Badge>
+                        <Badge className="bg-blue-100 text-blue-800">Predictive</Badge>
                       </div>
                       <div className="flex items-center justify-between p-3 bg-white rounded-lg">
                         <span className="font-medium text-gray-900">Custom Reports</span>
-                        <Badge className="bg-orange-100 text-orange-800">Flexible</Badge>
+                        <Badge className="bg-green-100 text-green-800">Flexible</Badge>
                       </div>
                       <div className="flex items-center justify-between p-3 bg-white rounded-lg">
                         <span className="font-medium text-gray-900">Automated Alerts</span>
@@ -535,7 +535,7 @@ const RevenueCycleManagement = () => {
         </section>
 
         {/* CTA Section */}
-        <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-blue-600 to-purple-600">
+        <section className="py-20 px-4 sm:px-6 lg:px-8 bg-blue-600">
           <div className="max-w-4xl mx-auto text-center">
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
               Transform Your Revenue Cycle Today

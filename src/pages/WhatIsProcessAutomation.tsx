@@ -42,13 +42,13 @@ const WhatIsProcessAutomation = () => {
       stat: "60% Savings"
     },
     {
-      icon: <Shield className="h-8 w-8 text-purple-600" />,
+      icon: <Shield className="h-8 w-8 text-blue-600" />,
       title: "Error Reduction",
       description: "Minimize human errors and ensure consistent, reliable outcomes",
       stat: "95% Accuracy"
     },
     {
-      icon: <TrendingUp className="h-8 w-8 text-orange-600" />,
+      icon: <TrendingUp className="h-8 w-8 text-green-600" />,
       title: "Quality Improvement",
       description: "Standardize processes for enhanced quality and compliance",
       stat: "100% Consistent"
@@ -113,7 +113,7 @@ const WhatIsProcessAutomation = () => {
           </Badge>
           <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6">
             What is{' '}
-            <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+            <span className="text-blue-600">
               Process Automation?
             </span>
           </h1>
@@ -125,7 +125,7 @@ const WhatIsProcessAutomation = () => {
             <Button 
               size="lg" 
               onClick={() => handleConsultation('get-started')}
-              className="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700"
+              className="hover:from-blue-700 hover:to-blue-700 bg-blue-600"
             >
               Tell Us About Your Project
               <ArrowRight className="ml-2 h-5 w-5" />
@@ -162,7 +162,7 @@ const WhatIsProcessAutomation = () => {
             </div>
             <div className="bg-white rounded-2xl shadow-xl p-8">
               <div className="text-center">
-                <div className="bg-gradient-to-r from-blue-600 to-purple-600 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4">
+                <div className="rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4 bg-blue-600">
                   <Zap className="h-8 w-8 text-white" />
                 </div>
                 <h3 className="text-xl font-semibold text-gray-900 mb-2">Key Components</h3>
@@ -227,7 +227,7 @@ const WhatIsProcessAutomation = () => {
               <Card key={index} className="hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
                 <CardHeader>
                   <div className="flex items-center space-x-3">
-                    <div className="bg-gradient-to-r from-blue-600 to-purple-600 rounded-lg p-2 text-white">
+                    <div className="rounded-lg p-2 text-white bg-blue-600">
                       {type.icon}
                     </div>
                     <CardTitle className="text-lg">{type.title}</CardTitle>
@@ -258,7 +258,7 @@ const WhatIsProcessAutomation = () => {
           <div className="grid md:grid-cols-5 gap-8">
             {implementationSteps.map((step, index) => (
               <div key={index} className="text-center">
-                <div className="bg-gradient-to-r from-blue-600 to-purple-600 rounded-full w-12 h-12 flex items-center justify-center mx-auto mb-4 text-white font-bold">
+                <div className="rounded-full w-12 h-12 flex items-center justify-center mx-auto mb-4 text-white font-bold bg-blue-600">
                   {step.step}
                 </div>
                 <h3 className="text-lg font-semibold text-gray-900 mb-2">{step.title}</h3>
@@ -275,7 +275,7 @@ const WhatIsProcessAutomation = () => {
       {/* Real-World Example Section */}
       <section className="py-20 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto">
-          <div className="bg-gradient-to-r from-blue-600 to-purple-600 rounded-2xl p-8 md:p-12 text-white">
+          <div className="rounded-2xl p-8 md:p-12 text-white bg-blue-600">
             <div className="grid lg:grid-cols-2 gap-8 items-center">
               <div>
                 <h2 className="text-3xl font-bold mb-6">
@@ -341,7 +341,7 @@ const WhatIsProcessAutomation = () => {
             </Card>
             <Card className="text-center hover:shadow-lg transition-shadow duration-300">
               <CardHeader>
-                <Lightbulb className="h-12 w-12 text-purple-600 mx-auto mb-4" />
+                <Lightbulb className="h-12 w-12 text-blue-600 mx-auto mb-4" />
                 <CardTitle>Innovation Enablement</CardTitle>
               </CardHeader>
               <CardContent>
@@ -368,7 +368,7 @@ const WhatIsProcessAutomation = () => {
             <Button 
               size="lg" 
               onClick={() => handleConsultation('schedule-consultation')}
-              className="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700"
+              className="hover:from-blue-700 hover:to-blue-700 bg-blue-600"
             >
               Schedule Free Consultation
               <ArrowRight className="ml-2 h-5 w-5" />

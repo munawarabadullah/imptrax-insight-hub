@@ -163,6 +163,7 @@ const Header = () => {
           category: "Information",
           services: [
             { name: "Knowledge Base", url: "/knowledge-base" },
+            { name: "Intelligence Hub", url: "/intelligence-hub" },
             { name: "Case Studies", url: "/case-studies" }
           ]
         },
@@ -300,7 +301,10 @@ const Header = () => {
                 onMouseEnter={() => handleMouseEnter(item.title)}
                 onMouseLeave={handleMouseLeave}
               >
-                <button className="flex items-center space-x-1 text-foreground hover:text-primary transition-colors">
+                <button
+                  onClick={() => setActiveDropdown(activeDropdown === item.title ? null : item.title)}
+                  className="flex items-center space-x-1 text-foreground hover:text-primary transition-colors"
+                >
                   <span>{item.title}</span>
                   <ChevronDown className="w-4 h-4" />
                 </button>
@@ -309,7 +313,7 @@ const Header = () => {
                 {activeDropdown === item.title && (
                   <div className={`absolute top-full left-0 mt-2 bg-white/95 backdrop-blur-sm border border-gray-200/50 rounded-xl shadow-2xl overflow-hidden ${item.title === 'Resources' ? 'w-[630px]' : 'w-[800px]'}`}>
                     {/* Gradient Header */}
-                    <div className="bg-gradient-to-r from-blue-50 to-purple-50 px-6 py-4 border-b border-gray-100">
+                    <div className="px-6 py-4 border-b border-gray-100 bg-blue-50">
                       <h2 className="text-lg font-semibold text-gray-800">{item.title}</h2>
                       <p className="text-sm text-gray-600 mt-1">
                         {item.title === 'Resources' ? 'Explore our knowledge center and insights' : 
@@ -322,11 +326,11 @@ const Header = () => {
                       <div className={`grid ${item.title === 'Resources' ? 'grid-cols-3 gap-6' : item.title === 'Industries' ? 'grid-cols-[1fr_1fr_1fr] gap-6' : 'grid-cols-3 gap-8'}`}>
                         {item.items.map((category, categoryIndex) => (
                           <div key={category.category} className={`relative ${item.title === 'Resources' && categoryIndex > 0 ? 'border-l border-gray-200 pl-6' : ''} ${item.title === 'Industries' ? '' : item.title !== 'Resources' && categoryIndex > 0 ? 'border-l border-gray-200 pl-8' : ''}`}>
-                            <div className="bg-gradient-to-br from-blue-50/50 to-purple-50/50 rounded-lg p-4 mb-4 border border-blue-100/30">
+                            <div className="rounded-lg p-4 mb-4 border border-blue-100/30 bg-blue-50/50">
                               <h3 className="font-semibold text-blue-900 mb-1 text-sm uppercase tracking-wide">
                                 {category.category}
                               </h3>
-                              <div className="w-8 h-0.5 bg-gradient-to-r from-blue-400 to-purple-400 rounded-full"></div>
+                              <div className="w-8 h-0.5 rounded-full bg-blue-400"></div>
                             </div>
                             <ul className="space-y-3">
                               {category.services.map((service) => (
@@ -348,7 +352,7 @@ const Header = () => {
                       {/* Bottom CTA for Resources */}
                       {item.title === 'Resources' && (
                         <div className="mt-6 pt-6 border-t border-gray-100">
-                          <div className="bg-gradient-to-r from-blue-600 to-purple-600 rounded-lg p-4 text-center">
+                          <div className="rounded-lg p-4 text-center bg-blue-600">
                             <p className="text-white text-sm font-medium mb-2">Need Expert Guidance?</p>
                             <a href="/schedule-consultation" className="inline-flex items-center text-white/90 hover:text-white text-xs font-medium transition-colors">
                               Schedule a Free Consultation →

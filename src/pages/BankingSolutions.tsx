@@ -31,7 +31,7 @@ const BankingSolutions = () => {
       features: ["PSD2 Compliance", "API Management", "Third-Party Integration", "Data Security"]
     },
     {
-      icon: <Cloud className="w-8 h-8 text-purple-600" />,
+      icon: <Cloud className="w-8 h-8 text-blue-600" />,
       title: "Core Banking Modernization",
       description: "Cloud-native platforms to replace legacy banking systems",
       features: ["Cloud Migration", "Real-time Processing", "Scalable Architecture", "Cost Optimization"]
@@ -49,13 +49,13 @@ const BankingSolutions = () => {
       features: ["Risk Management", "AML/KYC", "Data Protection", "Audit Trails"]
     },
     {
-      icon: <Smartphone className="w-8 h-8 text-indigo-600" />,
+      icon: <Smartphone className="w-8 h-8 text-blue-600" />,
       title: "Digital Banking Platforms",
       description: "Mobile-first banking experiences and customer portals",
       features: ["Mobile Banking", "Customer Portals", "Self-Service", "Omnichannel"]
     },
     {
-      icon: <BarChart3 className="w-8 h-8 text-orange-600" />,
+      icon: <BarChart3 className="w-8 h-8 text-green-600" />,
       title: "Analytics & Intelligence",
       description: "AI-powered insights and business intelligence solutions",
       features: ["Predictive Analytics", "Customer Insights", "Risk Analytics", "Performance Metrics"]
@@ -74,12 +74,12 @@ const BankingSolutions = () => {
       description: "Accelerate product launches with agile development and deployment"
     },
     {
-      icon: <DollarSign className="w-6 h-6 text-purple-600" />,
+      icon: <DollarSign className="w-6 h-6 text-blue-600" />,
       title: "Cost Reduction",
       description: "Reduce operational costs through automation and cloud optimization"
     },
     {
-      icon: <Users className="w-6 h-6 text-orange-600" />,
+      icon: <Users className="w-6 h-6 text-green-600" />,
       title: "Enhanced Customer Experience",
       description: "Deliver personalized, seamless banking experiences across all channels"
     }
@@ -120,7 +120,7 @@ const BankingSolutions = () => {
       <Header />
       
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-blue-900 via-blue-800 to-purple-900 text-white py-24">
+      <section className="relative bg-gradient-to-br from-blue-900 via-blue-800 to-blue-900 text-white py-24">
         <div className="absolute inset-0 bg-black/20"></div>
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
@@ -138,7 +138,7 @@ const BankingSolutions = () => {
                 Explore Solutions
                 <ArrowRight className="ml-2 w-5 h-5" />
               </Button>
-              <Button size="lg" variant="outline" className="border-blue-300 text-blue-300 hover:bg-blue-300 hover:text-blue-900 px-8 py-4 text-lg" onClick={() => handleConsultationClick('schedule-consultation')}>
+              <Button size="lg" variant="outline" className="bg-transparent border-blue-300 text-blue-300 hover:bg-blue-300 hover:text-blue-900 px-8 py-4 text-lg" onClick={() => handleConsultationClick('schedule-consultation')}>
                 Schedule Consultation
               </Button>
             </div>
@@ -223,7 +223,7 @@ const BankingSolutions = () => {
                     ))}
                   </div>
                 </div>
-                <div className="bg-gradient-to-br from-blue-50 to-purple-50 p-8 rounded-2xl">
+                <div className="p-8 rounded-2xl bg-blue-50">
                   <h4 className="text-2xl font-bold text-gray-900 mb-6">Key Technologies</h4>
                   <div className="grid grid-cols-2 gap-4">
                     {technologies.map((tech, index) => (
@@ -249,7 +249,7 @@ const BankingSolutions = () => {
                       <h4 className="text-xl font-semibold text-gray-900 mb-2">API Management</h4>
                       <p className="text-gray-600">Secure, scalable APIs with comprehensive documentation, rate limiting, and monitoring capabilities.</p>
                     </div>
-                    <div className="border-l-4 border-purple-600 pl-6">
+                    <div className="border-l-4 border-blue-600 pl-6">
                       <h4 className="text-xl font-semibold text-gray-900 mb-2">Consent Management</h4>
                       <p className="text-gray-600">Robust consent frameworks ensuring customer data privacy and regulatory compliance.</p>
                     </div>
@@ -271,11 +271,11 @@ const BankingSolutions = () => {
                       <span className="text-gray-900">Strong Customer Authentication</span>
                     </div>
                     <div className="flex items-center space-x-3">
-                      <Database className="w-6 h-6 text-purple-600" />
+                      <Database className="w-6 h-6 text-blue-600" />
                       <span className="text-gray-900">Data Protection & Privacy</span>
                     </div>
                     <div className="flex items-center space-x-3">
-                      <Settings className="w-6 h-6 text-orange-600" />
+                      <Settings className="w-6 h-6 text-green-600" />
                       <span className="text-gray-900">Regulatory Reporting</span>
                     </div>
                   </div>
@@ -295,9 +295,9 @@ const BankingSolutions = () => {
                       <h4 className="font-semibold text-blue-900 mb-2">Cloud-Native Architecture</h4>
                       <p className="text-blue-700">Built for the cloud with containerization, auto-scaling, and high availability.</p>
                     </div>
-                    <div className="bg-purple-50 p-4 rounded-lg">
-                      <h4 className="font-semibold text-purple-900 mb-2">Microservices Design</h4>
-                      <p className="text-purple-700">Modular architecture enabling independent deployment and scaling of services.</p>
+                    <div className="bg-blue-50 p-4 rounded-lg">
+                      <h4 className="font-semibold text-blue-900 mb-2">Microservices Design</h4>
+                      <p className="text-blue-700">Modular architecture enabling independent deployment and scaling of services.</p>
                     </div>
                     <div className="bg-green-50 p-4 rounded-lg">
                       <h4 className="font-semibold text-green-900 mb-2">Real-Time Processing</h4>
@@ -316,7 +316,7 @@ const BankingSolutions = () => {
                       </div>
                     </div>
                     <div className="flex items-start space-x-4">
-                      <div className="bg-purple-600 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold">2</div>
+                      <div className="bg-blue-600 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold">2</div>
                       <div>
                         <h5 className="font-semibold text-gray-900">Phased Migration</h5>
                         <p className="text-gray-600">Gradual transition with minimal business disruption.</p>
@@ -330,7 +330,7 @@ const BankingSolutions = () => {
                       </div>
                     </div>
                     <div className="flex items-start space-x-4">
-                      <div className="bg-orange-600 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold">4</div>
+                      <div className="bg-green-600 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold">4</div>
                       <div>
                         <h5 className="font-semibold text-gray-900">Go-Live & Support</h5>
                         <p className="text-gray-600">Smooth transition with ongoing support and optimization.</p>
@@ -359,13 +359,13 @@ const BankingSolutions = () => {
                       <h4 className="font-semibold text-gray-900">Secure</h4>
                       <p className="text-sm text-gray-600">Advanced fraud detection</p>
                     </div>
-                    <div className="text-center p-4 bg-purple-50 rounded-lg">
-                      <Globe className="w-8 h-8 text-purple-600 mx-auto mb-2" />
+                    <div className="text-center p-4 bg-blue-50 rounded-lg">
+                      <Globe className="w-8 h-8 text-blue-600 mx-auto mb-2" />
                       <h4 className="font-semibold text-gray-900">Global</h4>
                       <p className="text-sm text-gray-600">Cross-border support</p>
                     </div>
-                    <div className="text-center p-4 bg-orange-50 rounded-lg">
-                      <Smartphone className="w-8 h-8 text-orange-600 mx-auto mb-2" />
+                    <div className="text-center p-4 bg-green-50 rounded-lg">
+                      <Smartphone className="w-8 h-8 text-green-600 mx-auto mb-2" />
                       <h4 className="font-semibold text-gray-900">Mobile</h4>
                       <p className="text-sm text-gray-600">Digital wallets</p>
                     </div>
@@ -415,7 +415,7 @@ const BankingSolutions = () => {
                       </div>
                     </div>
                     <div className="flex items-start space-x-4">
-                      <Users className="w-6 h-6 text-purple-600 mt-1" />
+                      <Users className="w-6 h-6 text-blue-600 mt-1" />
                       <div>
                         <h4 className="font-semibold text-gray-900">Customer Portals</h4>
                         <p className="text-gray-600">Self-service web portals with account management and financial planning tools.</p>
@@ -479,10 +479,10 @@ const BankingSolutions = () => {
                       <h4 className="font-semibold text-blue-900">Predictive Analytics</h4>
                       <p className="text-blue-700">Forecast customer behavior and market trends with machine learning models.</p>
                     </div>
-                    <div className="bg-purple-50 p-4 rounded-lg">
-                      <Target className="w-6 h-6 text-purple-600 mb-2" />
-                      <h4 className="font-semibold text-purple-900">Risk Analytics</h4>
-                      <p className="text-purple-700">Advanced risk modeling and real-time fraud detection capabilities.</p>
+                    <div className="bg-blue-50 p-4 rounded-lg">
+                      <Target className="w-6 h-6 text-blue-600 mb-2" />
+                      <h4 className="font-semibold text-blue-900">Risk Analytics</h4>
+                      <p className="text-blue-700">Advanced risk modeling and real-time fraud detection capabilities.</p>
                     </div>
                     <div className="bg-green-50 p-4 rounded-lg">
                       <BarChart3 className="w-6 h-6 text-green-600 mb-2" />
@@ -491,7 +491,7 @@ const BankingSolutions = () => {
                     </div>
                   </div>
                 </div>
-                <div className="bg-gradient-to-br from-blue-50 to-purple-50 p-8 rounded-2xl">
+                <div className="p-8 rounded-2xl bg-blue-50">
                   <h4 className="text-2xl font-bold text-gray-900 mb-6">Analytics Features</h4>
                   <div className="grid grid-cols-2 gap-4">
                     <div className="bg-white p-4 rounded-lg text-center">
@@ -499,7 +499,7 @@ const BankingSolutions = () => {
                       <div className="text-sm text-gray-600">Customer View</div>
                     </div>
                     <div className="bg-white p-4 rounded-lg text-center">
-                      <div className="text-2xl font-bold text-purple-600">Real-time</div>
+                      <div className="text-2xl font-bold text-blue-600">Real-time</div>
                       <div className="text-sm text-gray-600">Processing</div>
                     </div>
                     <div className="bg-white p-4 rounded-lg text-center">
@@ -507,7 +507,7 @@ const BankingSolutions = () => {
                       <div className="text-sm text-gray-600">Insights</div>
                     </div>
                     <div className="bg-white p-4 rounded-lg text-center">
-                      <div className="text-2xl font-bold text-orange-600">Automated</div>
+                      <div className="text-2xl font-bold text-green-600">Automated</div>
                       <div className="text-sm text-gray-600">Reporting</div>
                     </div>
                   </div>
@@ -562,7 +562,7 @@ const BankingSolutions = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-gradient-to-r from-blue-600 to-purple-600 text-white">
+      <section className="py-20 text-white bg-blue-600">
         <div className="container mx-auto px-4 text-center">
           <h2 className="text-4xl font-bold mb-6">Ready to Transform Your Banking Operations?</h2>
           <p className="text-xl mb-8 max-w-3xl mx-auto text-blue-100">

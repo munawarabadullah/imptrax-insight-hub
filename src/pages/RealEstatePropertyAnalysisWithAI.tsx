@@ -30,7 +30,7 @@ const RealEstatePropertyAnalysisWithAI = () => {
       features: ["Automated Valuation Models (AVM)", "Comparative Market Analysis", "Price Prediction Analytics", "Market Trend Forecasting"]
     },
     {
-      icon: <BarChart3 className="w-8 h-8 text-purple-600" />,
+      icon: <BarChart3 className="w-8 h-8 text-blue-600" />,
       title: "Data-Driven Market Insights",
       description: "Comprehensive market analysis using big data and predictive analytics",
       features: ["Market Trend Analysis", "Demographic Insights", "Economic Indicators", "Investment Opportunity Mapping"]
@@ -48,13 +48,13 @@ const RealEstatePropertyAnalysisWithAI = () => {
       features: ["Neighborhood Scoring", "Proximity Analysis", "Growth Potential Mapping", "Infrastructure Assessment"]
     },
     {
-      icon: <TrendingUp className="w-8 h-8 text-indigo-600" />,
+      icon: <TrendingUp className="w-8 h-8 text-blue-600" />,
       title: "Predictive Analytics",
       description: "Future market predictions and investment performance forecasting",
       features: ["Price Appreciation Forecasts", "Rental Yield Predictions", "Market Cycle Analysis", "Risk Probability Models"]
     },
     {
-      icon: <Database className="w-8 h-8 text-orange-600" />,
+      icon: <Database className="w-8 h-8 text-green-600" />,
       title: "Comprehensive Data Integration",
       description: "Unified platform integrating multiple data sources for complete property analysis",
       features: ["MLS Integration", "Public Records Access", "Market Data Aggregation", "Real-time Updates"]
@@ -73,12 +73,12 @@ const RealEstatePropertyAnalysisWithAI = () => {
       description: "Achieve 95%+ accuracy in property valuations using advanced machine learning models"
     },
     {
-      icon: <DollarSign className="w-6 h-6 text-purple-600" />,
+      icon: <DollarSign className="w-6 h-6 text-blue-600" />,
       title: "Better ROI",
       description: "Identify high-performing investment opportunities with data-driven insights"
     },
     {
-      icon: <Shield className="w-6 h-6 text-orange-600" />,
+      icon: <Shield className="w-6 h-6 text-green-600" />,
       title: "Risk Mitigation",
       description: "Minimize investment risks through comprehensive market analysis and predictive modeling"
     }
@@ -162,7 +162,7 @@ const RealEstatePropertyAnalysisWithAI = () => {
       <Header />
       
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-blue-900 via-blue-800 to-purple-900 text-white py-24">
+      <section className="relative bg-gradient-to-br from-blue-900 via-blue-800 to-blue-900 text-white py-24">
         <div className="absolute inset-0 bg-black/20"></div>
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
@@ -180,7 +180,7 @@ const RealEstatePropertyAnalysisWithAI = () => {
                 Start Analysis
                 <ArrowRight className="ml-2 w-5 h-5" />
               </Button>
-              <Button size="lg" variant="outline" className="border-blue-300 text-blue-300 hover:bg-blue-300 hover:text-blue-900 px-8 py-4 text-lg" onClick={() => handleConsultationClick('Tell Us About Your Project')}>
+              <Button size="lg" variant="outline" className="bg-transparent border-blue-300 text-blue-300 hover:bg-blue-300 hover:text-blue-900 px-8 py-4 text-lg" onClick={() => handleConsultationClick('Tell Us About Your Project')}>
                 Tell Us About Your Project
               </Button>
             </div>
@@ -265,7 +265,7 @@ const RealEstatePropertyAnalysisWithAI = () => {
                     ))}
                   </div>
                 </div>
-                <div className="bg-gradient-to-br from-blue-50 to-purple-50 p-8 rounded-2xl">
+                <div className="p-8 rounded-2xl bg-blue-50">
                   <h4 className="text-2xl font-bold text-gray-900 mb-6">Analysis Methods</h4>
                   <div className="grid grid-cols-2 gap-4">
                     {analysisTypes.map((type, index) => (
@@ -291,7 +291,7 @@ const RealEstatePropertyAnalysisWithAI = () => {
                       <h4 className="text-xl font-semibold text-gray-900 mb-2">Machine Learning Models</h4>
                       <p className="text-gray-600">Advanced algorithms trained on millions of property transactions for maximum accuracy.</p>
                     </div>
-                    <div className="border-l-4 border-purple-600 pl-6">
+                    <div className="border-l-4 border-blue-600 pl-6">
                       <h4 className="text-xl font-semibold text-gray-900 mb-2">Real-Time Data Integration</h4>
                       <p className="text-gray-600">Continuous updates from MLS, public records, and market data sources.</p>
                     </div>
@@ -313,11 +313,11 @@ const RealEstatePropertyAnalysisWithAI = () => {
                       <span className="text-gray-900">Comparative Market Analysis</span>
                     </div>
                     <div className="flex items-center space-x-3">
-                      <TrendingUp className="w-6 h-6 text-purple-600" />
+                      <TrendingUp className="w-6 h-6 text-blue-600" />
                       <span className="text-gray-900">Price Trend Analysis</span>
                     </div>
                     <div className="flex items-center space-x-3">
-                      <Target className="w-6 h-6 text-orange-600" />
+                      <Target className="w-6 h-6 text-green-600" />
                       <span className="text-gray-900">Accuracy Confidence Intervals</span>
                     </div>
                   </div>
@@ -337,9 +337,9 @@ const RealEstatePropertyAnalysisWithAI = () => {
                       <h4 className="font-semibold text-blue-900 mb-2">Market Trend Analysis</h4>
                       <p className="text-blue-700">Historical and current market trends with future projections and cycle analysis.</p>
                     </div>
-                    <div className="bg-purple-50 p-4 rounded-lg">
-                      <h4 className="font-semibold text-purple-900 mb-2">Demographic Intelligence</h4>
-                      <p className="text-purple-700">Population growth, income trends, and demographic shifts affecting property demand.</p>
+                    <div className="bg-blue-50 p-4 rounded-lg">
+                      <h4 className="font-semibold text-blue-900 mb-2">Demographic Intelligence</h4>
+                      <p className="text-blue-700">Population growth, income trends, and demographic shifts affecting property demand.</p>
                     </div>
                     <div className="bg-green-50 p-4 rounded-lg">
                       <h4 className="font-semibold text-green-900 mb-2">Economic Indicators</h4>
@@ -358,7 +358,7 @@ const RealEstatePropertyAnalysisWithAI = () => {
                       </div>
                     </div>
                     <div className="flex items-start space-x-4">
-                      <div className="bg-purple-600 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold">2</div>
+                      <div className="bg-blue-600 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold">2</div>
                       <div>
                         <h5 className="font-semibold text-gray-900">Pattern Recognition</h5>
                         <p className="text-gray-600">AI identifies patterns and correlations in market data and trends.</p>
@@ -372,7 +372,7 @@ const RealEstatePropertyAnalysisWithAI = () => {
                       </div>
                     </div>
                     <div className="flex items-start space-x-4">
-                      <div className="bg-orange-600 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold">4</div>
+                      <div className="bg-green-600 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold">4</div>
                       <div>
                         <h5 className="font-semibold text-gray-900">Continuous Monitoring</h5>
                         <p className="text-gray-600">Real-time updates and alerts for market changes and opportunities.</p>
@@ -401,13 +401,13 @@ const RealEstatePropertyAnalysisWithAI = () => {
                       <h4 className="font-semibold text-gray-900">Scenario</h4>
                       <p className="text-sm text-gray-600">Modeling</p>
                     </div>
-                    <div className="text-center p-4 bg-purple-50 rounded-lg">
-                      <LineChart className="w-8 h-8 text-purple-600 mx-auto mb-2" />
+                    <div className="text-center p-4 bg-blue-50 rounded-lg">
+                      <LineChart className="w-8 h-8 text-blue-600 mx-auto mb-2" />
                       <h4 className="font-semibold text-gray-900">Cash Flow</h4>
                       <p className="text-sm text-gray-600">Projections</p>
                     </div>
-                    <div className="text-center p-4 bg-orange-50 rounded-lg">
-                      <Activity className="w-8 h-8 text-orange-600 mx-auto mb-2" />
+                    <div className="text-center p-4 bg-green-50 rounded-lg">
+                      <Activity className="w-8 h-8 text-green-600 mx-auto mb-2" />
                       <h4 className="font-semibold text-gray-900">Risk</h4>
                       <p className="text-sm text-gray-600">Assessment</p>
                     </div>
@@ -434,7 +434,7 @@ const RealEstatePropertyAnalysisWithAI = () => {
                     </div>
                     <div className="flex items-center justify-between p-3 bg-white rounded-lg">
                       <span className="font-medium text-gray-900">Scenario Planning</span>
-                      <Badge className="bg-purple-100 text-purple-800">Dynamic</Badge>
+                      <Badge className="bg-blue-100 text-blue-800">Dynamic</Badge>
                     </div>
                   </div>
                 </div>
@@ -457,7 +457,7 @@ const RealEstatePropertyAnalysisWithAI = () => {
                       </div>
                     </div>
                     <div className="flex items-start space-x-4">
-                      <Building className="w-6 h-6 text-purple-600 mt-1" />
+                      <Building className="w-6 h-6 text-blue-600 mt-1" />
                       <div>
                         <h4 className="font-semibold text-gray-900">Infrastructure Analysis</h4>
                         <p className="text-gray-600">Assessment of transportation, utilities, and planned development projects.</p>
@@ -521,10 +521,10 @@ const RealEstatePropertyAnalysisWithAI = () => {
                       <h4 className="font-semibold text-blue-900">Price Forecasting</h4>
                       <p className="text-blue-700">Predict future property values with confidence intervals and timeline projections.</p>
                     </div>
-                    <div className="bg-purple-50 p-4 rounded-lg">
-                      <TrendingUp className="w-6 h-6 text-purple-600 mb-2" />
-                      <h4 className="font-semibold text-purple-900">Market Cycle Analysis</h4>
-                      <p className="text-purple-700">Identify market cycles and optimal timing for buying and selling decisions.</p>
+                    <div className="bg-blue-50 p-4 rounded-lg">
+                      <TrendingUp className="w-6 h-6 text-blue-600 mb-2" />
+                      <h4 className="font-semibold text-blue-900">Market Cycle Analysis</h4>
+                      <p className="text-blue-700">Identify market cycles and optimal timing for buying and selling decisions.</p>
                     </div>
                     <div className="bg-green-50 p-4 rounded-lg">
                       <Target className="w-6 h-6 text-green-600 mb-2" />
@@ -533,7 +533,7 @@ const RealEstatePropertyAnalysisWithAI = () => {
                     </div>
                   </div>
                 </div>
-                <div className="bg-gradient-to-br from-blue-50 to-purple-50 p-8 rounded-2xl">
+                <div className="p-8 rounded-2xl bg-blue-50">
                   <h4 className="text-2xl font-bold text-gray-900 mb-6">Prediction Capabilities</h4>
                   <div className="grid grid-cols-2 gap-4">
                     <div className="bg-white p-4 rounded-lg text-center">
@@ -541,7 +541,7 @@ const RealEstatePropertyAnalysisWithAI = () => {
                       <div className="text-sm text-gray-600">Forecast Range</div>
                     </div>
                     <div className="bg-white p-4 rounded-lg text-center">
-                      <div className="text-2xl font-bold text-purple-600">95%+</div>
+                      <div className="text-2xl font-bold text-blue-600">95%+</div>
                       <div className="text-sm text-gray-600">Accuracy Rate</div>
                     </div>
                     <div className="bg-white p-4 rounded-lg text-center">
@@ -549,7 +549,7 @@ const RealEstatePropertyAnalysisWithAI = () => {
                       <div className="text-sm text-gray-600">Updates</div>
                     </div>
                     <div className="bg-white p-4 rounded-lg text-center">
-                      <div className="text-2xl font-bold text-orange-600">Multi-scenario</div>
+                      <div className="text-2xl font-bold text-green-600">Multi-scenario</div>
                       <div className="text-sm text-gray-600">Modeling</div>
                     </div>
                   </div>
@@ -643,7 +643,7 @@ const RealEstatePropertyAnalysisWithAI = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-gradient-to-r from-blue-600 to-purple-600 text-white">
+      <section className="py-20 text-white bg-blue-600">
         <div className="container mx-auto px-4 text-center">
           <h2 className="text-4xl font-bold mb-6">Ready to Transform Your Real Estate Analysis?</h2>
           <p className="text-xl mb-8 max-w-3xl mx-auto text-blue-100">

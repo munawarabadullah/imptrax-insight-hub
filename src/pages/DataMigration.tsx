@@ -402,8 +402,8 @@ const DataMigration = () => {
           <div className="absolute inset-0 bg-[linear-gradient(to_right,#8882_1px,transparent_1px),linear-gradient(to_bottom,#8882_1px,transparent_1px)] bg-[size:14px_24px] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)]" />
           
           {/* Subtle Gradient Orbs */}
-          <div className="absolute top-0 -right-4 w-72 h-72 bg-gradient-to-br from-blue-400/20 to-purple-600/20 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob" />
-          <div className="absolute -top-4 -left-4 w-72 h-72 bg-gradient-to-br from-yellow-400/20 to-pink-600/20 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob animation-delay-2000" />
+          <div className="absolute top-0 -right-4 w-72 h-72 bg-gradient-to-br from-blue-400/20 to-blue-600/20 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob" />
+          <div className="absolute -top-4 -left-4 w-72 h-72 bg-gradient-to-br from-green-400/20 to-blue-600/20 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob animation-delay-2000" />
           <div className="absolute -bottom-8 left-20 w-72 h-72 bg-gradient-to-br from-green-400/20 to-blue-600/20 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob animation-delay-4000" />
         </div>
         
@@ -416,7 +416,7 @@ const DataMigration = () => {
           </div>
           <div className="absolute top-32 right-[15%] opacity-25">
             <div className="animate-float animation-delay-1000">
-              <Cloud className="w-6 h-6 text-purple-600 drop-shadow-sm" />
+              <Cloud className="w-6 h-6 text-blue-600 drop-shadow-sm" />
             </div>
           </div>
           <div className="absolute bottom-32 left-[20%] opacity-20">
@@ -426,7 +426,7 @@ const DataMigration = () => {
           </div>
           <div className="absolute bottom-20 right-[10%] opacity-30">
             <div className="animate-float animation-delay-3000">
-              <Server className="w-8 h-8 text-indigo-600 drop-shadow-sm" />
+              <Server className="w-8 h-8 text-blue-600 drop-shadow-sm" />
             </div>
           </div>
         </div>
@@ -445,7 +445,7 @@ const DataMigration = () => {
             <h1 className="text-5xl lg:text-7xl xl:text-8xl font-bold text-slate-900 dark:text-white mb-6 leading-[1.1] tracking-tight animate-fade-in-up" style={{animationDelay: '0.2s'}}>
               Seamless Data
               <br className="hidden sm:block" />
-              <span className="bg-gradient-to-r from-blue-600 via-purple-600 to-blue-800 bg-clip-text text-transparent">
+              <span className="text-blue-600">
                 Migration
               </span>
             </h1>
@@ -493,7 +493,7 @@ const DataMigration = () => {
                   <span className="text-sm font-medium">Enterprise Security</span>
                 </div>
                 <div className="flex items-center gap-2 text-slate-600 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 transition-colors duration-300">
-                  <Award className="w-4 h-4 text-purple-600" />
+                  <Award className="w-4 h-4 text-blue-600" />
                   <span className="text-sm font-medium">Industry Certified</span>
                 </div>
               </div>
@@ -503,18 +503,18 @@ const DataMigration = () => {
       </section>
 
       {/* Statistics Section */}
-      <section className="py-24 bg-gradient-to-br from-slate-50 via-blue-50/30 to-purple-50/20 dark:from-slate-900 dark:via-slate-800/50 dark:to-slate-900 relative overflow-hidden">
+      <section className="py-24 bg-gradient-to-br from-slate-50 via-blue-50/30 to-blue-50/20 dark:from-slate-900 dark:via-slate-800/50 dark:to-slate-900 relative overflow-hidden">
         {/* Enhanced Background Elements */}
         <div className="absolute inset-0">
           {/* Animated gradient orbs */}
-          <div className="absolute top-20 left-10 w-72 h-72 bg-gradient-to-r from-blue-400/20 to-purple-400/20 rounded-full blur-3xl animate-blob"></div>
-          <div className="absolute top-40 right-10 w-72 h-72 bg-gradient-to-r from-purple-400/20 to-pink-400/20 rounded-full blur-3xl animate-blob animation-delay-2"></div>
-          <div className="absolute -bottom-20 left-1/2 transform -translate-x-1/2 w-96 h-96 bg-gradient-to-r from-blue-400/10 to-cyan-400/10 rounded-full blur-3xl animate-blob animation-delay-4"></div>
+          <div className="absolute top-20 left-10 w-72 h-72 rounded-full blur-3xl animate-blob bg-blue-400/20"></div>
+          <div className="absolute top-40 right-10 w-72 h-72 rounded-full blur-3xl animate-blob animation-delay-2 bg-blue-400/20"></div>
+          <div className="absolute -bottom-20 left-1/2 transform -translate-x-1/2 w-96 h-96 rounded-full blur-3xl animate-blob animation-delay-4 bg-blue-400/10"></div>
           
           {/* Floating geometric shapes */}
           <div className="absolute top-1/4 left-1/4 w-4 h-4 bg-blue-500/20 rounded-full animate-float"></div>
-          <div className="absolute top-3/4 right-1/4 w-6 h-6 bg-purple-500/20 rounded-full animate-float animation-delay-2"></div>
-          <div className="absolute top-1/2 left-3/4 w-3 h-3 bg-cyan-500/20 rounded-full animate-float animation-delay-3"></div>
+          <div className="absolute top-3/4 right-1/4 w-6 h-6 bg-blue-500/20 rounded-full animate-float animation-delay-2"></div>
+          <div className="absolute top-1/2 left-3/4 w-3 h-3 bg-blue-500/20 rounded-full animate-float animation-delay-3"></div>
         </div>
         
         <div className="container mx-auto px-4 relative z-10">
@@ -528,10 +528,10 @@ const DataMigration = () => {
             
             {/* Enhanced Heading */}
             <h2 className="text-4xl lg:text-6xl font-bold mb-6 tracking-tight animate-fade-in-up" style={{animationDelay: '0.2s'}}>
-              <span className="bg-gradient-to-r from-slate-900 via-blue-800 to-slate-900 dark:from-white dark:via-blue-200 dark:to-white bg-clip-text text-transparent">
+              <span className="dark:from-white dark:via-blue-200 dark:to-white text-slate-900">
                 Migration Success
               </span>
-              <span className="block bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent mt-2">
+              <span className="block mt-2 text-blue-600">
                 Statistics
               </span>
             </h2>
@@ -557,15 +557,15 @@ const DataMigration = () => {
                   {/* Card with enhanced styling */}
                   <div className="relative bg-white/70 dark:bg-slate-800/70 backdrop-blur-xl border border-white/20 dark:border-slate-700/50 rounded-2xl p-8 text-center transition-all duration-500 hover:scale-105 hover:-translate-y-2 hover:shadow-2xl hover:shadow-blue-500/10 dark:hover:shadow-blue-400/10 group-hover:border-blue-300/50 dark:group-hover:border-blue-500/50">
                     {/* Hover gradient overlay */}
-                    <div className="absolute inset-0 bg-gradient-to-br from-blue-500/5 via-purple-500/5 to-cyan-500/5 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    <div className="absolute inset-0 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-blue-500/5"></div>
                     
                     {/* Icon container with enhanced styling */}
-                    <div className="relative z-10 mx-auto mb-6 w-16 h-16 bg-gradient-to-br from-blue-100 to-purple-100 dark:from-blue-900/50 dark:to-purple-900/50 rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300 shadow-lg">
+                    <div className="relative z-10 mx-auto mb-6 w-16 h-16 dark:from-blue-900/50 dark:to-blue-900/50 rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300 shadow-lg bg-blue-100">
                       <IconComponent className="w-8 h-8 text-blue-600 dark:text-blue-400 group-hover:text-blue-700 dark:group-hover:text-blue-300 transition-colors duration-300" />
                     </div>
                     
                     {/* Enhanced number display */}
-                    <div className="relative z-10 text-5xl lg:text-6xl font-bold mb-3 bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent group-hover:scale-110 transition-transform duration-300">
+                    <div className="relative z-10 text-5xl lg:text-6xl font-bold mb-3 group-hover:scale-110 transition-transform duration-300 text-blue-600">
                       {stat.number}
                     </div>
                     
@@ -580,7 +580,7 @@ const DataMigration = () => {
                     </p>
                     
                     {/* Subtle bottom accent */}
-                    <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-16 h-1 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-16 h-1 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-blue-500"></div>
                   </div>
                 </div>
               );
@@ -599,7 +599,7 @@ const DataMigration = () => {
                 <span className="text-sm font-medium">24/7 Support</span>
               </div>
               <div className="flex items-center gap-2 text-slate-600 dark:text-slate-400">
-                <div className="w-2 h-2 bg-purple-500 rounded-full animate-pulse animation-delay-2"></div>
+                <div className="w-2 h-2 bg-blue-500 rounded-full animate-pulse animation-delay-2"></div>
                 <span className="text-sm font-medium">Enterprise Grade</span>
               </div>
             </div>
@@ -612,13 +612,13 @@ const DataMigration = () => {
         {/* Enhanced Background Elements */}
         <div className="absolute inset-0">
           {/* Animated gradient orbs */}
-          <div className="absolute top-20 left-10 w-72 h-72 bg-gradient-to-r from-blue-400/20 to-purple-500/20 rounded-full blur-3xl animate-float"></div>
-          <div className="absolute bottom-20 right-10 w-96 h-96 bg-gradient-to-r from-emerald-400/15 to-cyan-500/15 rounded-full blur-3xl animate-float-delayed"></div>
+          <div className="absolute top-20 left-10 w-72 h-72 bg-gradient-to-r from-blue-400/20 to-blue-500/20 rounded-full blur-3xl animate-float"></div>
+          <div className="absolute bottom-20 right-10 w-96 h-96 bg-gradient-to-r from-green-400/15 to-blue-500/15 rounded-full blur-3xl animate-float-delayed"></div>
           
           {/* Floating geometric shapes */}
           <div className="absolute top-1/3 left-1/4 w-4 h-4 bg-blue-500/30 rounded-full animate-bounce-slow"></div>
-          <div className="absolute top-2/3 right-1/3 w-6 h-6 bg-purple-500/30 rotate-45 animate-spin-slow"></div>
-          <div className="absolute bottom-1/3 left-2/3 w-3 h-3 bg-emerald-500/30 rounded-full animate-pulse"></div>
+          <div className="absolute top-2/3 right-1/3 w-6 h-6 bg-blue-500/30 rotate-45 animate-spin-slow"></div>
+          <div className="absolute bottom-1/3 left-2/3 w-3 h-3 bg-green-500/30 rounded-full animate-pulse"></div>
           
           {/* Grid pattern overlay */}
           <div className="absolute inset-0 bg-[linear-gradient(rgba(120,119,198,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(120,119,198,0.03)_1px,transparent_1px)] bg-[size:50px_50px]"></div>
@@ -634,10 +634,10 @@ const DataMigration = () => {
             
             {/* Enhanced Heading */}
             <h2 className="text-4xl lg:text-6xl font-bold mb-8 tracking-tight animate-fade-in-up" style={{animationDelay: '0.2s'}}>
-              <span className="bg-gradient-to-r from-slate-900 via-slate-700 to-slate-900 dark:from-white dark:via-slate-200 dark:to-white bg-clip-text text-transparent">
+              <span className="dark:from-white dark:via-slate-200 dark:to-white text-slate-900">
                 When is Data Migration
               </span>
-              <span className="block bg-gradient-to-r from-blue-600 via-purple-600 to-emerald-600 bg-clip-text text-transparent animate-gradient-x">
+              <span className="block text-blue-600">
                 Necessary?
               </span>
             </h2>
@@ -648,7 +648,7 @@ const DataMigration = () => {
             </p>
             
             {/* Decorative line */}
-            <div className="mt-8 w-32 h-1 bg-gradient-to-r from-blue-500 via-purple-500 to-emerald-500 mx-auto rounded-full"></div>
+            <div className="mt-8 w-32 h-1 bg-gradient-to-r from-blue-500 via-blue-500 to-green-500 mx-auto rounded-full"></div>
           </div>
           
           {/* Enhanced Cards Grid */}
@@ -662,7 +662,7 @@ const DataMigration = () => {
                   style={{ animationDelay: `${0.6 + index * 0.1}s` }}
                 >
                   {/* Card background gradient */}
-                  <div className="absolute inset-0 bg-gradient-to-br from-white via-blue-50/30 to-purple-50/30 dark:from-slate-800 dark:via-slate-700/30 dark:to-slate-600/30 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                  <div className="absolute inset-0 bg-gradient-to-br from-white via-blue-50/30 to-blue-50/30 dark:from-slate-800 dark:via-slate-700/30 dark:to-slate-600/30 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
                   
                   {/* Glass morphism effect */}
                   <div className="absolute inset-0 bg-gradient-to-br from-white/40 to-white/10 dark:from-slate-700/40 dark:to-slate-800/10 backdrop-blur-sm border border-white/20 dark:border-slate-600/20 rounded-lg"></div>
@@ -671,8 +671,8 @@ const DataMigration = () => {
                     <div className="flex items-start gap-4 mb-6">
                       {/* Enhanced Icon Container */}
                       <div className="relative">
-                        <div className="p-4 bg-gradient-to-br from-blue-500/10 to-purple-500/10 dark:from-blue-400/20 dark:to-purple-400/20 rounded-xl group-hover:from-blue-500/20 group-hover:to-purple-500/20 transition-all duration-300 group-hover:scale-110">
-                          <IconComponent className="w-8 h-8 text-blue-600 dark:text-blue-400 group-hover:text-purple-600 dark:group-hover:text-purple-400 transition-colors duration-300" />
+                        <div className="p-4 dark:from-blue-400/20 dark:to-blue-400/20 rounded-xl transition-all duration-300 group-hover:scale-110 bg-blue-500/10 group-hover:bg-blue-500/20">
+                          <IconComponent className="w-8 h-8 text-blue-600 dark:text-blue-400 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors duration-300" />
                         </div>
                         {/* Icon glow effect */}
                         <div className="absolute inset-0 bg-blue-500/20 rounded-xl blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
@@ -694,7 +694,7 @@ const DataMigration = () => {
                     </CardDescription>
                     
                     {/* Subtle bottom accent */}
-                    <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-16 h-1 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-16 h-1 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-blue-500"></div>
                   </CardContent>
                   
                   {/* Hover shimmer effect */}
@@ -716,7 +716,7 @@ const DataMigration = () => {
                 <span className="text-sm font-medium">Risk Assessment</span>
               </div>
               <div className="flex items-center gap-2 text-slate-600 dark:text-slate-400">
-                <div className="w-2 h-2 bg-purple-500 rounded-full animate-pulse animation-delay-2"></div>
+                <div className="w-2 h-2 bg-blue-500 rounded-full animate-pulse animation-delay-2"></div>
                 <span className="text-sm font-medium">Strategic Planning</span>
               </div>
             </div>
@@ -729,13 +729,13 @@ const DataMigration = () => {
         {/* Enhanced Background Elements */}
         <div className="absolute inset-0">
           {/* Animated gradient orbs */}
-          <div className="absolute top-20 left-10 w-72 h-72 bg-gradient-to-r from-blue-400/20 to-purple-500/20 rounded-full blur-3xl animate-float"></div>
-          <div className="absolute bottom-20 right-10 w-96 h-96 bg-gradient-to-r from-emerald-400/15 to-cyan-500/15 rounded-full blur-3xl animate-float-delayed"></div>
+          <div className="absolute top-20 left-10 w-72 h-72 bg-gradient-to-r from-blue-400/20 to-blue-500/20 rounded-full blur-3xl animate-float"></div>
+          <div className="absolute bottom-20 right-10 w-96 h-96 bg-gradient-to-r from-green-400/15 to-blue-500/15 rounded-full blur-3xl animate-float-delayed"></div>
           
           {/* Floating geometric shapes */}
           <div className="absolute top-1/3 left-1/4 w-4 h-4 bg-blue-500/30 rounded-full animate-bounce-slow"></div>
-          <div className="absolute top-2/3 right-1/3 w-6 h-6 bg-purple-500/30 rotate-45 animate-spin-slow"></div>
-          <div className="absolute bottom-1/3 left-2/3 w-3 h-3 bg-emerald-500/30 rounded-full animate-pulse"></div>
+          <div className="absolute top-2/3 right-1/3 w-6 h-6 bg-blue-500/30 rotate-45 animate-spin-slow"></div>
+          <div className="absolute bottom-1/3 left-2/3 w-3 h-3 bg-green-500/30 rounded-full animate-pulse"></div>
           
           {/* Grid pattern overlay */}
           <div className="absolute inset-0 bg-[linear-gradient(rgba(120,119,198,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(120,119,198,0.03)_1px,transparent_1px)] bg-[size:50px_50px]"></div>
@@ -751,10 +751,10 @@ const DataMigration = () => {
             
             {/* Enhanced Heading */}
             <h2 className="text-4xl lg:text-6xl font-bold mb-8 tracking-tight animate-fade-in-up" style={{animationDelay: '0.2s'}}>
-              <span className="bg-gradient-to-r from-slate-900 via-slate-700 to-slate-900 dark:from-white dark:via-slate-200 dark:to-white bg-clip-text text-transparent">
+              <span className="dark:from-white dark:via-slate-200 dark:to-white text-slate-900">
                 Comprehensive Migration
               </span>
-              <span className="block bg-gradient-to-r from-blue-600 via-purple-600 to-emerald-600 bg-clip-text text-transparent animate-gradient-x">
+              <span className="block text-blue-600">
                 Solutions
               </span>
             </h2>
@@ -765,7 +765,7 @@ const DataMigration = () => {
             </p>
             
             {/* Decorative line */}
-            <div className="mt-8 w-32 h-1 bg-gradient-to-r from-blue-500 via-purple-500 to-emerald-500 mx-auto rounded-full"></div>
+            <div className="mt-8 w-32 h-1 bg-gradient-to-r from-blue-500 via-blue-500 to-green-500 mx-auto rounded-full"></div>
           </div>
           {/* Enhanced Cards Grid */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -778,7 +778,7 @@ const DataMigration = () => {
                   style={{ animationDelay: `${0.6 + index * 0.1}s` }}
                 >
                   {/* Card background gradient */}
-                  <div className="absolute inset-0 bg-gradient-to-br from-white via-blue-50/30 to-purple-50/30 dark:from-slate-800 dark:via-slate-700/30 dark:to-slate-600/30 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                  <div className="absolute inset-0 bg-gradient-to-br from-white via-blue-50/30 to-blue-50/30 dark:from-slate-800 dark:via-slate-700/30 dark:to-slate-600/30 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
                   
                   {/* Glass morphism effect */}
                   <div className="absolute inset-0 bg-gradient-to-br from-white/40 to-white/10 dark:from-slate-700/40 dark:to-slate-800/10 backdrop-blur-sm border border-white/20 dark:border-slate-600/20 rounded-lg"></div>
@@ -787,8 +787,8 @@ const DataMigration = () => {
                     <div className="flex items-center gap-4 mb-6">
                       {/* Enhanced Icon Container */}
                       <div className="relative">
-                        <div className="p-4 bg-gradient-to-br from-blue-500/10 to-purple-500/10 dark:from-blue-400/20 dark:to-purple-400/20 rounded-xl group-hover:from-blue-500/20 group-hover:to-purple-500/20 transition-all duration-300 group-hover:scale-110">
-                          <IconComponent className="w-8 h-8 text-blue-600 dark:text-blue-400 group-hover:text-purple-600 dark:group-hover:text-purple-400 transition-colors duration-300" />
+                        <div className="p-4 dark:from-blue-400/20 dark:to-blue-400/20 rounded-xl transition-all duration-300 group-hover:scale-110 bg-blue-500/10 group-hover:bg-blue-500/20">
+                          <IconComponent className="w-8 h-8 text-blue-600 dark:text-blue-400 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors duration-300" />
                         </div>
                         {/* Icon glow effect */}
                         <div className="absolute inset-0 bg-blue-500/20 rounded-xl blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
@@ -812,7 +812,7 @@ const DataMigration = () => {
                       {type.features.map((feature, featureIndex) => (
                         <li key={featureIndex} className="flex items-center gap-3 text-sm text-slate-600 dark:text-slate-300 group-hover:text-slate-700 dark:group-hover:text-slate-200 transition-colors duration-300">
                           <div className="relative">
-                            <CheckCircle className="w-4 h-4 text-blue-600 dark:text-blue-400 group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors duration-300 flex-shrink-0" />
+                            <CheckCircle className="w-4 h-4 text-blue-600 dark:text-blue-400 group-hover:text-green-600 dark:group-hover:text-green-400 transition-colors duration-300 flex-shrink-0" />
                             <div className="absolute inset-0 bg-blue-500/20 rounded-full blur-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                           </div>
                           <span className="font-medium">{feature}</span>
@@ -821,7 +821,7 @@ const DataMigration = () => {
                     </ul>
                     
                     {/* Subtle bottom accent */}
-                    <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-16 h-1 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-16 h-1 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-blue-500"></div>
                   </CardContent>
                   
                   {/* Hover shimmer effect */}
@@ -843,7 +843,7 @@ const DataMigration = () => {
                 <span className="text-sm font-medium">Enterprise Ready</span>
               </div>
               <div className="flex items-center gap-2 text-slate-600 dark:text-slate-400">
-                <div className="w-2 h-2 bg-purple-500 rounded-full animate-pulse animation-delay-2"></div>
+                <div className="w-2 h-2 bg-blue-500 rounded-full animate-pulse animation-delay-2"></div>
                 <span className="text-sm font-medium">Zero Downtime</span>
               </div>
             </div>
@@ -856,13 +856,13 @@ const DataMigration = () => {
         {/* Enhanced Background Elements */}
         <div className="absolute inset-0">
           {/* Animated gradient orbs */}
-          <div className="absolute top-20 left-10 w-72 h-72 bg-gradient-to-r from-red-400/20 to-orange-500/20 rounded-full blur-3xl animate-float"></div>
-          <div className="absolute bottom-20 right-10 w-96 h-96 bg-gradient-to-r from-yellow-400/15 to-red-500/15 rounded-full blur-3xl animate-float-delayed"></div>
+          <div className="absolute top-20 left-10 w-72 h-72 bg-gradient-to-r from-red-400/20 to-green-500/20 rounded-full blur-3xl animate-float"></div>
+          <div className="absolute bottom-20 right-10 w-96 h-96 bg-gradient-to-r from-green-400/15 to-red-500/15 rounded-full blur-3xl animate-float-delayed"></div>
           
           {/* Floating geometric shapes */}
           <div className="absolute top-1/3 left-1/4 w-4 h-4 bg-red-500/30 rounded-full animate-bounce-slow"></div>
-          <div className="absolute top-2/3 right-1/3 w-6 h-6 bg-orange-500/30 rotate-45 animate-spin-slow"></div>
-          <div className="absolute bottom-1/3 left-2/3 w-3 h-3 bg-yellow-500/30 rounded-full animate-pulse"></div>
+          <div className="absolute top-2/3 right-1/3 w-6 h-6 bg-green-500/30 rotate-45 animate-spin-slow"></div>
+          <div className="absolute bottom-1/3 left-2/3 w-3 h-3 bg-green-500/30 rounded-full animate-pulse"></div>
           
           {/* Grid pattern overlay */}
           <div className="absolute inset-0 bg-[linear-gradient(rgba(120,119,198,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(120,119,198,0.03)_1px,transparent_1px)] bg-[size:50px_50px]"></div>
@@ -878,10 +878,10 @@ const DataMigration = () => {
             
             {/* Enhanced Heading */}
             <h2 className="text-4xl lg:text-6xl font-bold mb-8 tracking-tight animate-fade-in-up" style={{animationDelay: '0.2s'}}>
-              <span className="bg-gradient-to-r from-slate-900 via-slate-700 to-slate-900 dark:from-white dark:via-slate-200 dark:to-white bg-clip-text text-transparent">
+              <span className="dark:from-white dark:via-slate-200 dark:to-white text-slate-900">
                 Overcoming Migration
               </span>
-              <span className="block bg-gradient-to-r from-red-600 via-orange-600 to-yellow-600 bg-clip-text text-transparent animate-gradient-x">
+              <span className="block text-red-600">
                 Challenges
               </span>
             </h2>
@@ -892,7 +892,7 @@ const DataMigration = () => {
             </p>
             
             {/* Decorative line */}
-            <div className="mt-8 w-32 h-1 bg-gradient-to-r from-red-500 via-orange-500 to-yellow-500 mx-auto rounded-full"></div>
+            <div className="mt-8 w-32 h-1 bg-gradient-to-r from-red-500 via-green-500 to-green-500 mx-auto rounded-full"></div>
           </div>
           
           {/* Enhanced Cards Grid */}
@@ -906,7 +906,7 @@ const DataMigration = () => {
                   style={{ animationDelay: `${0.6 + index * 0.1}s` }}
                 >
                   {/* Card background gradient */}
-                  <div className="absolute inset-0 bg-gradient-to-br from-white via-red-50/30 to-orange-50/30 dark:from-slate-800 dark:via-slate-700/30 dark:to-slate-600/30 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                  <div className="absolute inset-0 bg-gradient-to-br from-white via-red-50/30 to-green-50/30 dark:from-slate-800 dark:via-slate-700/30 dark:to-slate-600/30 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
                   
                   {/* Glass morphism effect */}
                   <div className="absolute inset-0 bg-gradient-to-br from-white/40 to-white/10 dark:from-slate-700/40 dark:to-slate-800/10 backdrop-blur-sm border border-white/20 dark:border-slate-600/20 rounded-lg"></div>
@@ -914,8 +914,8 @@ const DataMigration = () => {
                   <CardHeader className="relative z-10 text-center pb-4">
                     {/* Enhanced Icon Container */}
                     <div className="relative mx-auto mb-6">
-                      <div className="p-4 bg-gradient-to-br from-red-500/10 to-orange-500/10 dark:from-red-400/20 dark:to-orange-400/20 rounded-xl group-hover:from-red-500/20 group-hover:to-orange-500/20 transition-all duration-300 group-hover:scale-110 w-fit mx-auto">
-                        <IconComponent className="w-8 h-8 text-red-600 dark:text-red-400 group-hover:text-orange-600 dark:group-hover:text-orange-400 transition-colors duration-300" />
+                      <div className="p-4 bg-gradient-to-br from-red-500/10 to-green-500/10 dark:from-red-400/20 dark:to-green-400/20 rounded-xl group-hover:from-red-500/20 group-hover:to-green-500/20 transition-all duration-300 group-hover:scale-110 w-fit mx-auto">
+                        <IconComponent className="w-8 h-8 text-red-600 dark:text-red-400 group-hover:text-green-600 dark:group-hover:text-green-400 transition-colors duration-300" />
                       </div>
                       {/* Icon glow effect */}
                       <div className="absolute inset-0 bg-red-500/20 rounded-xl blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
@@ -934,7 +934,7 @@ const DataMigration = () => {
                     </CardDescription>
                     
                     {/* Subtle bottom accent */}
-                    <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-16 h-1 bg-gradient-to-r from-red-500 to-orange-500 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-16 h-1 bg-gradient-to-r from-red-500 to-green-500 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
                   </CardContent>
                   
                   {/* Hover shimmer effect */}
@@ -956,7 +956,7 @@ const DataMigration = () => {
                 <span className="text-sm font-medium">Expert Solutions</span>
               </div>
               <div className="flex items-center gap-2 text-slate-600 dark:text-slate-400">
-                <div className="w-2 h-2 bg-purple-500 rounded-full animate-pulse animation-delay-2"></div>
+                <div className="w-2 h-2 bg-blue-500 rounded-full animate-pulse animation-delay-2"></div>
                 <span className="text-sm font-medium">Proven Methods</span>
               </div>
             </div>
@@ -971,13 +971,13 @@ const DataMigration = () => {
         {/* Enhanced Background Elements */}
         <div className="absolute inset-0">
           {/* Animated gradient orbs */}
-          <div className="absolute top-20 left-10 w-72 h-72 bg-gradient-to-r from-blue-400/20 to-purple-500/20 rounded-full blur-3xl animate-float"></div>
-          <div className="absolute bottom-20 right-10 w-96 h-96 bg-gradient-to-r from-emerald-400/15 to-cyan-500/15 rounded-full blur-3xl animate-float-delayed"></div>
+          <div className="absolute top-20 left-10 w-72 h-72 bg-gradient-to-r from-blue-400/20 to-blue-500/20 rounded-full blur-3xl animate-float"></div>
+          <div className="absolute bottom-20 right-10 w-96 h-96 bg-gradient-to-r from-green-400/15 to-blue-500/15 rounded-full blur-3xl animate-float-delayed"></div>
           
           {/* Floating geometric shapes */}
           <div className="absolute top-1/3 left-1/4 w-4 h-4 bg-blue-500/30 rounded-full animate-bounce-slow"></div>
-          <div className="absolute top-2/3 right-1/3 w-6 h-6 bg-purple-500/30 rotate-45 animate-spin-slow"></div>
-          <div className="absolute bottom-1/3 left-2/3 w-3 h-3 bg-emerald-500/30 rounded-full animate-pulse"></div>
+          <div className="absolute top-2/3 right-1/3 w-6 h-6 bg-blue-500/30 rotate-45 animate-spin-slow"></div>
+          <div className="absolute bottom-1/3 left-2/3 w-3 h-3 bg-green-500/30 rounded-full animate-pulse"></div>
           
           {/* Grid pattern overlay */}
           <div className="absolute inset-0 bg-[linear-gradient(rgba(120,119,198,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(120,119,198,0.03)_1px,transparent_1px)] bg-[size:50px_50px]"></div>
@@ -993,10 +993,10 @@ const DataMigration = () => {
             
             {/* Enhanced Heading */}
             <h2 className="text-4xl lg:text-6xl font-bold mb-8 tracking-tight">
-              <span className="bg-gradient-to-r from-slate-900 via-slate-700 to-slate-900 dark:from-white dark:via-slate-200 dark:to-white bg-clip-text text-transparent">
+              <span className="dark:from-white dark:via-slate-200 dark:to-white text-slate-900">
                 Comprehensive Migration
               </span>
-              <span className="block bg-gradient-to-r from-blue-600 via-purple-600 to-emerald-600 bg-clip-text text-transparent animate-gradient-x">
+              <span className="block text-blue-600">
                 Solutions
               </span>
             </h2>
@@ -1007,7 +1007,7 @@ const DataMigration = () => {
             </p>
             
             {/* Decorative line */}
-            <div className="mt-8 w-32 h-1 bg-gradient-to-r from-blue-500 via-purple-500 to-emerald-500 mx-auto rounded-full"></div>
+            <div className="mt-8 w-32 h-1 bg-gradient-to-r from-blue-500 via-blue-500 to-green-500 mx-auto rounded-full"></div>
           </div>
           
           {/* Enhanced Cards Grid */}
@@ -1021,7 +1021,7 @@ const DataMigration = () => {
                   style={{ animationDelay: `${index * 150}ms` }}
                 >
                   {/* Card background gradient */}
-                  <div className="absolute inset-0 bg-gradient-to-br from-white via-blue-50/30 to-purple-50/30 dark:from-slate-800 dark:via-slate-700/30 dark:to-slate-600/30 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                  <div className="absolute inset-0 bg-gradient-to-br from-white via-blue-50/30 to-blue-50/30 dark:from-slate-800 dark:via-slate-700/30 dark:to-slate-600/30 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
                   
                   {/* Glass morphism effect */}
                   <div className="absolute inset-0 bg-gradient-to-br from-white/40 to-white/10 dark:from-slate-700/40 dark:to-slate-800/10 backdrop-blur-sm border border-white/20 dark:border-slate-600/20 rounded-lg"></div>
@@ -1030,8 +1030,8 @@ const DataMigration = () => {
                     <div className="flex items-start gap-4 mb-6">
                       {/* Enhanced Icon Container */}
                       <div className="relative">
-                        <div className="p-4 bg-gradient-to-br from-blue-500/10 to-purple-500/10 dark:from-blue-400/20 dark:to-purple-400/20 rounded-xl group-hover:from-blue-500/20 group-hover:to-purple-500/20 transition-all duration-300 group-hover:scale-110">
-                          <IconComponent className="w-8 h-8 text-blue-600 dark:text-blue-400 group-hover:text-purple-600 dark:group-hover:text-purple-400 transition-colors duration-300" />
+                        <div className="p-4 dark:from-blue-400/20 dark:to-blue-400/20 rounded-xl transition-all duration-300 group-hover:scale-110 bg-blue-500/10 group-hover:bg-blue-500/20">
+                          <IconComponent className="w-8 h-8 text-blue-600 dark:text-blue-400 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors duration-300" />
                         </div>
                         {/* Icon glow effect */}
                         <div className="absolute inset-0 bg-blue-500/20 rounded-xl blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
@@ -1067,7 +1067,7 @@ const DataMigration = () => {
                     </div>
                     
                     {/* Subtle bottom accent */}
-                    <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-16 h-1 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-16 h-1 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-blue-500"></div>
                   </CardContent>
                   
                   {/* Hover shimmer effect */}
@@ -1089,7 +1089,7 @@ const DataMigration = () => {
                 <span className="text-sm font-medium">Expert Guidance</span>
               </div>
               <div className="flex items-center gap-2 text-slate-600 dark:text-slate-400">
-                <div className="w-2 h-2 bg-purple-500 rounded-full animate-pulse animation-delay-2"></div>
+                <div className="w-2 h-2 bg-blue-500 rounded-full animate-pulse animation-delay-2"></div>
                 <span className="text-sm font-medium">Tailored Approach</span>
               </div>
             </div>
@@ -1102,13 +1102,13 @@ const DataMigration = () => {
         {/* Enhanced Background Elements */}
         <div className="absolute inset-0">
           {/* Animated gradient orbs */}
-          <div className="absolute top-20 left-10 w-72 h-72 bg-gradient-to-r from-blue-400/20 to-purple-500/20 rounded-full blur-3xl animate-float"></div>
-          <div className="absolute bottom-20 right-10 w-96 h-96 bg-gradient-to-r from-emerald-400/15 to-cyan-500/15 rounded-full blur-3xl animate-float-delayed"></div>
+          <div className="absolute top-20 left-10 w-72 h-72 bg-gradient-to-r from-blue-400/20 to-blue-500/20 rounded-full blur-3xl animate-float"></div>
+          <div className="absolute bottom-20 right-10 w-96 h-96 bg-gradient-to-r from-green-400/15 to-blue-500/15 rounded-full blur-3xl animate-float-delayed"></div>
           
           {/* Floating geometric shapes */}
           <div className="absolute top-1/3 left-1/4 w-4 h-4 bg-blue-500/30 rounded-full animate-bounce-slow"></div>
-          <div className="absolute top-2/3 right-1/3 w-6 h-6 bg-purple-500/30 rotate-45 animate-spin-slow"></div>
-          <div className="absolute bottom-1/3 left-2/3 w-3 h-3 bg-emerald-500/30 rounded-full animate-pulse"></div>
+          <div className="absolute top-2/3 right-1/3 w-6 h-6 bg-blue-500/30 rotate-45 animate-spin-slow"></div>
+          <div className="absolute bottom-1/3 left-2/3 w-3 h-3 bg-green-500/30 rounded-full animate-pulse"></div>
           
           {/* Grid pattern overlay */}
           <div className="absolute inset-0 bg-[linear-gradient(rgba(120,119,198,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(120,119,198,0.03)_1px,transparent_1px)] bg-[size:50px_50px]"></div>
@@ -1124,10 +1124,10 @@ const DataMigration = () => {
             
             {/* Enhanced Heading */}
             <h2 className="text-4xl lg:text-6xl font-bold mb-8 tracking-tight">
-              <span className="bg-gradient-to-r from-slate-900 via-slate-700 to-slate-900 dark:from-white dark:via-slate-200 dark:to-white bg-clip-text text-transparent">
+              <span className="dark:from-white dark:via-slate-200 dark:to-white text-slate-900">
                 Our Proven Migration
               </span>
-              <span className="block bg-gradient-to-r from-blue-600 via-purple-600 to-emerald-600 bg-clip-text text-transparent animate-gradient-x">
+              <span className="block text-blue-600">
                 Methodology
               </span>
             </h2>
@@ -1138,7 +1138,7 @@ const DataMigration = () => {
             </p>
             
             {/* Decorative line */}
-            <div className="mt-8 w-32 h-1 bg-gradient-to-r from-blue-500 via-purple-500 to-emerald-500 mx-auto rounded-full"></div>
+            <div className="mt-8 w-32 h-1 bg-gradient-to-r from-blue-500 via-blue-500 to-green-500 mx-auto rounded-full"></div>
           </div>
           
           {/* Enhanced Cards Grid */}
@@ -1152,7 +1152,7 @@ const DataMigration = () => {
                   style={{ animationDelay: `${index * 150}ms` }}
                 >
                   {/* Card background gradient */}
-                  <div className="absolute inset-0 bg-gradient-to-br from-white via-blue-50/30 to-purple-50/30 dark:from-slate-800 dark:via-slate-700/30 dark:to-slate-600/30 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                  <div className="absolute inset-0 bg-gradient-to-br from-white via-blue-50/30 to-blue-50/30 dark:from-slate-800 dark:via-slate-700/30 dark:to-slate-600/30 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
                   
                   {/* Glass morphism effect */}
                   <div className="absolute inset-0 bg-gradient-to-br from-white/40 to-white/10 dark:from-slate-700/40 dark:to-slate-800/10 backdrop-blur-sm border border-white/20 dark:border-slate-600/20 rounded-lg"></div>
@@ -1162,8 +1162,8 @@ const DataMigration = () => {
                   <CardHeader className="relative z-10 pb-4">
                     {/* Enhanced Icon Container */}
                     <div className="relative mb-6">
-                      <div className="p-4 bg-gradient-to-br from-blue-500/10 to-purple-500/10 dark:from-blue-400/20 dark:to-purple-400/20 rounded-xl group-hover:from-blue-500/20 group-hover:to-purple-500/20 transition-all duration-300 group-hover:scale-110 w-fit">
-                        <IconComponent className="w-8 h-8 text-blue-600 dark:text-blue-400 group-hover:text-purple-600 dark:group-hover:text-purple-400 transition-colors duration-300" />
+                      <div className="p-4 dark:from-blue-400/20 dark:to-blue-400/20 rounded-xl transition-all duration-300 group-hover:scale-110 w-fit bg-blue-500/10 group-hover:bg-blue-500/20">
+                        <IconComponent className="w-8 h-8 text-blue-600 dark:text-blue-400 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors duration-300" />
                       </div>
                       {/* Icon glow effect */}
                       <div className="absolute inset-0 bg-blue-500/20 rounded-xl blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
@@ -1184,12 +1184,12 @@ const DataMigration = () => {
                     {/* Process Flow Indicator */}
                     <div className="mt-4 flex items-center gap-2">
                       <div className="w-2 h-2 bg-blue-500 rounded-full"></div>
-                      <div className="flex-1 h-0.5 bg-gradient-to-r from-blue-500/50 to-purple-500/50 rounded-full"></div>
-                      <div className="w-2 h-2 bg-purple-500 rounded-full"></div>
+                      <div className="flex-1 h-0.5 rounded-full bg-blue-500/50"></div>
+                      <div className="w-2 h-2 bg-blue-500 rounded-full"></div>
                     </div>
                     
                     {/* Subtle bottom accent */}
-                    <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-16 h-1 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-16 h-1 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-blue-500"></div>
                   </CardContent>
                   
                   {/* Hover shimmer effect */}
@@ -1211,7 +1211,7 @@ const DataMigration = () => {
                 <span className="text-sm font-medium">Risk Mitigation</span>
               </div>
               <div className="flex items-center gap-2 text-slate-600 dark:text-slate-400">
-                <div className="w-2 h-2 bg-purple-500 rounded-full animate-pulse animation-delay-2"></div>
+                <div className="w-2 h-2 bg-blue-500 rounded-full animate-pulse animation-delay-2"></div>
                 <span className="text-sm font-medium">Proven Methodology</span>
               </div>
             </div>
@@ -1231,17 +1231,17 @@ const DataMigration = () => {
         <div className="container mx-auto px-4 relative z-10">
           <div className="text-center mb-16">
             {/* Enhanced Glass Morphism Badge */}
-            <Badge variant="outline" className="mb-6 px-6 py-3 bg-gradient-to-r from-blue-500/10 via-purple-500/10 to-blue-500/10 backdrop-blur-md border-blue-500/30 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105">
+            <Badge variant="outline" className="mb-6 px-6 py-3 backdrop-blur-md border-blue-500/30 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 bg-blue-500/10">
               <Lightbulb className="w-4 h-4 mr-2 text-blue-600 dark:text-blue-400" />
               <span className="text-blue-700 dark:text-blue-300 font-medium">Migration Strategies</span>
             </Badge>
             
             {/* Enhanced Heading with Gradient */}
             <h2 className="text-4xl lg:text-6xl font-bold mb-8 tracking-tight">
-              <span className="bg-gradient-to-r from-slate-900 via-slate-700 to-slate-900 dark:from-white dark:via-slate-200 dark:to-white bg-clip-text text-transparent">
+              <span className="dark:from-white dark:via-slate-200 dark:to-white text-slate-900">
                 Flexible Migration
               </span>
-              <span className="block bg-gradient-to-r from-blue-600 via-purple-600 to-blue-600 bg-clip-text text-transparent animate-gradient-x">
+              <span className="block text-blue-600">
                 Approaches
               </span>
             </h2>
@@ -1252,7 +1252,7 @@ const DataMigration = () => {
             </p>
             
             {/* Decorative line */}
-            <div className="mt-8 w-32 h-1 bg-gradient-to-r from-blue-500 via-purple-500 to-blue-500 mx-auto rounded-full"></div>
+            <div className="mt-8 w-32 h-1 mx-auto rounded-full bg-blue-500"></div>
           </div>
           
           {/* Enhanced Cards Grid */}
@@ -1283,7 +1283,7 @@ const DataMigration = () => {
               <span className="font-medium">Flexible Strategies</span>
             </div>
             <div className="flex items-center gap-2">
-              <div className="w-2 h-2 bg-purple-500 rounded-full animate-pulse animation-delay-1"></div>
+              <div className="w-2 h-2 bg-blue-500 rounded-full animate-pulse animation-delay-1"></div>
               <span className="font-medium">Business Aligned</span>
             </div>
             <div className="flex items-center gap-2">
@@ -1307,11 +1307,11 @@ const DataMigration = () => {
           <div className="text-center mb-16">
             <Badge variant="outline" className="mb-6 px-4 py-2 bg-background/80 backdrop-blur-sm border-primary/20 hover:border-primary/40 transition-colors duration-300">
               <Building2 className="w-4 h-4 mr-2 text-primary" />
-              <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent font-medium">Industries We Serve</span>
+              <span className="font-medium text-primary">Industries We Serve</span>
             </Badge>
             <h2 className="text-3xl lg:text-5xl font-bold text-foreground mb-6 tracking-wide">
               Specialized Migration
-              <span className="block bg-gradient-to-r from-primary via-primary/80 to-accent bg-clip-text text-transparent">Expertise</span>
+              <span className="block text-primary">Expertise</span>
             </h2>
             <div className="w-24 h-1 bg-gradient-to-r from-primary to-accent mx-auto mb-8 rounded-full"></div>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
@@ -1360,11 +1360,11 @@ const DataMigration = () => {
           <div className="text-center mb-16">
             <Badge variant="outline" className="mb-6 px-4 py-2 bg-background/80 backdrop-blur-sm border-primary/20 hover:border-primary/40 transition-colors duration-300">
               <Award className="w-4 h-4 mr-2 text-primary" />
-              <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent font-medium">Migration Benefits</span>
+              <span className="font-medium text-primary">Migration Benefits</span>
             </Badge>
             <h2 className="text-3xl lg:text-5xl font-bold text-foreground mb-6 tracking-wide">
               Transform Your
-              <span className="block bg-gradient-to-r from-primary via-primary/80 to-accent bg-clip-text text-transparent">Data Infrastructure</span>
+              <span className="block text-primary">Data Infrastructure</span>
             </h2>
             <div className="w-24 h-1 bg-gradient-to-r from-primary to-accent mx-auto mb-8 rounded-full"></div>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
@@ -1415,11 +1415,11 @@ const DataMigration = () => {
           <div className="text-center mb-16">
             <Badge variant="outline" className="mb-6 px-4 py-2 bg-background/80 backdrop-blur-sm border-primary/20 hover:border-primary/40 transition-colors duration-300">
               <Award className="w-4 h-4 mr-2 text-primary" />
-              <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent font-medium">Why Choose ImpTrax</span>
+              <span className="font-medium text-primary">Why Choose ImpTrax</span>
             </Badge>
             <h2 className="text-3xl lg:text-5xl font-bold text-foreground mb-6 tracking-wide">
               Your Trusted Migration
-              <span className="block bg-gradient-to-r from-primary via-primary/80 to-accent bg-clip-text text-transparent">Partner</span>
+              <span className="block text-primary">Partner</span>
             </h2>
             {/* Decorative Line */}
             <div className="w-24 h-1 bg-gradient-to-r from-primary to-accent mx-auto mb-8 rounded-full"></div>

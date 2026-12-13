@@ -208,9 +208,9 @@ const DataWarehouseServices = () => {
       <section className="relative py-24 lg:py-40 overflow-hidden" style={{backgroundColor: '#E0F3FF'}}>
         {/* Background Pattern */}
         <div className="absolute inset-0 opacity-30">
-          <div className="absolute top-20 left-10 w-72 h-72 bg-gradient-to-br from-blue-200/40 to-cyan-200/40 rounded-full blur-3xl"></div>
-          <div className="absolute bottom-20 right-10 w-96 h-96 bg-gradient-to-br from-blue-300/30 to-cyan-300/30 rounded-full blur-3xl"></div>
-          <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-gradient-to-br from-blue-100/20 to-cyan-100/20 rounded-full blur-3xl"></div>
+          <div className="absolute top-20 left-10 w-72 h-72 rounded-full blur-3xl bg-blue-200/40"></div>
+          <div className="absolute bottom-20 right-10 w-96 h-96 rounded-full blur-3xl bg-blue-300/30"></div>
+          <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] rounded-full blur-3xl bg-blue-100/20"></div>
         </div>
         
         {/* Floating Elements */}
@@ -222,7 +222,7 @@ const DataWarehouseServices = () => {
           </div>
           <div className="absolute top-40 right-32 animate-float-delayed">
             <div className="w-12 h-12 bg-white/50 backdrop-blur-sm rounded-xl shadow-lg flex items-center justify-center">
-              <Cloud className="w-6 h-6 text-cyan-600" />
+              <Cloud className="w-6 h-6 text-blue-600" />
             </div>
           </div>
           <div className="absolute bottom-40 left-32 animate-float-slow">
@@ -232,7 +232,7 @@ const DataWarehouseServices = () => {
           </div>
           <div className="absolute bottom-32 right-20 animate-float">
             <div className="w-10 h-10 bg-white/45 backdrop-blur-sm rounded-lg shadow-lg flex items-center justify-center">
-              <BarChart3 className="w-5 h-5 text-cyan-700" />
+              <BarChart3 className="w-5 h-5 text-blue-700" />
             </div>
           </div>
         </div>
@@ -247,9 +247,9 @@ const DataWarehouseServices = () => {
             
             <h1 className="text-5xl lg:text-7xl font-bold text-foreground mb-8 leading-tight">
               <span className="block mb-2">Data Warehouse</span>
-              <span className="bg-gradient-to-r from-blue-600 via-cyan-600 to-blue-700 bg-clip-text text-transparent relative">
+              <span className="relative text-blue-600">
                 Services
-                <div className="absolute -bottom-2 left-0 right-0 h-1 bg-gradient-to-r from-blue-400 to-cyan-400 rounded-full opacity-60"></div>
+                <div className="absolute -bottom-2 left-0 right-0 h-1 rounded-full opacity-60 bg-blue-400"></div>
               </span>
             </h1>
             
@@ -263,7 +263,7 @@ const DataWarehouseServices = () => {
             <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
               <Button 
                 size="lg" 
-                className="bg-gradient-to-r from-blue-600 to-cyan-600 hover:from-blue-700 hover:to-cyan-700 text-white px-8 py-4 text-lg font-semibold shadow-xl hover:shadow-2xl transform hover:scale-105 transition-all duration-300 border-0" 
+                className="hover:from-blue-700 hover:to-blue-700 text-white px-8 py-4 text-lg font-semibold shadow-xl hover:shadow-2xl transform hover:scale-105 transition-all duration-300 border-0 bg-blue-600" 
                 onClick={handleGetConsultationClick}
               >
                 Get Data Warehouse Consultation
@@ -315,7 +315,7 @@ const DataWarehouseServices = () => {
         {/* Background Elements */}
         <div className="absolute inset-0 opacity-40">
           <div className="absolute top-10 left-20 w-32 h-32 bg-blue-200/30 rounded-full blur-2xl animate-float-slow"></div>
-          <div className="absolute bottom-10 right-20 w-40 h-40 bg-cyan-200/30 rounded-full blur-2xl animate-float-delayed"></div>
+          <div className="absolute bottom-10 right-20 w-40 h-40 bg-blue-200/30 rounded-full blur-2xl animate-float-delayed"></div>
           <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-blue-100/20 rounded-full blur-3xl"></div>
         </div>
         
@@ -340,10 +340,10 @@ const DataWarehouseServices = () => {
                     </div>
                     
                     {/* Icon Background */}
-                    <div className="absolute top-4 right-4 w-8 h-8 bg-gradient-to-br from-blue-100 to-cyan-100 rounded-lg opacity-60 group-hover:opacity-80 transition-opacity duration-300"></div>
+                    <div className="absolute top-4 right-4 w-8 h-8 rounded-lg opacity-60 group-hover:opacity-80 transition-opacity duration-300 bg-blue-100"></div>
                     
                     <div className="relative z-10">
-                      <div className="text-4xl lg:text-5xl font-bold bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent mb-3 group-hover:from-blue-700 group-hover:to-cyan-700 transition-all duration-300">
+                      <div className="text-4xl lg:text-5xl font-bold mb-3 group-hover:from-blue-700 group-hover:to-blue-700 transition-all duration-300 text-blue-600">
                         {stat.number}
                       </div>
                       <div className="text-slate-600 font-semibold text-sm lg:text-base leading-tight">
@@ -353,7 +353,7 @@ const DataWarehouseServices = () => {
                       {/* Progress Bar */}
                       <div className="mt-4 h-1 bg-blue-100 rounded-full overflow-hidden">
                         <div 
-                          className="h-full bg-gradient-to-r from-blue-500 to-cyan-500 rounded-full transform origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-1000 ease-out"
+                          className="h-full rounded-full transform origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-1000 ease-out bg-blue-500"
                           style={{ animationDelay: `${index * 200}ms` }}
                         ></div>
                       </div>
@@ -362,7 +362,7 @@ const DataWarehouseServices = () => {
                     {/* Floating Particles */}
                     <div className="absolute inset-0 pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-500">
                       <div className="absolute top-6 left-6 w-1 h-1 bg-blue-400 rounded-full animate-float"></div>
-                      <div className="absolute bottom-8 right-8 w-1.5 h-1.5 bg-cyan-400 rounded-full animate-float-delayed"></div>
+                      <div className="absolute bottom-8 right-8 w-1.5 h-1.5 bg-blue-400 rounded-full animate-float-delayed"></div>
                       <div className="absolute top-12 right-12 w-1 h-1 bg-blue-500 rounded-full animate-float-slow"></div>
                     </div>
                   </div>
@@ -375,7 +375,7 @@ const DataWarehouseServices = () => {
               <div className="inline-flex items-center gap-2 text-sm text-slate-500">
                 <div className="w-8 h-px bg-gradient-to-r from-transparent to-blue-300"></div>
                 <span className="font-medium">Delivering Excellence Since 2001</span>
-                <div className="w-8 h-px bg-gradient-to-l from-transparent to-cyan-300"></div>
+                <div className="w-8 h-px bg-gradient-to-l from-transparent to-blue-300"></div>
               </div>
             </div>
           </div>
@@ -387,7 +387,7 @@ const DataWarehouseServices = () => {
         {/* Background Elements */}
         <div className="absolute inset-0 opacity-30">
           <div className="absolute top-20 left-10 w-40 h-40 bg-blue-100/40 rounded-full blur-3xl animate-float-slow"></div>
-          <div className="absolute bottom-20 right-10 w-32 h-32 bg-cyan-100/40 rounded-full blur-2xl animate-float-delayed"></div>
+          <div className="absolute bottom-20 right-10 w-32 h-32 bg-blue-100/40 rounded-full blur-2xl animate-float-delayed"></div>
           <div className="absolute top-1/3 right-1/4 w-24 h-24 bg-blue-200/30 rounded-full blur-xl animate-float"></div>
         </div>
         
@@ -400,7 +400,7 @@ const DataWarehouseServices = () => {
             
             <h2 className="text-4xl lg:text-5xl font-bold text-slate-800 mb-8 leading-tight">
               Data Warehousing Services
-              <span className="block bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent">
+              <span className="block text-blue-600">
                 We Provide
               </span>
             </h2>
@@ -416,8 +416,8 @@ const DataWarehouseServices = () => {
                 <div className="w-12 h-px bg-gradient-to-r from-transparent to-blue-300"></div>
                 <div className="w-2 h-2 bg-blue-400 rounded-full"></div>
                 <div className="w-8 h-px bg-blue-300"></div>
-                <div className="w-2 h-2 bg-cyan-400 rounded-full"></div>
-                <div className="w-12 h-px bg-gradient-to-l from-transparent to-cyan-300"></div>
+                <div className="w-2 h-2 bg-blue-400 rounded-full"></div>
+                <div className="w-12 h-px bg-gradient-to-l from-transparent to-blue-300"></div>
               </div>
             </div>
           </div>
@@ -435,11 +435,11 @@ const DataWarehouseServices = () => {
                     
                     {/* Background Pattern */}
                     <div className="absolute top-0 right-0 w-20 h-20 opacity-10 group-hover:opacity-20 transition-opacity duration-300">
-                      <div className="w-full h-full bg-gradient-to-br from-blue-200 to-cyan-200 rounded-bl-3xl"></div>
+                      <div className="w-full h-full rounded-bl-3xl bg-blue-200"></div>
                     </div>
                     
                     <div className="relative z-10">
-                      <div className="bg-gradient-to-br from-blue-100 to-cyan-100 w-16 h-16 rounded-2xl flex items-center justify-center mb-8 group-hover:from-blue-200 group-hover:to-cyan-200 transition-all duration-300 group-hover:scale-110 group-hover:rotate-3">
+                      <div className="w-16 h-16 rounded-2xl flex items-center justify-center mb-8 transition-all duration-300 group-hover:scale-110 group-hover:rotate-3 bg-blue-100 group-hover:bg-blue-200">
                         <IconComponent className="w-8 h-8 text-blue-600 group-hover:text-blue-700 transition-colors duration-300" />
                       </div>
                       
@@ -465,7 +465,7 @@ const DataWarehouseServices = () => {
                     {/* Floating Particles */}
                     <div className="absolute inset-0 pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-500">
                       <div className="absolute top-8 right-8 w-1 h-1 bg-blue-400 rounded-full animate-float"></div>
-                      <div className="absolute bottom-12 left-12 w-1.5 h-1.5 bg-cyan-400 rounded-full animate-float-delayed"></div>
+                      <div className="absolute bottom-12 left-12 w-1.5 h-1.5 bg-blue-400 rounded-full animate-float-delayed"></div>
                       <div className="absolute top-16 left-20 w-1 h-1 bg-blue-500 rounded-full animate-float-slow"></div>
                     </div>
                   </div>
@@ -476,8 +476,8 @@ const DataWarehouseServices = () => {
           
           {/* Bottom CTA */}
           <div className="text-center mt-16">
-            <div className="inline-flex items-center gap-3 bg-gradient-to-r from-blue-50 to-cyan-50 border border-blue-200/50 rounded-full px-8 py-4 hover:shadow-lg hover:shadow-blue-100/30 transition-all duration-300 cursor-pointer group">
-              <div className="w-3 h-3 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-full group-hover:scale-110 transition-transform duration-300"></div>
+            <div className="inline-flex items-center gap-3 border border-blue-200/50 rounded-full px-8 py-4 hover:shadow-lg hover:shadow-blue-100/30 transition-all duration-300 cursor-pointer group bg-blue-50">
+              <div className="w-3 h-3 rounded-full group-hover:scale-110 transition-transform duration-300 bg-blue-500"></div>
               <span className="text-slate-700 font-medium">Need a custom solution? Let's discuss your requirements</span>
               <svg className="w-5 h-5 text-blue-600 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
@@ -493,26 +493,26 @@ const DataWarehouseServices = () => {
         <div className="absolute inset-0 opacity-40">
           <div className="absolute top-16 left-16 w-48 h-48 bg-white/30 rounded-full blur-3xl animate-float-slow"></div>
           <div className="absolute bottom-16 right-16 w-36 h-36 bg-blue-200/40 rounded-full blur-2xl animate-float-delayed"></div>
-          <div className="absolute top-1/2 left-1/3 w-28 h-28 bg-cyan-200/30 rounded-full blur-xl animate-float"></div>
+          <div className="absolute top-1/2 left-1/3 w-28 h-28 bg-blue-200/30 rounded-full blur-xl animate-float"></div>
           <div className="absolute bottom-1/3 left-20 w-20 h-20 bg-blue-300/20 rounded-full blur-lg animate-float-slow"></div>
         </div>
         
         {/* Geometric Patterns */}
         <div className="absolute inset-0 opacity-10">
           <div className="absolute top-20 right-20 w-32 h-32 border border-blue-300 rounded-lg rotate-45 animate-float"></div>
-          <div className="absolute bottom-32 left-32 w-24 h-24 border border-cyan-300 rounded-full animate-float-delayed"></div>
+          <div className="absolute bottom-32 left-32 w-24 h-24 border border-blue-300 rounded-full animate-float-delayed"></div>
         </div>
         
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center mb-20">
             <div className="inline-flex items-center gap-2 bg-white/80 backdrop-blur-sm border border-blue-200/60 rounded-full px-6 py-3 mb-8 shadow-lg shadow-blue-100/30">
-              <div className="w-2 h-2 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-full animate-pulse"></div>
+              <div className="w-2 h-2 rounded-full animate-pulse bg-blue-500"></div>
               <span className="text-sm font-semibold text-blue-800">Flexible Infrastructure</span>
             </div>
             
             <h2 className="text-4xl lg:text-5xl font-bold text-slate-800 mb-8 leading-tight">
               Data Warehouse{" "}
-              <span className="bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent">
+              <span className="text-blue-600">
                 Deployment Options
               </span>
             </h2>
@@ -526,12 +526,12 @@ const DataWarehouseServices = () => {
             <div className="flex justify-center mt-10">
               <div className="flex items-center gap-3">
                 <div className="w-16 h-px bg-gradient-to-r from-transparent via-blue-400 to-blue-300"></div>
-                <div className="w-3 h-3 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-full shadow-lg"></div>
+                <div className="w-3 h-3 rounded-full shadow-lg bg-blue-500"></div>
                 <div className="w-12 h-px bg-blue-300"></div>
-                <div className="w-2 h-2 bg-cyan-400 rounded-full"></div>
-                <div className="w-12 h-px bg-cyan-300"></div>
-                <div className="w-3 h-3 bg-gradient-to-r from-cyan-500 to-blue-500 rounded-full shadow-lg"></div>
-                <div className="w-16 h-px bg-gradient-to-l from-transparent via-cyan-400 to-cyan-300"></div>
+                <div className="w-2 h-2 bg-blue-400 rounded-full"></div>
+                <div className="w-12 h-px bg-blue-300"></div>
+                <div className="w-3 h-3 rounded-full shadow-lg bg-blue-500"></div>
+                <div className="w-16 h-px bg-gradient-to-l from-transparent via-blue-400 to-blue-300"></div>
               </div>
             </div>
           </div>
@@ -549,14 +549,14 @@ const DataWarehouseServices = () => {
                     
                     {/* Premium Background Pattern */}
                     <div className="absolute top-0 right-0 w-24 h-24 opacity-10 group-hover:opacity-20 transition-opacity duration-300">
-                      <div className="w-full h-full bg-gradient-to-br from-blue-300 to-cyan-300 rounded-bl-3xl"></div>
+                      <div className="w-full h-full rounded-bl-3xl bg-blue-300"></div>
                     </div>
                     
                     {/* Floating Ring */}
                     <div className="absolute -top-2 -right-2 w-16 h-16 border-2 border-blue-200/30 rounded-full opacity-0 group-hover:opacity-100 transition-all duration-500 group-hover:scale-110"></div>
                     
                     <div className="relative z-10">
-                      <div className="bg-gradient-to-br from-blue-100 to-cyan-100 w-20 h-20 rounded-3xl flex items-center justify-center mb-8 group-hover:from-blue-200 group-hover:to-cyan-200 transition-all duration-300 group-hover:scale-110 group-hover:rotate-6 shadow-lg shadow-blue-100/50">
+                      <div className="w-20 h-20 rounded-3xl flex items-center justify-center mb-8 transition-all duration-300 group-hover:scale-110 group-hover:rotate-6 shadow-lg shadow-blue-100/50 bg-blue-100 group-hover:bg-blue-200">
                         <IconComponent className="w-10 h-10 text-blue-600 group-hover:text-blue-700 transition-colors duration-300" />
                       </div>
                       
@@ -593,9 +593,9 @@ const DataWarehouseServices = () => {
                     {/* Enhanced Floating Particles */}
                     <div className="absolute inset-0 pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-500">
                       <div className="absolute top-10 right-10 w-1.5 h-1.5 bg-blue-400 rounded-full animate-float"></div>
-                      <div className="absolute bottom-16 left-16 w-2 h-2 bg-cyan-400 rounded-full animate-float-delayed"></div>
+                      <div className="absolute bottom-16 left-16 w-2 h-2 bg-blue-400 rounded-full animate-float-delayed"></div>
                       <div className="absolute top-20 left-24 w-1 h-1 bg-blue-500 rounded-full animate-float-slow"></div>
-                      <div className="absolute bottom-24 right-20 w-1.5 h-1.5 bg-cyan-500 rounded-full animate-float"></div>
+                      <div className="absolute bottom-24 right-20 w-1.5 h-1.5 bg-blue-500 rounded-full animate-float"></div>
                     </div>
                   </div>
                 </div>
@@ -606,7 +606,7 @@ const DataWarehouseServices = () => {
           {/* Enhanced Bottom Section */}
           <div className="text-center mt-20">
             <div className="inline-flex items-center gap-4 bg-white/90 backdrop-blur-sm border border-blue-200/60 rounded-full px-10 py-5 hover:shadow-xl hover:shadow-blue-200/40 transition-all duration-300 cursor-pointer group">
-              <div className="w-4 h-4 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-full group-hover:scale-125 transition-transform duration-300 shadow-lg"></div>
+              <div className="w-4 h-4 rounded-full group-hover:scale-125 transition-transform duration-300 shadow-lg bg-blue-500"></div>
               <span className="text-slate-800 font-semibold text-lg">Not sure which option fits? Get personalized recommendations</span>
               <svg className="w-6 h-6 text-blue-600 group-hover:translate-x-2 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
@@ -621,25 +621,25 @@ const DataWarehouseServices = () => {
         {/* Background Elements */}
         <div className="absolute inset-0 opacity-30">
           <div className="absolute top-20 right-20 w-44 h-44 bg-blue-100/40 rounded-full blur-3xl animate-float-slow"></div>
-          <div className="absolute bottom-20 left-20 w-36 h-36 bg-cyan-100/40 rounded-full blur-2xl animate-float-delayed"></div>
+          <div className="absolute bottom-20 left-20 w-36 h-36 bg-blue-100/40 rounded-full blur-2xl animate-float-delayed"></div>
           <div className="absolute top-1/2 right-1/3 w-28 h-28 bg-blue-200/30 rounded-full blur-xl animate-float"></div>
         </div>
         
         {/* Process Flow Lines */}
         <div className="absolute inset-0 opacity-20">
-          <div className="absolute top-1/2 left-1/4 right-1/4 h-px bg-gradient-to-r from-blue-300 via-cyan-300 to-blue-300 transform -translate-y-1/2 hidden lg:block"></div>
+          <div className="absolute top-1/2 left-1/4 right-1/4 h-px transform -translate-y-1/2 hidden lg:block bg-blue-300"></div>
         </div>
         
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center mb-20">
             <div className="inline-flex items-center gap-2 bg-blue-50/80 backdrop-blur-sm border border-blue-200/50 rounded-full px-6 py-3 mb-8">
-              <div className="w-2 h-2 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-full animate-pulse"></div>
+              <div className="w-2 h-2 rounded-full animate-pulse bg-blue-500"></div>
               <span className="text-sm font-semibold text-blue-700">Proven Methodology</span>
             </div>
             
             <h2 className="text-4xl lg:text-5xl font-bold text-slate-800 mb-8 leading-tight">
               Our Data Warehouse{" "}
-              <span className="bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent">
+              <span className="text-blue-600">
                 Implementation Process
               </span>
             </h2>
@@ -655,10 +655,10 @@ const DataWarehouseServices = () => {
                 <div className="w-14 h-px bg-gradient-to-r from-transparent to-blue-300"></div>
                 <div className="w-3 h-3 bg-blue-400 rounded-full shadow-lg"></div>
                 <div className="w-8 h-px bg-blue-300"></div>
-                <div className="w-2 h-2 bg-cyan-400 rounded-full"></div>
-                <div className="w-8 h-px bg-cyan-300"></div>
-                <div className="w-3 h-3 bg-cyan-400 rounded-full shadow-lg"></div>
-                <div className="w-14 h-px bg-gradient-to-l from-transparent to-cyan-300"></div>
+                <div className="w-2 h-2 bg-blue-400 rounded-full"></div>
+                <div className="w-8 h-px bg-blue-300"></div>
+                <div className="w-3 h-3 bg-blue-400 rounded-full shadow-lg"></div>
+                <div className="w-14 h-px bg-gradient-to-l from-transparent to-blue-300"></div>
               </div>
             </div>
           </div>
@@ -670,7 +670,7 @@ const DataWarehouseServices = () => {
                 <div key={index} className="group text-center relative">
                   {/* Connection Line */}
                   {index < implementationSteps.length - 1 && (
-                    <div className="hidden lg:block absolute top-20 left-full w-8 h-px bg-gradient-to-r from-blue-300 to-cyan-300 transform translate-x-0 z-0 opacity-40 group-hover:opacity-60 transition-opacity duration-300"></div>
+                    <div className="hidden lg:block absolute top-20 left-full w-8 h-px transform translate-x-0 z-0 opacity-40 group-hover:opacity-60 transition-opacity duration-300 bg-blue-300"></div>
                   )}
                   
                   <div className="bg-white/90 backdrop-blur-sm border border-blue-100/60 rounded-2xl p-8 h-full hover:shadow-2xl hover:shadow-blue-100/40 transition-all duration-500 hover:border-blue-200/80 hover:bg-white relative overflow-hidden hover:scale-105">
@@ -680,12 +680,12 @@ const DataWarehouseServices = () => {
                     </div>
                     
                     {/* Step Number Background */}
-                    <div className="absolute top-4 right-4 w-8 h-8 bg-gradient-to-br from-blue-100 to-cyan-100 rounded-lg opacity-60 group-hover:opacity-80 transition-opacity duration-300 flex items-center justify-center">
+                    <div className="absolute top-4 right-4 w-8 h-8 rounded-lg opacity-60 group-hover:opacity-80 transition-opacity duration-300 flex items-center justify-center bg-blue-100">
                       <span className="text-xs font-bold text-blue-600">{index + 1}</span>
                     </div>
                     
                     <div className="relative z-10">
-                      <div className="bg-gradient-to-br from-blue-100 to-cyan-100 w-20 h-20 rounded-3xl flex items-center justify-center mx-auto mb-8 group-hover:from-blue-200 group-hover:to-cyan-200 transition-all duration-300 group-hover:scale-110 group-hover:rotate-3 shadow-lg shadow-blue-100/50">
+                      <div className="w-20 h-20 rounded-3xl flex items-center justify-center mx-auto mb-8 transition-all duration-300 group-hover:scale-110 group-hover:rotate-3 shadow-lg shadow-blue-100/50 bg-blue-100 group-hover:bg-blue-200">
                         <IconComponent className="w-10 h-10 text-blue-600 group-hover:text-blue-700 transition-colors duration-300" />
                       </div>
                       
@@ -705,7 +705,7 @@ const DataWarehouseServices = () => {
                       {/* Progress Indicator */}
                       <div className="mt-6 h-1 bg-blue-100 rounded-full overflow-hidden">
                         <div 
-                          className="h-full bg-gradient-to-r from-blue-500 to-cyan-500 rounded-full transform origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-1000 ease-out"
+                          className="h-full rounded-full transform origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-1000 ease-out bg-blue-500"
                           style={{ animationDelay: `${index * 150}ms` }}
                         ></div>
                       </div>
@@ -721,7 +721,7 @@ const DataWarehouseServices = () => {
                     {/* Floating Particles */}
                     <div className="absolute inset-0 pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-500">
                       <div className="absolute top-8 right-8 w-1 h-1 bg-blue-400 rounded-full animate-float"></div>
-                      <div className="absolute bottom-12 left-12 w-1.5 h-1.5 bg-cyan-400 rounded-full animate-float-delayed"></div>
+                      <div className="absolute bottom-12 left-12 w-1.5 h-1.5 bg-blue-400 rounded-full animate-float-delayed"></div>
                       <div className="absolute top-16 left-16 w-1 h-1 bg-blue-500 rounded-full animate-float-slow"></div>
                     </div>
                   </div>
@@ -732,8 +732,8 @@ const DataWarehouseServices = () => {
           
           {/* Process Summary */}
           <div className="text-center mt-20">
-            <div className="inline-flex items-center gap-4 bg-gradient-to-r from-blue-50 to-cyan-50 border border-blue-200/50 rounded-full px-10 py-5 hover:shadow-xl hover:shadow-blue-100/30 transition-all duration-300 cursor-pointer group">
-              <div className="w-4 h-4 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-full group-hover:scale-125 transition-transform duration-300 shadow-lg"></div>
+            <div className="inline-flex items-center gap-4 border border-blue-200/50 rounded-full px-10 py-5 hover:shadow-xl hover:shadow-blue-100/30 transition-all duration-300 cursor-pointer group bg-blue-50">
+              <div className="w-4 h-4 rounded-full group-hover:scale-125 transition-transform duration-300 shadow-lg bg-blue-500"></div>
               <span className="text-slate-800 font-semibold text-lg">Typical implementation: 8-16 weeks from start to production</span>
               <svg className="w-6 h-6 text-blue-600 group-hover:translate-x-2 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
@@ -748,17 +748,17 @@ const DataWarehouseServices = () => {
         {/* Background Elements */}
         <div className="absolute inset-0 opacity-30">
           <div className="absolute top-20 left-20 w-40 h-40 bg-blue-100/40 rounded-full blur-3xl animate-float-slow"></div>
-          <div className="absolute bottom-20 right-20 w-36 h-36 bg-cyan-100/40 rounded-full blur-2xl animate-float-delayed"></div>
+          <div className="absolute bottom-20 right-20 w-36 h-36 bg-blue-100/40 rounded-full blur-2xl animate-float-delayed"></div>
           <div className="absolute top-1/3 right-1/4 w-28 h-28 bg-blue-200/30 rounded-full blur-xl animate-float"></div>
-          <div className="absolute bottom-1/3 left-1/4 w-24 h-24 bg-cyan-200/30 rounded-full blur-lg animate-float-slow"></div>
+          <div className="absolute bottom-1/3 left-1/4 w-24 h-24 bg-blue-200/30 rounded-full blur-lg animate-float-slow"></div>
         </div>
         
         {/* Industry Network Pattern */}
         <div className="absolute inset-0 opacity-10">
           <div className="absolute top-1/4 left-1/4 w-2 h-2 bg-blue-400 rounded-full"></div>
-          <div className="absolute top-1/3 right-1/3 w-1.5 h-1.5 bg-cyan-400 rounded-full"></div>
+          <div className="absolute top-1/3 right-1/3 w-1.5 h-1.5 bg-blue-400 rounded-full"></div>
           <div className="absolute bottom-1/4 right-1/4 w-2 h-2 bg-blue-500 rounded-full"></div>
-          <div className="absolute bottom-1/3 left-1/3 w-1.5 h-1.5 bg-cyan-500 rounded-full"></div>
+          <div className="absolute bottom-1/3 left-1/3 w-1.5 h-1.5 bg-blue-500 rounded-full"></div>
           {/* Connecting lines */}
           <svg className="absolute inset-0 w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
             <path d="M25,25 Q50,15 75,33" stroke="rgb(59 130 246 / 0.2)" strokeWidth="0.1" fill="none" />
@@ -771,13 +771,13 @@ const DataWarehouseServices = () => {
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center mb-20">
             <div className="inline-flex items-center gap-2 bg-white/80 backdrop-blur-sm border border-blue-200/50 rounded-full px-6 py-3 mb-8 shadow-lg shadow-blue-100/30">
-              <div className="w-2 h-2 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-full animate-pulse"></div>
+              <div className="w-2 h-2 rounded-full animate-pulse bg-blue-500"></div>
               <span className="text-sm font-semibold text-blue-700">Cross-Industry Expertise</span>
             </div>
             
             <h2 className="text-4xl lg:text-5xl font-bold text-slate-800 mb-8 leading-tight">
               Industries We{" "}
-              <span className="bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent">
+              <span className="text-blue-600">
                 Serve
               </span>
             </h2>
@@ -796,10 +796,10 @@ const DataWarehouseServices = () => {
                 </div>
                 <div className="w-px h-8 bg-blue-200"></div>
                 <div className="text-center">
-                  <div className="text-2xl font-bold text-cyan-600">8</div>
+                  <div className="text-2xl font-bold text-blue-600">8</div>
                   <div className="text-sm text-slate-600">Industries</div>
                 </div>
-                <div className="w-px h-8 bg-cyan-200"></div>
+                <div className="w-px h-8 bg-blue-200"></div>
                 <div className="text-center">
                   <div className="text-2xl font-bold text-blue-600">500+</div>
                   <div className="text-sm text-slate-600">Projects</div>
@@ -820,7 +820,7 @@ const DataWarehouseServices = () => {
                     </div>
                     
                     {/* Industry Badge */}
-                    <div className="absolute top-4 right-4 w-6 h-6 bg-gradient-to-br from-blue-100 to-cyan-100 rounded-full opacity-60 group-hover:opacity-80 transition-opacity duration-300 flex items-center justify-center">
+                    <div className="absolute top-4 right-4 w-6 h-6 rounded-full opacity-60 group-hover:opacity-80 transition-opacity duration-300 flex items-center justify-center bg-blue-100">
                       <div className="w-2 h-2 bg-blue-500 rounded-full"></div>
                     </div>
                     
@@ -828,7 +828,7 @@ const DataWarehouseServices = () => {
                     <div className="absolute bottom-0 left-0 w-full h-16 bg-gradient-to-t from-blue-50/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                     
                     <div className="relative z-10">
-                      <div className="bg-gradient-to-br from-blue-100 to-cyan-100 w-20 h-20 rounded-3xl flex items-center justify-center mx-auto mb-6 group-hover:from-blue-200 group-hover:to-cyan-200 transition-all duration-300 group-hover:scale-110 group-hover:rotate-3 shadow-lg shadow-blue-100/50">
+                      <div className="w-20 h-20 rounded-3xl flex items-center justify-center mx-auto mb-6 transition-all duration-300 group-hover:scale-110 group-hover:rotate-3 shadow-lg shadow-blue-100/50 bg-blue-100 group-hover:bg-blue-200">
                         <IconComponent className="w-10 h-10 text-blue-600 group-hover:text-blue-700 transition-colors duration-300" />
                       </div>
                       
@@ -851,7 +851,7 @@ const DataWarehouseServices = () => {
                       {/* Progress Bar */}
                       <div className="mt-4 h-1 bg-blue-100 rounded-full overflow-hidden opacity-0 group-hover:opacity-100 transition-opacity duration-500">
                         <div 
-                          className="h-full bg-gradient-to-r from-blue-500 to-cyan-500 rounded-full transform origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-1000 ease-out"
+                          className="h-full rounded-full transform origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-1000 ease-out bg-blue-500"
                           style={{ animationDelay: `${index * 100}ms` }}
                         ></div>
                       </div>
@@ -860,7 +860,7 @@ const DataWarehouseServices = () => {
                     {/* Floating Particles */}
                     <div className="absolute inset-0 pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-500">
                       <div className="absolute top-8 right-8 w-1 h-1 bg-blue-400 rounded-full animate-float"></div>
-                      <div className="absolute bottom-12 left-12 w-1.5 h-1.5 bg-cyan-400 rounded-full animate-float-delayed"></div>
+                      <div className="absolute bottom-12 left-12 w-1.5 h-1.5 bg-blue-400 rounded-full animate-float-delayed"></div>
                       <div className="absolute top-16 left-16 w-1 h-1 bg-blue-500 rounded-full animate-float-slow"></div>
                     </div>
                   </div>
@@ -872,7 +872,7 @@ const DataWarehouseServices = () => {
           {/* Industry Expertise CTA */}
           <div className="text-center mt-20">
             <div className="inline-flex items-center gap-4 bg-white/90 backdrop-blur-sm border border-blue-200/60 rounded-full px-10 py-5 hover:shadow-xl hover:shadow-blue-200/40 transition-all duration-300 cursor-pointer group">
-              <div className="w-4 h-4 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-full group-hover:scale-125 transition-transform duration-300 shadow-lg"></div>
+              <div className="w-4 h-4 rounded-full group-hover:scale-125 transition-transform duration-300 shadow-lg bg-blue-500"></div>
               <span className="text-slate-800 font-semibold text-lg">Don't see your industry? We adapt to any sector's requirements</span>
               <svg className="w-6 h-6 text-blue-600 group-hover:translate-x-2 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
@@ -887,17 +887,17 @@ const DataWarehouseServices = () => {
         {/* Background Elements */}
         <div className="absolute inset-0 opacity-20">
           <div className="absolute top-32 left-32 w-48 h-48 bg-blue-100/50 rounded-full blur-3xl animate-float-slow"></div>
-          <div className="absolute bottom-32 right-32 w-40 h-40 bg-cyan-100/50 rounded-full blur-2xl animate-float-delayed"></div>
+          <div className="absolute bottom-32 right-32 w-40 h-40 bg-blue-100/50 rounded-full blur-2xl animate-float-delayed"></div>
           <div className="absolute top-1/2 left-1/4 w-32 h-32 bg-blue-200/40 rounded-full blur-xl animate-float"></div>
-          <div className="absolute bottom-1/4 right-1/3 w-28 h-28 bg-cyan-200/40 rounded-full blur-lg animate-float-slow"></div>
+          <div className="absolute bottom-1/4 right-1/3 w-28 h-28 bg-blue-200/40 rounded-full blur-lg animate-float-slow"></div>
         </div>
         
         {/* Benefits Network Pattern */}
         <div className="absolute inset-0 opacity-5">
           <div className="absolute top-1/4 left-1/5 w-3 h-3 bg-blue-500 rounded-full"></div>
-          <div className="absolute top-1/3 right-1/4 w-2 h-2 bg-cyan-500 rounded-full"></div>
+          <div className="absolute top-1/3 right-1/4 w-2 h-2 bg-blue-500 rounded-full"></div>
           <div className="absolute bottom-1/3 left-1/3 w-2.5 h-2.5 bg-blue-600 rounded-full"></div>
-          <div className="absolute bottom-1/4 right-1/5 w-2 h-2 bg-cyan-600 rounded-full"></div>
+          <div className="absolute bottom-1/4 right-1/5 w-2 h-2 bg-blue-600 rounded-full"></div>
           {/* Benefit connections */}
           <svg className="absolute inset-0 w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
             <path d="M20,25 Q40,10 60,25 Q80,40 60,55 Q40,70 20,55 Q10,40 20,25" stroke="rgb(59 130 246 / 0.15)" strokeWidth="0.2" fill="none" strokeDasharray="2,2" />
@@ -911,13 +911,13 @@ const DataWarehouseServices = () => {
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center mb-20">
             <div className="inline-flex items-center gap-2 bg-white/90 backdrop-blur-sm border border-blue-200/50 rounded-full px-6 py-3 mb-8 shadow-lg shadow-blue-100/30">
-              <div className="w-2 h-2 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-full animate-pulse"></div>
+              <div className="w-2 h-2 rounded-full animate-pulse bg-blue-500"></div>
               <span className="text-sm font-semibold text-blue-700">Measurable Business Impact</span>
             </div>
             
             <h2 className="text-4xl lg:text-5xl font-bold text-slate-800 mb-8 leading-tight">
               Benefits of{" "}
-              <span className="bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent">
+              <span className="text-blue-600">
                 Data Warehousing
               </span>
             </h2>
@@ -936,10 +936,10 @@ const DataWarehouseServices = () => {
                 </div>
                 <div className="w-px h-8 bg-blue-200"></div>
                 <div className="text-center">
-                  <div className="text-2xl font-bold text-cyan-600">85%</div>
+                  <div className="text-2xl font-bold text-blue-600">85%</div>
                   <div className="text-sm text-slate-600">Better Decisions</div>
                 </div>
-                <div className="w-px h-8 bg-cyan-200"></div>
+                <div className="w-px h-8 bg-blue-200"></div>
                 <div className="text-center">
                   <div className="text-2xl font-bold text-blue-600">60%</div>
                   <div className="text-sm text-slate-600">Time Savings</div>
@@ -960,15 +960,15 @@ const DataWarehouseServices = () => {
                     </div>
                     
                     {/* Benefit Badge */}
-                    <div className="absolute top-4 right-4 w-8 h-8 bg-gradient-to-br from-blue-100 to-cyan-100 rounded-full opacity-60 group-hover:opacity-80 transition-opacity duration-300 flex items-center justify-center">
+                    <div className="absolute top-4 right-4 w-8 h-8 rounded-full opacity-60 group-hover:opacity-80 transition-opacity duration-300 flex items-center justify-center bg-blue-100">
                       <div className="w-2 h-2 bg-blue-500 rounded-full animate-pulse"></div>
                     </div>
                     
                     {/* Background Glow */}
-                    <div className="absolute -top-4 -left-4 w-16 h-16 bg-gradient-to-br from-blue-200/30 to-cyan-200/30 rounded-full blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    <div className="absolute -top-4 -left-4 w-16 h-16 rounded-full blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-blue-200/30"></div>
                     
                     <div className="relative z-10">
-                      <div className="bg-gradient-to-br from-blue-100 to-cyan-100 w-20 h-20 rounded-3xl flex items-center justify-center mx-auto mb-6 group-hover:from-blue-200 group-hover:to-cyan-200 transition-all duration-300 group-hover:scale-110 group-hover:rotate-6 shadow-lg shadow-blue-100/50">
+                      <div className="w-20 h-20 rounded-3xl flex items-center justify-center mx-auto mb-6 transition-all duration-300 group-hover:scale-110 group-hover:rotate-6 shadow-lg shadow-blue-100/50 bg-blue-100 group-hover:bg-blue-200">
                         <IconComponent className="w-10 h-10 text-blue-600 group-hover:text-blue-700 transition-colors duration-300" />
                       </div>
                       
@@ -996,7 +996,7 @@ const DataWarehouseServices = () => {
                           <span>Impact:</span>
                           <div className="flex-1 h-1 bg-blue-100 rounded-full overflow-hidden">
                             <div 
-                              className="h-full bg-gradient-to-r from-blue-500 to-cyan-500 rounded-full transform origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-1000 ease-out"
+                              className="h-full rounded-full transform origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-1000 ease-out bg-blue-500"
                               style={{ animationDelay: `${index * 150}ms` }}
                             ></div>
                           </div>
@@ -1008,9 +1008,9 @@ const DataWarehouseServices = () => {
                     {/* Floating Elements */}
                     <div className="absolute inset-0 pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-500">
                       <div className="absolute top-6 right-6 w-1 h-1 bg-blue-400 rounded-full animate-float"></div>
-                      <div className="absolute bottom-8 left-8 w-1.5 h-1.5 bg-cyan-400 rounded-full animate-float-delayed"></div>
+                      <div className="absolute bottom-8 left-8 w-1.5 h-1.5 bg-blue-400 rounded-full animate-float-delayed"></div>
                       <div className="absolute top-12 left-12 w-1 h-1 bg-blue-500 rounded-full animate-float-slow"></div>
-                      <div className="absolute bottom-16 right-16 w-1 h-1 bg-cyan-500 rounded-full animate-float"></div>
+                      <div className="absolute bottom-16 right-16 w-1 h-1 bg-blue-500 rounded-full animate-float"></div>
                     </div>
                   </div>
                 </div>
@@ -1020,9 +1020,9 @@ const DataWarehouseServices = () => {
           
           {/* Benefits Summary CTA */}
           <div className="text-center mt-20">
-            <div className="max-w-4xl mx-auto bg-gradient-to-r from-blue-50 to-cyan-50 rounded-3xl p-12 border border-blue-200/50 shadow-xl shadow-blue-100/30">
+            <div className="max-w-4xl mx-auto rounded-3xl p-12 border border-blue-200/50 shadow-xl shadow-blue-100/30 bg-blue-50">
               <div className="flex items-center justify-center gap-4 mb-6">
-                <div className="w-12 h-12 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-full flex items-center justify-center shadow-lg">
+                <div className="w-12 h-12 rounded-full flex items-center justify-center shadow-lg bg-blue-500">
                   <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
                   </svg>
@@ -1033,9 +1033,9 @@ const DataWarehouseServices = () => {
                 Join hundreds of companies that have transformed their operations with data warehousing solutions.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <button className="bg-gradient-to-r from-blue-600 to-cyan-600 text-white px-8 py-4 rounded-xl font-semibold hover:from-blue-700 hover:to-cyan-700 transition-all duration-300 shadow-lg hover:shadow-xl hover:scale-105">
+                <a href="/schedule-consultation" className="text-white px-8 py-4 rounded-xl font-semibold transition-all duration-300 shadow-lg hover:shadow-xl hover:scale-105 bg-blue-600 inline-block text-center">
                   Start Your Transformation
-                </button>
+                </a>
                 <button 
                   className="bg-white text-slate-800 px-8 py-4 rounded-xl font-semibold border border-blue-200 hover:bg-blue-50 transition-all duration-300 shadow-lg hover:shadow-xl"
                   onClick={() => navigate('/case-studies')}
@@ -1049,13 +1049,13 @@ const DataWarehouseServices = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-24 lg:py-32 bg-gradient-to-br from-blue-600 via-blue-700 to-cyan-700 relative overflow-hidden">
+      <section className="py-24 lg:py-32 bg-gradient-to-br from-blue-600 via-blue-700 to-blue-700 relative overflow-hidden">
         {/* Background Elements */}
         <div className="absolute inset-0 opacity-20">
           <div className="absolute top-20 left-20 w-64 h-64 bg-white/10 rounded-full blur-3xl animate-float-slow"></div>
-          <div className="absolute bottom-20 right-20 w-48 h-48 bg-cyan-300/20 rounded-full blur-2xl animate-float-delayed"></div>
+          <div className="absolute bottom-20 right-20 w-48 h-48 bg-blue-300/20 rounded-full blur-2xl animate-float-delayed"></div>
           <div className="absolute top-1/2 left-1/3 w-40 h-40 bg-white/15 rounded-full blur-xl animate-float"></div>
-          <div className="absolute bottom-1/3 right-1/4 w-32 h-32 bg-cyan-200/25 rounded-full blur-lg animate-float-slow"></div>
+          <div className="absolute bottom-1/3 right-1/4 w-32 h-32 bg-blue-200/25 rounded-full blur-lg animate-float-slow"></div>
         </div>
         
         {/* Geometric Pattern */}
@@ -1077,7 +1077,7 @@ const DataWarehouseServices = () => {
               <path d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z" />
             </svg>
           </div>
-          <div className="absolute top-1/3 right-1/5 w-6 h-6 bg-cyan-300/30 rounded-full flex items-center justify-center animate-float-delayed">
+          <div className="absolute top-1/3 right-1/5 w-6 h-6 bg-blue-300/30 rounded-full flex items-center justify-center animate-float-delayed">
             <svg className="w-3 h-3 text-white" fill="currentColor" viewBox="0 0 20 20">
               <path fillRule="evenodd" d="M6 2a2 2 0 00-2 2v12a2 2 0 002 2h8a2 2 0 002-2V4a2 2 0 00-2-2H6zm1 2a1 1 0 000 2h6a1 1 0 100-2H7zm6 7a1 1 0 011 1v3a1 1 0 11-2 0v-3a1 1 0 011-1zm-3 3a1 1 0 100 2h.01a1 1 0 100-2H10zm-4 1a1 1 0 011-1h.01a1 1 0 110 2H7a1 1 0 01-1-1zm1-4a1 1 0 100 2h.01a1 1 0 100-2H7zm2 0a1 1 0 100 2h.01a1 1 0 100-2H9zm2 0a1 1 0 100 2h.01a1 1 0 100-2H11z" clipRule="evenodd" />
             </svg>
@@ -1087,7 +1087,7 @@ const DataWarehouseServices = () => {
               <path fillRule="evenodd" d="M3 3a1 1 0 000 2v8a2 2 0 002 2h2.586l-1.293 1.293a1 1 0 101.414 1.414L10 15.414l2.293 2.293a1 1 0 001.414-1.414L12.414 15H15a2 2 0 002-2V5a1 1 0 100-2H3zm11.707 4.707a1 1 0 00-1.414-1.414L10 9.586 8.707 8.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
             </svg>
           </div>
-          <div className="absolute bottom-1/3 right-1/3 w-5 h-5 bg-cyan-200/40 rounded-full animate-float"></div>
+          <div className="absolute bottom-1/3 right-1/3 w-5 h-5 bg-blue-200/40 rounded-full animate-float"></div>
         </div>
         
         <div className="container mx-auto px-4 relative z-10">
@@ -1098,14 +1098,14 @@ const DataWarehouseServices = () => {
               <span className="text-white font-semibold text-lg">Trusted by 500+ Companies Worldwide</span>
               <div className="flex -space-x-2">
                 <div className="w-8 h-8 bg-white/30 rounded-full border-2 border-white/50"></div>
-                <div className="w-8 h-8 bg-cyan-300/40 rounded-full border-2 border-white/50"></div>
+                <div className="w-8 h-8 bg-blue-300/40 rounded-full border-2 border-white/50"></div>
                 <div className="w-8 h-8 bg-blue-300/40 rounded-full border-2 border-white/50"></div>
               </div>
             </div>
             
             <h2 className="text-4xl lg:text-6xl font-bold text-white mb-8 leading-tight">
               Ready to Transform Your{" "}
-              <span className="bg-gradient-to-r from-cyan-300 to-white bg-clip-text text-transparent">
+              <span className="text-blue-300">
                 Data Infrastructure?
               </span>
             </h2>
@@ -1179,7 +1179,7 @@ const DataWarehouseServices = () => {
             <div className="mt-12 pt-8 border-t border-white/20">
               <p className="text-blue-100 text-lg mb-4">Need immediate assistance?</p>
               <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
-                <a href="tel:+1-555-0123" className="flex items-center gap-3 text-white hover:text-cyan-300 transition-colors duration-300">
+                <a href="tel:+1-555-0123" className="flex items-center gap-3 text-white hover:text-blue-300 transition-colors duration-300">
                   <div className="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center">
                     <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
@@ -1188,7 +1188,7 @@ const DataWarehouseServices = () => {
                   <span className="font-semibold text-lg">Call: +1 212.233.0300</span>
                 </a>
                 
-                <a href="mailto:info@imptrax.com" className="flex items-center gap-3 text-white hover:text-cyan-300 transition-colors duration-300">
+                <a href="mailto:info@imptrax.com" className="flex items-center gap-3 text-white hover:text-blue-300 transition-colors duration-300">
                   <div className="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center">
                     <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
@@ -1207,17 +1207,17 @@ const DataWarehouseServices = () => {
         {/* Background Elements */}
         <div className="absolute inset-0 opacity-30">
           <div className="absolute top-20 left-20 w-40 h-40 bg-blue-100/40 rounded-full blur-3xl animate-float-slow"></div>
-          <div className="absolute bottom-20 right-20 w-36 h-36 bg-cyan-100/40 rounded-full blur-2xl animate-float-delayed"></div>
+          <div className="absolute bottom-20 right-20 w-36 h-36 bg-blue-100/40 rounded-full blur-2xl animate-float-delayed"></div>
           <div className="absolute top-1/3 right-1/4 w-28 h-28 bg-blue-200/30 rounded-full blur-xl animate-float"></div>
-          <div className="absolute bottom-1/3 left-1/4 w-24 h-24 bg-cyan-200/30 rounded-full blur-lg animate-float-slow"></div>
+          <div className="absolute bottom-1/3 left-1/4 w-24 h-24 bg-blue-200/30 rounded-full blur-lg animate-float-slow"></div>
         </div>
         
         {/* FAQ Pattern */}
         <div className="absolute inset-0 opacity-5">
           <div className="absolute top-1/4 left-1/4 w-2 h-2 bg-blue-400 rounded-full"></div>
-          <div className="absolute top-1/3 right-1/3 w-1.5 h-1.5 bg-cyan-400 rounded-full"></div>
+          <div className="absolute top-1/3 right-1/3 w-1.5 h-1.5 bg-blue-400 rounded-full"></div>
           <div className="absolute bottom-1/4 right-1/4 w-2 h-2 bg-blue-500 rounded-full"></div>
-          <div className="absolute bottom-1/3 left-1/3 w-1.5 h-1.5 bg-cyan-500 rounded-full"></div>
+          <div className="absolute bottom-1/3 left-1/3 w-1.5 h-1.5 bg-blue-500 rounded-full"></div>
           {/* Question mark pattern */}
           <svg className="absolute inset-0 w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
             <text x="20" y="30" fontSize="8" fill="rgb(59 130 246 / 0.1)" fontFamily="serif">?</text>
@@ -1230,13 +1230,13 @@ const DataWarehouseServices = () => {
           <div className="max-w-4xl mx-auto">
             <div className="text-center mb-20">
               <div className="inline-flex items-center gap-2 bg-white/80 backdrop-blur-sm border border-blue-200/50 rounded-full px-6 py-3 mb-8 shadow-lg shadow-blue-100/30">
-                <div className="w-2 h-2 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-full animate-pulse"></div>
+                <div className="w-2 h-2 rounded-full animate-pulse bg-blue-500"></div>
                 <span className="text-sm font-semibold text-blue-700">Expert Answers</span>
               </div>
               
               <h2 className="text-4xl lg:text-5xl font-bold text-slate-800 mb-8 leading-tight">
                 Frequently Asked{" "}
-                <span className="bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent">
+                <span className="text-blue-600">
                   Questions
                 </span>
               </h2>
@@ -1254,7 +1254,7 @@ const DataWarehouseServices = () => {
                     className="w-full px-8 py-6 text-left flex items-center justify-between hover:bg-blue-50/50 transition-all duration-300 group-hover:bg-blue-50/30"
                   >
                     <div className="flex items-center gap-4">
-                      <div className="w-10 h-10 bg-gradient-to-br from-blue-100 to-cyan-100 rounded-xl flex items-center justify-center group-hover:from-blue-200 group-hover:to-cyan-200 transition-all duration-300">
+                      <div className="w-10 h-10 rounded-xl flex items-center justify-center transition-all duration-300 bg-blue-100 group-hover:bg-blue-200">
                         <svg className="w-5 h-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
                         </svg>
@@ -1301,9 +1301,9 @@ const DataWarehouseServices = () => {
             
             {/* FAQ CTA */}
             <div className="text-center mt-16">
-              <div className="bg-gradient-to-r from-blue-50 to-cyan-50 rounded-3xl p-10 border border-blue-200/50 shadow-xl shadow-blue-100/30">
+              <div className="rounded-3xl p-10 border border-blue-200/50 shadow-xl shadow-blue-100/30 bg-blue-50">
                 <div className="flex items-center justify-center gap-3 mb-6">
-                  <div className="w-10 h-10 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-full flex items-center justify-center shadow-lg">
+                  <div className="w-10 h-10 rounded-full flex items-center justify-center shadow-lg bg-blue-500">
                     <svg className="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
                     </svg>
@@ -1318,7 +1318,7 @@ const DataWarehouseServices = () => {
                 <div className="flex justify-center">
                   <Button 
                     onClick={handleScheduleConsultationClick} 
-                    className="bg-gradient-to-r from-blue-600 to-cyan-600 hover:from-blue-700 hover:to-cyan-700 text-white px-8 py-4 rounded-xl font-semibold transition-all duration-300 shadow-lg hover:shadow-xl hover:scale-105"
+                    className="hover:from-blue-700 hover:to-blue-700 text-white px-8 py-4 rounded-xl font-semibold transition-all duration-300 shadow-lg hover:shadow-xl hover:scale-105 bg-blue-600"
                   >
                     <svg className="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />

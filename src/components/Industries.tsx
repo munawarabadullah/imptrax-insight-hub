@@ -85,7 +85,7 @@ const Industries = () => {
             return (
               <Card key={index} className="group hover:shadow-elegant transition-all duration-300 bg-card border-border hover:border-primary/30">
                 <CardHeader className="text-center space-y-6 pb-8">
-                  <div className="w-20 h-20 bg-gradient-primary rounded-2xl flex items-center justify-center mx-auto group-hover:scale-110 transition-transform">
+                  <div className="w-20 h-20 rounded-2xl flex items-center justify-center mx-auto group-hover:scale-110 transition-transform bg-primary">
                     <IconComponent className="w-10 h-10 text-primary-foreground" />
                   </div>
                   <div>
