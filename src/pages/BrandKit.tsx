@@ -275,9 +275,9 @@ const BrandKit = () => {
                 <CardContent className="space-y-4 p-6">
                   <h3 className="font-semibold text-foreground">Interaction</h3>
                   <div className="flex flex-wrap gap-3">
-                    <Button className="bg-primary text-primary-foreground hover:bg-primary/90">Primary action</Button>
-                    <Button className="bg-accent text-accent-foreground hover:bg-accent/90">Accent action</Button>
-                    <Button variant="outline">Secondary</Button>
+                    <span className="inline-flex h-10 items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground">Primary action</span>
+                    <span className="inline-flex h-10 items-center justify-center rounded-md bg-accent px-4 py-2 text-sm font-medium text-accent-foreground">Accent action</span>
+                    <span className="inline-flex h-10 items-center justify-center rounded-md border border-input bg-background px-4 py-2 text-sm font-medium text-foreground">Secondary</span>
                   </div>
                   <ul className="space-y-2 text-sm text-muted-foreground">
                     <li>One primary action per view.</li>
