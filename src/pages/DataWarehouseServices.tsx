@@ -505,7 +505,7 @@ const DataWarehouseServices = () => {
         
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center mb-20">
-            <div className="inline-flex items-center gap-2 bg-white/80 backdrop-blur-sm border border-blue-200/60 rounded-full px-6 py-3 mb-8 shadow-lg shadow-blue-100/30">
+            <div className="inline-flex items-center gap-2 bg-white/80 backdrop-blur-sm border border-blue-200/60 rounded-full px-6 py-3 mb-8 shadow-lg shadow-blue-100/30 bg-blue-50">
               <div className="w-2 h-2 rounded-full animate-pulse bg-blue-500"></div>
               <span className="text-sm font-semibold text-blue-800">Flexible Infrastructure</span>
             </div>
@@ -770,7 +770,7 @@ const DataWarehouseServices = () => {
         
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center mb-20">
-            <div className="inline-flex items-center gap-2 bg-white/80 backdrop-blur-sm border border-blue-200/50 rounded-full px-6 py-3 mb-8 shadow-lg shadow-blue-100/30">
+            <div className="inline-flex items-center gap-2 bg-white/80 backdrop-blur-sm border border-blue-200/50 rounded-full px-6 py-3 mb-8 shadow-lg shadow-blue-100/30 bg-blue-50">
               <div className="w-2 h-2 rounded-full animate-pulse bg-blue-500"></div>
               <span className="text-sm font-semibold text-blue-700">Cross-Industry Expertise</span>
             </div>
@@ -910,7 +910,7 @@ const DataWarehouseServices = () => {
         
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center mb-20">
-            <div className="inline-flex items-center gap-2 bg-white/90 backdrop-blur-sm border border-blue-200/50 rounded-full px-6 py-3 mb-8 shadow-lg shadow-blue-100/30">
+            <div className="inline-flex items-center gap-2 bg-white/90 backdrop-blur-sm border border-blue-200/50 rounded-full px-6 py-3 mb-8 shadow-lg shadow-blue-100/30 bg-blue-50">
               <div className="w-2 h-2 rounded-full animate-pulse bg-blue-500"></div>
               <span className="text-sm font-semibold text-blue-700">Measurable Business Impact</span>
             </div>
@@ -1229,7 +1229,7 @@ const DataWarehouseServices = () => {
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto">
             <div className="text-center mb-20">
-              <div className="inline-flex items-center gap-2 bg-white/80 backdrop-blur-sm border border-blue-200/50 rounded-full px-6 py-3 mb-8 shadow-lg shadow-blue-100/30">
+              <div className="inline-flex items-center gap-2 bg-white/80 backdrop-blur-sm border border-blue-200/50 rounded-full px-6 py-3 mb-8 shadow-lg shadow-blue-100/30 bg-blue-50">
                 <div className="w-2 h-2 rounded-full animate-pulse bg-blue-500"></div>
                 <span className="text-sm font-semibold text-blue-700">Expert Answers</span>
               </div>

@@ -49,10 +49,7 @@ const Hero = () => {
               <h1 className="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold leading-tight tracking-tight">
                 <span className="block mb-2">Transform Your Business with</span>
                 <span className="block" style={{color: '#B3D9FF'}}>
-                  <span className="relative inline-block">
-                    <span className="absolute inset-0 animate-pulse text-[#B3D9FF]"></span>
-                    <span className="relative z-10 drop-shadow-lg">AI & Automation</span>
-                  </span>
+                  <span className="drop-shadow-lg">AI & Automation</span>
                 </span>
               </h1>
               <p className="text-lg sm:text-xl lg:text-2xl text-primary-foreground/90 leading-relaxed max-w-2xl">

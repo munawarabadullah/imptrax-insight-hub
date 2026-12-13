@@ -379,7 +379,7 @@ const WorkflowOptimization = () => {
           {/* Subtle Background Pattern */}
           <div className="absolute inset-0 opacity-5">
             <div className="absolute inset-0 bg-gradient-to-br from-primary/10 to-accent/10" />
-            <div className="absolute top-10 right-10 w-64 h-64 bg-gradient-to-r from-red-400/20 to-green-400/20 rounded-full blur-3xl animate-pulse" />
+            <div className="absolute top-10 right-10 w-64 h-64 bg-gradient-to-r from-blue-400/20 to-green-400/20 rounded-full blur-3xl animate-pulse" />
           </div>
           
           <div className="container mx-auto px-4 relative">
@@ -398,15 +398,15 @@ const WorkflowOptimization = () => {
               </div>
               <div className="grid md:grid-cols-3 gap-8">
                 {challenges.map((challenge, index) => (
-                  <Card key={index} className="hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 border-l-4 border-red-400/50 hover:border-red-400 group animate-fade-in-up" style={{ animationDelay: `${400 + index * 150}ms` }}>
+                  <Card key={index} className="hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 border-l-4 border-blue-400/50 hover:border-blue-400 group animate-fade-in-up" style={{ animationDelay: `${400 + index * 150}ms` }}>
                     <CardHeader>
                       <CardTitle className="text-xl text-primary group-hover:text-red-600 transition-colors duration-300">{challenge.title}</CardTitle>
                       <CardDescription className="text-base group-hover:text-gray-700 transition-colors duration-300">{challenge.description}</CardDescription>
                     </CardHeader>
                     <CardContent>
-                      <div className="bg-gradient-to-r from-red-50 to-green-50 border-l-4 border-red-400 p-4 rounded-lg group-hover:from-red-100 group-hover:to-green-100 transition-all duration-300">
+                      <div className="bg-gradient-to-r from-blue-50 to-green-50 border-l-4 border-blue-400 p-4 rounded-lg group-hover:from-blue-100 group-hover:to-green-100 transition-all duration-300">
                         <p className="text-sm text-red-700 font-medium flex items-center">
-                          <Shield className="w-4 h-4 mr-2 text-red-500" />
+                          <Shield className="w-4 h-4 mr-2 text-blue-500" />
                           Impact: {challenge.impact}
                         </p>
                       </div>

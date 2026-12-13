@@ -744,7 +744,7 @@ const DataAnalytics = () => {
           <div className="absolute top-10 left-20 w-28 h-28 bg-gradient-to-br from-green-500/30 to-blue-600/30 rounded-full blur-3xl animate-float"></div>
           <div className="absolute bottom-10 right-20 w-36 h-36 bg-gradient-to-br from-blue-500/30 to-blue-600/30 rounded-full blur-3xl animate-float" style={{animationDelay: '3s'}}></div>
           <div className="absolute top-1/3 right-1/4 w-20 h-20 bg-gradient-to-br from-blue-500/30 to-green-600/30 rounded-full blur-2xl animate-float" style={{animationDelay: '1.5s'}}></div>
-          <div className="absolute bottom-1/3 left-1/4 w-24 h-24 bg-gradient-to-br from-green-500/30 to-red-600/30 rounded-full blur-2xl animate-float" style={{animationDelay: '4.5s'}}></div>
+          <div className="absolute bottom-1/3 left-1/4 w-24 h-24 bg-gradient-to-br from-blue-500/30 to-blue-600/30 rounded-full blur-2xl animate-float" style={{animationDelay: '4.5s'}}></div>
         </div>
         
         {/* Gradient Overlay */}

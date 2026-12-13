@@ -327,7 +327,7 @@ const Header = () => {
                         {item.items.map((category, categoryIndex) => (
                           <div key={category.category} className={`relative ${item.title === 'Resources' && categoryIndex > 0 ? 'border-l border-gray-200 pl-6' : ''} ${item.title === 'Industries' ? '' : item.title !== 'Resources' && categoryIndex > 0 ? 'border-l border-gray-200 pl-8' : ''}`}>
                             <div className="rounded-lg p-4 mb-4 border border-blue-100/30 bg-blue-50/50">
-                              <h3 className="font-semibold text-blue-900 mb-1 text-sm uppercase tracking-wide">
+                              <h3 className="font-semibold text-primary mb-1 text-sm uppercase tracking-wide">
                                 {category.category}
                               </h3>
                               <div className="w-8 h-0.5 rounded-full bg-blue-400"></div>

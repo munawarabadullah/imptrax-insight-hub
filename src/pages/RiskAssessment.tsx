@@ -23,7 +23,7 @@ const RiskAssessment = () => {
 
   const riskCategories = [
     {
-      icon: <TrendingUp className="w-8 h-8 text-red-600" />,
+      icon: <TrendingUp className="w-8 h-8 text-green-600" />,
       title: "Market Risk Assessment",
       description: "Comprehensive analysis of market volatility, price fluctuations, and economic exposure",
       features: ["Value-at-Risk (VaR) Modeling", "Stress Testing", "Scenario Analysis", "Market Volatility Tracking"]
@@ -127,24 +127,24 @@ const RiskAssessment = () => {
       <Header />
       
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-red-900 via-red-800 to-green-900 text-white py-24">
+      <section className="relative bg-gradient-to-br from-blue-900 via-blue-800 to-blue-900 text-white py-24">
         <div className="absolute inset-0 bg-black/20"></div>
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
-            <Badge className="mb-6 bg-red-600/20 text-red-200 border-red-400/30">
+            <Badge className="mb-6 bg-green-600/20 text-green-100 border-blue-400/30">
               Risk Assessment Solutions
             </Badge>
             <h1 className="text-5xl md:text-6xl font-bold mb-6 leading-tight">
               Comprehensive <span className="text-green-300">Risk Assessment</span> for Financial Excellence
             </h1>
-            <p className="text-xl md:text-2xl mb-8 text-red-100 leading-relaxed">
+            <p className="text-xl md:text-2xl mb-8 text-blue-100 leading-relaxed">
               Advanced risk management solutions combining regulatory compliance, sophisticated analytics, and real-time monitoring to protect your financial institution from emerging threats and ensure sustainable growth.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button 
                 onClick={() => handleConsultationClick('Explore Risk Solutions')}
                 size="lg" 
-                className="bg-red-600 hover:bg-red-700 text-white px-8 py-4 text-lg"
+                className="bg-green-600 hover:bg-green-700 text-white px-8 py-4 text-lg"
               >
                 Explore Risk Solutions
                 <ArrowRight className="ml-2 w-5 h-5" />
@@ -153,7 +153,7 @@ const RiskAssessment = () => {
                 onClick={() => handleConsultationClick('Schedule Risk Assessment')}
                 size="lg" 
                 variant="outline" 
-                className="border-red-300 text-red-300 hover:bg-red-300 hover:text-red-900 px-8 py-4 text-lg"
+                className="bg-transparent border-blue-300 text-blue-300 hover:bg-blue-300 hover:text-blue-900 px-8 py-4 text-lg"
               >
                 Schedule Risk Assessment
               </Button>
@@ -239,7 +239,7 @@ const RiskAssessment = () => {
                     ))}
                   </div>
                 </div>
-                <div className="bg-gradient-to-br from-red-50 to-green-50 p-8 rounded-2xl">
+                <div className="p-8 rounded-2xl bg-green-50">
                   <h4 className="text-2xl font-bold text-gray-900 mb-6">Risk Assessment Methodologies</h4>
                   <div className="grid grid-cols-1 gap-4">
                     {methodologies.map((methodology, index) => (
@@ -261,7 +261,7 @@ const RiskAssessment = () => {
                     Advanced market risk assessment tools that provide comprehensive analysis of market volatility, price fluctuations, and economic exposure across all asset classes and trading positions.
                   </p>
                   <div className="space-y-6">
-                    <div className="border-l-4 border-red-600 pl-6">
+                    <div className="border-l-4 border-green-600 pl-6">
                       <h4 className="text-xl font-semibold text-gray-900 mb-2">Value-at-Risk Modeling</h4>
                       <p className="text-gray-600">Sophisticated VaR calculations using historical simulation, parametric, and Monte Carlo methods for accurate risk quantification.</p>
                     </div>
@@ -355,8 +355,8 @@ const RiskAssessment = () => {
                     Comprehensive operational risk assessment framework that identifies, measures, and mitigates risks arising from inadequate or failed internal processes, people, systems, or external events.
                   </p>
                   <div className="grid grid-cols-2 gap-4">
-                    <div className="text-center p-4 bg-red-50 rounded-lg">
-                      <AlertTriangle className="w-8 h-8 text-red-600 mx-auto mb-2" />
+                    <div className="text-center p-4 bg-green-50 rounded-lg">
+                      <AlertTriangle className="w-8 h-8 text-green-600 mx-auto mb-2" />
                       <h4 className="font-semibold text-gray-900">Process Risk</h4>
                       <p className="text-sm text-gray-600">Workflow analysis</p>
                     </div>
@@ -377,7 +377,7 @@ const RiskAssessment = () => {
                     </div>
                   </div>
                 </div>
-                <div className="bg-gradient-to-br from-gray-50 to-red-50 p-8 rounded-2xl">
+                <div className="bg-gradient-to-br from-gray-50 to-green-50 p-8 rounded-2xl">
                   <h4 className="text-2xl font-bold text-gray-900 mb-6">Operational Risk Features</h4>
                   <div className="space-y-4">
                     <div className="flex items-center justify-between p-3 bg-white rounded-lg">
@@ -540,7 +540,7 @@ const RiskAssessment = () => {
                 </CardHeader>
                 <CardContent className="space-y-4">
                   <div>
-                    <h4 className="font-semibold text-red-600 mb-2">Challenge</h4>
+                    <h4 className="font-semibold text-green-600 mb-2">Challenge</h4>
                     <p className="text-gray-600 text-sm">{framework.challenge}</p>
                   </div>
                   <div>
@@ -577,8 +577,8 @@ const RiskAssessment = () => {
           
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
             <div className="text-center">
-              <div className="bg-red-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-                <Shield className="w-8 h-8 text-red-600" />
+              <div className="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Shield className="w-8 h-8 text-green-600" />
               </div>
               <h3 className="text-xl font-bold text-gray-900 mb-2">Enhanced Protection</h3>
               <p className="text-gray-600">Comprehensive risk identification and mitigation strategies that protect against financial losses and regulatory penalties.</p>
@@ -609,17 +609,17 @@ const RiskAssessment = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-gradient-to-r from-red-600 to-green-600 text-white">
+      <section className="py-20 text-white bg-green-600">
         <div className="container mx-auto px-4 text-center">
           <h2 className="text-4xl font-bold mb-6">Ready to Transform Your Risk Management?</h2>
-          <p className="text-xl mb-8 max-w-3xl mx-auto text-red-100">
+          <p className="text-xl mb-8 max-w-3xl mx-auto text-blue-100">
             Partner with ImpTrax to implement comprehensive risk assessment solutions that protect your institution, ensure regulatory compliance, and drive sustainable growth in today's complex financial landscape.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button 
               onClick={() => handleConsultationClick('Schedule Risk Assessment')}
               size="lg" 
-              className="bg-white text-red-600 hover:bg-red-50 px-8 py-4 text-lg"
+              className="bg-white text-green-600 hover:bg-green-50 px-8 py-4 text-lg"
             >
               Schedule Risk Assessment
               <ArrowRight className="ml-2 w-5 h-5" />

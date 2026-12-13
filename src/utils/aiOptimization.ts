@@ -235,8 +235,12 @@ export const optimizeContentForAI = (content: string) => {
 
 // Initialize AI optimization
 export const initializeAIOptimization = () => {
-  // Add AI-specific meta tags
+  // Add AI-specific meta tags (static, site-wide). Per-page structured data is
+  // owned by RouteSEO and the Intelligence Hub pages, so no TechArticle is
+  // injected here: a one-time injection would stay stale across route changes.
   Object.entries(AI_CRAWLER_OPTIMIZATION.aiMetaTags).forEach(([name, content]) => {
+    const existing = document.head.querySelector(`meta[name="${name}"]`);
+    if (existing) return;
     const meta = document.createElement('meta');
     meta.name = name;
     meta.content = content;

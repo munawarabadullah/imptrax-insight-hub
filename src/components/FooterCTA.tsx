@@ -31,7 +31,7 @@ const FooterCTA = () => {
           <Sparkles className="w-8 h-8 text-green-300" />
         </div>
         <div className="absolute bottom-32 left-1/3 opacity-20 animate-float-delayed">
-          <Zap className="w-6 h-6 text-blue-300" />
+          <Zap className="w-6 h-6 text-blue-400" />
         </div>
         <div className="absolute top-1/3 right-20 opacity-20 animate-bounce-slow">
           <TrendingUp className="w-7 h-7 text-green-300" />
@@ -78,7 +78,7 @@ const FooterCTA = () => {
               <Button 
                 variant="accent" 
                 size="xl"
-                className="group bg-white text-blue-600 hover:bg-blue-50 border-0 shadow-2xl hover:shadow-white/25 transform hover:scale-105 transition-all duration-300 px-8 py-4"
+                className="group bg-white text-primary hover:bg-white/90 border-0 shadow-2xl hover:shadow-white/25 transform hover:scale-105 transition-all duration-300 px-8 py-4"
                 onClick={handleConsultationClick}
               >
                 <span className="flex items-center text-lg font-semibold">
@@ -89,7 +89,7 @@ const FooterCTA = () => {
               <Button 
                 variant="outline" 
                 size="xl"
-                className="bg-transparent group border-2 border-white/30 text-white hover:bg-white hover:text-blue-600 hover:border-white backdrop-blur-sm transition-all duration-300 px-8 py-4"
+                className="bg-transparent group border-2 border-white/40 text-white hover:bg-white hover:text-primary hover:border-white backdrop-blur-sm transition-all duration-300 px-8 py-4"
                 onClick={handleCaseStudiesClick}
               >
                 <span className="flex items-center text-lg font-semibold">
