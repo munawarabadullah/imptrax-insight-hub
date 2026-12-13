@@ -524,7 +524,7 @@ const InvestmentManagement = () => {
               </Button>
             </a>
             <a href="/schedule-consultation">
-              <Button size="lg" variant="outline" className="border-gray-700 text-gray-700 hover:bg-gray-700 hover:text-white">
+              <Button size="lg" variant="outline" className="bg-transparent border-white text-white hover:bg-white hover:text-blue-700">
                 Contact Sales
               </Button>
             </a>
