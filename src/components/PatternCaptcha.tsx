@@ -86,16 +86,16 @@ export const PatternCaptcha = ({ onVerify, className }: PatternCaptchaProps) => 
 
   return (
     <div className={cn("p-6 border border-input rounded-lg bg-card", className)}>
-      <div className="text-center mb-4">
-        <h3 className="text-lg font-semibold text-foreground mb-2">
+      <div className="text-center mb-4 ">
+        <h3 className="text-lg font-semibold text-foreground mb-2 ">
           Security Verification
         </h3>
-        <p className="text-sm text-muted-foreground">
-          Click all the <span className="font-bold uppercase text-green-600">{targetColor}</span> squares
+        <p className="text-sm text-muted-foreground ">
+          Click all the <span className="font-bold uppercase text-green-600 ">{targetColor}</span> squares
         </p>
       </div>
 
-      <div className="grid grid-cols-4 gap-2 mb-4 max-w-48 mx-auto">
+      <div className="grid grid-cols-4 gap-2 mb-4 max-w-48 mx-auto ">
         {grid.map((square) => (
           <button
             key={square.id}
@@ -112,7 +112,7 @@ export const PatternCaptcha = ({ onVerify, className }: PatternCaptchaProps) => 
         ))}
       </div>
 
-      <div className="text-center">
+      <div className="text-center ">
         {!showResult ? (
           <button
             type="button"
@@ -122,24 +122,24 @@ export const PatternCaptcha = ({ onVerify, className }: PatternCaptchaProps) => 
             Verify
           </button>
         ) : (
-          <div className="flex items-center justify-center gap-2">
+          <div className="flex items-center justify-center gap-2 ">
             {isVerified ? (
               <>
-                <div className="w-5 h-5 bg-green-500 rounded-full flex items-center justify-center">
-                  <svg className="w-3 h-3 text-white" fill="currentColor" viewBox="0 0 20 20">
-                    <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
+                <div className="w-5 h-5 bg-green-500 rounded-full flex items-center justify-center ">
+                  <svg className="w-3 h-3 text-white " fill="currentColor " viewBox="0 0 20 20 ">
+                    <path fillRule="evenodd " d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z " clipRule="evenodd " />
                   </svg>
                 </div>
-                <span className="text-green-600 text-sm font-medium">Verified!</span>
+                <span className="text-green-600 text-sm font-medium ">Verified!</span>
               </>
             ) : (
               <>
-                <div className="w-5 h-5 bg-red-500 rounded-full flex items-center justify-center">
-                  <svg className="w-3 h-3 text-white" fill="currentColor" viewBox="0 0 20 20">
-                    <path fillRule="evenodd" d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z" clipRule="evenodd" />
+                <div className="w-5 h-5 bg-red-500 rounded-full flex items-center justify-center ">
+                  <svg className="w-3 h-3 text-white " fill="currentColor " viewBox="0 0 20 20 ">
+                    <path fillRule="evenodd " d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z " clipRule="evenodd " />
                   </svg>
                 </div>
-                <span className="text-red-600 text-sm font-medium">Try again...</span>
+                <span className="text-red-600 text-sm font-medium ">Try again...</span>
               </>
             )}
           </div>

@@ -76,11 +76,11 @@ export const SEOSummary: React.FC<SEOSummaryProps> = ({
   const getIssueIcon = (type: string) => {
     switch (type) {
       case 'error':
-        return <AlertCircle className="h-4 w-4 text-red-500" />;
+        return <AlertCircle className="h-4 w-4 text-red-500 " />;
       case 'warning':
-        return <AlertCircle className="h-4 w-4 text-yellow-500" />;
+        return <AlertCircle className="h-4 w-4 text-yellow-500 " />;
       default:
-        return <Info className="h-4 w-4 text-blue-500" />;
+        return <Info className="h-4 w-4 text-blue-500 " />;
     }
   };
 
@@ -92,7 +92,7 @@ export const SEOSummary: React.FC<SEOSummaryProps> = ({
           <CardDescription>Click to run SEO audit</CardDescription>
         </CardHeader>
         <CardContent>
-          <Button onClick={runAudit} className="w-full">
+          <Button onClick={runAudit} className="w-full ">
             Run SEO Audit
           </Button>
         </CardContent>
@@ -101,17 +101,17 @@ export const SEOSummary: React.FC<SEOSummaryProps> = ({
   }
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-6 ">
       {/* Main Score Card */}
       <Card>
-        <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
+        <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2 ">
           <div>
             <CardTitle>SEO Score</CardTitle>
             <CardDescription>
               {lastUpdated && `Last updated: ${lastUpdated.toLocaleTimeString()}`}
             </CardDescription>
           </div>
-          <div className="flex items-center space-x-2">
+          <div className="flex items-center space-x-2 ">
             <Button
               variant="outline"
               size="sm"
@@ -126,20 +126,20 @@ export const SEOSummary: React.FC<SEOSummaryProps> = ({
                 size="sm"
                 onClick={downloadReport}
               >
-                <Download className="h-4 w-4" />
+                <Download className="h-4 w-4 " />
               </Button>
             )}
           </div>
         </CardHeader>
         <CardContent>
           {loading ? (
-            <div className="flex items-center justify-center py-8">
-              <RefreshCw className="h-8 w-8 animate-spin" />
-              <span className="ml-2">Running SEO audit...</span>
+            <div className="flex items-center justify-center py-8 ">
+              <RefreshCw className="h-8 w-8 animate-spin " />
+              <span className="ml-2 ">Running SEO audit...</span>
             </div>
           ) : auditResult ? (
-            <div className="space-y-4">
-              <div className="flex items-center justify-between">
+            <div className="space-y-4 ">
+              <div className="flex items-center justify-between ">
                 <div className="text-3xl font-bold ${getScoreColor(auditResult.score)}">
                   {auditResult.score}/100
                 </div>
@@ -148,7 +148,7 @@ export const SEOSummary: React.FC<SEOSummaryProps> = ({
                    auditResult.score >= 70 ? 'Good' : 'Needs Improvement'}
                 </Badge>
               </div>
-              <Progress value={auditResult.score} className="w-full" />
+              <Progress value={auditResult.score} className="w-full " />
             </div>
           ) : null}
         </CardContent>
@@ -162,19 +162,19 @@ export const SEOSummary: React.FC<SEOSummaryProps> = ({
             <CardDescription>SEO issues that need attention</CardDescription>
           </CardHeader>
           <CardContent>
-            <div className="space-y-3">
+            <div className="space-y-3 ">
               {auditResult.issues.slice(0, showDetails ? undefined : 5).map((issue, index) => (
-                <div key={index} className="flex items-start space-x-3 p-3 rounded-lg border">
+                <div key={index} className="flex items-start space-x-3 p-3 rounded-lg border ">
                   {getIssueIcon(issue.type)}
-                  <div className="flex-1">
-                    <div className="flex items-center space-x-2">
-                      <span className="font-medium">{issue.message}</span>
-                      <Badge variant="outline" className="text-xs">
+                  <div className="flex-1 ">
+                    <div className="flex items-center space-x-2 ">
+                      <span className="font-medium ">{issue.message}</span>
+                      <Badge variant="outline" className="text-xs ">
                         {issue.impact}
                       </Badge>
                     </div>
                     {issue.element && (
-                      <p className="text-sm text-muted-foreground mt-1">
+                      <p className="text-sm text-muted-foreground mt-1 ">
                         Element: {issue.element}
                       </p>
                     )}
@@ -182,7 +182,7 @@ export const SEOSummary: React.FC<SEOSummaryProps> = ({
                 </div>
               ))}
               {!showDetails && auditResult.issues.length > 5 && (
-                <p className="text-sm text-muted-foreground text-center">
+                <p className="text-sm text-muted-foreground text-center ">
                   +{auditResult.issues.length - 5} more issues
                 </p>
               )}
@@ -199,15 +199,15 @@ export const SEOSummary: React.FC<SEOSummaryProps> = ({
             <CardDescription>Suggestions to improve SEO performance</CardDescription>
           </CardHeader>
           <CardContent>
-            <div className="space-y-2">
+            <div className="space-y-2 ">
               {auditResult.recommendations.slice(0, showDetails ? undefined : 3).map((rec, index) => (
-                <div key={index} className="flex items-start space-x-3">
-                  <CheckCircle className="h-4 w-4 text-green-500 mt-0.5 flex-shrink-0" />
-                  <span className="text-sm">{rec}</span>
+                <div key={index} className="flex items-start space-x-3 ">
+                  <CheckCircle className="h-4 w-4 text-green-500 mt-0.5 flex-shrink-0 " />
+                  <span className="text-sm ">{rec}</span>
                 </div>
               ))}
               {!showDetails && auditResult.recommendations.length > 3 && (
-                <p className="text-sm text-muted-foreground text-center">
+                <p className="text-sm text-muted-foreground text-center ">
                   +{auditResult.recommendations.length - 3} more recommendations
                 </p>
               )}
@@ -218,27 +218,27 @@ export const SEOSummary: React.FC<SEOSummaryProps> = ({
 
       {/* Technical Details */}
       {showDetails && auditResult && (
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 ">
           <Card>
-            <CardHeader className="pb-3">
-              <CardTitle className="text-sm">Technical SEO</CardTitle>
+            <CardHeader className="pb-3 ">
+              <CardTitle className="text-sm ">Technical SEO</CardTitle>
             </CardHeader>
-            <CardContent className="space-y-2">
-              <div className="flex justify-between text-sm">
+            <CardContent className="space-y-2 ">
+              <div className="flex justify-between text-sm ">
                 <span>Internal Links:</span>
-                <span className="font-medium">{auditResult.technicalSEO.internalLinks}</span>
+                <span className="font-medium ">{auditResult.technicalSEO.internalLinks}</span>
               </div>
-              <div className="flex justify-between text-sm">
+              <div className="flex justify-between text-sm ">
                 <span>External Links:</span>
-                <span className="font-medium">{auditResult.technicalSEO.externalLinks}</span>
+                <span className="font-medium ">{auditResult.technicalSEO.externalLinks}</span>
               </div>
-              <div className="flex justify-between text-sm">
+              <div className="flex justify-between text-sm ">
                 <span>Images:</span>
-                <span className="font-medium">{auditResult.technicalSEO.images.totalImages}</span>
+                <span className="font-medium ">{auditResult.technicalSEO.images.totalImages}</span>
               </div>
-              <div className="flex justify-between text-sm">
+              <div className="flex justify-between text-sm ">
                 <span>Structured Data:</span>
-                <span className="font-medium">
+                <span className="font-medium ">
                   {auditResult.technicalSEO.structuredData.hasStructuredData ? '✓' : '✗'}
                 </span>
               </div>
@@ -246,44 +246,44 @@ export const SEOSummary: React.FC<SEOSummaryProps> = ({
           </Card>
 
           <Card>
-            <CardHeader className="pb-3">
-              <CardTitle className="text-sm">Content SEO</CardTitle>
+            <CardHeader className="pb-3 ">
+              <CardTitle className="text-sm ">Content SEO</CardTitle>
             </CardHeader>
-            <CardContent className="space-y-2">
-              <div className="flex justify-between text-sm">
+            <CardContent className="space-y-2 ">
+              <div className="flex justify-between text-sm ">
                 <span>Word Count:</span>
-                <span className="font-medium">{auditResult.contentSEO.wordCount}</span>
+                <span className="font-medium ">{auditResult.contentSEO.wordCount}</span>
               </div>
-              <div className="flex justify-between text-sm">
+              <div className="flex justify-between text-sm ">
                 <span>Readability:</span>
-                <span className="font-medium">{auditResult.contentSEO.readabilityScore.toFixed(1)}</span>
+                <span className="font-medium ">{auditResult.contentSEO.readabilityScore.toFixed(1)}</span>
               </div>
-              <div className="flex justify-between text-sm">
+              <div className="flex justify-between text-sm ">
                 <span>Content Quality:</span>
-                <span className="font-medium">{auditResult.contentSEO.contentQuality.toFixed(1)}</span>
+                <span className="font-medium ">{auditResult.contentSEO.contentQuality.toFixed(1)}</span>
               </div>
             </CardContent>
           </Card>
 
           <Card>
-            <CardHeader className="pb-3">
-              <CardTitle className="text-sm">Performance</CardTitle>
+            <CardHeader className="pb-3 ">
+              <CardTitle className="text-sm ">Performance</CardTitle>
             </CardHeader>
-            <CardContent className="space-y-2">
-              <div className="flex justify-between text-sm">
+            <CardContent className="space-y-2 ">
+              <div className="flex justify-between text-sm ">
                 <span>Page Size:</span>
-                <span className="font-medium">
+                <span className="font-medium ">
                   {Math.round(auditResult.performanceSEO.pageSize / 1024)}KB
                 </span>
               </div>
-              <div className="flex justify-between text-sm">
+              <div className="flex justify-between text-sm ">
                 <span>Resources:</span>
-                <span className="font-medium">{auditResult.performanceSEO.resourceCount}</span>
+                <span className="font-medium ">{auditResult.performanceSEO.resourceCount}</span>
               </div>
               {auditResult.performanceSEO.coreWebVitals.ttfb && (
-                <div className="flex justify-between text-sm">
+                <div className="flex justify-between text-sm ">
                   <span>TTFB:</span>
-                  <span className="font-medium">
+                  <span className="font-medium ">
                     {Math.round(auditResult.performanceSEO.coreWebVitals.ttfb)}ms
                   </span>
                 </div>

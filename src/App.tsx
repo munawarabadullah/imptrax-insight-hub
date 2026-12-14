@@ -108,9 +108,11 @@ const App = () => (
           <Route path="/ai-driven-transformation" element={<AIDrivenTransformation />} />
           <Route path="/real-estate-market-analysis" element={<RealEstateMarketAnalysis />} />
           <Route path="/real-estate-investment-analysis" element={<RealEstateInvestmentAnalysis />} />
-          <Route path="/real-estate-Property-Analysis-With-AI" element={<RealEstatePropertyAnalysisWithAI />} />
+          <Route path="/real-estate-property-analysis-with-ai" element={<RealEstatePropertyAnalysisWithAI />} />
+          <Route path="/real-estate-Property-Analysis-With-AI" element={<Navigate to="/real-estate-property-analysis-with-ai" replace />} />
           <Route path="/software-development-services" element={<SoftwareDevelopmentServices />} />
-          <Route path="/ai-pluse/ai-prompts-library" element={<AIPromptLibrary />} />
+          <Route path="/ai-plus/ai-prompts-library" element={<AIPromptLibrary />} />
+          <Route path="/ai-pluse/ai-prompts-library" element={<Navigate to="/ai-plus/ai-prompts-library" replace />} />
           <Route path="/clients" element={<Clients />} />
           <Route path="/leadership" element={<Leadership />} />
           <Route path="/our-history" element={<OurHistory />} />

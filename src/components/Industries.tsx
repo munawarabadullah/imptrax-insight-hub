@@ -67,57 +67,57 @@ const Industries = () => {
   ];
 
   return (
-    <section className="py-20 bg-background">
-      <div className="container mx-auto px-4">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl lg:text-5xl font-bold text-foreground mb-6">
+    <section className="py-20 bg-background ">
+      <div className="container mx-auto px-4 ">
+        <div className="text-center mb-16 ">
+          <h2 className="text-4xl lg:text-5xl font-bold text-foreground mb-6 ">
             Industry-Specific Solutions
           </h2>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
+          <p className="text-xl text-muted-foreground max-w-3xl mx-auto ">
             Deep domain expertise across key industries, delivering tailored AI and automation solutions 
             that address unique challenges and drive measurable results.
           </p>
         </div>
 
-        <div className="grid lg:grid-cols-3 gap-8">
+        <div className="grid lg:grid-cols-3 gap-8 ">
           {industries.map((industry, index) => {
             const IconComponent = industry.icon;
             return (
-              <Card key={index} className="group hover:shadow-elegant transition-all duration-300 bg-card border-border hover:border-primary/30">
-                <CardHeader className="text-center space-y-6 pb-8">
-                  <div className="w-20 h-20 rounded-2xl flex items-center justify-center mx-auto group-hover:scale-110 transition-transform bg-primary">
-                    <IconComponent className="w-10 h-10 text-primary-foreground" />
+              <Card key={index} className="group hover:shadow-elegant transition-all duration-300 bg-card border-border hover:border-primary/30 ">
+                <CardHeader className="text-center space-y-6 pb-8 ">
+                  <div className="w-20 h-20 rounded-2xl flex items-center justify-center mx-auto group-hover:scale-105 transition-transform bg-primary ">
+                    <IconComponent className="w-10 h-10 text-primary-foreground " />
                   </div>
                   <div>
-                    <CardTitle className="text-2xl font-bold text-foreground mb-3">
+                    <CardTitle className="text-2xl font-bold text-foreground mb-3 ">
                       {industry.title}
                     </CardTitle>
-                    <p className="text-muted-foreground leading-relaxed">
+                    <p className="text-muted-foreground leading-relaxed ">
                       {industry.description}
                     </p>
                   </div>
                   
                   {/* Stats */}
-                  <div className="grid grid-cols-2 gap-4 pt-4 border-t border-border">
-                    <div className="text-center">
-                      <div className="text-2xl font-bold text-primary">{industry.stats.projects}</div>
-                      <div className="text-sm text-muted-foreground">Projects</div>
+                  <div className="grid grid-cols-2 gap-4 pt-4 border-t border-border ">
+                    <div className="text-center ">
+                      <div className="text-2xl font-bold text-primary ">{industry.stats.projects}</div>
+                      <div className="text-sm text-muted-foreground ">Projects</div>
                     </div>
-                    <div className="text-center">
-                      <div className="text-2xl font-bold text-accent">+{industry.stats.efficiency}</div>
-                      <div className="text-sm text-muted-foreground">Efficiency</div>
+                    <div className="text-center ">
+                      <div className="text-2xl font-bold text-accent ">+{industry.stats.efficiency}</div>
+                      <div className="text-sm text-muted-foreground ">Efficiency</div>
                     </div>
                   </div>
                 </CardHeader>
                 
-                <CardContent className="space-y-6">
+                <CardContent className="space-y-6 ">
                   <div>
-                    <h4 className="font-semibold text-foreground mb-4">Key Solutions</h4>
-                    <div className="grid grid-cols-2 gap-2">
+                    <h4 className="font-semibold text-foreground mb-4 ">Key Solutions</h4>
+                    <div className="grid grid-cols-2 gap-2 ">
                       {industry.solutions.map((solution, solutionIndex) => (
-                        <div key={solutionIndex} className="flex items-center text-sm text-muted-foreground">
-                          <div className="w-2 h-2 bg-accent rounded-full mr-2 flex-shrink-0"></div>
-                          <span className="leading-tight">{solution}</span>
+                        <div key={solutionIndex} className="flex items-center text-sm text-muted-foreground ">
+                          <div className="w-2 h-2 bg-accent rounded-full mr-2 flex-shrink-0 "></div>
+                          <span className="leading-tight ">{solution}</span>
                         </div>
                       ))}
                     </div>
@@ -136,8 +136,8 @@ const Industries = () => {
           })}
         </div>
 
-        <div className="text-center mt-16">
-          <p className="text-lg text-muted-foreground mb-8">
+        <div className="text-center mt-16 ">
+          <p className="text-lg text-muted-foreground mb-8 ">
             Ready to transform your industry with cutting-edge technology?
           </p>
           <Button 

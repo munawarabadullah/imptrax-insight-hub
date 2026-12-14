@@ -69,9 +69,7 @@ export default {
 				sm: 'calc(var(--radius) - 4px)'
 			},
 			backgroundImage: {
-				'gradient-primary': 'var(--gradient-primary)',
 				'gradient-hero': 'var(--gradient-hero)',
-				'gradient-light': 'var(--gradient-light)',
 			},
 			boxShadow: {
 				'corporate': 'var(--shadow-corporate)',

@@ -33,7 +33,7 @@ const rolePermissions: RolePermissions = {
   'Executive': {
     description: 'High-level business access with strategic oversight',
     permissions: ['Read', 'Write', 'Strategic Reports', 'Executive Dashboard'],
-    color: 'bg-purple-500',
+    color: 'bg-primary',
     hierarchy: 4
   },
   'Director': {
@@ -105,12 +105,12 @@ const RoleManagement = () => {
 
   if (loading) {
     return (
-      <div className="space-y-6">
-        <div className="animate-pulse">
-          <div className="h-8 bg-gray-200 rounded w-1/4 mb-4"></div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+      <div className="space-y-6 ">
+        <div className="animate-pulse ">
+          <div className="h-8 bg-gray-200 rounded w-1/4 mb-4 "></div>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 ">
             {[1, 2, 3, 4, 5].map(i => (
-              <div key={i} className="h-32 bg-gray-200 rounded"></div>
+              <div key={i} className="h-32 bg-gray-200 rounded "></div>
             ))}
           </div>
         </div>
@@ -119,11 +119,11 @@ const RoleManagement = () => {
   }
 
   return (
-    <div className="space-y-6">
-      <div className="flex items-center justify-between">
-        <div className="flex items-center space-x-2">
-          <Shield className="w-6 h-6 text-blue-600" />
-          <h2 className="text-2xl font-bold text-gray-900">Role Management</h2>
+    <div className="space-y-6 ">
+      <div className="flex items-center justify-between ">
+        <div className="flex items-center space-x-2 ">
+          <Shield className="w-6 h-6 text-blue-600 " />
+          <h2 className="text-2xl font-bold text-gray-900 ">Role Management</h2>
         </div>
         <Button 
           onClick={handleRefresh} 
@@ -137,44 +137,44 @@ const RoleManagement = () => {
       </div>
 
       {/* Role Statistics */}
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6 ">
         <Card>
-          <CardContent className="p-6">
-            <div className="flex items-center justify-between">
+          <CardContent className="p-6 ">
+            <div className="flex items-center justify-between ">
               <div>
-                <p className="text-sm font-medium text-gray-600">Total Users</p>
-                <p className="text-2xl font-bold text-gray-900">{totalUsers}</p>
+                <p className="text-sm font-medium text-gray-600 ">Total Users</p>
+                <p className="text-2xl font-bold text-gray-900 ">{totalUsers}</p>
               </div>
-              <div className="w-12 h-12 bg-blue-500 rounded-lg flex items-center justify-center">
-                <Users className="w-6 h-6 text-white" />
+              <div className="w-12 h-12 bg-blue-500 rounded-lg flex items-center justify-center ">
+                <Users className="w-6 h-6 text-white " />
               </div>
             </div>
           </CardContent>
         </Card>
         
         <Card>
-          <CardContent className="p-6">
-            <div className="flex items-center justify-between">
+          <CardContent className="p-6 ">
+            <div className="flex items-center justify-between ">
               <div>
-                <p className="text-sm font-medium text-gray-600">Active Roles</p>
-                <p className="text-2xl font-bold text-gray-900">{uniqueRoles}</p>
+                <p className="text-sm font-medium text-gray-600 ">Active Roles</p>
+                <p className="text-2xl font-bold text-gray-900 ">{uniqueRoles}</p>
               </div>
-              <div className="w-12 h-12 bg-green-500 rounded-lg flex items-center justify-center">
-                <Shield className="w-6 h-6 text-white" />
+              <div className="w-12 h-12 bg-green-500 rounded-lg flex items-center justify-center ">
+                <Shield className="w-6 h-6 text-white " />
               </div>
             </div>
           </CardContent>
         </Card>
         
         <Card>
-          <CardContent className="p-6">
-            <div className="flex items-center justify-between">
+          <CardContent className="p-6 ">
+            <div className="flex items-center justify-between ">
               <div>
-                <p className="text-sm font-medium text-gray-600">Role Types</p>
-                <p className="text-2xl font-bold text-gray-900">{Object.keys(rolePermissions).length}</p>
+                <p className="text-sm font-medium text-gray-600 ">Role Types</p>
+                <p className="text-2xl font-bold text-gray-900 ">{Object.keys(rolePermissions).length}</p>
               </div>
-              <div className="w-12 h-12 bg-purple-500 rounded-lg flex items-center justify-center">
-                <Settings className="w-6 h-6 text-white" />
+              <div className="w-12 h-12 bg-primary rounded-lg flex items-center justify-center ">
+                <Settings className="w-6 h-6 text-white " />
               </div>
             </div>
           </CardContent>
@@ -190,27 +190,27 @@ const RoleManagement = () => {
           </CardDescription>
         </CardHeader>
         <CardContent>
-          <div className="space-y-4">
+          <div className="space-y-4 ">
             {roleStats.map((role) => (
-              <div key={role.name} className="border rounded-lg p-4">
-                <div className="flex items-center justify-between mb-3">
-                  <div className="flex items-center space-x-3">
+              <div key={role.name} className="border rounded-lg p-4 ">
+                <div className="flex items-center justify-between mb-3 ">
+                  <div className="flex items-center space-x-3 ">
                     <div className={`w-3 h-3 ${role.color} rounded-full`}></div>
-                    <h3 className="text-lg font-semibold text-gray-900">{role.name}</h3>
-                    <Badge variant="outline" className="text-xs">
+                    <h3 className="text-lg font-semibold text-gray-900 ">{role.name}</h3>
+                    <Badge variant="outline" className="text-xs ">
                       Level {role.hierarchy}
                     </Badge>
-                    <Badge variant="secondary" className="text-xs">
+                    <Badge variant="secondary" className="text-xs ">
                       {role.count} user{role.count !== 1 ? 's' : ''}
                     </Badge>
                   </div>
                 </div>
                 
-                <p className="text-sm text-gray-600 mb-3">{role.description}</p>
+                <p className="text-sm text-gray-600 mb-3 ">{role.description}</p>
                 
-                <div className="flex flex-wrap gap-2">
+                <div className="flex flex-wrap gap-2 ">
                   {role.permissions.map((permission) => (
-                    <Badge key={permission} variant="outline" className="text-xs">
+                    <Badge key={permission} variant="outline" className="text-xs ">
                       {permission}
                     </Badge>
                   ))}
@@ -231,22 +231,22 @@ const RoleManagement = () => {
         </CardHeader>
         <CardContent>
           {roles.length === 0 ? (
-            <div className="text-center py-8">
-              <Users className="w-12 h-12 text-gray-400 mx-auto mb-4" />
-              <p className="text-gray-500">No role assignments found</p>
+            <div className="text-center py-8 ">
+              <Users className="w-12 h-12 text-gray-400 mx-auto mb-4 " />
+              <p className="text-gray-500 ">No role assignments found</p>
             </div>
           ) : (
-            <div className="space-y-3">
+            <div className="space-y-3 ">
               {roleStats.filter(role => role.count > 0).map((role) => (
-                <div key={role.name} className="flex items-center justify-between p-3 bg-gray-50 rounded-lg">
-                  <div className="flex items-center space-x-3">
+                <div key={role.name} className="flex items-center justify-between p-3 bg-gray-50 rounded-lg ">
+                  <div className="flex items-center space-x-3 ">
                     <div className={`w-2 h-2 ${role.color} rounded-full`}></div>
-                    <span className="font-medium text-gray-900">{role.name}</span>
+                    <span className="font-medium text-gray-900 ">{role.name}</span>
                   </div>
-                  <div className="flex items-center space-x-2">
+                  <div className="flex items-center space-x-2 ">
                     <Badge variant="secondary">{role.count} assigned</Badge>
-                    <Button variant="ghost" size="sm" className="h-8 w-8 p-0">
-                      <Eye className="w-4 h-4" />
+                    <Button variant="ghost" size="sm" className="h-8 w-8 p-0 ">
+                      <Eye className="w-4 h-4 " />
                     </Button>
                   </div>
                 </div>
@@ -262,22 +262,22 @@ const RoleManagement = () => {
           <CardTitle>System Information</CardTitle>
         </CardHeader>
         <CardContent>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm ">
             <div>
-              <p className="text-gray-600">Role System Version</p>
-              <p className="font-medium">5-Tier Hierarchy v2.0</p>
+              <p className="text-gray-600 ">Role System Version</p>
+              <p className="font-medium ">5-Tier Hierarchy v2.0</p>
             </div>
             <div>
-              <p className="text-gray-600">Last Updated</p>
-              <p className="font-medium">{new Date().toLocaleDateString()}</p>
+              <p className="text-gray-600 ">Last Updated</p>
+              <p className="font-medium ">{new Date().toLocaleDateString()}</p>
             </div>
             <div>
-              <p className="text-gray-600">Permission Model</p>
-              <p className="font-medium">Role-Based Access Control (RBAC)</p>
+              <p className="text-gray-600 ">Permission Model</p>
+              <p className="font-medium ">Role-Based Access Control (RBAC)</p>
             </div>
             <div>
-              <p className="text-gray-600">Security Level</p>
-              <p className="font-medium">Enterprise Grade</p>
+              <p className="text-gray-600 ">Security Level</p>
+              <p className="font-medium ">Enterprise Grade</p>
             </div>
           </div>
         </CardContent>

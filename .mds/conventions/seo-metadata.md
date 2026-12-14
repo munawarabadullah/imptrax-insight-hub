@@ -49,4 +49,5 @@ Per-page `Service` and `FAQPage` schema does not exist yet. It belongs in each p
 ## Known open items
 
 - No dedicated 1200x630 Open Graph image exists; the emblem is the stopgap.
-- `/real-estate-Property-Analysis-With-AI` contains capitals and `/ai-pluse/ai-prompts-library` contains a typo. Renaming requires redirects and owner approval.
+- `/real-estate-Property-Analysis-With-AI` contains capitals. Renaming requires redirects and owner approval.
+- `/ai-pluse/ai-prompts-library` redirects to `/ai-plus/ai-prompts-library` (typo fixed 2026-12-13).

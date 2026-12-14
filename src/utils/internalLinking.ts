@@ -55,7 +55,7 @@ export const SITE_STRUCTURE = {
     main: '/ai-consulting-services',
     educational: [
       '/what-is-process-automation',
-      '/why-to-predictive-analytics',
+      '/why-to-use-predictive-analytics',
       '/financial-workflow-process'
     ]
   }
@@ -90,12 +90,12 @@ export const generateBreadcrumbs = (currentPath: string) => {
     if (category === 'consulting') {
       for (const [serviceType, config] of Object.entries(structure)) {
         if (config.parent === currentPath) {
-          breadcrumbs.push({ name: 'Consulting', url: '/consulting' });
+          breadcrumbs.push({ name: 'Consulting', url: '/ai-consulting' });
           breadcrumbs.push({ name: getPageTitle(currentPath), url: currentPath });
           return breadcrumbs;
         }
         if (config.children.includes(currentPath)) {
-          breadcrumbs.push({ name: 'Consulting', url: '/consulting' });
+          breadcrumbs.push({ name: 'Consulting', url: '/ai-consulting' });
           breadcrumbs.push({ name: getPageTitle(config.parent), url: config.parent });
           breadcrumbs.push({ name: getPageTitle(currentPath), url: currentPath });
           return breadcrumbs;

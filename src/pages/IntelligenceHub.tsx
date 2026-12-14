@@ -31,21 +31,21 @@ const JsonLd = ({ data }: { data: object }) => (
 const FeedCard = ({ article }: { article: Article }) => {
   const category = getCategory(article.category);
   return (
-    <Link to={`/intelligence-hub/${article.slug}`} className="block h-full">
-      <Card className="h-full border-border transition-colors hover:border-primary/40">
-        <CardContent className="flex h-full flex-col p-6">
-          <div className="mb-3 flex flex-wrap items-center gap-2 font-mono text-xs uppercase tracking-wide">
-            <span className="text-primary">{article.id}</span>
-            <span className="text-muted-foreground/60">·</span>
-            <span className="text-muted-foreground">{category?.name ?? article.category}</span>
+    <Link to={`/intelligence-hub/${article.slug}`} className="block h-full ">
+      <Card className="h-full border-border transition-colors hover:border-primary/40 ">
+        <CardContent className="flex h-full flex-col p-6 ">
+          <div className="mb-3 flex flex-wrap items-center gap-2 font-mono text-xs uppercase tracking-wide ">
+            <span className="text-primary ">{article.id}</span>
+            <span className="text-muted-foreground/60 ">·</span>
+            <span className="text-muted-foreground ">{category?.name ?? article.category}</span>
           </div>
-          <h3 className="mb-3 text-lg font-semibold leading-snug text-foreground">
+          <h3 className="mb-3 text-lg font-semibold leading-snug text-foreground ">
             {article.title}
           </h3>
-          <p className="mb-4 flex-1 text-sm leading-relaxed text-muted-foreground">
+          <p className="mb-4 flex-1 text-sm leading-relaxed text-muted-foreground ">
             {article.abstract}
           </p>
-          <div className="flex flex-wrap items-center gap-x-3 gap-y-1 border-t border-border pt-3 text-xs text-muted-foreground">
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-1 border-t border-border pt-3 text-xs text-muted-foreground ">
             <span>{article.author}</span>
             <span>·</span>
             <span>{article.readTime}</span>
@@ -59,8 +59,8 @@ const FeedCard = ({ article }: { article: Article }) => {
 };
 
 const PillarFilter = ({ active }: { active?: string }) => (
-  <div className="sticky top-16 z-40 border-b border-border bg-background/95 backdrop-blur">
-    <div className="container mx-auto flex gap-2 overflow-x-auto px-4 py-3">
+  <div className="sticky top-16 z-40 border-b border-border bg-background/95 backdrop-blur ">
+    <div className="container mx-auto flex gap-2 overflow-x-auto px-4 py-3 ">
       <Link
         to="/intelligence-hub"
         className={`whitespace-nowrap rounded-full border px-4 py-1.5 text-sm font-medium transition-colors ${
@@ -135,30 +135,30 @@ const HubPage = ({ category }: { category?: Category }) => {
   };
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen bg-background ">
       <JsonLd data={breadcrumb} />
       <JsonLd data={collection} />
       <Header />
       <main>
-        <section className="bg-primary py-16 text-primary-foreground sm:py-20">
-          <div className="container mx-auto px-4">
-            <nav aria-label="Breadcrumb" className="mb-5 flex flex-wrap items-center gap-2 text-sm text-primary-foreground/70">
-              <Link to="/" className="hover:text-primary-foreground">Home</Link>
+        <section className="bg-primary py-16 text-primary-foreground sm:py-20 ">
+          <div className="container mx-auto px-4 ">
+            <nav aria-label="Breadcrumb " className="mb-5 flex flex-wrap items-center gap-2 text-sm text-primary-foreground/70 ">
+              <Link to="/" className="hover:text-primary-foreground ">Home</Link>
               <span>/</span>
               {category ? (
                 <>
-                  <Link to="/intelligence-hub" className="hover:text-primary-foreground">Intelligence Hub</Link>
+                  <Link to="/intelligence-hub" className="hover:text-primary-foreground ">Intelligence Hub</Link>
                   <span>/</span>
-                  <span className="text-primary-foreground">{category.name}</span>
+                  <span className="text-primary-foreground ">{category.name}</span>
                 </>
               ) : (
-                <span className="text-primary-foreground">Intelligence Hub</span>
+                <span className="text-primary-foreground ">Intelligence Hub</span>
               )}
             </nav>
-            <h1 className="mb-4 max-w-4xl text-4xl font-bold leading-tight sm:text-5xl">
+            <h1 className="mb-4 max-w-4xl text-4xl font-bold leading-tight sm:text-5xl ">
               {category ? category.name : hub.title}
             </h1>
-            <p className="max-w-3xl text-lg leading-relaxed text-primary-foreground/85">
+            <p className="max-w-3xl text-lg leading-relaxed text-primary-foreground/85 ">
               {category ? category.purpose : hub.subhead}
             </p>
           </div>
@@ -166,29 +166,29 @@ const HubPage = ({ category }: { category?: Category }) => {
 
         <PillarFilter active={category?.slug} />
 
-        <div className="container mx-auto px-4 py-12">
+        <div className="container mx-auto px-4 py-12 ">
           {category ? (
-            <div className="mb-10 max-w-3xl">
+            <div className="mb-10 max-w-3xl ">
               <Markdown content={category.body} />
             </div>
           ) : (
             <>
-              <div className="mb-10 max-w-3xl">
+              <div className="mb-10 max-w-3xl ">
                 <Markdown content={hub.body} />
               </div>
               {featured && (
-                <Link to={`/intelligence-hub/${featured.slug}`} className="mb-12 block">
-                  <Card className="border-primary/30 bg-secondary/40 transition-colors hover:border-primary">
-                    <CardContent className="p-6 sm:p-8">
-                      <div className="mb-3 flex flex-wrap items-center gap-2">
-                        <Badge className="bg-primary text-primary-foreground">Flagship</Badge>
-                        <span className="font-mono text-xs uppercase tracking-wide text-primary">{featured.id}</span>
-                        <span className="font-mono text-xs uppercase tracking-wide text-muted-foreground">· {getCategory(featured.category)?.name}</span>
+                <Link to={`/intelligence-hub/${featured.slug}`} className="mb-12 block ">
+                  <Card className="border-primary/30 bg-secondary/40 transition-colors hover:border-primary ">
+                    <CardContent className="p-6 sm:p-8 ">
+                      <div className="mb-3 flex flex-wrap items-center gap-2 ">
+                        <Badge className="bg-primary text-primary-foreground ">Flagship</Badge>
+                        <span className="font-mono text-xs uppercase tracking-wide text-primary ">{featured.id}</span>
+                        <span className="font-mono text-xs uppercase tracking-wide text-muted-foreground ">· {getCategory(featured.category)?.name}</span>
                       </div>
-                      <h2 className="mb-3 text-2xl font-bold text-foreground sm:text-3xl">{featured.title}</h2>
-                      <p className="mb-4 max-w-3xl leading-relaxed text-muted-foreground">{featured.abstract}</p>
-                      <span className="inline-flex items-center gap-1 text-sm font-semibold text-primary">
-                        Read the specification <ArrowRight className="h-4 w-4" />
+                      <h2 className="mb-3 text-2xl font-bold text-foreground sm:text-3xl ">{featured.title}</h2>
+                      <p className="mb-4 max-w-3xl leading-relaxed text-muted-foreground ">{featured.abstract}</p>
+                      <span className="inline-flex items-center gap-1 text-sm font-semibold text-primary ">
+                        Read the specification <ArrowRight className="h-4 w-4 " />
                       </span>
                     </CardContent>
                   </Card>
@@ -197,16 +197,16 @@ const HubPage = ({ category }: { category?: Category }) => {
             </>
           )}
 
-          <h2 className="mb-6 text-xl font-bold text-foreground">
+          <h2 className="mb-6 text-xl font-bold text-foreground ">
             {category ? `All ${category.name} dispatches` : "All dispatches"}
           </h2>
           {feed.length === 0 ? (
-            <div className="rounded-lg border border-dashed border-border p-10 text-center text-muted-foreground">
-              <FileText className="mx-auto mb-3 h-8 w-8" />
+            <div className="rounded-lg border border-dashed border-border p-10 text-center text-muted-foreground ">
+              <FileText className="mx-auto mb-3 h-8 w-8 " />
               No dispatches in this vertical yet.
             </div>
           ) : (
-            <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 ">
               {feed.map((a) => (
                 <FeedCard key={a.slug} article={a} />
               ))}

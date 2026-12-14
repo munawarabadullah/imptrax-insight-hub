@@ -59,17 +59,6 @@
   }
 }
 
-@keyframes gradient-x {
-  0%, 100% {
-    background-size: 200% 200%;
-    background-position: left center;
-  }
-  50% {
-    background-size: 200% 200%;
-    background-position: right center;
-  }
-}
-
 @keyframes spin-slow {
   from {
     transform: translate(-50%, -50%) rotate(0deg);
@@ -145,10 +134,6 @@
 
 .animate-bounce-x {
   animation: bounce-x 2s ease-in-out infinite;
-}
-
-.animate-gradient-x {
-  animation: gradient-x 3s ease infinite;
 }
 
 .animate-spin-slow {
@@ -274,10 +259,8 @@ All colors MUST be HSL.
     --input: 240 6% 92%;
     --ring: 213 100% 33%;
 
-    /* Corporate gradients */
-    --gradient-primary: linear-gradient(135deg, hsl(213 100% 33%), hsl(213 100% 40%));
+    /* Hero-only corporate gradient */
     --gradient-hero: linear-gradient(135deg, hsl(213 100% 33%) 0%, hsl(213 100% 24%) 100%);
-    --gradient-light: linear-gradient(135deg, hsl(240 20% 96%) 0%, hsl(0 0% 100%) 100%);
 
     /* Corporate shadows */
     --shadow-corporate: 0 4px 20px hsl(213 100% 33% / 0.15);
@@ -365,12 +348,6 @@ All colors MUST be HSL.
     @apply bg-background text-foreground font-sans;
   }
 
-  /* Corporate grid pattern */
-  .bg-grid-pattern {
-    background-image: radial-gradient(circle at 1px 1px, rgba(255,255,255,0.1) 1px, transparent 0);
-    background-size: 20px 20px;
-  }
-
   /* Smooth scrolling */
   html {
     scroll-behavior: smooth;
@@ -386,10 +363,6 @@ All colors MUST be HSL.
     animation: float 3s ease-in-out infinite;
   }
 
-  /* Radial gradient utility */
-  .bg-gradient-radial {
-    background: radial-gradient(circle, var(--tw-gradient-stops));
-  }
 }
 
 /* Article Content Styles */
@@ -418,7 +391,7 @@ All colors MUST be HSL.
 }
 
 .article-content blockquote {
-  @apply border-l-4 border-blue-500 pl-6 my-8 italic text-xl text-gray-600 bg-gray-50 p-6 rounded-r-lg;
+  @apply border-l-4 border-primary pl-6 my-8 italic text-xl text-gray-600 bg-gray-50 p-6 rounded-r-lg;
 }
 
 /* Line clamp utilities */
@@ -434,4 +407,91 @@ All colors MUST be HSL.
   -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
   overflow: hidden;
+}
+/* Apple-inspired foundations: restrained type, press feedback, motion respect */
+@layer base {
+  h1,
+  h2,
+  h3 {
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    outline: 2px solid hsl(var(--ring));
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  button:not(:disabled),
+  [role="button"] {
+    transition: scale 160ms cubic-bezier(0.23, 1, 0.32, 1);
+  }
+
+  button:not(:disabled):active,
+  [role="button"]:active {
+    scale: 0.98;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Typographic restraint: one color per heading, human-scale display sizes */
+@layer base {
+  h1 {
+    font-size: clamp(2.25rem, 4.2vw, 3.5rem) !important;
+    line-height: 1.08 !important;
+    color: inherit;
+  }
+
+  h2 {
+    font-size: clamp(1.75rem, 3vw, 2.5rem) !important;
+    line-height: 1.15 !important;
+  }
+
+  h1 span[class*="text-"],
+  h2 span[class*="text-"],
+  h3 span[class*="text-"] {
+    color: inherit;
+  }
+}
+
+/* Two-part page titles: keyword stays the H1, the second line reads as a subhead */
+@layer base {
+  h1 > span ~ span,
+  h1 > span + br + span {
+    display: block;
+    font-size: 0.52em;
+    line-height: 1.25;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    color: hsl(var(--muted-foreground));
+    margin-top: 0.35rem;
+  }
+
+  /* Hero headlines keep one uniform color and size across both lines */
+  section[class*="text-primary-foreground"] h1 > span ~ span,
+  section[class*="text-white"] h1 > span ~ span {
+    display: block;
+    font-size: inherit;
+    line-height: inherit;
+    font-weight: inherit;
+    letter-spacing: inherit;
+    color: inherit;
+    margin-top: 0;
+  }
 }

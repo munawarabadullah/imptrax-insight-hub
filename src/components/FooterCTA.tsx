@@ -1,101 +1,76 @@
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Sparkles, Zap, TrendingUp } from "lucide-react";
+import { ArrowRight, CheckCircle2, Headphones, Zap, TrendingUp } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 
 const FooterCTA = () => {
   const navigate = useNavigate();
 
   const handleConsultationClick = () => {
-    navigate('/schedule-consultation', {
+    navigate("/schedule-consultation", {
       state: {
-        source: 'Footer',
-        button: 'get-free-consultation'
-      }
+        source: "Footer",
+        button: "get-free-consultation",
+      },
     });
   };
 
   const handleCaseStudiesClick = () => {
-    navigate('/case-studies');
+    navigate("/case-studies");
   };
-  return (
-    <section className="relative overflow-hidden bg-gradient-to-br from-primary via-blue-700 to-blue-900 text-white">
-      {/* Animated Background Elements */}
-      <div className="absolute inset-0">
-        <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-r from-blue-300/20 to-blue-600/20 animate-pulse"></div>
-        <div className="absolute top-10 left-10 w-32 h-32 bg-white/5 rounded-full blur-xl animate-float"></div>
-        <div className="absolute bottom-20 right-20 w-48 h-48 bg-blue-400/10 rounded-full blur-2xl animate-float-delayed"></div>
-        <div className="absolute top-1/2 left-1/4 w-24 h-24 bg-blue-400/10 rounded-full blur-lg animate-bounce-slow"></div>
-        
-        {/* Floating Icons */}
-        <div className="absolute top-20 right-1/4 opacity-20 animate-float">
-          <Sparkles className="w-8 h-8 text-green-300" />
-        </div>
-        <div className="absolute bottom-32 left-1/3 opacity-20 animate-float-delayed">
-          <Zap className="w-6 h-6 text-blue-400" />
-        </div>
-        <div className="absolute top-1/3 right-20 opacity-20 animate-bounce-slow">
-          <TrendingUp className="w-7 h-7 text-green-300" />
-        </div>
-      </div>
 
-      <div className="container mx-auto px-4 relative z-10">
-        <div className="py-20">
-          <div className="text-center space-y-8 max-w-4xl mx-auto">
-            {/* Badge */}
-            <div className="inline-flex items-center px-4 py-2 bg-white/10 backdrop-blur-sm rounded-full border border-white/20 animate-fade-in-up">
-              <Sparkles className="w-4 h-4 mr-2 text-green-300" />
-              <span className="text-sm font-medium">Transform Your Business Today</span>
+  return (
+    <section className="relative overflow-hidden bg-primary text-primary-foreground ">
+      <div className="container mx-auto px-4 relative z-10 ">
+        <div className="py-16 sm:py-20 ">
+          <div className="text-center space-y-8 max-w-4xl mx-auto ">
+            <div className="inline-flex items-center px-4 py-2 bg-primary-foreground/10 rounded-full border border-primary-foreground/20 ">
+              <CheckCircle2 className="w-4 h-4 mr-2 text-accent " />
+              <span className="text-sm font-medium ">Transform Your Business Today</span>
             </div>
-            
-            {/* Main Heading */}
-            <h2 className="text-4xl lg:text-6xl font-bold leading-tight animate-fade-in-up animation-delay-200 text-white">
+
+            <h2 className="font-bold leading-tight text-primary-foreground ">
               Ready to Transform Your Business?
             </h2>
-            
-            {/* Subheading */}
-            <p className="text-xl lg:text-2xl text-white/90 max-w-3xl mx-auto leading-relaxed animate-fade-in-up animation-delay-400">
-              Let's discuss how our AI and automation solutions can drive innovation and growth for your organization.
+
+            <p className="text-lg sm:text-xl text-primary-foreground/85 max-w-3xl mx-auto leading-relaxed ">
+              Let&apos;s discuss how our AI and automation solutions can drive innovation
+              and growth for your organization.
             </p>
-            
-            {/* Features Grid */}
-            <div className="grid md:grid-cols-3 gap-6 mt-12 mb-12 animate-fade-in-up animation-delay-600">
-              <div className="flex items-center justify-center space-x-3 p-4 bg-white/5 backdrop-blur-sm rounded-xl border border-white/10 hover:bg-white/10 transition-all duration-300">
-                <Zap className="w-6 h-6 text-green-400" />
-                <span className="text-white/90 font-medium">Fast Implementation</span>
+
+            <div className="grid md:grid-cols-3 gap-4 mt-10 mb-10 ">
+              <div className="flex items-center justify-center space-x-3 p-4 bg-primary-foreground/5 rounded-lg border border-primary-foreground/10 ">
+                <Zap className="w-5 h-5 text-accent " />
+                <span className="text-primary-foreground/90 font-medium ">Fast Implementation</span>
               </div>
-              <div className="flex items-center justify-center space-x-3 p-4 bg-white/5 backdrop-blur-sm rounded-xl border border-white/10 hover:bg-white/10 transition-all duration-300">
-                <TrendingUp className="w-6 h-6 text-green-400" />
-                <span className="text-white/90 font-medium">Proven ROI</span>
+              <div className="flex items-center justify-center space-x-3 p-4 bg-primary-foreground/5 rounded-lg border border-primary-foreground/10 ">
+                <TrendingUp className="w-5 h-5 text-accent " />
+                <span className="text-primary-foreground/90 font-medium ">Proven ROI</span>
               </div>
-              <div className="flex items-center justify-center space-x-3 p-4 bg-white/5 backdrop-blur-sm rounded-xl border border-white/10 hover:bg-white/10 transition-all duration-300">
-                <Sparkles className="w-6 h-6 text-blue-400" />
-                <span className="text-white/90 font-medium">Expert Support</span>
+              <div className="flex items-center justify-center space-x-3 p-4 bg-primary-foreground/5 rounded-lg border border-primary-foreground/10 ">
+                <Headphones className="w-5 h-5 text-secondary " />
+                <span className="text-primary-foreground/90 font-medium ">Expert Support</span>
               </div>
             </div>
-            
-            {/* CTA Buttons */}
-            <div className="flex flex-col sm:flex-row gap-6 justify-center animate-fade-in-up animation-delay-800">
-              <Button 
-                variant="accent" 
+
+            <div className="flex flex-col sm:flex-row gap-4 justify-center ">
+              <Button
+                variant="accent"
                 size="xl"
-                className="group bg-white text-primary hover:bg-white/90 border-0 shadow-2xl hover:shadow-white/25 transform hover:scale-105 transition-all duration-300 px-8 py-4"
+                className="group bg-primary-foreground text-primary hover:bg-primary-foreground/90 border-0"
                 onClick={handleConsultationClick}
               >
-                <span className="flex items-center text-lg font-semibold">
+                <span className="flex items-center font-semibold ">
                   Get Free Consultation
-                  <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" />
+                  <ArrowRight className="ml-2 w-5 h-5 transition-transform duration-200 group-hover:translate-x-0.5 " />
                 </span>
               </Button>
-              <Button 
-                variant="outline" 
+              <Button
+                variant="outline"
                 size="xl"
-                className="bg-transparent group border-2 border-white/40 text-white hover:bg-white hover:text-primary hover:border-white backdrop-blur-sm transition-all duration-300 px-8 py-4"
+                className="bg-transparent border-2 border-primary-foreground/50 text-primary-foreground hover:bg-primary-foreground hover:text-primary"
                 onClick={handleCaseStudiesClick}
               >
-                <span className="flex items-center text-lg font-semibold">
-                  Review Case Studies
-                  <TrendingUp className="ml-2 w-5 h-5 group-hover:scale-110 transition-transform duration-300" />
-                </span>
+                <span className="flex items-center font-semibold ">Review Case Studies</span>
               </Button>
             </div>
           </div>

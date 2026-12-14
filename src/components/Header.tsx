@@ -31,13 +31,13 @@ const Header = () => {
     if (query.trim().length >= 2) {
       // Create comprehensive searchable content
       const searchableContent = [
-        { name: 'Home', url: '/', category: 'Navigation', description: 'Main homepage' },
-        { name: 'Contact Us', url: '/schedule-consultation', category: 'Navigation', description: 'Get in touch with our team' },
-        { name: 'Case Studies', url: '/case-studies', category: 'Navigation', description: 'View our success stories' },
-        { name: 'Knowledge Base', url: '/knowledge-base', category: 'Resources', description: 'Browse our articles and insights' },
-        { name: 'Our Team', url: '/team', category: 'About', description: 'Meet our experts' },
-        { name: 'Leadership', url: '/leadership', category: 'About', description: 'Our company leadership' },
-        { name: 'Our History', url: '/our-history', category: 'About', description: 'Learn about our journey' },
+        { name: 'Home', url:'/', category: 'Navigation', description: 'Main homepage' },
+        { name: 'Contact Us', url:'/schedule-consultation', category: 'Navigation', description: 'Get in touch with our team' },
+        { name: 'Case Studies', url:'/case-studies', category: 'Navigation', description: 'View our success stories' },
+        { name: 'Knowledge Base', url:'/knowledge-base', category: 'Resources', description: 'Browse our articles and insights' },
+        { name: 'Our Team', url:'/team', category: 'About', description: 'Meet our experts' },
+        { name: 'Leadership', url:'/leadership', category: 'About', description: 'Our company leadership' },
+        { name: 'Our History', url:'/our-history', category: 'About', description: 'Learn about our journey' },
         ...menuItems.flatMap(item => 
           item.items.flatMap(category => 
             category.services.map(service => ({
@@ -98,28 +98,28 @@ const Header = () => {
         {
           category: "AI Solutions",
           services: [
-            { name: "AI & Automation", url: "/ai-development-services" },
-            { name: "Predictive Analytics", url: "/predictive-analytics" },
-            { name: "Natural Language Processing", url: "/natural-language-processing" },
-            { name: "Machine Learning Development", url: "/machine-learning-development" }
+            { name: "AI & Automation", url:"/ai-development-services" },
+            { name: "Predictive Analytics", url:"/predictive-analytics" },
+            { name: "Natural Language Processing", url:"/natural-language-processing" },
+            { name: "Machine Learning Development", url:"/machine-learning-development" }
           ]
         },
         {
           category: "Automation",
           services: [
-            { name: "Process Automation", url: "/process-automation" },
-            { name: "Robotic Process Automation", url: "/robotic-process-automation" },
-            { name: "Workflow Optimization", url: "/workflow-optimization" },
-            { name: "Business Intelligence", url: "/business-intelligence" }
+            { name: "Process Automation", url:"/process-automation" },
+            { name: "Robotic Process Automation", url:"/robotic-process-automation" },
+            { name: "Workflow Optimization", url:"/workflow-optimization" },
+            { name: "Business Intelligence", url:"/business-intelligence" }
           ]
         },
         {
           category: "Data Services",
           services: [
-            { name: "Real-time Analytics", url: "/real-time-analytics" },
-            { name: "Data Analytics", url: "/data-analytics" },
-            { name: "Data Migration", url: "/data-migration" },
-            { name: "Data Warehousing", url: "/data-warehouse-services" }
+            { name: "Real-time Analytics", url:"/real-time-analytics" },
+            { name: "Data Analytics", url:"/data-analytics" },
+            { name: "Data Migration", url:"/data-migration" },
+            { name: "Data Warehousing", url:"/data-warehouse-services" }
           ]
         }
       ]
@@ -130,28 +130,28 @@ const Header = () => {
         {
           category: "Financial Services",
           services: [
-            { name: "Banking Solutions", url: "/banking-solutions" },
-            { name: "Investment Management", url: "/investment-management" },
-            { name: "Risk Assessment", url: "/risk-assessment" },
-            { name: "Compliance Management", url: "/compliance-management" }
+            { name: "Banking Solutions", url:"/banking-solutions" },
+            { name: "Investment Management", url:"/investment-management" },
+            { name: "Risk Assessment", url:"/risk-assessment" },
+            { name: "Compliance Management", url:"/compliance-management" }
           ]
         },
         {
           category: "Healthcare",
           services: [
-            { name: "Revenue Cycle Management", url: "/revenue-cycle-management" },
-            { name: "Healthcare Automation", url: "/healthcare-automation" },
-            { name: "AI Driven Transformation", url: "/ai-driven-transformation" },
-            { name: "HIPAA Compliance", url: "/hipaa-compliant" }
+            { name: "Revenue Cycle Management", url:"/revenue-cycle-management" },
+            { name: "Healthcare Automation", url:"/healthcare-automation" },
+            { name: "AI Driven Transformation", url:"/ai-driven-transformation" },
+            { name: "HIPAA Compliance", url:"/hipaa-compliant" }
           ]
         },
         {
           category: "Real Estate",
           services: [
-            { name: "Market Intelligence", url: "/real-estate-market-analysis" },
-            { name: "Real Estate Software", url: "/real-estate-software" },
-            { name: "Investment Analysis", url: "/real-estate-investment-analysis" },
-            { name: "Property Analysis", url: "/real-estate-property-analysis-with-ai" }
+            { name: "Market Intelligence", url:"/real-estate-market-analysis" },
+            { name: "Real Estate Software", url:"/real-estate-software" },
+            { name: "Investment Analysis", url:"/real-estate-investment-analysis" },
+            { name: "Property Analysis", url:"/real-estate-property-analysis-with-ai" }
           ]
         }
       ]
@@ -162,22 +162,22 @@ const Header = () => {
         {
           category: "Information",
           services: [
-            { name: "Knowledge Base", url: "/knowledge-base" },
-            { name: "Intelligence Hub", url: "/intelligence-hub" },
-            { name: "Case Studies", url: "/case-studies" }
+            { name: "Knowledge Base", url:"/knowledge-base" },
+            { name: "Intelligence Hub", url:"/intelligence-hub" },
+            { name: "Case Studies", url:"/case-studies" }
           ]
         },
         {
           category: "AI Pulse",
           services: [
-            { name: "AI Prompt Library", url: "/ai-plus/ai-prompts-library" }
+            { name: "AI Prompt Library", url:"/ai-plus/ai-prompts-library" }
           ]
         },
         {
           category: "News & Media",
           services: [
-            { name: "Industry Trends", url: "/industry-trends" },
-            { name: "Insight", url: "/insight" }
+            { name: "Industry Trends", url:"/industry-trends" },
+            { name: "Insight", url:"/insight" }
           ]
         }
       ]
@@ -185,23 +185,23 @@ const Header = () => {
   ];
 
   return (
-    <header className="bg-background border-b border-border sticky top-0 z-50 shadow-card">
+    <header className="bg-background border-b border-border sticky top-0 z-50 shadow-card ">
       {/* Top Utility Bar */}
-      <div className="bg-gray-50 border-b border-gray-200 hidden lg:block">
-        <div className="container mx-auto px-4">
-          <div className="flex items-center justify-between h-10 text-sm">
-            <div className="flex items-center space-x-6 text-gray-600">
-              <div className="flex items-center space-x-2">
-                <Phone className="w-4 h-4" />
+      <div className="bg-gray-50 border-b border-gray-200 hidden lg:block ">
+        <div className="container mx-auto px-4 ">
+          <div className="flex items-center justify-between h-10 text-sm ">
+            <div className="flex items-center space-x-6 text-gray-600 ">
+              <div className="flex items-center space-x-2 ">
+                <Phone className="w-4 h-4 " />
                 <span>+1 212.233.0300</span>
               </div>
-              <div className="flex items-center space-x-2">
-                <span>📧 info@ImpTrax.com</span>
+              <div className="flex items-center space-x-2 ">
+                <span>info@ImpTrax.com</span>
               </div>
             </div>
-            <div className="flex items-center space-x-4">
-              <div className="relative flex items-center space-x-2">
-                <Search className="w-4 h-4 text-gray-400" />
+            <div className="flex items-center space-x-4 ">
+              <div className="relative flex items-center space-x-2 ">
+                <Search className="w-4 h-4 text-gray-400 " />
                 <input 
                   type="text" 
                   placeholder="Search services..."
@@ -215,59 +215,59 @@ const Header = () => {
                 
                 {/* Enhanced Search Results Dropdown */}
                  {showSearchResults && (
-                   <div className="absolute top-full right-0 mt-2 w-96 bg-white/95 backdrop-blur-sm border border-gray-200/50 rounded-xl shadow-2xl z-50 max-h-80 overflow-y-auto">
+                   <div className="absolute top-full right-0 mt-2 w-96 bg-white/95 backdrop-blur-sm border border-gray-200/50 rounded-xl shadow-2xl z-50 max-h-80 overflow-y-auto ">
                      {searchResults.length > 0 ? (
-                       <div className="p-3">
-                         <div className="flex items-center justify-between mb-3 px-2">
-                           <div className="text-xs font-medium text-gray-600 uppercase tracking-wide">Search Results</div>
-                           <div className="text-xs text-gray-400">{searchResults.length} found</div>
+                       <div className="p-3 ">
+                         <div className="flex items-center justify-between mb-3 px-2 ">
+                           <div className="text-xs font-medium text-gray-600 uppercase tracking-wide ">Search Results</div>
+                           <div className="text-xs text-gray-400 ">{searchResults.length} found</div>
                          </div>
-                         <div className="space-y-1">
+                         <div className="space-y-1 ">
                            {searchResults.map((result, index) => (
                              <button
                                key={`${result.url}-${index}`}
                                onClick={() => handleSearchSelect(result.url)}
-                               className="w-full text-left px-3 py-3 hover:bg-blue-50/50 rounded-lg transition-all duration-200 group border border-transparent hover:border-blue-100"
+                               className="w-full text-left px-3 py-3 hover:bg-primary/5 rounded-lg transition-all duration-200 group border border-transparent hover:border-primary/20"
                              >
-                               <div className="flex items-start justify-between">
-                                 <div className="flex-1 min-w-0">
-                                   <div className="text-sm font-medium text-gray-900 group-hover:text-blue-700 truncate">
+                               <div className="flex items-start justify-between ">
+                                 <div className="flex-1 min-w-0 ">
+                                   <div className="text-sm font-medium text-gray-900 group-hover:text-primary truncate ">
                                      {result.name}
                                    </div>
-                                   <div className="text-xs text-gray-500 mt-0.5">
+                                   <div className="text-xs text-gray-500 mt-0.5 ">
                                      {result.category}
                                    </div>
                                    {result.description && (
-                                     <div className="text-xs text-gray-400 mt-1 line-clamp-1">
+                                     <div className="text-xs text-gray-400 mt-1 line-clamp-1 ">
                                        {result.description}
                                      </div>
                                    )}
                                  </div>
-                                 <div className="ml-3 flex-shrink-0">
-                                   <div className="w-6 h-6 rounded-full bg-gray-100 group-hover:bg-blue-100 flex items-center justify-center transition-colors">
-                                     <div className="text-xs text-gray-400 group-hover:text-blue-600">→</div>
+                                 <div className="ml-3 flex-shrink-0 ">
+                                   <div className="w-6 h-6 rounded-full bg-gray-100 group-hover:bg-primary/10 flex items-center justify-center transition-colors ">
+                                     <div className="text-xs text-gray-400 group-hover:text-primary ">→</div>
                                    </div>
                                  </div>
                                </div>
                              </button>
                            ))}
                          </div>
-                         <div className="mt-3 pt-3 border-t border-gray-100">
-                           <div className="text-xs text-gray-400 px-2">
-                             Press <kbd className="px-1.5 py-0.5 text-xs font-mono bg-gray-100 rounded">Enter</kbd> to select first result
+                         <div className="mt-3 pt-3 border-t border-gray-100 ">
+                           <div className="text-xs text-gray-400 px-2 ">
+                             Press <kbd className="px-1.5 py-0.5 text-xs font-mono bg-gray-100 rounded ">Enter</kbd> to select first result
                            </div>
                          </div>
                        </div>
                      ) : searchQuery.length >= 2 ? (
-                       <div className="p-4 text-center">
-                         <div className="text-sm text-gray-500">No results found for "{searchQuery}"</div>
-                         <div className="text-xs text-gray-400 mt-1">Try different keywords or browse our services</div>
+                       <div className="p-4 text-center ">
+                         <div className="text-sm text-gray-500 ">No results found for "{searchQuery}"</div>
+                         <div className="text-xs text-gray-400 mt-1 ">Try different keywords or browse our services</div>
                        </div>
                      ) : null}
                    </div>
                  )}
               </div>
-              <a href="/schedule-consultation" className="text-primary hover:text-primary/80 font-medium">
+              <a href="/schedule-consultation" className="text-primary hover:text-primary/80 font-medium ">
                 Free Consultation →
               </a>
             </div>
@@ -275,22 +275,22 @@ const Header = () => {
         </div>
       </div>
       
-      <div className="container mx-auto px-4">
-        <div className="flex items-center justify-between h-16">
+      <div className="container mx-auto px-4 ">
+        <div className="flex items-center justify-between h-16 ">
           {/* Logo */}
-          <div className="flex items-center">
-            <a href="/" className="flex items-center">
+          <div className="flex items-center ">
+            <a href="/" className="flex items-center ">
               <img 
                 src="/ImpTrax-Header-Logo.png" 
-                alt="ImpTrax - AI, Automation & Data Solutions" 
+                alt="ImpTrax - AI, Automation & Data Solutions " 
                 className="h-10 w-auto"
               />
             </a>
           </div>
 
           {/* Desktop Navigation */}
-          <nav className="hidden lg:flex items-center space-x-8">
-            <a href="/" className="text-foreground hover:text-primary transition-colors">
+          <nav className="hidden lg:flex items-center space-x-8 ">
+            <a href="/" className="text-foreground hover:text-primary transition-colors ">
               Home
             </a>
             
@@ -306,41 +306,41 @@ const Header = () => {
                   className="flex items-center space-x-1 text-foreground hover:text-primary transition-colors"
                 >
                   <span>{item.title}</span>
-                  <ChevronDown className="w-4 h-4" />
+                  <ChevronDown className="w-4 h-4 " />
                 </button>
 
                 {/* Mega Menu Dropdown */}
                 {activeDropdown === item.title && (
                   <div className={`absolute top-full left-0 mt-2 bg-white/95 backdrop-blur-sm border border-gray-200/50 rounded-xl shadow-2xl overflow-hidden ${item.title === 'Resources' ? 'w-[630px]' : 'w-[800px]'}`}>
                     {/* Gradient Header */}
-                    <div className="px-6 py-4 border-b border-gray-100 bg-blue-50">
-                      <h2 className="text-lg font-semibold text-gray-800">{item.title}</h2>
-                      <p className="text-sm text-gray-600 mt-1">
+                    <div className="px-6 py-4 border-b border-gray-100 bg-primary/5 ">
+                      <h2 className="text-lg font-semibold text-gray-800 ">{item.title}</h2>
+                      <p className="text-sm text-gray-600 mt-1 ">
                         {item.title === 'Resources' ? 'Explore our knowledge center and insights' : 
                          item.title === 'Consulting' ? 'Comprehensive AI and automation solutions' :
                          'Industry-specific expertise and solutions'}
                       </p>
                     </div>
                     
-                    <div className="p-6">
+                    <div className="p-6 ">
                       <div className={`grid ${item.title === 'Resources' ? 'grid-cols-3 gap-6' : item.title === 'Industries' ? 'grid-cols-[1fr_1fr_1fr] gap-6' : 'grid-cols-3 gap-8'}`}>
                         {item.items.map((category, categoryIndex) => (
                           <div key={category.category} className={`relative ${item.title === 'Resources' && categoryIndex > 0 ? 'border-l border-gray-200 pl-6' : ''} ${item.title === 'Industries' ? '' : item.title !== 'Resources' && categoryIndex > 0 ? 'border-l border-gray-200 pl-8' : ''}`}>
-                            <div className="rounded-lg p-4 mb-4 border border-blue-100/30 bg-blue-50/50">
-                              <h3 className="font-semibold text-primary mb-1 text-sm uppercase tracking-wide">
+                            <div className="rounded-lg p-4 mb-4 border border-primary/20 bg-primary/5 ">
+                              <h3 className="font-semibold text-primary mb-1 text-sm uppercase tracking-wide ">
                                 {category.category}
                               </h3>
-                              <div className="w-8 h-0.5 rounded-full bg-blue-400"></div>
+                              <div className="w-8 h-0.5 rounded-full bg-primary "></div>
                             </div>
-                            <ul className="space-y-3">
+                            <ul className="space-y-3 ">
                               {category.services.map((service) => (
                                 <li key={service.name}>
                                   <a
                                     href={service.url}
-                                    className="group flex items-center text-gray-600 hover:text-blue-600 transition-all duration-200 text-sm py-2 px-3 rounded-lg hover:bg-blue-50/50 hover:shadow-sm"
+                                    className="group flex items-center text-gray-600 hover:text-primary transition-all duration-200 text-sm py-2 px-3 rounded-lg hover:bg-primary/5 hover:shadow-sm"
                                   >
-                                    <div className="w-1.5 h-1.5 bg-gray-300 rounded-full mr-3 group-hover:bg-blue-400 transition-colors duration-200"></div>
-                                    <span className="group-hover:translate-x-1 transition-transform duration-200">{service.name}</span>
+                                    <div className="w-1.5 h-1.5 bg-gray-300 rounded-full mr-3 group-hover:bg-primary transition-colors duration-200 "></div>
+                                    <span className="group-hover:translate-x-1 transition-transform duration-200 ">{service.name}</span>
                                   </a>
                                 </li>
                               ))}
@@ -351,10 +351,10 @@ const Header = () => {
                       
                       {/* Bottom CTA for Resources */}
                       {item.title === 'Resources' && (
-                        <div className="mt-6 pt-6 border-t border-gray-100">
-                          <div className="rounded-lg p-4 text-center bg-blue-600">
-                            <p className="text-white text-sm font-medium mb-2">Need Expert Guidance?</p>
-                            <a href="/schedule-consultation" className="inline-flex items-center text-white/90 hover:text-white text-xs font-medium transition-colors">
+                        <div className="mt-6 pt-6 border-t border-gray-100 ">
+                          <div className="rounded-lg p-4 text-center bg-primary ">
+                            <p className="text-white text-sm font-medium mb-2 ">Need Expert Guidance?</p>
+                            <a href="/schedule-consultation" className="inline-flex items-center text-white/90 hover:text-white text-xs font-medium transition-colors ">
                               Schedule a Free Consultation →
                             </a>
                           </div>
@@ -365,13 +365,13 @@ const Header = () => {
                 )}
               </div>
             ))}
-            <a href="/schedule-consultation" className="text-foreground hover:text-primary transition-colors">
+            <a href="/schedule-consultation" className="text-foreground hover:text-primary transition-colors ">
               Contact
             </a>
           </nav>
 
           {/* CTA Button */}
-          <div className="hidden lg:flex">
+          <div className="hidden lg:flex ">
             <a href="/schedule-consultation?source=header&button=schedule-consultation">
               <Button variant="corporate" size="lg">
                 Schedule Consultation
@@ -384,28 +384,28 @@ const Header = () => {
             onClick={() => setIsMenuOpen(!isMenuOpen)}
             className="lg:hidden p-2"
           >
-            {isMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+            {isMenuOpen ? <X className="w-6 h-6 " /> : <Menu className="w-6 h-6 " />}
           </button>
         </div>
 
         {/* Mobile Menu */}
         {isMenuOpen && (
-          <div className="lg:hidden bg-background border-t border-border">
+          <div className="lg:hidden bg-background border-t border-border ">
             {/* Mobile Quick Access */}
-            <div className="bg-gray-50 px-4 py-3 border-b border-gray-200">
-              <div className="flex items-center justify-between text-sm">
-                <div className="flex items-center space-x-2 text-gray-600">
-                  <Phone className="w-4 h-4" />
+            <div className="bg-gray-50 px-4 py-3 border-b border-gray-200 ">
+              <div className="flex items-center justify-between text-sm ">
+                <div className="flex items-center space-x-2 text-gray-600 ">
+                  <Phone className="w-4 h-4 " />
                   <span>+1 212.233.0300</span>
                 </div>
-                <a href="/schedule-consultation" className="text-primary font-medium">
+                <a href="/schedule-consultation" className="text-primary font-medium ">
                   Free Consultation
                 </a>
               </div>
             </div>
             
-            <div className="py-4 space-y-4">
-              <a href="/" className="block px-4 py-2 hover:text-primary font-medium">🏠 Home</a>
+            <div className="py-4 space-y-4 ">
+              <a href="/" className="block px-4 py-2 hover:text-primary font-medium">Home</a>
               
               {menuItems.map((item) => (
                 <div key={item.title}>
@@ -413,24 +413,19 @@ const Header = () => {
                     onClick={() => setActiveDropdown(activeDropdown === item.title ? null : item.title)}
                     className="flex items-center justify-between w-full px-4 py-2 text-left font-medium"
                   >
-                    <span>
-                      {item.title === 'Consulting' && '🤖 '}
-                      {item.title === 'Industries' && '🏢 '}
-                      {item.title === 'Resources' && '📚 '}
-                      {item.title}
-                    </span>
+                    <span>{item.title}</span>
                     <ChevronDown className={`w-4 h-4 transition-transform ${activeDropdown === item.title ? 'rotate-180' : ''}`} />
                   </button>
                   
                   {activeDropdown === item.title && (
-                    <div className="px-4 pb-4 bg-gray-50/50">
+                    <div className="px-4 pb-4 bg-gray-50/50 ">
                       {item.items.map((category) => (
-                        <div key={category.category} className="mb-4">
-                          <h4 className="font-medium text-primary mb-2 text-sm uppercase tracking-wide">{category.category}</h4>
-                          <ul className="space-y-2 ml-4">
+                        <div key={category.category} className="mb-4 ">
+                          <h4 className="font-medium text-primary mb-2 text-sm uppercase tracking-wide ">{category.category}</h4>
+                          <ul className="space-y-2 ml-4 ">
                             {category.services.map((service) => (
                               <li key={service.name}>
-                                <a href={service.url} className="text-sm text-muted-foreground hover:text-primary block py-1 transition-colors">
+                                <a href={service.url} className="text-sm text-muted-foreground hover:text-primary block py-1 transition-colors ">
                                   • {service.name}
                                 </a>
                               </li>
@@ -443,12 +438,12 @@ const Header = () => {
                 </div>
               ))}
               
-              <div className="border-t border-gray-200 pt-4">
-                <a href="/schedule-consultation" className="block px-4 py-2 hover:text-primary font-medium">📞 Contact</a>
-                <div className="px-4 pt-4">
+              <div className="border-t border-gray-200 pt-4 ">
+                <a href="/schedule-consultation" className="block px-4 py-2 hover:text-primary font-medium">Contact</a>
+                <div className="px-4 pt-4 ">
                   <a href="/schedule-consultation?source=header-mobile&button=schedule-consultation">
                     <Button variant="corporate" className="w-full">
-                      🚀 Schedule Consultation
+                      Schedule Consultation
                     </Button>
                   </a>
                 </div>

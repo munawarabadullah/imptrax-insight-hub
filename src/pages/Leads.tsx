@@ -983,45 +983,45 @@ const Leads = () => {
 
   const getUrgencyColor = (urgency?: string) => {
     switch (urgency) {
-      case 'high': return 'bg-red-100 text-red-800';
-      case 'medium': return 'bg-yellow-100 text-yellow-800';
-      case 'low': return 'bg-green-100 text-green-800';
+      case 'high': return 'bg-primary/10 text-primary';
+      case 'medium': return 'bg-primary/10 text-primary';
+      case 'low': return 'bg-primary/10 text-primary';
       default: return 'bg-gray-100 text-gray-800';
     }
   };
 
   const getStatusColor = (status?: string) => {
     switch (status) {
-      case 'new': return 'bg-blue-100 text-blue-800';
-      case 'contacted': return 'bg-yellow-100 text-yellow-800';
-      case 'qualified': return 'bg-purple-100 text-purple-800';
-      case 'converted': return 'bg-green-100 text-green-800';
-      case 'lost': return 'bg-red-100 text-red-800';
+      case 'new': return 'bg-primary/10 text-primary';
+      case 'contacted': return 'bg-primary/10 text-primary';
+      case 'qualified': return 'bg-secondary text-secondary-foreground';
+      case 'converted': return 'bg-primary/10 text-primary';
+      case 'lost': return 'bg-primary/10 text-primary';
       default: return 'bg-gray-100 text-gray-800';
     }
   };
 
   if (loading) {
     return (
-      <div className="flex items-center justify-center py-8">
-        <div className="text-center">
-          <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-blue-600 mx-auto mb-4"></div>
-          <p className="text-gray-600">Loading leads...</p>
+      <div className="flex items-center justify-center py-8 ">
+        <div className="text-center ">
+          <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-primary mx-auto mb-4 "></div>
+          <p className="text-gray-600 ">Loading leads...</p>
         </div>
       </div>
     );
   }
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-6 ">
       {/* Header */}
-      <div className="flex justify-between items-center">
+      <div className="flex justify-between items-center ">
         <div>
-          <h1 className="text-2xl font-bold text-gray-900">Lead Management</h1>
-          <p className="text-gray-600">Manage and track all your leads</p>
+          <h1 className="text-2xl font-bold text-gray-900 ">Lead Management</h1>
+          <p className="text-gray-600 ">Manage and track all your leads</p>
         </div>
-        <Button onClick={handleAddLead} className="bg-blue-600 hover:bg-blue-700">
-          <Plus className="h-4 w-4 mr-2" />
+        <Button onClick={handleAddLead} className="bg-primary hover:bg-primary/90 ">
+          <Plus className="h-4 w-4 mr-2 " />
           Add Lead
         </Button>
       </div>
@@ -1030,15 +1030,15 @@ const Leads = () => {
       <div>
         <Card>
           <CardHeader>
-            <CardTitle className="flex items-center gap-2">
-              <Filter className="h-5 w-5" />
+            <CardTitle className="flex items-center gap-2 ">
+              <Filter className="h-5 w-5 " />
               Filters
             </CardTitle>
           </CardHeader>
           <CardContent>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4">
-              <div className="relative">
-                <Search className="absolute left-3 top-3 h-4 w-4 text-gray-400" />
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4 ">
+              <div className="relative ">
+                <Search className="absolute left-3 top-3 h-4 w-4 text-gray-400 " />
                 <Input
                   placeholder="Search leads..."
                   value={searchTerm}
@@ -1086,7 +1086,7 @@ const Leads = () => {
               </Select>
 
               <Button variant="outline" onClick={clearFilters}>
-                <X className="h-4 w-4 mr-2" />
+                <X className="h-4 w-4 mr-2 " />
                 Clear
               </Button>
             </div>
@@ -1096,39 +1096,39 @@ const Leads = () => {
 
       {/* Stats */}
       <div>
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-6 ">
           {(() => {
             const leadStats = calculateLeadStatusBreakdown(filteredLeads);
             return (
               <>
                 <Card>
-                  <CardContent className="p-6">
-                    <div className="text-2xl font-bold text-blue-600">{leadStats.total}</div>
-                    <div className="text-sm text-gray-600">Total Leads</div>
+                  <CardContent className="p-6 ">
+                    <div className="text-2xl font-bold text-primary ">{leadStats.total}</div>
+                    <div className="text-sm text-gray-600 ">Total Leads</div>
                   </CardContent>
                 </Card>
                 <Card>
-                  <CardContent className="p-6">
-                    <div className="text-2xl font-bold text-green-600">
+                  <CardContent className="p-6 ">
+                    <div className="text-2xl font-bold text-primary ">
                       {leadStats.new}
                     </div>
-                    <div className="text-sm text-gray-600">New Leads</div>
+                    <div className="text-sm text-gray-600 ">New Leads</div>
                   </CardContent>
                 </Card>
                 <Card>
-                  <CardContent className="p-6">
-                    <div className="text-2xl font-bold text-purple-600">
+                  <CardContent className="p-6 ">
+                    <div className="text-2xl font-bold text-primary ">
                       {leadStats.highPriority}
                     </div>
-                    <div className="text-sm text-gray-600">High Priority</div>
+                    <div className="text-sm text-gray-600 ">High Priority</div>
                   </CardContent>
                 </Card>
                 <Card>
-                  <CardContent className="p-6">
-                    <div className="text-2xl font-bold text-orange-600">
+                  <CardContent className="p-6 ">
+                    <div className="text-2xl font-bold text-primary ">
                       {leadStats.converted}
                     </div>
-                    <div className="text-sm text-gray-600">Converted</div>
+                    <div className="text-sm text-gray-600 ">Converted</div>
                   </CardContent>
                 </Card>
               </>
@@ -1145,64 +1145,64 @@ const Leads = () => {
           </CardHeader>
           <CardContent>
             {filteredLeads.length === 0 ? (
-              <div className="text-center py-8">
-                <p className="text-gray-500">No leads found matching your criteria.</p>
+              <div className="text-center py-8 ">
+                <p className="text-gray-500 ">No leads found matching your criteria.</p>
               </div>
             ) : (
-              <div className="overflow-x-auto">
-                <table className="w-full">
+              <div className="overflow-x-auto ">
+                <table className="w-full ">
                   <thead>
-                    <tr className="border-b">
-                      <th className="text-left py-3 px-4 font-medium text-gray-900">Name</th>
-                      <th className="text-left py-3 px-4 font-medium text-gray-900">Phone</th>
-                      <th className="text-left py-3 px-4 font-medium text-gray-900">Budget</th>
-                      <th className="text-left py-3 px-4 font-medium text-gray-900">Country</th>
-                      <th className="text-left py-3 px-4 font-medium text-gray-900">Stage</th>
-                      <th className="text-left py-3 px-4 font-medium text-gray-900">Priority</th>
-                      <th className="text-left py-3 px-4 font-medium text-gray-900">Created</th>
-                      <th className="text-left py-3 px-4 font-medium text-gray-900">Actions</th>
+                    <tr className="border-b ">
+                      <th className="text-left py-3 px-4 font-medium text-gray-900 ">Name</th>
+                      <th className="text-left py-3 px-4 font-medium text-gray-900 ">Phone</th>
+                      <th className="text-left py-3 px-4 font-medium text-gray-900 ">Budget</th>
+                      <th className="text-left py-3 px-4 font-medium text-gray-900 ">Country</th>
+                      <th className="text-left py-3 px-4 font-medium text-gray-900 ">Stage</th>
+                      <th className="text-left py-3 px-4 font-medium text-gray-900 ">Priority</th>
+                      <th className="text-left py-3 px-4 font-medium text-gray-900 ">Created</th>
+                      <th className="text-left py-3 px-4 font-medium text-gray-900 ">Actions</th>
                     </tr>
                   </thead>
                   <tbody>
                     {filteredLeads.map((lead) => (
-                      <tr key={lead.id} className="border-b hover:bg-gray-50">
-                        <td className="py-3 px-4">
+                      <tr key={lead.id} className="border-b hover:bg-gray-50 ">
+                        <td className="py-3 px-4 ">
                           <div>
-                            <div className="font-medium text-blue-600">{lead.first_name} {lead.last_name}</div>
-                            <div className="text-sm text-gray-500">{lead.company || 'N/A'}</div>
+                            <div className="font-medium text-primary ">{lead.first_name} {lead.last_name}</div>
+                            <div className="text-sm text-gray-500 ">{lead.company || 'N/A'}</div>
                           </div>
                         </td>
-                        <td className="py-3 px-4 text-gray-900">{lead.phone || 'N/A'}</td>
-                        <td className="py-3 px-4 text-gray-900">
+                        <td className="py-3 px-4 text-gray-900 ">{lead.phone || 'N/A'}</td>
+                        <td className="py-3 px-4 text-gray-900 ">
                           {lead.budget_range || 'N/A'}
                         </td>
-                        <td className="py-3 px-4">
-                          <div className="flex items-center gap-2">
-                            <div className="w-2 h-2 bg-green-500 rounded-full"></div>
+                        <td className="py-3 px-4 ">
+                          <div className="flex items-center gap-2 ">
+                            <div className="w-2 h-2 bg-primary rounded-full "></div>
                             {lead.country || 'N/A'}
                           </div>
                         </td>
-                        <td className="py-3 px-4">
+                        <td className="py-3 px-4 ">
                           <Badge className={getStatusColor(lead.lead_status)}>
                             {lead.lead_status?.toUpperCase() || 'NEW'}
                           </Badge>
                         </td>
-                        <td className="py-3 px-4">
+                        <td className="py-3 px-4 ">
                           <Badge className={getUrgencyColor(lead.urgency)}>
                             {lead.urgency?.toUpperCase() || 'MEDIUM'}
                           </Badge>
                         </td>
-                        <td className="py-3 px-4 text-gray-900">
+                        <td className="py-3 px-4 text-gray-900 ">
                           {new Date(lead.created_at).toLocaleDateString()}
                         </td>
-                        <td className="py-3 px-4">
-                          <div className="flex gap-2">
+                        <td className="py-3 px-4 ">
+                          <div className="flex gap-2 ">
                             <Button
                               variant="ghost"
                               size="sm"
                               onClick={() => handleViewLead(lead)}
                             >
-                              <Eye className="h-4 w-4" />
+                              <Eye className="h-4 w-4 " />
                               View
                             </Button>
                             <Button
@@ -1210,7 +1210,7 @@ const Leads = () => {
                               size="sm"
                               onClick={() => handleEditLead(lead)}
                             >
-                              <Edit className="h-4 w-4" />
+                              <Edit className="h-4 w-4 " />
                               Edit
                             </Button>
                           </div>
@@ -1251,13 +1251,13 @@ const Leads = () => {
             </SheetTitle>
           </SheetHeader>
           
-          <div className="mt-6 space-y-6">
+          <div className="mt-6 space-y-6 ">
             {/* Personal Information Section */}
-            <div className="space-y-4">
-              <h3 className="text-lg font-semibold text-gray-900 border-b pb-2">Personal Information</h3>
-              <div className="grid grid-cols-2 gap-4">
+            <div className="space-y-4 ">
+              <h3 className="text-lg font-semibold text-gray-900 border-b pb-2 ">Personal Information</h3>
+              <div className="grid grid-cols-2 gap-4 ">
                 <div>
-                  <Label htmlFor="first_name">First Name *</Label>
+                  <Label htmlFor="first_name ">First Name *</Label>
                   <Input
                     id="first_name"
                     value={isEditMode ? editForm.first_name || '' : selectedLead?.first_name || ''}
@@ -1266,7 +1266,7 @@ const Leads = () => {
                   />
                 </div>
                 <div>
-                  <Label htmlFor="last_name">Last Name *</Label>
+                  <Label htmlFor="last_name ">Last Name *</Label>
                   <Input
                     id="last_name"
                     value={isEditMode ? editForm.last_name || '' : selectedLead?.last_name || ''}
@@ -1276,9 +1276,9 @@ const Leads = () => {
                 </div>
               </div>
               
-              <div className="grid grid-cols-2 gap-4">
+              <div className="grid grid-cols-2 gap-4 ">
                 <div>
-                  <Label htmlFor="email">Email *</Label>
+                  <Label htmlFor="email ">Email *</Label>
                   <Input
                     id="email"
                     type="email"
@@ -1288,7 +1288,7 @@ const Leads = () => {
                   />
                 </div>
                 <div>
-                  <Label htmlFor="phone">Phone</Label>
+                  <Label htmlFor="phone ">Phone</Label>
                   <Input
                     id="phone"
                     value={isEditMode ? editForm.phone || '' : selectedLead?.phone || ''}
@@ -1300,11 +1300,11 @@ const Leads = () => {
             </div>
 
             {/* Company Information Section */}
-            <div className="space-y-4">
-              <h3 className="text-lg font-semibold text-gray-900 border-b pb-2">Company Information</h3>
-              <div className="grid grid-cols-2 gap-4">
+            <div className="space-y-4 ">
+              <h3 className="text-lg font-semibold text-gray-900 border-b pb-2 ">Company Information</h3>
+              <div className="grid grid-cols-2 gap-4 ">
                 <div>
-                  <Label htmlFor="company">Company</Label>
+                  <Label htmlFor="company ">Company</Label>
                   <Input
                      id="company"
                      value={isEditMode ? editForm.company || '' : selectedLead?.company || ''}
@@ -1313,7 +1313,7 @@ const Leads = () => {
                    />
                 </div>
                 <div>
-                  <Label htmlFor="job_title">Job Title</Label>
+                  <Label htmlFor="job_title ">Job Title</Label>
                   <Input
                      id="job_title"
                      value={isEditMode ? editForm.job_title || '' : selectedLead?.job_title || ''}
@@ -1323,9 +1323,9 @@ const Leads = () => {
                 </div>
               </div>
               
-              <div className="grid grid-cols-2 gap-4">
+              <div className="grid grid-cols-2 gap-4 ">
                 <div>
-                  <Label htmlFor="website">Website</Label>
+                  <Label htmlFor="website ">Website</Label>
                   <Input
                      id="website"
                      value={isEditMode ? editForm.website || '' : selectedLead?.website || ''}
@@ -1334,7 +1334,7 @@ const Leads = () => {
                    />
                 </div>
                 <div>
-                  <Label htmlFor="company_size">Company Size</Label>
+                  <Label htmlFor="company_size ">Company Size</Label>
                   <Select
                     value={isEditMode ? editForm.company_size || '' : selectedLead?.company_size || ''}
                     onValueChange={(value) => handleFormChange('company_size', value)}
@@ -1355,7 +1355,7 @@ const Leads = () => {
               </div>
               
               <div>
-                <Label htmlFor="industry">Industry</Label>
+                <Label htmlFor="industry ">Industry</Label>
                 <Input
                   id="industry"
                   value={isEditMode ? editForm.industry || '' : selectedLead?.industry || ''}
@@ -1366,10 +1366,10 @@ const Leads = () => {
             </div>
 
             {/* Project Information Section */}
-            <div className="space-y-4">
-              <h3 className="text-lg font-semibold text-gray-900 border-b pb-2">Project Information</h3>
+            <div className="space-y-4 ">
+              <h3 className="text-lg font-semibold text-gray-900 border-b pb-2 ">Project Information</h3>
               <div>
-                <Label htmlFor="project_description">Project Description</Label>
+                <Label htmlFor="project_description ">Project Description</Label>
                 <Textarea
                   id="project_description"
                   value={isEditMode ? editForm.project_description || '' : selectedLead?.project_description || ''}
@@ -1379,9 +1379,9 @@ const Leads = () => {
                 />
               </div>
               
-              <div className="grid grid-cols-2 gap-4">
+              <div className="grid grid-cols-2 gap-4 ">
                 <div>
-                  <Label htmlFor="timeline">Timeline</Label>
+                  <Label htmlFor="timeline ">Timeline</Label>
                   <Select
                     value={isEditMode ? editForm.timeline || '' : selectedLead?.timeline || ''}
                     onValueChange={(value) => handleFormChange('timeline', value)}
@@ -1400,7 +1400,7 @@ const Leads = () => {
                   </Select>
                 </div>
                 <div>
-                  <Label htmlFor="budget_range">Budget Range</Label>
+                  <Label htmlFor="budget_range ">Budget Range</Label>
                   <Select
                     value={isEditMode ? editForm.budget_range || '' : selectedLead?.budget_range || ''}
                     onValueChange={(value) => handleFormChange('budget_range', value)}
@@ -1421,7 +1421,7 @@ const Leads = () => {
               </div>
               
               <div>
-                <Label htmlFor="urgency">Priority Level</Label>
+                <Label htmlFor="urgency ">Priority Level</Label>
                 <Select
                   value={isEditMode ? editForm.urgency || 'medium' : selectedLead?.urgency || 'medium'}
                   onValueChange={(value) => handleFormChange('urgency', value)}
@@ -1441,11 +1441,11 @@ const Leads = () => {
             </div>
 
             {/* Contact Preferences Section */}
-            <div className="space-y-4">
-              <h3 className="text-lg font-semibold text-gray-900 border-b pb-2">Contact Preferences</h3>
-              <div className="grid grid-cols-2 gap-4">
+            <div className="space-y-4 ">
+              <h3 className="text-lg font-semibold text-gray-900 border-b pb-2 ">Contact Preferences</h3>
+              <div className="grid grid-cols-2 gap-4 ">
                 <div>
-                  <Label htmlFor="preferred_contact_method">Preferred Contact Method</Label>
+                  <Label htmlFor="preferred_contact_method ">Preferred Contact Method</Label>
                   <Select
                     value={isEditMode ? editForm.preferred_contact_method || '' : selectedLead?.preferred_contact_method || ''}
                     onValueChange={(value) => handleFormChange('preferred_contact_method', value)}
@@ -1463,7 +1463,7 @@ const Leads = () => {
                   </Select>
                 </div>
                 <div>
-                  <Label htmlFor="best_time_to_call">Best Time to Call</Label>
+                  <Label htmlFor="best_time_to_call ">Best Time to Call</Label>
                   <Select
                     value={isEditMode ? editForm.best_time_to_call || '' : selectedLead?.best_time_to_call || ''}
                     onValueChange={(value) => handleFormChange('best_time_to_call', value)}
@@ -1483,7 +1483,7 @@ const Leads = () => {
               </div>
               
               <div>
-                <Label htmlFor="meeting_type">Preferred Meeting Type</Label>
+                <Label htmlFor="meeting_type ">Preferred Meeting Type</Label>
                 <Select
                   value={isEditMode ? editForm.meeting_type || '' : selectedLead?.meeting_type || ''}
                   onValueChange={(value) => handleFormChange('meeting_type', value)}
@@ -1503,11 +1503,11 @@ const Leads = () => {
             </div>
 
             {/* Location Information Section */}
-            <div className="space-y-4">
-              <h3 className="text-lg font-semibold text-gray-900 border-b pb-2">Location Information</h3>
-              <div className="grid grid-cols-3 gap-4">
+            <div className="space-y-4 ">
+              <h3 className="text-lg font-semibold text-gray-900 border-b pb-2 ">Location Information</h3>
+              <div className="grid grid-cols-3 gap-4 ">
                 <div>
-                  <Label htmlFor="country">Country</Label>
+                  <Label htmlFor="country ">Country</Label>
                   <Input
                     id="country"
                     value={isEditMode ? editForm.country || '' : selectedLead?.country || ''}
@@ -1516,7 +1516,7 @@ const Leads = () => {
                   />
                 </div>
                 <div>
-                  <Label htmlFor="state">State/Province</Label>
+                  <Label htmlFor="state ">State/Province</Label>
                   <Input
                     id="state"
                     value={isEditMode ? editForm.state || '' : selectedLead?.state || ''}
@@ -1525,7 +1525,7 @@ const Leads = () => {
                   />
                 </div>
                 <div>
-                  <Label htmlFor="city">City</Label>
+                  <Label htmlFor="city ">City</Label>
                   <Input
                     id="city"
                     value={isEditMode ? editForm.city || '' : selectedLead?.city || ''}
@@ -1537,11 +1537,11 @@ const Leads = () => {
             </div>
 
             {/* Lead Management Section */}
-            <div className="space-y-4">
-              <h3 className="text-lg font-semibold text-gray-900 border-b pb-2">Lead Management</h3>
-              <div className="grid grid-cols-2 gap-4">
+            <div className="space-y-4 ">
+              <h3 className="text-lg font-semibold text-gray-900 border-b pb-2 ">Lead Management</h3>
+              <div className="grid grid-cols-2 gap-4 ">
                 <div>
-                  <Label htmlFor="lead_status">Lead Status</Label>
+                  <Label htmlFor="lead_status ">Lead Status</Label>
                   <Select
                     value={isEditMode ? editForm.lead_status || 'new' : selectedLead?.lead_status || 'new'}
                     onValueChange={(value) => handleFormChange('lead_status', value)}
@@ -1562,7 +1562,7 @@ const Leads = () => {
                   </Select>
                 </div>
                 <div>
-                  <Label htmlFor="lead_score">Lead Score</Label>
+                  <Label htmlFor="lead_score ">Lead Score</Label>
                   <Input
                     id="lead_score"
                     type="number"
@@ -1576,7 +1576,7 @@ const Leads = () => {
               </div>
               
               <div>
-                <Label htmlFor="assigned_to">Assigned To</Label>
+                <Label htmlFor="assigned_to ">Assigned To</Label>
                 <Input
                   id="assigned_to"
                   value={isEditMode ? editForm.assigned_to || '' : selectedLead?.assigned_to || ''}
@@ -1587,7 +1587,7 @@ const Leads = () => {
               </div>
               
               <div>
-                <Label htmlFor="notes">Internal Notes</Label>
+                <Label htmlFor="notes ">Internal Notes</Label>
                 <Textarea
                   id="notes"
                   value={isEditMode ? editForm.notes || '' : selectedLead?.notes || ''}
@@ -1600,10 +1600,10 @@ const Leads = () => {
             </div>
 
             {/* Additional Information Section */}
-            <div className="space-y-4">
-              <h3 className="text-lg font-semibold text-gray-900 border-b pb-2">Additional Information</h3>
+            <div className="space-y-4 ">
+              <h3 className="text-lg font-semibold text-gray-900 border-b pb-2 ">Additional Information</h3>
               <div>
-                <Label htmlFor="message">Original Message</Label>
+                <Label htmlFor="message ">Original Message</Label>
                 <Textarea
                   id="message"
                   value={isEditMode ? editForm.message || '' : selectedLead?.message || ''}
@@ -1616,24 +1616,24 @@ const Leads = () => {
             
             {/* Auto-save Status Indicator */}
             {isEditMode && (
-              <div className="flex items-center justify-between py-3 px-4 bg-gray-50 rounded-lg border">
-                <div className="flex items-center space-x-2">
+              <div className="flex items-center justify-between py-3 px-4 bg-gray-50 rounded-lg border ">
+                <div className="flex items-center space-x-2 ">
                   {isAutoSaving ? (
                     <>
-                      <Clock className="h-4 w-4 text-blue-500 animate-spin" />
-                      <span className="text-sm text-blue-600">Auto-saving...</span>
+                      <Clock className="h-4 w-4 text-primary animate-spin " />
+                      <span className="text-sm text-primary ">Auto-saving...</span>
                     </>
                   ) : lastSaved ? (
                     <>
-                      <Save className="h-4 w-4 text-green-500" />
-                      <span className="text-sm text-green-600">
+                      <Save className="h-4 w-4 text-primary " />
+                      <span className="text-sm text-primary ">
                         Last saved: {lastSaved.toLocaleTimeString()}
                       </span>
                     </>
                   ) : (
                     <>
-                      <Clock className="h-4 w-4 text-gray-400" />
-                      <span className="text-sm text-gray-500">Auto-save enabled</span>
+                      <Clock className="h-4 w-4 text-gray-400 " />
+                      <span className="text-sm text-gray-500 ">Auto-save enabled</span>
                     </>
                   )}
                 </div>
@@ -1641,19 +1641,19 @@ const Leads = () => {
             )}
 
             {/* CDC Change Log Section - Always Visible and Expandable */}
-            <div className="mt-6 border-t pt-6">
-              <div className="bg-blue-50 border border-blue-200 rounded-lg">
+            <div className="mt-6 border-t pt-6 ">
+              <div className="bg-primary/5 border border-primary/20 rounded-lg ">
                 <button
                   onClick={() => setShowChangeHistory(!showChangeHistory)}
-                  className="w-full flex items-center justify-between p-4 text-left hover:bg-blue-100 transition-colors"
+                  className="w-full flex items-center justify-between p-4 text-left hover:bg-primary/10 transition-colors"
                 >
-                  <h3 className="text-lg font-semibold text-blue-900 flex items-center">
-                    <Calendar className="h-5 w-5 mr-2" />
+                  <h3 className="text-lg font-semibold text-primary flex items-center ">
+                    <Calendar className="h-5 w-5 mr-2 " />
                     CDC Change Log ({changeHistory.length} changes)
                   </h3>
-                  <div className="flex items-center space-x-2">
+                  <div className="flex items-center space-x-2 ">
                     {changeHistory.length === 0 && (
-                      <span className="text-sm text-blue-600">No changes yet</span>
+                      <span className="text-sm text-primary ">No changes yet</span>
                     )}
                     <div className={`transform transition-transform ${
                       showChangeHistory ? 'rotate-180' : ''
@@ -1664,40 +1664,40 @@ const Leads = () => {
                 </button>
                 
                 {showChangeHistory && (
-                  <div className="border-t border-blue-200 p-4 bg-white">
+                  <div className="border-t border-primary/20 p-4 bg-white ">
                     {changeHistory.length > 0 ? (
-                      <div className="max-h-96 overflow-y-auto space-y-3">
+                      <div className="max-h-96 overflow-y-auto space-y-3 ">
                         {changeHistory.map((change, index) => (
-                          <div key={index} className="bg-gray-50 p-3 rounded-lg border border-gray-200">
-                            <div className="flex items-center justify-between mb-2">
-                              <div className="flex items-center space-x-2">
-                                <User className="h-4 w-4 text-gray-500" />
-                                <span className="text-sm font-medium text-gray-800">
+                          <div key={index} className="bg-gray-50 p-3 rounded-lg border border-gray-200 ">
+                            <div className="flex items-center justify-between mb-2 ">
+                              <div className="flex items-center space-x-2 ">
+                                <User className="h-4 w-4 text-gray-500 " />
+                                <span className="text-sm font-medium text-gray-800 ">
                                   {change.changed_by || 'System'}
                                 </span>
-                                <Badge variant="outline" className="text-xs">
+                                <Badge variant="outline" className="text-xs ">
                                   {change.operation_type.toUpperCase()}
                                 </Badge>
                               </div>
-                              <span className="text-xs text-gray-500">
+                              <span className="text-xs text-gray-500 ">
                                 {new Date(change.changed_at).toLocaleString()}
                               </span>
                             </div>
                             {change.field_name && change.field_name !== 'manual_save' && (
-                              <div className="text-sm">
-                                <span className="font-medium text-gray-700">
-                                  Field: {change.field_name.replace(/_/g, ' ').replace(/\b\w/g, l => l.toUpperCase())}
+                              <div className="text-sm ">
+                                <span className="font-medium text-gray-700 ">
+                                  Field: {change.field_name.replace(/_/g, '').replace(/\b\w/g, l => l.toUpperCase())}
                                 </span>
-                                <div className="mt-2 grid grid-cols-1 md:grid-cols-2 gap-2">
-                                  <div className="bg-red-50 border border-red-200 rounded p-2">
-                                    <span className="text-xs font-medium text-red-700">Previous Value:</span>
-                                    <div className="text-sm text-red-800 mt-1 break-words">
+                                <div className="mt-2 grid grid-cols-1 md:grid-cols-2 gap-2 ">
+                                  <div className="bg-primary/5 border border-primary/20 rounded p-2 ">
+                                    <span className="text-xs font-medium text-primary ">Previous Value:</span>
+                                    <div className="text-sm text-primary mt-1 break-words ">
                                       {change.old_value || '(Empty)'}
                                     </div>
                                   </div>
-                                  <div className="bg-green-50 border border-green-200 rounded p-2">
-                                    <span className="text-xs font-medium text-green-700">New Value:</span>
-                                    <div className="text-sm text-green-800 mt-1 break-words">
+                                  <div className="bg-primary/5 border border-primary/20 rounded p-2 ">
+                                    <span className="text-xs font-medium text-primary ">New Value:</span>
+                                    <div className="text-sm text-primary mt-1 break-words ">
                                       {change.new_value || '(Empty)'}
                                     </div>
                                   </div>
@@ -1705,12 +1705,12 @@ const Leads = () => {
                               </div>
                             )}
                             {change.field_name === 'manual_save' && (
-                              <div className="text-sm text-blue-600 font-medium">
+                              <div className="text-sm text-primary font-medium ">
                                 Manual save operation completed
                               </div>
                             )}
                             {change.session_id && (
-                              <div className="text-xs text-gray-400 mt-2 font-mono">
+                              <div className="text-xs text-gray-400 mt-2 font-mono ">
                                 Session ID: {change.session_id}
                               </div>
                             )}
@@ -1718,10 +1718,10 @@ const Leads = () => {
                         ))}
                       </div>
                     ) : (
-                      <div className="text-center py-8 text-gray-500">
-                        <Calendar className="h-12 w-12 mx-auto mb-3 text-gray-300" />
-                        <p className="text-sm">No changes recorded yet</p>
-                        <p className="text-xs text-gray-400 mt-1">
+                      <div className="text-center py-8 text-gray-500 ">
+                        <Calendar className="h-12 w-12 mx-auto mb-3 text-gray-300 " />
+                        <p className="text-sm ">No changes recorded yet</p>
+                        <p className="text-xs text-gray-400 mt-1 ">
                           Changes will appear here when you edit and save this lead
                         </p>
                       </div>
@@ -1732,8 +1732,8 @@ const Leads = () => {
             </div>
             
             {isEditMode && (
-              <div className="flex gap-2 pt-4">
-                <Button onClick={handleSaveLead} className="flex-1">
+              <div className="flex gap-2 pt-4 ">
+                <Button onClick={handleSaveLead} className="flex-1 ">
                   {selectedLead ? 'Update Lead' : 'Create Lead'}
                 </Button>
                 <Button variant="outline" onClick={() => setIsSheetOpen(false)}>
@@ -1743,8 +1743,8 @@ const Leads = () => {
             )}
             
             {!isEditMode && (
-              <div className="flex gap-2 pt-4">
-                <Button onClick={() => setIsEditMode(true)} className="flex-1">
+              <div className="flex gap-2 pt-4 ">
+                <Button onClick={() => setIsEditMode(true)} className="flex-1 ">
                   Edit Lead
                 </Button>
                 <Button variant="outline" onClick={() => setIsSheetOpen(false)}>

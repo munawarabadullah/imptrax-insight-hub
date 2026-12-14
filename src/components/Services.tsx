@@ -67,41 +67,41 @@ const Services = () => {
   ];
 
   return (
-    <section className="py-20 bg-muted/30">
-      <div className="container mx-auto px-4">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl lg:text-5xl font-bold text-foreground mb-6">
+    <section className="py-20 bg-muted/30 ">
+      <div className="container mx-auto px-4 ">
+        <div className="text-center mb-16 ">
+          <h2 className="text-4xl lg:text-5xl font-bold text-foreground mb-6 ">
             Comprehensive IT Solutions for Modern Enterprises
           </h2>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
+          <p className="text-xl text-muted-foreground max-w-3xl mx-auto ">
             We deliver cutting-edge technology solutions that drive innovation, enhance efficiency, 
             and unlock new opportunities for businesses across Financial Services, Healthcare, and Real Estate.
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 ">
           {services.map((service, index) => {
             const IconComponent = service.icon;
             return (
-              <Card key={index} className="group hover:shadow-elegant transition-all duration-300 border-border hover:border-primary/20">
-                <CardHeader className="space-y-4">
-                  <div className="w-14 h-14 rounded-lg flex items-center justify-center group-hover:scale-110 transition-transform bg-primary">
-                    <IconComponent className="w-7 h-7 text-primary-foreground" />
+              <Card key={index} className="group hover:shadow-elegant transition-all duration-300 border-border hover:border-primary/20 ">
+                <CardHeader className="space-y-4 ">
+                  <div className="w-14 h-14 rounded-lg flex items-center justify-center group-hover:scale-105 transition-transform bg-primary ">
+                    <IconComponent className="w-7 h-7 text-primary-foreground " />
                   </div>
                   <div>
-                    <CardTitle className="text-xl font-bold text-foreground mb-2">
+                    <CardTitle className="text-xl font-bold text-foreground mb-2 ">
                       {service.title}
                     </CardTitle>
-                    <CardDescription className="text-muted-foreground">
+                    <CardDescription className="text-muted-foreground ">
                       {service.description}
                     </CardDescription>
                   </div>
                 </CardHeader>
-                <CardContent className="space-y-4">
-                  <ul className="space-y-2">
+                <CardContent className="space-y-4 ">
+                  <ul className="space-y-2 ">
                     {service.features.map((feature, featureIndex) => (
-                      <li key={featureIndex} className="flex items-center text-sm text-muted-foreground">
-                        <div className="w-2 h-2 bg-accent rounded-full mr-3"></div>
+                      <li key={featureIndex} className="flex items-center text-sm text-muted-foreground ">
+                        <div className="w-2 h-2 bg-accent rounded-full mr-3 "></div>
                         {feature}
                       </li>
                     ))}
@@ -119,7 +119,7 @@ const Services = () => {
           })}
         </div>
 
-        <div className="text-center mt-16">
+        <div className="text-center mt-16 ">
           <Button 
             variant="corporate" 
             size="xl"
