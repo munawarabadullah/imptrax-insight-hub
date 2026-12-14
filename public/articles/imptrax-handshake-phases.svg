@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="h2-title h2-desc">
+  <title id="h2-title">The four-phase handshake protocol</title>
+  <desc id="h2-desc">Dispatch sends a scoped contract; the worker executes and returns typed telemetry; it submits an artifact with a proof bundle to an independent verifier; the verifier issues APPROVE, PATCH, REJECT_WITH_DIFF or DEADLOCK. State commits only on a verifier token.</desc>
+  <defs>
+    <marker id="h-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#5C5C66"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <text x="100" y="92" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="3" fill="#5C5C66">THE PROTOCOL</text>
+  <text x="100" y="168" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-1.5" fill="#18181B">Dispatch, execute, prove, remediate.</text>
+  <text x="100" y="214" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#5C5C66">State commits only on a verifier token, never on an agent's own claim.</text>
+
+  <!-- Phase 1 -->
+  <rect x="110" y="380" width="300" height="180" rx="10" fill="#F5F8FC" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="138" y="428" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#004CA8">PHASE 1</text>
+  <text x="138" y="462" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#18181B">Dispatch</text>
+  <text x="138" y="500" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#5C5C66">Minimum context slice,</text>
+  <text x="138" y="524" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#5C5C66">tool allow-list, ceiling.</text>
+
+  <line x1="414" y1="470" x2="452" y2="470" stroke="#5C5C66" stroke-width="2.5" marker-end="url(#h-arrow)"/>
+
+  <!-- Phase 2 -->
+  <rect x="460" y="380" width="300" height="180" rx="10" fill="#F5F8FC" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="488" y="428" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#004CA8">PHASE 2</text>
+  <text x="488" y="462" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#18181B">Execute</text>
+  <text x="488" y="500" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#5C5C66">Typed data, exit codes,</text>
+  <text x="488" y="524" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#5C5C66">logs - no narrative.</text>
+
+  <line x1="764" y1="470" x2="802" y2="470" stroke="#5C5C66" stroke-width="2.5" marker-end="url(#h-arrow)"/>
+
+  <!-- Phase 3 -->
+  <rect x="810" y="380" width="300" height="180" rx="10" fill="#F0F8F3" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="838" y="428" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#12873D">PHASE 3</text>
+  <text x="838" y="462" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#18181B">Prove</text>
+  <text x="838" y="500" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#5C5C66">Artifact + proof bundle</text>
+  <text x="838" y="524" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#5C5C66">to an independent verifier.</text>
+
+  <line x1="1114" y1="470" x2="1152" y2="470" stroke="#5C5C66" stroke-width="2.5" marker-end="url(#h-arrow)"/>
+
+  <!-- Phase 4 -->
+  <rect x="1160" y="380" width="330" height="180" rx="10" fill="#F0F8F3" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="1188" y="428" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#12873D">PHASE 4</text>
+  <text x="1188" y="462" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#18181B">Remediate</text>
+  <text x="1188" y="500" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#5C5C66">APPROVE · PATCH ·</text>
+  <text x="1188" y="524" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#5C5C66">REJECT_WITH_DIFF · DEADLOCK</text>
+
+  <text x="100" y="640" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">A worker that fails twice trips the circuit breaker and escalates the exact diagnostic trace to a human in signoff mode.</text>
+</svg>

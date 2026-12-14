@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="m3-title m3-desc">
+  <title id="m3-title">The audit record that stops the next leak</title>
+  <desc id="m3-desc">A claim record card showing claim id, input hash, rules fired with policy versions, risk score, decision, and who or what decided. One record per claim lets any later change be attributed.</desc>
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <text x="100" y="92" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="3" fill="#5C5C66">AUDIT RECORD</text>
+  <text x="100" y="168" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-1.5" fill="#18181B">No dollar disappears without a record.</text>
+  <text x="100" y="214" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#5C5C66">One record per claim - so the next leak is preventable, not mysterious.</text>
+
+  <rect x="300" y="290" width="1000" height="420" rx="12" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="2"/>
+  <rect x="300" y="290" width="1000" height="64" rx="12" fill="#F5F8FC"/>
+  <text x="332" y="330" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#5C5C66">CLAIM RECORD · CLAIM-88213</text>
+
+  <line x1="330" y1="418" x2="1270" y2="418" stroke="#E4E4E7" stroke-width="1.5"/>
+  <line x1="330" y1="478" x2="1270" y2="478" stroke="#E4E4E7" stroke-width="1.5"/>
+  <line x1="330" y1="538" x2="1270" y2="538" stroke="#E4E4E7" stroke-width="1.5"/>
+  <line x1="330" y1="598" x2="1270" y2="598" stroke="#E4E4E7" stroke-width="1.5"/>
+  <line x1="330" y1="658" x2="1270" y2="658" stroke="#E4E4E7" stroke-width="1.5"/>
+
+  <text x="332" y="392" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#18181B">Inputs</text>
+  <text x="560" y="392" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#5C5C66">claim payload hash a41f · eligibility response · prior auth state</text>
+
+  <text x="332" y="452" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#18181B">Rules fired</text>
+  <text x="560" y="452" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#5C5C66">R-12 payer policy v6.2 · R-44 NCCI pair · R-51 modifier</text>
+
+  <text x="332" y="512" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#18181B">Risk score</text>
+  <text x="560" y="512" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#5C5C66">0.82 calibrated · top features attached · never used alone</text>
+
+  <text x="332" y="572" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#18181B">Decision</text>
+  <text x="560" y="572" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#5C5C66">HOLD - $8,400 above the $5,000 review threshold</text>
+
+  <text x="332" y="632" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#18181B">Decided by</text>
+  <text x="560" y="632" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#5C5C66">action gate (deterministic) then human approver</text>
+
+  <text x="332" y="686" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#5C5C66">Reproducible from raw data · rule versions immutable · replayable years later</text>
+
+  <text x="100" y="790" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">Automation does not decide clinical questions. It makes sure no dollar disappears without a record saying why.</text>
+</svg>

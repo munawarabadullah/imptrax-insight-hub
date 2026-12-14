@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="r1-title r1-desc">
+  <title id="r1-title">An outcome contract stands on four foundations</title>
+  <desc id="r1-desc">A beam labeled outcome contract rests on four pillars: frozen baseline, one metric definition, attribution rules, and audit path.</desc>
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <text x="100" y="92" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="3" fill="#5C5C66">IMPTRAX INTELLIGENCE HUB · ITX-INT-002</text>
+  <text x="100" y="168" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="-1.5" fill="#18181B">Outcome pricing stands on four foundations.</text>
+  <text x="100" y="214" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#5C5C66">Without them, Results-as-a-Service is a discount with extra steps.</text>
+
+  <!-- Beam -->
+  <rect x="200" y="360" width="1200" height="90" rx="10" fill="#F5F8FC" stroke="#004CA8" stroke-width="2"/>
+  <text x="800" y="414" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#18181B">Outcome contract - a share of verified value</text>
+
+  <!-- Pillars -->
+  <rect x="270" y="450" width="220" height="250" rx="8" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="380" y="520" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#18181B">Frozen</text>
+  <text x="380" y="548" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#18181B">baseline</text>
+  <text x="380" y="596" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#5C5C66">saved query,</text>
+  <text x="380" y="620" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#5C5C66">client systems</text>
+
+  <rect x="550" y="450" width="220" height="250" rx="8" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="660" y="520" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#18181B">One metric</text>
+  <text x="660" y="548" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#18181B">definition</text>
+  <text x="660" y="596" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#5C5C66">what counts,</text>
+  <text x="660" y="620" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#5C5C66">what is excluded</text>
+
+  <rect x="830" y="450" width="220" height="250" rx="8" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="940" y="520" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#18181B">Attribution</text>
+  <text x="940" y="548" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#18181B">rules</text>
+  <text x="940" y="596" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#5C5C66">who controls</text>
+  <text x="940" y="620" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#5C5C66">what, in writing</text>
+
+  <rect x="1110" y="450" width="220" height="250" rx="8" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="1220" y="520" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#18181B">Audit path</text>
+  <text x="1220" y="548" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#18181B"> </text>
+  <text x="1220" y="596" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#5C5C66">both sides</text>
+  <text x="1220" y="620" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#5C5C66">recompute it</text>
+
+  <line x1="200" y1="700" x2="1400" y2="700" stroke="#E4E4E7" stroke-width="2"/>
+
+  <text x="100" y="790" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">If any foundation is missing, the contract becomes a future argument - or a discount with extra steps.</text>
+</svg>

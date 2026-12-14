@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="h1-title h1-desc">
+  <title id="h1-title">The four fields of a handshake contract</title>
+  <desc id="h1-desc">A contract card lists task envelope, state reference, completion receipt, and failure record. Each field is what the receiver needs to take ownership safely.</desc>
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <text x="100" y="92" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="3" fill="#5C5C66">IMPTRAX INTELLIGENCE HUB · ITX-ARCH-002</text>
+  <text x="100" y="168" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-1.5" fill="#18181B">A handoff is a transfer of ownership.</text>
+  <text x="100" y="214" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#5C5C66">Four fields make it safe.</text>
+
+  <rect x="380" y="290" width="840" height="480" rx="12" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="2"/>
+  <rect x="380" y="290" width="840" height="72" rx="12" fill="#F5F8FC"/>
+  <text x="412" y="334" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#5C5C66">HANDSHAKE CONTRACT</text>
+
+  <line x1="410" y1="462" x2="1190" y2="462" stroke="#E4E4E7" stroke-width="1.5"/>
+  <line x1="410" y1="562" x2="1190" y2="562" stroke="#E4E4E7" stroke-width="1.5"/>
+  <line x1="410" y1="662" x2="1190" y2="662" stroke="#E4E4E7" stroke-width="1.5"/>
+
+  <circle cx="442" cy="412" r="20" fill="#F5F8FC" stroke="#004CA8" stroke-width="2"/>
+  <text x="442" y="419" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#004CA8">1</text>
+  <text x="486" y="404" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#18181B">Task envelope</text>
+  <text x="486" y="436" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#5C5C66">request · inputs · budget · tool allow-list</text>
+
+  <circle cx="442" cy="512" r="20" fill="#F5F8FC" stroke="#004CA8" stroke-width="2"/>
+  <text x="442" y="519" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#004CA8">2</text>
+  <text x="486" y="504" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#18181B">State reference</text>
+  <text x="486" y="536" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#5C5C66">authoritative record plus version - never a stale copy</text>
+
+  <circle cx="442" cy="612" r="20" fill="#F0F8F3" stroke="#12873D" stroke-width="2"/>
+  <text x="442" y="619" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#12873D">3</text>
+  <text x="486" y="604" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#18181B">Completion receipt</text>
+  <text x="486" y="636" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#5C5C66">what was done · idempotency key per side effect</text>
+
+  <circle cx="442" cy="712" r="20" fill="#F0F8F3" stroke="#12873D" stroke-width="2"/>
+  <text x="442" y="719" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#12873D">4</text>
+  <text x="486" y="704" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#18181B">Failure record</text>
+  <text x="486" y="736" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#5C5C66">what happened · what must be rolled back</text>
+
+  <text x="100" y="830" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">If any field is missing, the receiver cannot safely take ownership - and the handshake is refused.</text>
+</svg>

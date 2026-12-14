@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="g1-title g1-desc">
+  <title id="g1-title">The three-layer guardrail model around a probabilistic model</title>
+  <desc id="g1-desc">A request flows through an input contract, into the model, across a trust boundary, through an output contract and an action gate, to a commit. The gates are deterministic; the model is probabilistic.</desc>
+  <defs>
+    <marker id="g-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#5C5C66"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <text x="100" y="92" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="3" fill="#5C5C66">IMPTRAX INTELLIGENCE HUB · ITX-ARCH-001</text>
+  <text x="100" y="168" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-1.5" fill="#18181B">The model proposes. The gates decide.</text>
+  <text x="100" y="214" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#5C5C66">Deterministic guardrails around a probabilistic component.</text>
+
+  <!-- Request in -->
+  <text x="100" y="472" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#5C5C66">Request</text>
+  <line x1="100" y1="500" x2="262" y2="500" stroke="#5C5C66" stroke-width="2.5" marker-end="url(#g-arrow)"/>
+
+  <!-- Input contract gate -->
+  <rect x="280" y="390" width="200" height="220" rx="10" fill="#F0F8F3" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="380" y="446" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#18181B">Input</text>
+  <text x="380" y="478" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#18181B">contract</text>
+  <text x="380" y="530" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#5C5C66">types · ranges</text>
+  <text x="380" y="558" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#5C5C66">access rights</text>
+
+  <line x1="482" y1="500" x2="522" y2="500" stroke="#5C5C66" stroke-width="2.5" marker-end="url(#g-arrow)"/>
+
+  <!-- Model -->
+  <rect x="540" y="430" width="320" height="140" rx="10" fill="#F5F8FC" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="700" y="492" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="600" fill="#18181B">Model</text>
+  <text x="700" y="528" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#5C5C66">probabilistic - samples an answer</text>
+
+  <!-- Trust boundary -->
+  <line x1="910" y1="330" x2="910" y2="670" stroke="#5C5C66" stroke-width="1.5" stroke-dasharray="2 7"/>
+  <text x="910" y="312" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#5C5C66">trust boundary</text>
+
+  <line x1="862" y1="500" x2="916" y2="500" stroke="#5C5C66" stroke-width="2.5" marker-end="url(#g-arrow)"/>
+
+  <!-- Output contract gate -->
+  <rect x="920" y="390" width="200" height="220" rx="10" fill="#F0F8F3" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="1020" y="446" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#18181B">Output</text>
+  <text x="1020" y="478" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#18181B">contract</text>
+  <text x="1020" y="530" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#5C5C66">schema · enums</text>
+  <text x="1020" y="558" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#5C5C66">invariants</text>
+
+  <line x1="1122" y1="500" x2="1168" y2="500" stroke="#5C5C66" stroke-width="2.5" marker-end="url(#g-arrow)"/>
+
+  <!-- Action gate -->
+  <rect x="1170" y="390" width="200" height="220" rx="10" fill="#F0F8F3" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="1270" y="446" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#18181B">Action</text>
+  <text x="1270" y="478" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#18181B">gate</text>
+  <text x="1270" y="530" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#5C5C66">rules · limits</text>
+  <text x="1270" y="558" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#5C5C66">human signoff</text>
+
+  <!-- Commit out -->
+  <line x1="1372" y1="500" x2="1500" y2="500" stroke="#004CA8" stroke-width="3" marker-end="url(#g-arrow)"/>
+  <text x="1500" y="472" text-anchor="end" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#004CA8">Commit</text>
+
+  <text x="100" y="720" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">An input contract protects the model. An output contract protects the data. An action gate protects the world.</text>
+  <text x="100" y="752" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">Nothing crosses a boundary unvalidated; the model never writes to a system of record.</text>
+</svg>

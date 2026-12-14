@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="c3-title c3-desc">
+  <title id="c3-title">Automate, then retire the old path</title>
+  <desc id="c3-desc">Two bar groups over three quarters: without retiring the old workflow, total cost grows as the new path is added on top; with retirement, total cost drops once the old path is shut off.</desc>
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <text x="100" y="92" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="3" fill="#5C5C66">THE RETIRE STEP</text>
+  <text x="100" y="168" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-1.5" fill="#18181B">Automate, then retire.</text>
+  <text x="100" y="214" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#5C5C66">A new path that runs beside the old one raises total cost.</text>
+
+  <!-- Left panel: without retirement -->
+  <text x="100" y="300" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#18181B">Without retirement</text>
+  <line x1="100" y1="660" x2="740" y2="660" stroke="#E4E4E7" stroke-width="2"/>
+  <!-- Q1 -->
+  <rect x="140" y="540" width="120" height="120" fill="#D9DEE5"/>
+  <rect x="140" y="492" width="120" height="48" fill="#5E88BC"/>
+  <!-- Q2 -->
+  <rect x="320" y="540" width="120" height="120" fill="#D9DEE5"/>
+  <rect x="320" y="420" width="120" height="120" fill="#5E88BC"/>
+  <!-- Q3 -->
+  <rect x="500" y="540" width="120" height="120" fill="#D9DEE5"/>
+  <rect x="500" y="348" width="120" height="192" fill="#5E88BC"/>
+  <text x="200" y="694" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#5C5C66">Q1</text>
+  <text x="380" y="694" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#5C5C66">Q2</text>
+  <text x="560" y="694" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#5C5C66">Q3</text>
+
+  <!-- Right panel: with retirement -->
+  <text x="860" y="300" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#18181B">With retirement</text>
+  <line x1="860" y1="660" x2="1500" y2="660" stroke="#E4E4E7" stroke-width="2"/>
+  <!-- Q1 -->
+  <rect x="900" y="540" width="120" height="120" fill="#D9DEE5"/>
+  <rect x="900" y="492" width="120" height="48" fill="#5E88BC"/>
+  <!-- Q2 -->
+  <rect x="1080" y="540" width="120" height="120" fill="#D9DEE5"/>
+  <rect x="1080" y="420" width="120" height="120" fill="#5E88BC"/>
+  <!-- Q3: old retired -->
+  <rect x="1260" y="660" width="120" height="0" fill="#D9DEE5"/>
+  <rect x="1260" y="468" width="120" height="192" fill="#5E88BC"/>
+  <line x1="1260" y1="660" x2="1380" y2="660" stroke="#12873D" stroke-width="4"/>
+  <text x="960" y="694" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#5C5C66">Q1</text>
+  <text x="1140" y="694" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#5C5C66">Q2</text>
+  <text x="1320" y="694" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#5C5C66">Q3</text>
+  <text x="1320" y="640" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#12873D">old path retired</text>
+
+  <!-- Legend -->
+  <rect x="100" y="770" width="26" height="14" fill="#D9DEE5"/>
+  <text x="138" y="783" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#5C5C66">old path</text>
+  <rect x="250" y="770" width="26" height="14" fill="#5E88BC"/>
+  <text x="288" y="783" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#5C5C66">new automated path</text>
+
+  <text x="860" y="783" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">Pilot, prove, then shut the old workflow off - otherwise both costs run.</text>
+</svg>

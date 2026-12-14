@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="r3-title r3-desc">
+  <title id="r3-title">One number, both sides recompute</title>
+  <desc id="r3-desc">A flow from the client system of record through a frozen query and a shared dashboard to a verified payment, with a monthly review loop back to the metric definition.</desc>
+  <defs>
+    <marker id="r-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#5C5C66"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <text x="100" y="92" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="3" fill="#5C5C66">MEASUREMENT</text>
+  <text x="100" y="168" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-1.5" fill="#18181B">One number. Both sides recompute.</text>
+  <text x="100" y="214" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#5C5C66">If only one side can compute the metric, the contract is trust pretending to be measurement.</text>
+
+  <!-- Flow -->
+  <rect x="100" y="360" width="300" height="160" rx="10" fill="#F5F8FC" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="250" y="424" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#18181B">Client system</text>
+  <text x="250" y="454" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#18181B">of record</text>
+
+  <line x1="404" y1="440" x2="472" y2="440" stroke="#5C5C66" stroke-width="2.5" marker-end="url(#r-arrow)"/>
+
+  <rect x="480" y="360" width="300" height="160" rx="10" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="630" y="424" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#18181B">Frozen query</text>
+  <text x="630" y="454" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#5C5C66">saved, versioned, rerunnable</text>
+
+  <line x1="784" y1="440" x2="852" y2="440" stroke="#5C5C66" stroke-width="2.5" marker-end="url(#r-arrow)"/>
+
+  <rect x="860" y="360" width="300" height="160" rx="10" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="1010" y="424" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#18181B">Shared dashboard</text>
+  <text x="1010" y="454" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#5C5C66">one metric, one definition</text>
+
+  <line x1="1164" y1="440" x2="1232" y2="440" stroke="#004CA8" stroke-width="3" marker-end="url(#r-arrow)"/>
+
+  <rect x="1240" y="360" width="260" height="160" rx="10" fill="#004CA8"/>
+  <text x="1370" y="424" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#FFFFFF">Verified</text>
+  <text x="1370" y="454" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#FFFFFF">payment</text>
+
+  <!-- Review loop -->
+  <path d="M 1010 530 C 1010 640, 630 640, 630 530" fill="none" stroke="#5C5C66" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#r-arrow)"/>
+  <text x="820" y="672" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">monthly review - definitions change only by written agreement</text>
+
+  <text x="100" y="790" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">Pair every dollar outcome with one guardrail metric: error rate, rework, or satisfaction, on the same cadence.</text>
+</svg>

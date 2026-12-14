@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="g3-title g3-desc">
+  <title id="g3-title">Staged autonomy: the same pipeline at four levels, with more gates at each stage</title>
+  <desc id="g3-desc">Four panels - assist, review, signoff, orchestrate - show increasing numbers of deterministic gates and the human's shifting role from doing the work to setting policy. Autonomy is added by configuring gates, never by removing them.</desc>
+  <defs>
+    <marker id="g3-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#5C5C66"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <text x="100" y="92" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="3" fill="#5C5C66">STAGED AUTONOMY</text>
+  <text x="100" y="168" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-1" fill="#18181B">Same pipeline. More autonomy. Never fewer gates.</text>
+  <text x="100" y="214" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#5C5C66">Each stage is a configuration of the gates - never a removal of one.</text>
+
+  <!-- Panel 1 -->
+  <rect x="100" y="300" width="320" height="450" rx="12" fill="#F5F8FC" stroke="#E4E4E7" stroke-width="2"/>
+  <rect x="190" y="480" width="140" height="10" rx="5" fill="#12873D"/>
+  <text x="132" y="590" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#18181B">Assist</text>
+  <text x="132" y="626" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#5C5C66">Model drafts; the human</text>
+  <text x="132" y="650" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#5C5C66">does everything else.</text>
+  <text x="132" y="690" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#18181B">Output contract only,</text>
+  <text x="132" y="714" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#18181B">no action rights.</text>
+
+  <line x1="424" y1="470" x2="454" y2="470" stroke="#5C5C66" stroke-width="2.5" marker-end="url(#g3-arrow)"/>
+
+  <!-- Panel 2 -->
+  <rect x="460" y="300" width="320" height="450" rx="12" fill="#EFF5FB" stroke="#E4E4E7" stroke-width="2"/>
+  <rect x="550" y="460" width="140" height="10" rx="5" fill="#12873D"/>
+  <rect x="550" y="480" width="140" height="10" rx="5" fill="#12873D"/>
+  <text x="492" y="590" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#18181B">Review</text>
+  <text x="492" y="626" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#5C5C66">Model proposes; the human</text>
+  <text x="492" y="650" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#5C5C66">approves every action.</text>
+  <text x="492" y="690" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#18181B">Human gate on each</text>
+  <text x="492" y="714" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#18181B">proposed action.</text>
+
+  <line x1="784" y1="470" x2="814" y2="470" stroke="#5C5C66" stroke-width="2.5" marker-end="url(#g3-arrow)"/>
+
+  <!-- Panel 3 -->
+  <rect x="820" y="300" width="320" height="450" rx="12" fill="#F0F8F3" stroke="#E4E4E7" stroke-width="2"/>
+  <rect x="910" y="440" width="140" height="10" rx="5" fill="#12873D"/>
+  <rect x="910" y="460" width="140" height="10" rx="5" fill="#12873D"/>
+  <rect x="910" y="480" width="140" height="10" rx="5" fill="#12873D"/>
+  <text x="852" y="590" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#18181B">Signoff</text>
+  <text x="852" y="626" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#5C5C66">Model executes; the human</text>
+  <text x="852" y="650" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#5C5C66">sees exceptions only.</text>
+  <text x="852" y="690" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#18181B">Thresholds on money</text>
+  <text x="852" y="714" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#18181B">and risk.</text>
+
+  <line x1="1144" y1="470" x2="1174" y2="470" stroke="#5C5C66" stroke-width="2.5" marker-end="url(#g3-arrow)"/>
+
+  <!-- Panel 4 -->
+  <rect x="1180" y="300" width="320" height="450" rx="12" fill="#EAF5EE" stroke="#E4E4E7" stroke-width="2"/>
+  <rect x="1270" y="420" width="140" height="10" rx="5" fill="#12873D"/>
+  <rect x="1270" y="440" width="140" height="10" rx="5" fill="#12873D"/>
+  <rect x="1270" y="460" width="140" height="10" rx="5" fill="#12873D"/>
+  <rect x="1270" y="480" width="140" height="10" rx="5" fill="#12873D"/>
+  <text x="1212" y="590" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#18181B">Orchestrate</text>
+  <text x="1212" y="626" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#5C5C66">Agents plan across steps;</text>
+  <text x="1212" y="650" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#5C5C66">the human sets policy.</text>
+  <text x="1212" y="690" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#18181B">Gate graph across the</text>
+  <text x="1212" y="714" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#18181B">whole step mesh.</text>
+
+  <text x="100" y="806" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">Green bars = deterministic gates active at that stage. Autonomy grows by adding gates, never by deleting them.</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="d3-title d3-desc">
+  <title id="d3-title">The threshold table is a governed artifact</title>
+  <desc id="d3-desc">A cycle: threshold table version, calibration evidence, review and approval, new version - with the audit record linking each decision to the version that made it.</desc>
+  <defs>
+    <marker id="d3-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#5C5C66"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <text x="100" y="92" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="3" fill="#5C5C66">GOVERNANCE</text>
+  <text x="100" y="168" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-1.5" fill="#18181B">Thresholds are governed, not guessed.</text>
+
+  <rect x="160" y="320" width="340" height="150" rx="10" fill="#F5F8FC" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="330" y="382" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#18181B">Threshold table v1</text>
+  <text x="330" y="416" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#5C5C66">by payer and dollar band</text>
+
+  <line x1="504" y1="395" x2="576" y2="395" stroke="#5C5C66" stroke-width="2.5" marker-end="url(#d3-arrow)"/>
+
+  <rect x="590" y="320" width="340" height="150" rx="10" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="760" y="382" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#18181B">Calibration evidence</text>
+  <text x="760" y="416" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#5C5C66">measured outcomes, not intuition</text>
+
+  <line x1="934" y1="395" x2="1006" y2="395" stroke="#5C5C66" stroke-width="2.5" marker-end="url(#d3-arrow)"/>
+
+  <rect x="1020" y="320" width="340" height="150" rx="10" fill="#F0F8F3" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="1190" y="382" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#18181B">Review and approval</text>
+  <text x="1190" y="416" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#5C5C66">a person owns the change</text>
+
+  <path d="M 1190 480 C 1190 560, 330 560, 330 480" fill="none" stroke="#5C5C66" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#d3-arrow)"/>
+  <text x="760" y="600" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">threshold table v2 - every decision now cites v1 or v2</text>
+
+  <rect x="160" y="680" width="1240" height="90" rx="10" fill="#EAEFF6"/>
+  <text x="192" y="718" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#18181B">The audit record links each claim to the threshold version that judged it.</text>
+  <text x="192" y="748" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#5C5C66">So a change in hold rate is attributable: policy, calibration, threshold, or model.</text>
+</svg>

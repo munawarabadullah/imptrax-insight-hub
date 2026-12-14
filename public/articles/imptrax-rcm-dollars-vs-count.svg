@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="m2-title m2-desc">
+  <title id="m2-title">Count is not value</title>
+  <desc id="m2-desc">On the left, many small circles represent a thousand small eligibility failures. On the right, a few large circles represent thirty large underpayments. The large ones can carry more dollars.</desc>
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <text x="100" y="92" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="3" fill="#5C5C66">PRIORITIZATION</text>
+  <text x="100" y="168" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-1.5" fill="#18181B">Count is not value.</text>
+  <text x="100" y="214" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#5C5C66">Rank work by recoverable dollars per unit of effort.</text>
+
+  <!-- Left: many small -->
+  <rect x="100" y="280" width="660" height="420" rx="12" fill="#F5F8FC" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="136" y="340" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#18181B">Many small issues</text>
+  <g fill="#B8CCE4">
+    <circle cx="180" cy="420" r="7"/><circle cx="212" cy="404" r="7"/><circle cx="244" cy="428" r="7"/><circle cx="276" cy="410" r="7"/><circle cx="308" cy="424" r="7"/><circle cx="340" cy="406" r="7"/><circle cx="372" cy="422" r="7"/><circle cx="404" cy="408" r="7"/><circle cx="436" cy="426" r="7"/><circle cx="468" cy="410" r="7"/>
+    <circle cx="196" cy="462" r="7"/><circle cx="228" cy="446" r="7"/><circle cx="260" cy="470" r="7"/><circle cx="292" cy="452" r="7"/><circle cx="324" cy="466" r="7"/><circle cx="356" cy="448" r="7"/><circle cx="388" cy="464" r="7"/><circle cx="420" cy="450" r="7"/><circle cx="452" cy="468" r="7"/><circle cx="484" cy="452" r="7"/>
+    <circle cx="180" cy="504" r="7"/><circle cx="212" cy="488" r="7"/><circle cx="244" cy="512" r="7"/><circle cx="276" cy="494" r="7"/><circle cx="308" cy="508" r="7"/><circle cx="340" cy="490" r="7"/><circle cx="372" cy="506" r="7"/><circle cx="404" cy="492" r="7"/><circle cx="436" cy="510" r="7"/><circle cx="468" cy="494" r="7"/>
+    <circle cx="196" cy="546" r="7"/><circle cx="228" cy="530" r="7"/><circle cx="260" cy="554" r="7"/><circle cx="292" cy="536" r="7"/><circle cx="324" cy="550" r="7"/><circle cx="356" cy="532" r="7"/><circle cx="388" cy="548" r="7"/><circle cx="420" cy="534" r="7"/><circle cx="452" cy="552" r="7"/><circle cx="484" cy="536" r="7"/>
+  </g>
+  <text x="136" y="640" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">count: high · dollars: low each</text>
+
+  <!-- Right: few large -->
+  <rect x="840" y="280" width="660" height="420" rx="12" fill="#F0F8F3" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="876" y="340" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#18181B">Few large ones</text>
+  <circle cx="960" cy="470" r="52" fill="#8FADD3"/>
+  <circle cx="1116" cy="450" r="60" fill="#5E88BC"/>
+  <circle cx="1286" cy="480" r="48" fill="#8FADD3"/>
+  <circle cx="1046" cy="580" r="44" fill="#B8CCE4"/>
+  <circle cx="1216" cy="596" r="50" fill="#8FADD3"/>
+  <text x="876" y="640" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">count: low · dollars: high each</text>
+
+  <text x="100" y="790" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">A thousand small eligibility failures can matter less than thirty large underpayments. Rank by dollars per unit of effort.</text>
+</svg>

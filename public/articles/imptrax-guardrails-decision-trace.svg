@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="g2-title g2-desc">
+  <title id="g2-title">A replayable decision trace for one AI-assisted action</title>
+  <desc id="g2-desc">A vertical record of one action: input received, contracts applied, rules fired with their versions, model output, validation, action gate, human decision, and committed action with idempotency key. The whole record is replayable years later.</desc>
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <text x="100" y="92" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="3" fill="#5C5C66">AUDIT AND PROVENANCE</text>
+  <text x="100" y="168" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-1.5" fill="#18181B">One action, one trace.</text>
+  <text x="100" y="214" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#5C5C66">Every decision is replayable from its record - not reconstructed from memory.</text>
+
+  <!-- Spine -->
+  <line x1="360" y1="280" x2="360" y2="808" stroke="#E4E4E7" stroke-width="2"/>
+
+  <!-- Node 1 -->
+  <circle cx="360" cy="280" r="14" fill="#FFFFFF" stroke="#5C5C66" stroke-width="2"/>
+  <text x="414" y="278" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#18181B">Input received</text>
+  <text x="414" y="302" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#5C5C66">claim CLAIM-88213 · input hash a41f</text>
+
+  <!-- Node 2 -->
+  <circle cx="360" cy="356" r="14" fill="#FFFFFF" stroke="#5C5C66" stroke-width="2"/>
+  <text x="414" y="354" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#18181B">Contracts applied</text>
+  <text x="414" y="378" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#5C5C66">input contract v2.1 · output contract v3.0</text>
+
+  <!-- Node 3 -->
+  <circle cx="360" cy="432" r="14" fill="#FFFFFF" stroke="#5C5C66" stroke-width="2"/>
+  <text x="414" y="430" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#18181B">Rules fired</text>
+  <text x="414" y="454" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#5C5C66">R-12 payer policy v6.2 · R-44 code pair</text>
+
+  <!-- Node 4 -->
+  <circle cx="360" cy="508" r="14" fill="#FFFFFF" stroke="#5C5C66" stroke-width="2"/>
+  <text x="414" y="506" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#18181B">Model output</text>
+  <text x="414" y="530" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#5C5C66">model v5 · prompt hash 9c02</text>
+
+  <!-- Node 5 -->
+  <circle cx="360" cy="584" r="14" fill="#FFFFFF" stroke="#5C5C66" stroke-width="2"/>
+  <text x="414" y="582" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#18181B">Validation</text>
+  <text x="414" y="606" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#5C5C66">schema PASS · invariants PASS</text>
+
+  <!-- Node 6 -->
+  <circle cx="360" cy="660" r="14" fill="#F0F8F3" stroke="#12873D" stroke-width="2"/>
+  <text x="414" y="658" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#18181B">Action gate</text>
+  <text x="414" y="682" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#5C5C66">$8,400 exceeds $5,000 - held for human signoff</text>
+
+  <!-- Node 7 -->
+  <circle cx="360" cy="736" r="14" fill="#FFFFFF" stroke="#5C5C66" stroke-width="2"/>
+  <text x="414" y="734" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#18181B">Human decision</text>
+  <text x="414" y="758" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#5C5C66">approver recorded · reason attached</text>
+
+  <!-- Node 8 -->
+  <circle cx="360" cy="812" r="16" fill="#004CA8"/>
+  <text x="414" y="806" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#18181B">Committed</text>
+  <text x="414" y="830" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#5C5C66">ACTION-2291 · idempotency key 6b1e</text>
+
+  <!-- Replay bracket -->
+  <path d="M 1300 276 L 1330 276 L 1330 816 L 1300 816" fill="none" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="1360" y="528" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#5C5C66">replayable</text>
+  <text x="1360" y="556" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">years later</text>
+</svg>

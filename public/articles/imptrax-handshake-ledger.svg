@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="h3-title h3-desc">
+  <title id="h3-title">The handshake ledger as the single source of state</title>
+  <desc id="h3-desc">A ledger records dispatch, artifact with proof, verification token, and commit with idempotency key for one task. A replay from the ledger produces the same result. Agents may crash; the record resumes the work exactly once.</desc>
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <text x="100" y="92" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="3" fill="#5C5C66">OWNERSHIP AND RECOVERY</text>
+  <text x="100" y="168" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-1.5" fill="#18181B">The ledger is the truth.</text>
+  <text x="100" y="214" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#5C5C66">Agents may crash. The record resumes the work exactly once.</text>
+
+  <rect x="100" y="290" width="1400" height="420" rx="12" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="2"/>
+  <rect x="100" y="290" width="1400" height="64" rx="12" fill="#F5F8FC"/>
+  <text x="132" y="330" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#5C5C66">HANDSHAKE LEDGER · TASK W-12</text>
+  <text x="1440" y="330" text-anchor="end" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">append-only</text>
+
+  <line x1="130" y1="418" x2="1470" y2="418" stroke="#E4E4E7" stroke-width="1.5"/>
+  <line x1="130" y1="478" x2="1470" y2="478" stroke="#E4E4E7" stroke-width="1.5"/>
+  <line x1="130" y1="538" x2="1470" y2="538" stroke="#E4E4E7" stroke-width="1.5"/>
+  <line x1="130" y1="598" x2="1470" y2="598" stroke="#E4E4E7" stroke-width="1.5"/>
+  <line x1="130" y1="658" x2="1470" y2="658" stroke="#E4E4E7" stroke-width="1.5"/>
+
+  <text x="132" y="392" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#004CA8">01</text>
+  <text x="196" y="392" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#18181B">dispatch · contract v3 · tool allow-list fixed · 2 retries</text>
+  <text x="1380" y="392" text-anchor="end" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#5C5C66">09:14:02</text>
+
+  <text x="132" y="452" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#004CA8">02</text>
+  <text x="196" y="452" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#18181B">artifact A-77 · proof bundle · query hash 5d0c · tests pass</text>
+  <text x="1380" y="452" text-anchor="end" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#5C5C66">09:14:40</text>
+
+  <text x="132" y="512" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#12873D">03</text>
+  <text x="196" y="512" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#18181B">verify PASS · token APPROVE · signed by verifier</text>
+  <text x="1380" y="512" text-anchor="end" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#5C5C66">09:14:41</text>
+
+  <text x="132" y="572" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#004CA8">04</text>
+  <text x="196" y="572" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#18181B">commit ACTION-2291 · idempotency key 6b1e</text>
+  <text x="1380" y="572" text-anchor="end" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#5C5C66">09:14:41</text>
+
+  <text x="132" y="632" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#12873D">05</text>
+  <text x="196" y="632" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#18181B">replay from ledger · same result · no duplicate side effect</text>
+  <text x="1380" y="632" text-anchor="end" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#5C5C66">09:15:10</text>
+
+  <text x="132" y="686" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#5C5C66">The orchestrator owns this record. Agents own their work, never the history.</text>
+
+  <text x="100" y="790" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">Kill the process mid-handshake: recovery reads the ledger and finishes the task once - not twice.</text>
+</svg>

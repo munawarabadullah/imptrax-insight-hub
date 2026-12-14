@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="m1-title m1-desc">
+  <title id="m1-title">Four leaks in the revenue chain</title>
+  <desc id="m1-desc">A revenue chain from encounter to coding to claim to payment, with four leak points below it: eligibility, coding and grouping, denials, and underpayment, each with its fix.</desc>
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <text x="100" y="92" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="3" fill="#5C5C66">IMPTRAX INTELLIGENCE HUB · ITX-HLT-001</text>
+  <text x="100" y="168" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-1.5" fill="#18181B">Follow the dollar, not the count.</text>
+  <text x="100" y="214" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#5C5C66">Four leaks in one revenue chain - each with a different fix.</text>
+
+  <!-- Chain -->
+  <rect x="100" y="380" width="1400" height="80" rx="10" fill="#F5F8FC" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="240" y="428" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#18181B">Encounter</text>
+  <text x="600" y="428" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#18181B">Coding</text>
+  <text x="960" y="428" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#18181B">Claim</text>
+  <text x="1320" y="428" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#18181B">Payment</text>
+
+  <!-- Leak 1 -->
+  <line x1="380" y1="464" x2="380" y2="556" stroke="#5C5C66" stroke-width="1.5" stroke-dasharray="2 6"/>
+  <circle cx="380" cy="576" r="12" fill="#5E88BC"/>
+  <text x="380" y="628" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#18181B">Eligibility</text>
+  <text x="380" y="660" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#5C5C66">verify before the encounter</text>
+
+  <!-- Leak 2 -->
+  <line x1="720" y1="464" x2="720" y2="556" stroke="#5C5C66" stroke-width="1.5" stroke-dasharray="2 6"/>
+  <circle cx="720" cy="576" r="12" fill="#5E88BC"/>
+  <text x="720" y="628" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#18181B">Coding and grouping</text>
+  <text x="720" y="660" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#5C5C66">CDI, not a faster coder</text>
+
+  <!-- Leak 3 -->
+  <line x1="1060" y1="464" x2="1060" y2="556" stroke="#5C5C66" stroke-width="1.5" stroke-dasharray="2 6"/>
+  <circle cx="1060" cy="576" r="12" fill="#5E88BC"/>
+  <text x="1060" y="628" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#18181B">Denials</text>
+  <text x="1060" y="660" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#5C5C66">deadline-track every one</text>
+
+  <!-- Leak 4 -->
+  <line x1="1400" y1="464" x2="1400" y2="556" stroke="#5C5C66" stroke-width="1.5" stroke-dasharray="2 6"/>
+  <circle cx="1400" cy="576" r="12" fill="#004CA8"/>
+  <text x="1400" y="628" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#18181B">Underpayment</text>
+  <text x="1400" y="660" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#5C5C66">re-price against contract</text>
+
+  <text x="100" y="770" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">Eligibility is cheapest to fix early. Underpayment is only visible after posting - and nobody appeals a payment that looks normal.</text>
+</svg>

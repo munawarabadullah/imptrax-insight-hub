@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="c1-title c1-desc">
+  <title id="c1-title">The four cost lines of waiting</title>
+  <desc id="c1-desc">Four curves rise from a shared baseline - labor, errors and rework, cycle time, optionality - showing that inaction cost compounds instead of staying flat.</desc>
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <text x="100" y="92" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="3" fill="#5C5C66">IMPTRAX INTELLIGENCE HUB · ITX-BIZ-001</text>
+  <text x="100" y="168" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-1.5" fill="#18181B">Waiting is not free.</text>
+  <text x="100" y="214" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#5C5C66">Four cost lines grow while you decide.</text>
+
+  <text x="200" y="305" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#5C5C66">annual cost</text>
+
+  <line x1="200" y1="700" x2="1300" y2="700" stroke="#E4E4E7" stroke-width="2"/>
+  <line x1="200" y1="320" x2="200" y2="700" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="1300" y="732" text-anchor="end" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#5C5C66">time</text>
+
+  <path d="M 200 660 Q 900 660 1240 520" fill="none" stroke="#B8CCE4" stroke-width="3"/>
+  <path d="M 200 660 Q 900 660 1240 470" fill="none" stroke="#8FADD3" stroke-width="3"/>
+  <path d="M 200 660 Q 900 660 1240 420" fill="none" stroke="#5E88BC" stroke-width="3"/>
+  <path d="M 200 660 Q 900 660 1240 360" fill="none" stroke="#004CA8" stroke-width="4"/>
+  <circle cx="200" cy="660" r="6" fill="#18181B"/>
+
+  <text x="1260" y="526" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">Labor</text>
+  <text x="1260" y="476" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">Errors and rework</text>
+  <text x="1260" y="426" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">Cycle time</text>
+  <text x="1260" y="366" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#004CA8">Optionality</text>
+
+  <text x="100" y="800" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">Illustrative shape, not data: manual cost scales with volume, error cost with both, delay with interest - and options expire.</text>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-labelledby="quad-title quad-desc">
+  <title id="quad-title">The four operational modes of the ImpTrax Enterprise AI Maturity Matrix</title>
+  <desc id="quad-desc">Manual operations is level zero. Four panels show co-pilot, signoff, autopilot, and orchestrate. A ring marks the control loop and a dot marks the human. Arrows show the progression; each move requires the next level's gate to be proven first.</desc>
+  <defs>
+    <marker id="q-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#5C5C66"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1000" fill="#FFFFFF"/>
+
+  <text x="100" y="92" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="3" fill="#5C5C66">IMPTRAX INTELLIGENCE HUB · ITX-INT-001</text>
+  <text x="100" y="168" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="60" font-weight="700" letter-spacing="-1.5" fill="#18181B">Four modes, one ladder.</text>
+  <text x="100" y="216" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#5C5C66">Each level up widens what the machine owns - only after its gate is proven in production.</text>
+
+  <!-- Level 0 baseline -->
+  <rect x="100" y="270" width="1400" height="60" rx="8" fill="#F3F3F7"/>
+  <text x="132" y="308" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#18181B"><tspan font-weight="600">LEVEL 0 · MANUAL OPERATIONS</tspan><tspan fill="#5C5C66">  -  no AI in the path; policy and supervision only.</tspan></text>
+  <line x1="420" y1="334" x2="420" y2="390" stroke="#5C5C66" stroke-width="2.5" marker-end="url(#q-arrow)"/>
+
+  <!-- Panel 01: Co-pilot -->
+  <rect x="100" y="400" width="640" height="240" rx="12" fill="#F5F8FC" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="132" y="460" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#004CA8">01</text>
+  <text x="196" y="460" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="600" fill="#18181B">Co-pilot</text>
+  <circle cx="680" cy="448" r="24" fill="none" stroke="#004CA8" stroke-width="3"/>
+  <circle cx="680" cy="448" r="8" fill="#18181B"/>
+  <text x="132" y="512" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" fill="#18181B">You execute, AI advises.</text>
+  <text x="132" y="546" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">Stateless prompts, no system access.</text>
+  <text x="132" y="586" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">Control: the human holds the wheel.</text>
+
+  <!-- Panel 02: Signoff -->
+  <rect x="860" y="400" width="640" height="240" rx="12" fill="#EFF5FB" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="892" y="460" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#004CA8">02</text>
+  <text x="956" y="460" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="600" fill="#18181B">Signoff</text>
+  <circle cx="1440" cy="448" r="24" fill="none" stroke="#004CA8" stroke-width="3"/>
+  <circle cx="1440" cy="424" r="8" fill="#18181B"/>
+  <text x="892" y="512" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" fill="#18181B">AI builds, you approve.</text>
+  <text x="892" y="546" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">Generation is separated from commit.</text>
+  <text x="892" y="586" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">Control: a binary gate before every write.</text>
+
+  <!-- Arrow 1 to 2 -->
+  <line x1="744" y1="520" x2="854" y2="520" stroke="#5C5C66" stroke-width="2.5" marker-end="url(#q-arrow)"/>
+
+  <!-- Gate route 2 to 3 -->
+  <path d="M 1180 646 L 1180 676 L 424 676 L 424 696" fill="none" stroke="#5C5C66" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#q-arrow)"/>
+  <text x="800" y="664" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">each move requires the next level's gate to be proven first</text>
+
+  <!-- Panel 03: Autopilot -->
+  <rect x="100" y="700" width="640" height="240" rx="12" fill="#F0F8F3" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="132" y="760" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#12873D">03</text>
+  <text x="196" y="760" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="600" fill="#18181B">Autopilot</text>
+  <circle cx="680" cy="748" r="24" fill="none" stroke="#12873D" stroke-width="3"/>
+  <circle cx="680" cy="712" r="8" fill="#18181B"/>
+  <text x="132" y="812" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" fill="#18181B">AI runs the task end to end.</text>
+  <text x="132" y="846" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">Stateful agent loop with tool APIs.</text>
+  <text x="132" y="886" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">Control: scoped contract; exceptions escalate.</text>
+
+  <!-- Panel 04: Orchestrate -->
+  <rect x="860" y="700" width="640" height="240" rx="12" fill="#EAF5EE" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="892" y="760" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#12873D">04</text>
+  <text x="956" y="760" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="600" fill="#18181B">Orchestrate</text>
+  <circle cx="1440" cy="748" r="24" fill="none" stroke="#12873D" stroke-width="3"/>
+  <circle cx="1440" cy="700" r="8" fill="#18181B"/>
+  <text x="892" y="812" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" fill="#18181B">AI manages AI across systems.</text>
+  <text x="892" y="846" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">Worker, deterministic, and critic agents in a mesh.</text>
+  <text x="892" y="886" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">Control: verifier tokens issued before any commit.</text>
+
+  <!-- Arrow 3 to 4 -->
+  <line x1="744" y1="820" x2="854" y2="820" stroke="#5C5C66" stroke-width="2.5" marker-end="url(#q-arrow)"/>
+
+  <text x="100" y="980" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">Ring = the control loop · Dot = the human · Higher levels move the human from execution toward policy.</text>
+</svg>

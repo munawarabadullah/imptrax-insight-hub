@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="fig1-title fig1-desc">
+  <title id="fig1-title">The five levels of the ImpTrax Enterprise AI Maturity Matrix</title>
+  <desc id="fig1-desc">Five ascending steps from manual operations to orchestrate mode. A ring represents the control loop and a dot represents the human: inside the loop at level 1, advising at level 2, at the gate at level 3, on the loop at level 4, above the loop at level 5.</desc>
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <text x="120" y="104" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" letter-spacing="3" fill="#5C5C66">IMPTRAX INTELLIGENCE HUB · ITX-INT-001</text>
+
+  <text x="120" y="196" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="72" font-weight="700" letter-spacing="-1.5" fill="#18181B">Autonomy is earned,</text>
+  <text x="120" y="278" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="72" font-weight="700" letter-spacing="-1.5" fill="#18181B">never assumed.</text>
+
+  <line x1="120" y1="700" x2="1480" y2="700" stroke="#E4E4E7" stroke-width="2"/>
+
+  <!-- Level 1 -->
+  <g>
+    <rect x="120" y="560" width="240" height="140" rx="8" fill="#EAEFF6"/>
+    <text x="148" y="606" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="600" fill="#004CA8">00</text>
+    <circle cx="240" cy="650" r="30" fill="none" stroke="#004CA8" stroke-width="3"/>
+    <circle cx="240" cy="650" r="9" fill="#18181B"/>
+  </g>
+  <text x="120" y="748" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="600" fill="#18181B">Manual</text>
+  <text x="120" y="782" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" fill="#5C5C66">Human in command</text>
+
+  <!-- Level 2 -->
+  <g>
+    <rect x="400" y="510" width="240" height="190" rx="8" fill="#EAEFF6"/>
+    <text x="428" y="556" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="600" fill="#004CA8">01</text>
+    <circle cx="520" cy="620" r="30" fill="none" stroke="#004CA8" stroke-width="3"/>
+    <circle cx="520" cy="620" r="9" fill="#18181B"/>
+  </g>
+  <text x="400" y="748" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="600" fill="#18181B">Co-pilot</text>
+  <text x="400" y="782" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" fill="#5C5C66">AI advises, you execute</text>
+
+  <!-- Level 3 -->
+  <g>
+    <rect x="680" y="460" width="240" height="240" rx="8" fill="#EAEFF6"/>
+    <text x="708" y="506" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="600" fill="#004CA8">02</text>
+    <circle cx="800" cy="590" r="30" fill="none" stroke="#004CA8" stroke-width="3"/>
+    <circle cx="800" cy="560" r="9" fill="#18181B"/>
+  </g>
+  <text x="680" y="748" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="600" fill="#18181B">Signoff</text>
+  <text x="680" y="782" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" fill="#5C5C66">AI builds, human gates</text>
+
+  <!-- Level 4 -->
+  <g>
+    <rect x="960" y="410" width="240" height="290" rx="8" fill="#EAEFF6"/>
+    <text x="988" y="456" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="600" fill="#004CA8">03</text>
+    <circle cx="1080" cy="560" r="30" fill="none" stroke="#004CA8" stroke-width="3"/>
+    <circle cx="1080" cy="522" r="9" fill="#18181B"/>
+  </g>
+  <text x="960" y="748" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="600" fill="#18181B">Autopilot</text>
+  <text x="960" y="782" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" fill="#5C5C66">Human on the loop</text>
+
+  <!-- Level 5 -->
+  <g>
+    <rect x="1240" y="360" width="240" height="340" rx="8" fill="#004CA8"/>
+    <text x="1268" y="406" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="600" fill="#FFFFFF">04</text>
+    <circle cx="1360" cy="530" r="30" fill="none" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="3"/>
+    <circle cx="1360" cy="480" r="9" fill="#FFFFFF"/>
+  </g>
+  <text x="1240" y="748" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="600" fill="#18181B">Orchestrate</text>
+  <text x="1240" y="782" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" fill="#5C5C66">Human above the loop</text>
+
+  <text x="120" y="860" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" fill="#5C5C66">Ring = the control loop · Dot = the human · A level is reached only when its gate is proven in production.</text>
+</svg>

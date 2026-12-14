@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="fig3-title fig3-desc">
+  <title id="fig3-title">The four assessment dimensions form a chain</title>
+  <desc id="fig3-desc">Data readiness, governance, agent architecture, and business return are drawn as four chain links. Governance is highlighted because the chain holds only as strong as its weakest link, so the lowest score is the constraint to fix first.</desc>
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <text x="110" y="104" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="3" fill="#5C5C66">ASSESSMENT</text>
+
+  <text x="110" y="196" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="60" font-weight="700" letter-spacing="-1.5" fill="#18181B">The chain holds at its weakest link.</text>
+
+  <!-- Connector rails -->
+  <line x1="384" y1="440" x2="482" y2="440" stroke="#E4E4E7" stroke-width="8"/>
+  <line x1="750" y1="440" x2="848" y2="440" stroke="#E4E4E7" stroke-width="8"/>
+  <line x1="1116" y1="440" x2="1214" y2="440" stroke="#E4E4E7" stroke-width="8"/>
+
+  <!-- Link 1 -->
+  <rect x="110" y="380" width="280" height="120" rx="60" fill="#F5F8FC" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="250" y="450" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="600" fill="#18181B">Data readiness</text>
+
+  <!-- Link 2: the constraint -->
+  <rect x="476" y="380" width="280" height="120" rx="60" fill="#004CA8"/>
+  <text x="616" y="450" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="600" fill="#FFFFFF">Governance</text>
+  <line x1="616" y1="508" x2="616" y2="540" stroke="#004CA8" stroke-width="2" stroke-dasharray="4 5"/>
+  <text x="616" y="566" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#004CA8">the constraint</text>
+
+  <!-- Link 3 -->
+  <rect x="842" y="380" width="280" height="120" rx="60" fill="#F0F8F3" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="982" y="450" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="600" fill="#18181B">Agent architecture</text>
+
+  <!-- Link 4 -->
+  <rect x="1208" y="380" width="280" height="120" rx="60" fill="#F5F8FC" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="1348" y="450" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="600" fill="#18181B">Business return</text>
+
+  <!-- Alignment guides -->
+  <line x1="110" y1="620" x2="1488" y2="620" stroke="#E4E4E7" stroke-width="1.5" stroke-dasharray="2 6"/>
+
+  <text x="110" y="668" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#5C5C66">Score each dimension 1 to 5. The lowest score is the constraint - fix it first, not the average.</text>
+  <text x="110" y="706" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#5C5C66">Programs that scale agents before governance stall between signoff and autopilot.</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="d1-title d1-desc">
+  <title id="d1-title">The denial-prevention pipeline stages</title>
+  <desc id="d1-desc">Five stages - ingest, normalize, rules, score, decision - with three outcomes under the decision: submit, correct, hold. An audit band below records one row per claim.</desc>
+  <defs>
+    <marker id="d-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#5C5C66"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <text x="100" y="92" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="3" fill="#5C5C66">IMPTRAX INTELLIGENCE HUB · ITX-BLU-001</text>
+  <text x="100" y="168" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-1.5" fill="#18181B">One claim. Six stages. Three outcomes.</text>
+  <text x="100" y="214" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#5C5C66">Hold back what would have been denied - and nothing else.</text>
+
+  <!-- Stages -->
+  <rect x="100" y="340" width="240" height="120" rx="10" fill="#F5F8FC" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="220" y="394" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#18181B">Ingest</text>
+  <text x="220" y="426" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#5C5C66">claim · lines · coding · eligibility</text>
+
+  <line x1="344" y1="400" x2="386" y2="400" stroke="#5C5C66" stroke-width="2.5" marker-end="url(#d-arrow)"/>
+
+  <rect x="390" y="340" width="240" height="120" rx="10" fill="#F5F8FC" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="510" y="394" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#18181B">Normalize</text>
+  <text x="510" y="426" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#5C5C66">one canonical record</text>
+
+  <line x1="634" y1="400" x2="676" y2="400" stroke="#5C5C66" stroke-width="2.5" marker-end="url(#d-arrow)"/>
+
+  <rect x="680" y="340" width="240" height="120" rx="10" fill="#F0F8F3" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="800" y="394" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#18181B">Rules</text>
+  <text x="800" y="426" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#5C5C66">payer, then coding, then history</text>
+
+  <line x1="924" y1="400" x2="966" y2="400" stroke="#5C5C66" stroke-width="2.5" marker-end="url(#d-arrow)"/>
+
+  <rect x="970" y="340" width="240" height="120" rx="10" fill="#F0F8F3" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="1090" y="394" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#18181B">Score</text>
+  <text x="1090" y="426" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#5C5C66">calibrated, never alone</text>
+
+  <line x1="1214" y1="400" x2="1256" y2="400" stroke="#5C5C66" stroke-width="2.5" marker-end="url(#d-arrow)"/>
+
+  <rect x="1260" y="340" width="240" height="120" rx="10" fill="#FFFFFF" stroke="#004CA8" stroke-width="2"/>
+  <text x="1380" y="394" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#18181B">Decision</text>
+  <text x="1380" y="426" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#5C5C66">deterministic table</text>
+
+  <!-- Outcomes -->
+  <line x1="1380" y1="464" x2="1380" y2="500" stroke="#5C5C66" stroke-width="2" marker-end="url(#d-arrow)"/>
+  <rect x="1280" y="510" width="200" height="46" rx="23" fill="#F0F8F3" stroke="#12873D" stroke-width="2"/>
+  <text x="1380" y="539" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#12873D">Submit</text>
+  <rect x="1280" y="568" width="200" height="46" rx="23" fill="#F5F8FC" stroke="#004CA8" stroke-width="2"/>
+  <text x="1380" y="597" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#004CA8">Correct</text>
+  <rect x="1280" y="626" width="200" height="46" rx="23" fill="#F3F3F7" stroke="#5C5C66" stroke-width="2"/>
+  <text x="1380" y="655" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#5C5C66">Hold</text>
+
+  <!-- Audit band -->
+  <rect x="100" y="720" width="1400" height="80" rx="10" fill="#EAEFF6"/>
+  <text x="132" y="755" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#18181B">Audit - one record per claim</text>
+  <text x="132" y="783" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#5C5C66">inputs hash · rules fired with versions · score · decision · who or what decided</text>
+
+  <text x="100" y="860" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">Every hold is explainable in one sentence, and every submitted claim is reproducible from its record.</text>
+</svg>

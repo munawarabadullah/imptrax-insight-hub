@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="d2-title d2-desc">
+  <title id="d2-title">Rule evaluation order</title>
+  <desc id="d2-desc">Three layers in order: payer policy first because it causes most denials and changes often; coding edits second because false positives delay cash; internal history third because it encodes past behavior including mistakes.</desc>
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <text x="100" y="92" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="3" fill="#5C5C66">RULE ORDER</text>
+  <text x="100" y="168" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-1.5" fill="#18181B">Order matters more than the list.</text>
+
+  <!-- Layer 1 -->
+  <rect x="100" y="280" width="1400" height="150" rx="10" fill="#FFFFFF" stroke="#004CA8" stroke-width="2"/>
+  <text x="136" y="338" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="600" fill="#004CA8">1</text>
+  <text x="180" y="338" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="600" fill="#18181B">Payer policy</text>
+  <text x="180" y="374" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">The cause of most denials, and the thing that changes most often. Every rule cites its policy version.</text>
+  <text x="180" y="404" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">Allowed to: hold a claim on its own.</text>
+
+  <!-- Layer 2 -->
+  <rect x="100" y="460" width="1400" height="150" rx="10" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="136" y="518" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="600" fill="#5C5C66">2</text>
+  <text x="180" y="518" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="600" fill="#18181B">Coding edits</text>
+  <text x="180" y="554" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">Code pairs and modifiers - where a false positive delays cash.</text>
+  <text x="180" y="584" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">Allowed to: correct or flag, hold only above a dollar threshold.</text>
+
+  <!-- Layer 3 -->
+  <rect x="100" y="640" width="1400" height="150" rx="10" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="136" y="698" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="600" fill="#5C5C66">3</text>
+  <text x="180" y="698" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="600" fill="#18181B">Internal history</text>
+  <text x="180" y="734" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">Useful - but it encodes your own past behavior, including your mistakes.</text>
+  <text x="180" y="764" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">Allowed to: adjust priority, never to override a payer rule.</text>
+</svg>
