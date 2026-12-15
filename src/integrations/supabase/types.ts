@@ -14,6 +14,447 @@ export type Database = {
   }
   public: {
     Tables: {
+      ai_capabilities: {
+        Row: {
+          capability_key: string
+          created_at: string | null
+          description: string | null
+          id: string
+          is_active: boolean | null
+          local_provider: string | null
+          name: string
+          supports_local: boolean | null
+        }
+        ComputedFields: never
+        Insert: {
+          capability_key: string
+          created_at?: string | null
+          description?: string | null
+          id?: string
+          is_active?: boolean | null
+          local_provider?: string | null
+          name: string
+          supports_local?: boolean | null
+        }
+        Update: {
+          capability_key?: string
+          created_at?: string | null
+          description?: string | null
+          id?: string
+          is_active?: boolean | null
+          local_provider?: string | null
+          name?: string
+          supports_local?: boolean | null
+        }
+        Relationships: []
+      }
+      ai_capability_model_pairs: {
+        Row: {
+          capability_id: string
+          created_at: string | null
+          free_model_id: string | null
+          id: string
+          is_active: boolean | null
+          organization_id: string | null
+          paid_model_id: string | null
+          updated_at: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          capability_id: string
+          created_at?: string | null
+          free_model_id?: string | null
+          id?: string
+          is_active?: boolean | null
+          organization_id?: string | null
+          paid_model_id?: string | null
+          updated_at?: string | null
+        }
+        Update: {
+          capability_id?: string
+          created_at?: string | null
+          free_model_id?: string | null
+          id?: string
+          is_active?: boolean | null
+          organization_id?: string | null
+          paid_model_id?: string | null
+          updated_at?: string | null
+        }
+        Relationships: [
+          {
+            foreignKeyName: "ai_capability_model_pairs_capability_id_fkey"
+            columns: ["capability_id"]
+            isOneToOne: false
+            referencedRelation: "ai_capabilities"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "ai_capability_model_pairs_organization_id_fkey"
+            columns: ["organization_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      ai_logs: {
+        Row: {
+          action: string | null
+          action_type: string
+          capability: string | null
+          completion_tokens: number | null
+          created_at: string | null
+          duration_ms: number | null
+          fallback_mode: string | null
+          id: string
+          metadata: Json | null
+          model_id: string | null
+          new_data: Json | null
+          old_data: Json | null
+          organization_id: string | null
+          prompt_tokens: number | null
+          record_id: string | null
+          requested_mode: string | null
+          table_name: string | null
+          user_id: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          action?: string | null
+          action_type: string
+          capability?: string | null
+          completion_tokens?: number | null
+          created_at?: string | null
+          duration_ms?: number | null
+          fallback_mode?: string | null
+          id?: string
+          metadata?: Json | null
+          model_id?: string | null
+          new_data?: Json | null
+          old_data?: Json | null
+          organization_id?: string | null
+          prompt_tokens?: number | null
+          record_id?: string | null
+          requested_mode?: string | null
+          table_name?: string | null
+          user_id?: string | null
+        }
+        Update: {
+          action?: string | null
+          action_type?: string
+          capability?: string | null
+          completion_tokens?: number | null
+          created_at?: string | null
+          duration_ms?: number | null
+          fallback_mode?: string | null
+          id?: string
+          metadata?: Json | null
+          model_id?: string | null
+          new_data?: Json | null
+          old_data?: Json | null
+          organization_id?: string | null
+          prompt_tokens?: number | null
+          record_id?: string | null
+          requested_mode?: string | null
+          table_name?: string | null
+          user_id?: string | null
+        }
+        Relationships: [
+          {
+            foreignKeyName: "ai_logs_organization_id_fkey"
+            columns: ["organization_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      ai_models: {
+        Row: {
+          capabilities: Json | null
+          context_length: number | null
+          created_at: string | null
+          description: string | null
+          id: string
+          is_active: boolean | null
+          model_id: string
+          name: string
+          pricing_completion: number | null
+          pricing_prompt: number | null
+          provider: string
+        }
+        ComputedFields: never
+        Insert: {
+          capabilities?: Json | null
+          context_length?: number | null
+          created_at?: string | null
+          description?: string | null
+          id?: string
+          is_active?: boolean | null
+          model_id: string
+          name: string
+          pricing_completion?: number | null
+          pricing_prompt?: number | null
+          provider?: string
+        }
+        Update: {
+          capabilities?: Json | null
+          context_length?: number | null
+          created_at?: string | null
+          description?: string | null
+          id?: string
+          is_active?: boolean | null
+          model_id?: string
+          name?: string
+          pricing_completion?: number | null
+          pricing_prompt?: number | null
+          provider?: string
+        }
+        Relationships: []
+      }
+      ai_settings: {
+        Row: {
+          api_key: string | null
+          auto_fallback_hd: boolean | null
+          auto_rank_kb: boolean | null
+          created_at: string | null
+          fallback_on_local_failure: boolean | null
+          id: string
+          kb_chunk_overlap: number | null
+          kb_chunk_size: number | null
+          kb_search_threshold: number | null
+          max_tokens: number | null
+          organization_id: string | null
+          preferred_mode: string
+          system_prompt: string | null
+          temperature: number | null
+          top_p: number | null
+          updated_at: string | null
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          api_key?: string | null
+          auto_fallback_hd?: boolean | null
+          auto_rank_kb?: boolean | null
+          created_at?: string | null
+          fallback_on_local_failure?: boolean | null
+          id?: string
+          kb_chunk_overlap?: number | null
+          kb_chunk_size?: number | null
+          kb_search_threshold?: number | null
+          max_tokens?: number | null
+          organization_id?: string | null
+          preferred_mode?: string
+          system_prompt?: string | null
+          temperature?: number | null
+          top_p?: number | null
+          updated_at?: string | null
+          user_id: string
+        }
+        Update: {
+          api_key?: string | null
+          auto_fallback_hd?: boolean | null
+          auto_rank_kb?: boolean | null
+          created_at?: string | null
+          fallback_on_local_failure?: boolean | null
+          id?: string
+          kb_chunk_overlap?: number | null
+          kb_chunk_size?: number | null
+          kb_search_threshold?: number | null
+          max_tokens?: number | null
+          organization_id?: string | null
+          preferred_mode?: string
+          system_prompt?: string | null
+          temperature?: number | null
+          top_p?: number | null
+          updated_at?: string | null
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "ai_settings_organization_id_fkey"
+            columns: ["organization_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      brands: {
+        Row: {
+          category: string | null
+          company_id: string
+          created_at: string | null
+          id: string
+          name: string
+          status: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          category?: string | null
+          company_id: string
+          created_at?: string | null
+          id?: string
+          name: string
+          status?: string | null
+        }
+        Update: {
+          category?: string | null
+          company_id?: string
+          created_at?: string | null
+          id?: string
+          name?: string
+          status?: string | null
+        }
+        Relationships: [
+          {
+            foreignKeyName: "brands_company_id_fkey"
+            columns: ["company_id"]
+            isOneToOne: false
+            referencedRelation: "companies"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      chat_conversations: {
+        Row: {
+          created_at: string | null
+          id: string
+          organization_id: string | null
+          status: string | null
+          title: string | null
+          updated_at: string | null
+          user_id: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string | null
+          id?: string
+          organization_id?: string | null
+          status?: string | null
+          title?: string | null
+          updated_at?: string | null
+          user_id?: string | null
+        }
+        Update: {
+          created_at?: string | null
+          id?: string
+          organization_id?: string | null
+          status?: string | null
+          title?: string | null
+          updated_at?: string | null
+          user_id?: string | null
+        }
+        Relationships: [
+          {
+            foreignKeyName: "chat_conversations_organization_id_fkey"
+            columns: ["organization_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      chat_messages: {
+        Row: {
+          agent: string | null
+          completion_tokens: number | null
+          content: string
+          conversation_id: string
+          created_at: string | null
+          id: string
+          metadata: Json | null
+          mode: string | null
+          model_id: string | null
+          prompt_tokens: number | null
+          role: string
+        }
+        ComputedFields: never
+        Insert: {
+          agent?: string | null
+          completion_tokens?: number | null
+          content: string
+          conversation_id: string
+          created_at?: string | null
+          id?: string
+          metadata?: Json | null
+          mode?: string | null
+          model_id?: string | null
+          prompt_tokens?: number | null
+          role: string
+        }
+        Update: {
+          agent?: string | null
+          completion_tokens?: number | null
+          content?: string
+          conversation_id?: string
+          created_at?: string | null
+          id?: string
+          metadata?: Json | null
+          mode?: string | null
+          model_id?: string | null
+          prompt_tokens?: number | null
+          role?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "chat_messages_conversation_id_fkey"
+            columns: ["conversation_id"]
+            isOneToOne: false
+            referencedRelation: "chat_conversations"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      companies: {
+        Row: {
+          created_at: string | null
+          description: string | null
+          focus_area: string | null
+          icon: string | null
+          id: string
+          name: string
+          organization_id: string
+          slug: string
+          theme_color: string | null
+          updated_at: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string | null
+          description?: string | null
+          focus_area?: string | null
+          icon?: string | null
+          id?: string
+          name: string
+          organization_id: string
+          slug: string
+          theme_color?: string | null
+          updated_at?: string | null
+        }
+        Update: {
+          created_at?: string | null
+          description?: string | null
+          focus_area?: string | null
+          icon?: string | null
+          id?: string
+          name?: string
+          organization_id?: string
+          slug?: string
+          theme_color?: string | null
+          updated_at?: string | null
+        }
+        Relationships: [
+          {
+            foreignKeyName: "companies_organization_id_fkey"
+            columns: ["organization_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       contact_submissions: {
         Row: {
           additional_notes: string | null
@@ -64,6 +505,7 @@ export type Database = {
           user_agent: string | null
           website: string | null
         }
+        ComputedFields: never
         Insert: {
           additional_notes?: string | null
           assigned_to?: string | null
@@ -164,12 +606,235 @@ export type Database = {
         }
         Relationships: []
       }
+      kb_articles: {
+        Row: {
+          category: string | null
+          content: string | null
+          context: string | null
+          created_at: string | null
+          id: string
+          is_public: boolean | null
+          last_used_at: string | null
+          metadata: Json | null
+          organization_id: string | null
+          owner_id: string | null
+          rank: number | null
+          slug: string | null
+          status: string | null
+          tags: string[] | null
+          title: string
+          updated_at: string | null
+          use_count: number | null
+          view_count: number | null
+        }
+        ComputedFields: never
+        Insert: {
+          category?: string | null
+          content?: string | null
+          context?: string | null
+          created_at?: string | null
+          id?: string
+          is_public?: boolean | null
+          last_used_at?: string | null
+          metadata?: Json | null
+          organization_id?: string | null
+          owner_id?: string | null
+          rank?: number | null
+          slug?: string | null
+          status?: string | null
+          tags?: string[] | null
+          title: string
+          updated_at?: string | null
+          use_count?: number | null
+          view_count?: number | null
+        }
+        Update: {
+          category?: string | null
+          content?: string | null
+          context?: string | null
+          created_at?: string | null
+          id?: string
+          is_public?: boolean | null
+          last_used_at?: string | null
+          metadata?: Json | null
+          organization_id?: string | null
+          owner_id?: string | null
+          rank?: number | null
+          slug?: string | null
+          status?: string | null
+          tags?: string[] | null
+          title?: string
+          updated_at?: string | null
+          use_count?: number | null
+          view_count?: number | null
+        }
+        Relationships: [
+          {
+            foreignKeyName: "kb_articles_organization_id_fkey"
+            columns: ["organization_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      kb_builds: {
+        Row: {
+          build_type: string | null
+          completed_at: string | null
+          created_by: string | null
+          embedding_model: string | null
+          error_log: string | null
+          failed_articles: number | null
+          id: string
+          metadata: Json | null
+          ocr_mode: string | null
+          organization_id: string | null
+          processed_articles: number | null
+          source_files: Json | null
+          started_at: string | null
+          status: string | null
+          summary: string | null
+          total_articles: number | null
+          total_chunks: number | null
+        }
+        ComputedFields: never
+        Insert: {
+          build_type?: string | null
+          completed_at?: string | null
+          created_by?: string | null
+          embedding_model?: string | null
+          error_log?: string | null
+          failed_articles?: number | null
+          id?: string
+          metadata?: Json | null
+          ocr_mode?: string | null
+          organization_id?: string | null
+          processed_articles?: number | null
+          source_files?: Json | null
+          started_at?: string | null
+          status?: string | null
+          summary?: string | null
+          total_articles?: number | null
+          total_chunks?: number | null
+        }
+        Update: {
+          build_type?: string | null
+          completed_at?: string | null
+          created_by?: string | null
+          embedding_model?: string | null
+          error_log?: string | null
+          failed_articles?: number | null
+          id?: string
+          metadata?: Json | null
+          ocr_mode?: string | null
+          organization_id?: string | null
+          processed_articles?: number | null
+          source_files?: Json | null
+          started_at?: string | null
+          status?: string | null
+          summary?: string | null
+          total_articles?: number | null
+          total_chunks?: number | null
+        }
+        Relationships: [
+          {
+            foreignKeyName: "kb_builds_organization_id_fkey"
+            columns: ["organization_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      kb_chunks: {
+        Row: {
+          article_id: string
+          chunk_index: number
+          chunk_text: string
+          created_at: string | null
+          embedding: string | null
+          id: string
+          token_count: number | null
+        }
+        ComputedFields: never
+        Insert: {
+          article_id: string
+          chunk_index: number
+          chunk_text: string
+          created_at?: string | null
+          embedding?: string | null
+          id?: string
+          token_count?: number | null
+        }
+        Update: {
+          article_id?: string
+          chunk_index?: number
+          chunk_text?: string
+          created_at?: string | null
+          embedding?: string | null
+          id?: string
+          token_count?: number | null
+        }
+        Relationships: [
+          {
+            foreignKeyName: "kb_chunks_article_id_fkey"
+            columns: ["article_id"]
+            isOneToOne: false
+            referencedRelation: "kb_articles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      kb_rankings: {
+        Row: {
+          article_id: string
+          boost: number | null
+          created_at: string | null
+          created_by: string | null
+          id: string
+          is_active: boolean | null
+          query_pattern: string
+          updated_at: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          article_id: string
+          boost?: number | null
+          created_at?: string | null
+          created_by?: string | null
+          id?: string
+          is_active?: boolean | null
+          query_pattern: string
+          updated_at?: string | null
+        }
+        Update: {
+          article_id?: string
+          boost?: number | null
+          created_at?: string | null
+          created_by?: string | null
+          id?: string
+          is_active?: boolean | null
+          query_pattern?: string
+          updated_at?: string | null
+        }
+        Relationships: [
+          {
+            foreignKeyName: "kb_rankings_article_id_fkey"
+            columns: ["article_id"]
+            isOneToOne: false
+            referencedRelation: "kb_articles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       keep_alive: {
         Row: {
           id: number
           time: string
           value: string
         }
+        ComputedFields: never
         Insert: {
           id?: never
           time?: string
@@ -197,6 +862,7 @@ export type Database = {
           user_email: string | null
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           changed_at?: string | null
           field_name?: string | null
@@ -235,6 +901,111 @@ export type Database = {
           },
         ]
       }
+      notifications: {
+        Row: {
+          company_id: string | null
+          created_at: string | null
+          id: string
+          is_read: boolean | null
+          message: string
+          organization_id: string | null
+          tag: string | null
+          tag_color: string | null
+          title: string
+        }
+        ComputedFields: never
+        Insert: {
+          company_id?: string | null
+          created_at?: string | null
+          id?: string
+          is_read?: boolean | null
+          message: string
+          organization_id?: string | null
+          tag?: string | null
+          tag_color?: string | null
+          title: string
+        }
+        Update: {
+          company_id?: string | null
+          created_at?: string | null
+          id?: string
+          is_read?: boolean | null
+          message?: string
+          organization_id?: string | null
+          tag?: string | null
+          tag_color?: string | null
+          title?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "notifications_company_id_fkey"
+            columns: ["company_id"]
+            isOneToOne: false
+            referencedRelation: "companies"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "notifications_organization_id_fkey"
+            columns: ["organization_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      organizations: {
+        Row: {
+          code_prefix: string | null
+          created_at: string | null
+          description: string | null
+          id: string
+          name: string
+          slug: string
+          updated_at: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          code_prefix?: string | null
+          created_at?: string | null
+          description?: string | null
+          id?: string
+          name: string
+          slug: string
+          updated_at?: string | null
+        }
+        Update: {
+          code_prefix?: string | null
+          created_at?: string | null
+          description?: string | null
+          id?: string
+          name?: string
+          slug?: string
+          updated_at?: string | null
+        }
+        Relationships: []
+      }
+      quick_memos: {
+        Row: {
+          content: string
+          created_at: string | null
+          id: string
+          user_email: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          content: string
+          created_at?: string | null
+          id?: string
+          user_email?: string | null
+        }
+        Update: {
+          content?: string
+          created_at?: string | null
+          id?: string
+          user_email?: string | null
+        }
+        Relationships: []
+      }
       security_audit_log: {
         Row: {
           action: string
@@ -248,6 +1019,7 @@ export type Database = {
           user_email: string | null
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           action: string
           created_at?: string | null
@@ -274,6 +1046,218 @@ export type Database = {
         }
         Relationships: []
       }
+      ssot_entries: {
+        Row: {
+          confidence: number | null
+          created_at: string | null
+          hash: string | null
+          id: string
+          key: string
+          metadata: Json | null
+          organization_id: string | null
+          source_id: string | null
+          updated_at: string | null
+          value: string | null
+          verified_at: string | null
+          verified_by: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          confidence?: number | null
+          created_at?: string | null
+          hash?: string | null
+          id?: string
+          key: string
+          metadata?: Json | null
+          organization_id?: string | null
+          source_id?: string | null
+          updated_at?: string | null
+          value?: string | null
+          verified_at?: string | null
+          verified_by?: string | null
+        }
+        Update: {
+          confidence?: number | null
+          created_at?: string | null
+          hash?: string | null
+          id?: string
+          key?: string
+          metadata?: Json | null
+          organization_id?: string | null
+          source_id?: string | null
+          updated_at?: string | null
+          value?: string | null
+          verified_at?: string | null
+          verified_by?: string | null
+        }
+        Relationships: [
+          {
+            foreignKeyName: "ssot_entries_organization_id_fkey"
+            columns: ["organization_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "ssot_entries_source_id_fkey"
+            columns: ["source_id"]
+            isOneToOne: false
+            referencedRelation: "ssot_sources"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      ssot_sources: {
+        Row: {
+          created_at: string | null
+          id: string
+          is_active: boolean | null
+          metadata: Json | null
+          name: string
+          organization_id: string | null
+          source_type: string | null
+          updated_at: string | null
+          url: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string | null
+          id?: string
+          is_active?: boolean | null
+          metadata?: Json | null
+          name: string
+          organization_id?: string | null
+          source_type?: string | null
+          updated_at?: string | null
+          url?: string | null
+        }
+        Update: {
+          created_at?: string | null
+          id?: string
+          is_active?: boolean | null
+          metadata?: Json | null
+          name?: string
+          organization_id?: string | null
+          source_type?: string | null
+          updated_at?: string | null
+          url?: string | null
+        }
+        Relationships: [
+          {
+            foreignKeyName: "ssot_sources_organization_id_fkey"
+            columns: ["organization_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      tasks: {
+        Row: {
+          assigned_to: string | null
+          brand_id: string | null
+          company_id: string | null
+          created_at: string | null
+          due_date: string | null
+          id: string
+          notes: string | null
+          organization_id: string | null
+          priority: string
+          status: string
+          taxonomy_code: string | null
+          title: string
+          updated_at: string | null
+          work_group_id: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          assigned_to?: string | null
+          brand_id?: string | null
+          company_id?: string | null
+          created_at?: string | null
+          due_date?: string | null
+          id?: string
+          notes?: string | null
+          organization_id?: string | null
+          priority?: string
+          status?: string
+          taxonomy_code?: string | null
+          title: string
+          updated_at?: string | null
+          work_group_id?: string | null
+        }
+        Update: {
+          assigned_to?: string | null
+          brand_id?: string | null
+          company_id?: string | null
+          created_at?: string | null
+          due_date?: string | null
+          id?: string
+          notes?: string | null
+          organization_id?: string | null
+          priority?: string
+          status?: string
+          taxonomy_code?: string | null
+          title?: string
+          updated_at?: string | null
+          work_group_id?: string | null
+        }
+        Relationships: [
+          {
+            foreignKeyName: "tasks_brand_id_fkey"
+            columns: ["brand_id"]
+            isOneToOne: false
+            referencedRelation: "brands"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "tasks_company_id_fkey"
+            columns: ["company_id"]
+            isOneToOne: false
+            referencedRelation: "companies"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "tasks_organization_id_fkey"
+            columns: ["organization_id"]
+            isOneToOne: false
+            referencedRelation: "organizations"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "tasks_work_group_id_fkey"
+            columns: ["work_group_id"]
+            isOneToOne: false
+            referencedRelation: "work_groups"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      taxonomy_rules: {
+        Row: {
+          category_tag: string | null
+          created_at: string | null
+          id: string
+          org_prefix: string | null
+          status_suffix: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          category_tag?: string | null
+          created_at?: string | null
+          id?: string
+          org_prefix?: string | null
+          status_suffix?: string | null
+        }
+        Update: {
+          category_tag?: string | null
+          created_at?: string | null
+          id?: string
+          org_prefix?: string | null
+          status_suffix?: string | null
+        }
+        Relationships: []
+      }
       user_roles: {
         Row: {
           created_at: string | null
@@ -282,6 +1266,7 @@ export type Database = {
           updated_at: string | null
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           id?: string
@@ -298,19 +1283,148 @@ export type Database = {
         }
         Relationships: []
       }
+      users: {
+        Row: {
+          auth_user_id: string | null
+          created_at: string
+          email: string
+          id: string
+          is_sysadmin: boolean
+          last_active_at: string | null
+          password_hash: string | null
+          status: string
+          updated_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          auth_user_id?: string | null
+          created_at?: string
+          email: string
+          id?: string
+          is_sysadmin?: boolean
+          last_active_at?: string | null
+          password_hash?: string | null
+          status?: string
+          updated_at?: string
+        }
+        Update: {
+          auth_user_id?: string | null
+          created_at?: string
+          email?: string
+          id?: string
+          is_sysadmin?: boolean
+          last_active_at?: string | null
+          password_hash?: string | null
+          status?: string
+          updated_at?: string
+        }
+        Relationships: []
+      }
+      work_groups: {
+        Row: {
+          code: string
+          color_badge: string | null
+          display_order: number | null
+          id: string
+          title: string
+        }
+        ComputedFields: never
+        Insert: {
+          code: string
+          color_badge?: string | null
+          display_order?: number | null
+          id?: string
+          title: string
+        }
+        Update: {
+          code?: string
+          color_badge?: string | null
+          display_order?: number | null
+          id?: string
+          title?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
     }
     Functions: {
-      cleanup_old_contact_submissions: { Args: never; Returns: undefined }
+      chunk_article: {
+        Args: {
+          p_article_id: string
+          p_chunk_overlap?: number
+          p_chunk_size?: number
+        }
+        Returns: number
+      }
+      cleanup_old_contact_submissions: {
+        Args: Record<PropertyKey, never>
+        Returns: undefined
+      }
+      complete_kb_build: {
+        Args: {
+          p_build_id: string
+          p_failed_articles?: number
+          p_processed_articles?: number
+          p_summary?: string
+          p_total_articles?: number
+          p_total_chunks?: number
+        }
+        Returns: undefined
+      }
+      fail_kb_build: {
+        Args: { p_build_id: string; p_error: string }
+        Returns: undefined
+      }
+      get_kb_for_prompt: {
+        Args: {
+          p_limit?: number
+          p_org_id?: string
+          p_query: string
+          p_query_embedding: string
+        }
+        Returns: {
+          article_id: string
+          content: string
+          context: string
+          score: number
+          source: string
+          title: string
+        }[]
+      }
       get_user_role_safe: { Args: { user_uuid?: string }; Returns: string }
       has_permission: {
         Args: { required_role: string; user_uuid?: string }
         Returns: boolean
       }
-      is_admin: { Args: { user_uuid?: string }; Returns: boolean }
+      increment_kb_use_count: {
+        Args: { p_article_id: string }
+        Returns: undefined
+      }
+      is_admin: { Args: Record<PropertyKey, never>; Returns: boolean }
       is_admin_safe: { Args: { user_uuid?: string }; Returns: boolean }
+      is_sysadmin: { Args: { _user_id: string }; Returns: boolean }
+      log_action: {
+        Args: {
+          p_action?: string
+          p_action_type: string
+          p_capability?: string
+          p_completion_tokens?: number
+          p_duration_ms?: number
+          p_fallback_mode?: string
+          p_metadata?: Json
+          p_model_id?: string
+          p_new_data?: Json
+          p_old_data?: Json
+          p_organization_id?: string
+          p_prompt_tokens?: number
+          p_record_id?: string
+          p_requested_mode?: string
+          p_table_name?: string
+        }
+        Returns: string
+      }
       log_lead_change: {
         Args: {
           p_field_name?: string
@@ -320,6 +1434,50 @@ export type Database = {
           p_operation_type: string
           p_session_id?: string
         }
+        Returns: string
+      }
+      search_kb_tier1: {
+        Args: { p_limit?: number; p_org_id?: string; p_query: string }
+        Returns: {
+          article_id: string
+          content: string
+          context: string
+          score: number
+          title: string
+        }[]
+      }
+      search_kb_tier2: {
+        Args: {
+          p_limit?: number
+          p_org_id?: string
+          p_query_embedding: string
+          p_threshold?: number
+        }
+        Returns: {
+          article_id: string
+          chunk_text: string
+          score: number
+          title: string
+        }[]
+      }
+      show_limit: { Args: Record<PropertyKey, never>; Returns: number }
+      show_trgm: { Args: { "": string }; Returns: string[] }
+      ssot_get: {
+        Args: { p_key: string; p_org_id: string }
+        Returns: {
+          confidence: number
+          id: string
+          value: string
+          verified_at: string
+          verified_by: string
+        }[]
+      }
+      ssot_verify: {
+        Args: { p_entry_id: string; p_user_id: string }
+        Returns: undefined
+      }
+      start_kb_build: {
+        Args: { p_build_type?: string; p_created_by?: string; p_org_id: string }
         Returns: string
       }
     }
@@ -340,12 +1498,12 @@ export type Tables<
   DefaultSchemaTableNameOrOptions extends
     | keyof (DefaultSchema["Tables"] & DefaultSchema["Views"])
     | { schema: keyof DatabaseWithoutInternals },
-  TableName extends DefaultSchemaTableNameOrOptions extends {
+  TableName extends (DefaultSchemaTableNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
     ? keyof (DatabaseWithoutInternals[DefaultSchemaTableNameOrOptions["schema"]]["Tables"] &
         DatabaseWithoutInternals[DefaultSchemaTableNameOrOptions["schema"]]["Views"])
-    : never = never,
+    : never) = never,
 > = DefaultSchemaTableNameOrOptions extends {
   schema: keyof DatabaseWithoutInternals
 }
@@ -369,11 +1527,11 @@ export type TablesInsert<
   DefaultSchemaTableNameOrOptions extends
     | keyof DefaultSchema["Tables"]
     | { schema: keyof DatabaseWithoutInternals },
-  TableName extends DefaultSchemaTableNameOrOptions extends {
+  TableName extends (DefaultSchemaTableNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
     ? keyof DatabaseWithoutInternals[DefaultSchemaTableNameOrOptions["schema"]]["Tables"]
-    : never = never,
+    : never) = never,
 > = DefaultSchemaTableNameOrOptions extends {
   schema: keyof DatabaseWithoutInternals
 }
@@ -394,11 +1552,11 @@ export type TablesUpdate<
   DefaultSchemaTableNameOrOptions extends
     | keyof DefaultSchema["Tables"]
     | { schema: keyof DatabaseWithoutInternals },
-  TableName extends DefaultSchemaTableNameOrOptions extends {
+  TableName extends (DefaultSchemaTableNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
     ? keyof DatabaseWithoutInternals[DefaultSchemaTableNameOrOptions["schema"]]["Tables"]
-    : never = never,
+    : never) = never,
 > = DefaultSchemaTableNameOrOptions extends {
   schema: keyof DatabaseWithoutInternals
 }
@@ -419,11 +1577,11 @@ export type Enums<
   DefaultSchemaEnumNameOrOptions extends
     | keyof DefaultSchema["Enums"]
     | { schema: keyof DatabaseWithoutInternals },
-  EnumName extends DefaultSchemaEnumNameOrOptions extends {
+  EnumName extends (DefaultSchemaEnumNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
     ? keyof DatabaseWithoutInternals[DefaultSchemaEnumNameOrOptions["schema"]]["Enums"]
-    : never = never,
+    : never) = never,
 > = DefaultSchemaEnumNameOrOptions extends {
   schema: keyof DatabaseWithoutInternals
 }
@@ -436,11 +1594,11 @@ export type CompositeTypes<
   PublicCompositeTypeNameOrOptions extends
     | keyof DefaultSchema["CompositeTypes"]
     | { schema: keyof DatabaseWithoutInternals },
-  CompositeTypeName extends PublicCompositeTypeNameOrOptions extends {
+  CompositeTypeName extends (PublicCompositeTypeNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
     ? keyof DatabaseWithoutInternals[PublicCompositeTypeNameOrOptions["schema"]]["CompositeTypes"]
-    : never = never,
+    : never) = never,
 > = PublicCompositeTypeNameOrOptions extends {
   schema: keyof DatabaseWithoutInternals
 }
