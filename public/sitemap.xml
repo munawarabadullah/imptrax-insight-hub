@@ -325,6 +325,24 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.imptrax.com/intelligence-hub/market-pulse</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.imptrax.com/intelligence-hub/the-agent-gets-an-identity</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.imptrax.com/intelligence-hub/gpt-6-3-astra-persistent-mode</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.imptrax.com/intelligence-hub/cost-of-inaction</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>

@@ -43,6 +43,7 @@ Four streams plus the proprietary intelligence vertical. Categories are files in
 | `blueprints` | Step-by-step specifications, schemas, teardowns, deployment playbooks | Technical leads |
 | `healthcare-intelligence` | Revenue cycle, coding, denial prevention, payer compliance | Hospital CFOs, RCM Directors |
 | `ai-business` | Enterprise ROI modeling, cost-of-inaction, operational restructuring | CFOs, COOs, investors |
+| `market-pulse` | Daily AI and market signals mapped to ImpTrax frameworks, with a path to a relevant service | CEOs, CTOs, CIOs, revenue and risk leaders |
 
 ## 3. File Format Contract
 

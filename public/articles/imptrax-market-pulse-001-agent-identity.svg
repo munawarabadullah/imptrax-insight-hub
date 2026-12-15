@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="mp1-title mp1-desc">
+  <title id="mp1-title">Market Pulse header: the agent gets an identity</title>
+  <desc id="mp1-desc">An agent identity holding a mailbox, calendar, and tools passes a trust boundary into an action gate before any commit or send.</desc>
+  <defs>
+    <marker id="mp-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#5C5C66"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <text x="100" y="92" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="3" fill="#5C5C66">MARKET PULSE · 2026-12-14 · ITX-MKP-001</text>
+  <text x="100" y="182" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="-1.5" fill="#18181B">The agent gets an identity.</text>
+  <text x="100" y="230" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#5C5C66">Governance is now the product.</text>
+
+  <!-- Identity block -->
+  <rect x="100" y="420" width="420" height="180" rx="10" fill="#F5F8FC" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="132" y="476" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#18181B">Agent identity</text>
+  <text x="132" y="514" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#5C5C66">mailbox · calendar · tools</text>
+  <text x="132" y="546" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#5C5C66">its own tokens, its own scope</text>
+
+  <line x1="524" y1="510" x2="648" y2="510" stroke="#5C5C66" stroke-width="2.5" marker-end="url(#mp-arrow)"/>
+  <line x1="740" y1="370" x2="740" y2="650" stroke="#5C5C66" stroke-width="1.5" stroke-dasharray="2 7"/>
+  <text x="740" y="350" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#5C5C66">trust boundary</text>
+
+  <!-- Gate block -->
+  <rect x="770" y="420" width="360" height="180" rx="10" fill="#F0F8F3" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="950" y="476" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#18181B">Action gate</text>
+  <text x="950" y="514" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#5C5C66">rules · limits · signoff</text>
+  <text x="950" y="546" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#5C5C66">what may leave, and when</text>
+
+  <line x1="1134" y1="510" x2="1258" y2="510" stroke="#004CA8" stroke-width="3" marker-end="url(#mp-arrow)"/>
+
+  <!-- Commit block -->
+  <rect x="1280" y="420" width="220" height="180" rx="10" fill="#004CA8"/>
+  <text x="1390" y="486" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#FFFFFF">Commit</text>
+  <text x="1390" y="524" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#FFFFFF" fill-opacity="0.85">send · write · pay</text>
+
+  <text x="100" y="760" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">A corporate identity is a perimeter. The gate - not the model - decides what crosses it.</text>
+</svg>

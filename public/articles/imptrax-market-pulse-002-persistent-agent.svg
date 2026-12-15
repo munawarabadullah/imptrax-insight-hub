@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="mp2-title mp2-desc">
+  <title id="mp2-title">Market Pulse header: the 24-hour agent problem</title>
+  <desc id="mp2-desc">A persistent agent loop runs for hours to a day and connects to tools through MCP servers, which depend on keys and permissions. A dotted note marks the chained MCP breach that stole 329 inference keys.</desc>
+  <defs>
+    <marker id="mp2-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#5C5C66"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <text x="100" y="92" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="3" fill="#5C5C66">MARKET PULSE · 2026-12-13 · ITX-MKP-002</text>
+  <text x="100" y="182" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="-1.5" fill="#18181B">The agent that runs for a day.</text>
+  <text x="100" y="230" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#5C5C66">Persistence multiplies whatever it touches.</text>
+
+  <!-- Box 1 -->
+  <rect x="120" y="440" width="380" height="160" rx="10" fill="#F5F8FC" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="310" y="500" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#18181B">Persistent agent</text>
+  <text x="310" y="538" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#5C5C66">hours to 24h+ · budgets</text>
+  <text x="310" y="566" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#5C5C66">checkpoints · verification</text>
+
+  <line x1="504" y1="520" x2="616" y2="520" stroke="#5C5C66" stroke-width="2.5" marker-end="url(#mp2-arrow)"/>
+
+  <!-- Box 2 -->
+  <rect x="620" y="440" width="380" height="160" rx="10" fill="#F0F8F3" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="810" y="500" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#18181B">Connected tools</text>
+  <text x="810" y="538" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#5C5C66">MCP servers · APIs</text>
+  <text x="810" y="566" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#5C5C66">databases · mail</text>
+
+  <line x1="1004" y1="520" x2="1116" y2="520" stroke="#5C5C66" stroke-width="2.5" marker-end="url(#mp2-arrow)"/>
+
+  <!-- Box 3 -->
+  <rect x="1120" y="440" width="360" height="160" rx="10" fill="#FFFFFF" stroke="#004CA8" stroke-width="2"/>
+  <text x="1300" y="500" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#18181B">Keys and permissions</text>
+  <text x="1300" y="538" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#5C5C66">inference keys · scopes</text>
+  <text x="1300" y="566" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#5C5C66">rotation · custody</text>
+
+  <!-- Breach note -->
+  <line x1="810" y1="600" x2="810" y2="648" stroke="#5C5C66" stroke-width="1.5" stroke-dasharray="2 6"/>
+  <text x="810" y="676" text-anchor="middle" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#5C5C66">one chained MCP flaw → 329 inference keys stolen</text>
+
+  <text x="100" y="790" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#5C5C66">A long run multiplies every tool, key, and permission it touches. Gate it before you let it run.</text>
+</svg>

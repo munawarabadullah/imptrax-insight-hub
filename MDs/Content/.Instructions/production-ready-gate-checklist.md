@@ -123,7 +123,6 @@ Full procedure: `visual-production-standard.md`. Gate summary:
 | G7.5 | Readability test | The page passes at 1440, 768, and 375 px | Resize |
 
 ## G8 - Publication control
-
 | # | Check | Pass criteria | How to verify |
 | --- | --- | --- | --- |
 | G8.1 | Author approval | Explicit written approval from Munawar Abadullah | Approval note in metadata |
@@ -132,6 +131,26 @@ Full procedure: `visual-production-standard.md`. Gate summary:
 | G8.4 | Logs | Session log and Milestone-Log updated in `MDs\Content\.LOG` | Log entries |
 | G8.5 | Site worklog | Entry added to `.mds/worklog/` when the change is site-structural | Worklog file |
 | G8.6 | Follow-ups recorded | Sitemap, social assets, or other pending items listed | Metadata file |
+
+## G9 - Market Pulse posts (only when `category: market-pulse`)
+
+Full instruction: `market-pulse-editor-instructions.md`.
+
+| # | Check | Pass criteria | How to verify |
+| --- | --- | --- | --- |
+| G9.1 | News sources | 3-5 verified items, each with a source and date; no hype without substance | Link map |
+| G9.2 | Word count | Main article body between 1,100 and 1,300 words | Count the body, excluding frontmatter and the brief |
+| G9.3 | Concept mapped | The ImpTrax model is named and the news is shown to validate, stress, or shift a specific stage or dimension | Read |
+| G9.4 | Hub-and-spoke | 1-3 existing ImpTrax articles linked, each with why it matters | Count links in the body |
+| G9.5 | Service traffic | At least 2 relevant service pages linked in context and listed in `services`; none unrelated to the news | Frontmatter + body |
+| G9.6 | Next-version decision | `Create New Article` / `Write v2 Update` / `Hold/No Spin-Out` with rationale, title, and outline | Brief block |
+| G9.7 | No thin rewrite | Every item answers "so what for execution, governance, revenue, or risk" | Read |
+| G9.8 | Discovery files | `public/sitemap.xml` contains the post URL with lastmod; `scripts/_route_list.json` updated | File check |
+| G9.9 | Freshness | Date is the publication date; sources are from the day of writing | Frontmatter |
+| G9.10 | SEO target | Primary target recorded in the post metadata; no conflict with `.mds/conventions/seo-keywords.md` or another hub page | Target registry |
+| G9.11 | Registry | Row claimed before writing, set to `published` after | `.SEO\SEO-Target-Registry.md` |
+| G9.12 | Theme uniqueness | The page answers a question no sibling answers, and says so in the first 100 words | Read |
+| G9.13 | Product and concept connection | One ImpTrax concept plus at least one product or service connected in context | Read |
 
 ---
 

@@ -170,6 +170,7 @@ const Header = () => {
         {
           category: "AI Pulse",
           services: [
+            { name: "Market Pulse", url:"/intelligence-hub/market-pulse" },
             { name: "AI Prompt Library", url:"/ai-plus/ai-prompts-library" }
           ]
         },
