@@ -1004,21 +1004,21 @@ const Leads = () => {
   if (loading) {
     return (
       <div className="flex items-center justify-center py-8 ">
-        <div className="text-center ">
+        <div className="text-center">
           <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-primary mx-auto mb-4 "></div>
-          <p className="text-gray-600 ">Loading leads...</p>
+          <p className="text-gray-600">Loading leads...</p>
         </div>
       </div>
     );
   }
 
   return (
-    <div className="space-y-6 ">
+    <div className="space-y-6">
       {/* Header */}
       <div className="flex justify-between items-center ">
         <div>
           <h1 className="text-2xl font-bold text-gray-900 ">Lead Management</h1>
-          <p className="text-gray-600 ">Manage and track all your leads</p>
+          <p className="text-gray-600">Manage and track all your leads</p>
         </div>
         <Button onClick={handleAddLead} className="bg-primary hover:bg-primary/90 ">
           <Plus className="h-4 w-4 mr-2 " />
@@ -1037,7 +1037,7 @@ const Leads = () => {
           </CardHeader>
           <CardContent>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4 ">
-              <div className="relative ">
+              <div className="relative">
                 <Search className="absolute left-3 top-3 h-4 w-4 text-gray-400 " />
                 <Input
                   placeholder="Search leads..."
@@ -1102,13 +1102,13 @@ const Leads = () => {
             return (
               <>
                 <Card>
-                  <CardContent className="p-6 ">
+                  <CardContent className="p-6">
                     <div className="text-2xl font-bold text-primary ">{leadStats.total}</div>
                     <div className="text-sm text-gray-600 ">Total Leads</div>
                   </CardContent>
                 </Card>
                 <Card>
-                  <CardContent className="p-6 ">
+                  <CardContent className="p-6">
                     <div className="text-2xl font-bold text-primary ">
                       {leadStats.new}
                     </div>
@@ -1116,7 +1116,7 @@ const Leads = () => {
                   </CardContent>
                 </Card>
                 <Card>
-                  <CardContent className="p-6 ">
+                  <CardContent className="p-6">
                     <div className="text-2xl font-bold text-primary ">
                       {leadStats.highPriority}
                     </div>
@@ -1124,7 +1124,7 @@ const Leads = () => {
                   </CardContent>
                 </Card>
                 <Card>
-                  <CardContent className="p-6 ">
+                  <CardContent className="p-6">
                     <div className="text-2xl font-bold text-primary ">
                       {leadStats.converted}
                     </div>
@@ -1146,13 +1146,13 @@ const Leads = () => {
           <CardContent>
             {filteredLeads.length === 0 ? (
               <div className="text-center py-8 ">
-                <p className="text-gray-500 ">No leads found matching your criteria.</p>
+                <p className="text-gray-500">No leads found matching your criteria.</p>
               </div>
             ) : (
-              <div className="overflow-x-auto ">
-                <table className="w-full ">
+              <div className="overflow-x-auto">
+                <table className="w-full">
                   <thead>
-                    <tr className="border-b ">
+                    <tr className="border-b">
                       <th className="text-left py-3 px-4 font-medium text-gray-900 ">Name</th>
                       <th className="text-left py-3 px-4 font-medium text-gray-900 ">Phone</th>
                       <th className="text-left py-3 px-4 font-medium text-gray-900 ">Budget</th>
@@ -1253,11 +1253,11 @@ const Leads = () => {
           
           <div className="mt-6 space-y-6 ">
             {/* Personal Information Section */}
-            <div className="space-y-4 ">
+            <div className="space-y-4">
               <h3 className="text-lg font-semibold text-gray-900 border-b pb-2 ">Personal Information</h3>
               <div className="grid grid-cols-2 gap-4 ">
                 <div>
-                  <Label htmlFor="first_name ">First Name *</Label>
+                  <Label htmlFor="first_name">First Name *</Label>
                   <Input
                     id="first_name"
                     value={isEditMode ? editForm.first_name || '' : selectedLead?.first_name || ''}
@@ -1266,7 +1266,7 @@ const Leads = () => {
                   />
                 </div>
                 <div>
-                  <Label htmlFor="last_name ">Last Name *</Label>
+                  <Label htmlFor="last_name">Last Name *</Label>
                   <Input
                     id="last_name"
                     value={isEditMode ? editForm.last_name || '' : selectedLead?.last_name || ''}
@@ -1278,7 +1278,7 @@ const Leads = () => {
               
               <div className="grid grid-cols-2 gap-4 ">
                 <div>
-                  <Label htmlFor="email ">Email *</Label>
+                  <Label htmlFor="email">Email *</Label>
                   <Input
                     id="email"
                     type="email"
@@ -1288,7 +1288,7 @@ const Leads = () => {
                   />
                 </div>
                 <div>
-                  <Label htmlFor="phone ">Phone</Label>
+                  <Label htmlFor="phone">Phone</Label>
                   <Input
                     id="phone"
                     value={isEditMode ? editForm.phone || '' : selectedLead?.phone || ''}
@@ -1300,11 +1300,11 @@ const Leads = () => {
             </div>
 
             {/* Company Information Section */}
-            <div className="space-y-4 ">
+            <div className="space-y-4">
               <h3 className="text-lg font-semibold text-gray-900 border-b pb-2 ">Company Information</h3>
               <div className="grid grid-cols-2 gap-4 ">
                 <div>
-                  <Label htmlFor="company ">Company</Label>
+                  <Label htmlFor="company">Company</Label>
                   <Input
                      id="company"
                      value={isEditMode ? editForm.company || '' : selectedLead?.company || ''}
@@ -1313,7 +1313,7 @@ const Leads = () => {
                    />
                 </div>
                 <div>
-                  <Label htmlFor="job_title ">Job Title</Label>
+                  <Label htmlFor="job_title">Job Title</Label>
                   <Input
                      id="job_title"
                      value={isEditMode ? editForm.job_title || '' : selectedLead?.job_title || ''}
@@ -1325,7 +1325,7 @@ const Leads = () => {
               
               <div className="grid grid-cols-2 gap-4 ">
                 <div>
-                  <Label htmlFor="website ">Website</Label>
+                  <Label htmlFor="website">Website</Label>
                   <Input
                      id="website"
                      value={isEditMode ? editForm.website || '' : selectedLead?.website || ''}
@@ -1334,7 +1334,7 @@ const Leads = () => {
                    />
                 </div>
                 <div>
-                  <Label htmlFor="company_size ">Company Size</Label>
+                  <Label htmlFor="company_size">Company Size</Label>
                   <Select
                     value={isEditMode ? editForm.company_size || '' : selectedLead?.company_size || ''}
                     onValueChange={(value) => handleFormChange('company_size', value)}
@@ -1355,7 +1355,7 @@ const Leads = () => {
               </div>
               
               <div>
-                <Label htmlFor="industry ">Industry</Label>
+                <Label htmlFor="industry">Industry</Label>
                 <Input
                   id="industry"
                   value={isEditMode ? editForm.industry || '' : selectedLead?.industry || ''}
@@ -1366,10 +1366,10 @@ const Leads = () => {
             </div>
 
             {/* Project Information Section */}
-            <div className="space-y-4 ">
+            <div className="space-y-4">
               <h3 className="text-lg font-semibold text-gray-900 border-b pb-2 ">Project Information</h3>
               <div>
-                <Label htmlFor="project_description ">Project Description</Label>
+                <Label htmlFor="project_description">Project Description</Label>
                 <Textarea
                   id="project_description"
                   value={isEditMode ? editForm.project_description || '' : selectedLead?.project_description || ''}
@@ -1381,7 +1381,7 @@ const Leads = () => {
               
               <div className="grid grid-cols-2 gap-4 ">
                 <div>
-                  <Label htmlFor="timeline ">Timeline</Label>
+                  <Label htmlFor="timeline">Timeline</Label>
                   <Select
                     value={isEditMode ? editForm.timeline || '' : selectedLead?.timeline || ''}
                     onValueChange={(value) => handleFormChange('timeline', value)}
@@ -1400,7 +1400,7 @@ const Leads = () => {
                   </Select>
                 </div>
                 <div>
-                  <Label htmlFor="budget_range ">Budget Range</Label>
+                  <Label htmlFor="budget_range">Budget Range</Label>
                   <Select
                     value={isEditMode ? editForm.budget_range || '' : selectedLead?.budget_range || ''}
                     onValueChange={(value) => handleFormChange('budget_range', value)}
@@ -1421,7 +1421,7 @@ const Leads = () => {
               </div>
               
               <div>
-                <Label htmlFor="urgency ">Priority Level</Label>
+                <Label htmlFor="urgency">Priority Level</Label>
                 <Select
                   value={isEditMode ? editForm.urgency || 'medium' : selectedLead?.urgency || 'medium'}
                   onValueChange={(value) => handleFormChange('urgency', value)}
@@ -1441,11 +1441,11 @@ const Leads = () => {
             </div>
 
             {/* Contact Preferences Section */}
-            <div className="space-y-4 ">
+            <div className="space-y-4">
               <h3 className="text-lg font-semibold text-gray-900 border-b pb-2 ">Contact Preferences</h3>
               <div className="grid grid-cols-2 gap-4 ">
                 <div>
-                  <Label htmlFor="preferred_contact_method ">Preferred Contact Method</Label>
+                  <Label htmlFor="preferred_contact_method">Preferred Contact Method</Label>
                   <Select
                     value={isEditMode ? editForm.preferred_contact_method || '' : selectedLead?.preferred_contact_method || ''}
                     onValueChange={(value) => handleFormChange('preferred_contact_method', value)}
@@ -1463,7 +1463,7 @@ const Leads = () => {
                   </Select>
                 </div>
                 <div>
-                  <Label htmlFor="best_time_to_call ">Best Time to Call</Label>
+                  <Label htmlFor="best_time_to_call">Best Time to Call</Label>
                   <Select
                     value={isEditMode ? editForm.best_time_to_call || '' : selectedLead?.best_time_to_call || ''}
                     onValueChange={(value) => handleFormChange('best_time_to_call', value)}
@@ -1483,7 +1483,7 @@ const Leads = () => {
               </div>
               
               <div>
-                <Label htmlFor="meeting_type ">Preferred Meeting Type</Label>
+                <Label htmlFor="meeting_type">Preferred Meeting Type</Label>
                 <Select
                   value={isEditMode ? editForm.meeting_type || '' : selectedLead?.meeting_type || ''}
                   onValueChange={(value) => handleFormChange('meeting_type', value)}
@@ -1503,11 +1503,11 @@ const Leads = () => {
             </div>
 
             {/* Location Information Section */}
-            <div className="space-y-4 ">
+            <div className="space-y-4">
               <h3 className="text-lg font-semibold text-gray-900 border-b pb-2 ">Location Information</h3>
               <div className="grid grid-cols-3 gap-4 ">
                 <div>
-                  <Label htmlFor="country ">Country</Label>
+                  <Label htmlFor="country">Country</Label>
                   <Input
                     id="country"
                     value={isEditMode ? editForm.country || '' : selectedLead?.country || ''}
@@ -1516,7 +1516,7 @@ const Leads = () => {
                   />
                 </div>
                 <div>
-                  <Label htmlFor="state ">State/Province</Label>
+                  <Label htmlFor="state">State/Province</Label>
                   <Input
                     id="state"
                     value={isEditMode ? editForm.state || '' : selectedLead?.state || ''}
@@ -1525,7 +1525,7 @@ const Leads = () => {
                   />
                 </div>
                 <div>
-                  <Label htmlFor="city ">City</Label>
+                  <Label htmlFor="city">City</Label>
                   <Input
                     id="city"
                     value={isEditMode ? editForm.city || '' : selectedLead?.city || ''}
@@ -1537,11 +1537,11 @@ const Leads = () => {
             </div>
 
             {/* Lead Management Section */}
-            <div className="space-y-4 ">
+            <div className="space-y-4">
               <h3 className="text-lg font-semibold text-gray-900 border-b pb-2 ">Lead Management</h3>
               <div className="grid grid-cols-2 gap-4 ">
                 <div>
-                  <Label htmlFor="lead_status ">Lead Status</Label>
+                  <Label htmlFor="lead_status">Lead Status</Label>
                   <Select
                     value={isEditMode ? editForm.lead_status || 'new' : selectedLead?.lead_status || 'new'}
                     onValueChange={(value) => handleFormChange('lead_status', value)}
@@ -1562,7 +1562,7 @@ const Leads = () => {
                   </Select>
                 </div>
                 <div>
-                  <Label htmlFor="lead_score ">Lead Score</Label>
+                  <Label htmlFor="lead_score">Lead Score</Label>
                   <Input
                     id="lead_score"
                     type="number"
@@ -1576,7 +1576,7 @@ const Leads = () => {
               </div>
               
               <div>
-                <Label htmlFor="assigned_to ">Assigned To</Label>
+                <Label htmlFor="assigned_to">Assigned To</Label>
                 <Input
                   id="assigned_to"
                   value={isEditMode ? editForm.assigned_to || '' : selectedLead?.assigned_to || ''}
@@ -1587,7 +1587,7 @@ const Leads = () => {
               </div>
               
               <div>
-                <Label htmlFor="notes ">Internal Notes</Label>
+                <Label htmlFor="notes">Internal Notes</Label>
                 <Textarea
                   id="notes"
                   value={isEditMode ? editForm.notes || '' : selectedLead?.notes || ''}
@@ -1600,10 +1600,10 @@ const Leads = () => {
             </div>
 
             {/* Additional Information Section */}
-            <div className="space-y-4 ">
+            <div className="space-y-4">
               <h3 className="text-lg font-semibold text-gray-900 border-b pb-2 ">Additional Information</h3>
               <div>
-                <Label htmlFor="message ">Original Message</Label>
+                <Label htmlFor="message">Original Message</Label>
                 <Textarea
                   id="message"
                   value={isEditMode ? editForm.message || '' : selectedLead?.message || ''}
@@ -1675,7 +1675,7 @@ const Leads = () => {
                                 <span className="text-sm font-medium text-gray-800 ">
                                   {change.changed_by || 'System'}
                                 </span>
-                                <Badge variant="outline" className="text-xs ">
+                                <Badge variant="outline" className="text-xs">
                                   {change.operation_type.toUpperCase()}
                                 </Badge>
                               </div>
@@ -1684,7 +1684,7 @@ const Leads = () => {
                               </span>
                             </div>
                             {change.field_name && change.field_name !== 'manual_save' && (
-                              <div className="text-sm ">
+                              <div className="text-sm">
                                 <span className="font-medium text-gray-700 ">
                                   Field: {change.field_name.replace(/_/g, '').replace(/\b\w/g, l => l.toUpperCase())}
                                 </span>
@@ -1720,7 +1720,7 @@ const Leads = () => {
                     ) : (
                       <div className="text-center py-8 text-gray-500 ">
                         <Calendar className="h-12 w-12 mx-auto mb-3 text-gray-300 " />
-                        <p className="text-sm ">No changes recorded yet</p>
+                        <p className="text-sm">No changes recorded yet</p>
                         <p className="text-xs text-gray-400 mt-1 ">
                           Changes will appear here when you edit and save this lead
                         </p>
@@ -1733,7 +1733,7 @@ const Leads = () => {
             
             {isEditMode && (
               <div className="flex gap-2 pt-4 ">
-                <Button onClick={handleSaveLead} className="flex-1 ">
+                <Button onClick={handleSaveLead} className="flex-1">
                   {selectedLead ? 'Update Lead' : 'Create Lead'}
                 </Button>
                 <Button variant="outline" onClick={() => setIsSheetOpen(false)}>
@@ -1744,7 +1744,7 @@ const Leads = () => {
             
             {!isEditMode && (
               <div className="flex gap-2 pt-4 ">
-                <Button onClick={() => setIsEditMode(true)} className="flex-1 ">
+                <Button onClick={() => setIsEditMode(true)} className="flex-1">
                   Edit Lead
                 </Button>
                 <Button variant="outline" onClick={() => setIsSheetOpen(false)}>

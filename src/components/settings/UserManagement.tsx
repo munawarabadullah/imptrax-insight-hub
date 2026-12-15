@@ -146,20 +146,20 @@ const UserManagement = () => {
 
   const getRoleBadgeColor = (role: string) => {
     const colors: Record<string, string> = {
-      'Admin': 'bg-red-500 text-white',
-      'Executive': 'bg-primary text-white',
-      'Director': 'bg-blue-500 text-white',
-      'Manager': 'bg-green-500 text-white',
-      'Sales': 'bg-orange-500 text-white',
-      'No Role': 'bg-gray-500 text-white'
+      'Admin':'bg-red-500 text-white',
+      'Executive':'bg-primary text-white',
+      'Director':'bg-blue-500 text-white',
+      'Manager':'bg-green-500 text-white',
+      'Sales':'bg-orange-500 text-white',
+      'No Role':'bg-gray-500 text-white'
     };
     return colors[role] || 'bg-gray-500 text-white';
   };
 
   if (loading) {
     return (
-      <div className="space-y-6 ">
-        <div className="animate-pulse ">
+      <div className="space-y-6">
+        <div className="animate-pulse">
           <div className="h-8 bg-gray-200 rounded w-1/4 mb-4 "></div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6 ">
             {[1, 2, 3].map(i => (
@@ -173,7 +173,7 @@ const UserManagement = () => {
   }
 
   return (
-    <div className="space-y-6 ">
+    <div className="space-y-6">
       <div className="flex items-center justify-between ">
         <div className="flex items-center space-x-2 ">
           <Users className="w-6 h-6 text-blue-600 " />
@@ -203,9 +203,9 @@ const UserManagement = () => {
                   Create a new user account and assign a role.
                 </DialogDescription>
               </DialogHeader>
-              <div className="space-y-4 ">
+              <div className="space-y-4">
                 <div>
-                  <Label htmlFor="email ">Email</Label>
+                  <Label htmlFor="email">Email</Label>
                   <Input
                     id="email"
                     type="email"
@@ -215,7 +215,7 @@ const UserManagement = () => {
                   />
                 </div>
                 <div>
-                  <Label htmlFor="password ">Password</Label>
+                  <Label htmlFor="password">Password</Label>
                   <Input
                     id="password"
                     type="password"
@@ -225,7 +225,7 @@ const UserManagement = () => {
                   />
                 </div>
                 <div>
-                  <Label htmlFor="role ">Role</Label>
+                  <Label htmlFor="role">Role</Label>
                   <Select value={newUser.role} onValueChange={(value) => setNewUser({ ...newUser, role: value })}>
                     <SelectTrigger>
                       <SelectValue placeholder="Select a role" />
@@ -254,7 +254,7 @@ const UserManagement = () => {
       {/* User Statistics */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4 ">
         <Card>
-          <CardContent className="p-6 ">
+          <CardContent className="p-6">
             <div className="flex items-center justify-between ">
               <div>
                 <p className="text-sm font-medium text-gray-600 ">Total Users</p>
@@ -268,7 +268,7 @@ const UserManagement = () => {
         </Card>
         
         <Card>
-          <CardContent className="p-6 ">
+          <CardContent className="p-6">
             <div className="flex items-center justify-between ">
               <div>
                 <p className="text-sm font-medium text-gray-600 ">Active Users</p>
@@ -282,7 +282,7 @@ const UserManagement = () => {
         </Card>
         
         <Card>
-          <CardContent className="p-6 ">
+          <CardContent className="p-6">
             <div className="flex items-center justify-between ">
               <div>
                 <p className="text-sm font-medium text-gray-600 ">Pending</p>
@@ -304,7 +304,7 @@ const UserManagement = () => {
         <CardContent>
           <div className="grid grid-cols-2 md:grid-cols-5 gap-4 ">
             {roles.map(role => (
-              <div key={role} className="text-center ">
+              <div key={role} className="text-center">
                 <div className={`w-12 h-12 ${getRoleBadgeColor(role)} rounded-lg flex items-center justify-center mx-auto mb-2`}>
                   <span className="text-lg font-bold ">{stats.roleDistribution[role] || 0}</span>
                 </div>
@@ -330,7 +330,7 @@ const UserManagement = () => {
               />
             </div>
             <Select value={roleFilter} onValueChange={setRoleFilter}>
-              <SelectTrigger className="w-48 ">
+              <SelectTrigger className="w-48">
                 <SelectValue placeholder="Filter by role" />
               </SelectTrigger>
               <SelectContent>
@@ -346,10 +346,10 @@ const UserManagement = () => {
           {filteredUsers.length === 0 ? (
             <div className="text-center py-8 ">
               <Users className="w-12 h-12 text-gray-400 mx-auto mb-4 " />
-              <p className="text-gray-500 ">No users found</p>
+              <p className="text-gray-500">No users found</p>
             </div>
           ) : (
-            <div className="space-y-3 ">
+            <div className="space-y-3">
               {filteredUsers.map((user) => (
                 <div key={user.id} className="flex items-center justify-between p-4 border rounded-lg hover:bg-gray-50 ">
                   <div className="flex items-center space-x-4 ">

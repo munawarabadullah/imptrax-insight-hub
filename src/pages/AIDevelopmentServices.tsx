@@ -176,7 +176,7 @@ const AIDevelopmentServices = () => {
  <section className="relative bg-primary text-white py-24 lg:py-40 overflow-hidden ">
 
  {/* Floating Particles */}
- <div className="hidden ">
+ <div className="hidden">
  </div>
 
  <div className="container mx-auto px-4 relative z-10 ">
@@ -190,7 +190,7 @@ const AIDevelopmentServices = () => {
  {/* Main Heading */}
  <h1 className="text-5xl lg:text-7xl xl:text-8xl font-bold leading-tight animate-fade-in-up ">
  <span className="block mb-2 ">Artificial Intelligence</span>
- <span className="text-white/80 ">
+ <span className="text-white/80">
  Development Services
  </span>
  </h1>
@@ -206,15 +206,15 @@ const AIDevelopmentServices = () => {
 
  {/* Stats Row */}
  <div className="flex flex-wrap justify-center gap-8 lg:gap-12 py-8 animate-fade-in-up ">
- <div className="text-center ">
+ <div className="text-center">
  <div className="text-3xl lg:text-4xl font-bold text-white/80 ">500+</div>
  <div className="text-sm text-white/70 ">Projects Delivered</div>
  </div>
- <div className="text-center ">
+ <div className="text-center">
  <div className="text-3xl lg:text-4xl font-bold text-white/80 ">98%</div>
  <div className="text-sm text-white/70 ">Client Satisfaction</div>
  </div>
- <div className="text-center ">
+ <div className="text-center">
  <div className="text-3xl lg:text-4xl font-bold text-white/80 ">24/7</div>
  <div className="text-sm text-white/70 ">Expert Support</div>
  </div>
@@ -241,8 +241,8 @@ const AIDevelopmentServices = () => {
  >
  <span className="flex items-center ">
  Consult Our Experts
- <svg className="w-5 h-5 ml-2 " fill="none " stroke="currentColor " viewBox="0 0 24 24 ">
- <path strokeLinecap="round " strokeLinejoin="round " strokeWidth={2} d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z " />
+ <svg className="w-5 h-5 ml-2 " fill="none" stroke="currentColor" viewBox="0 0 24 24 ">
+ <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z " />
  </svg>
  </span>
  </Button>
@@ -279,7 +279,7 @@ const AIDevelopmentServices = () => {
  </div>
  <h2 className="text-4xl lg:text-6xl font-bold text-slate-900 ">
  AI & Automation{""}
- <span className="text-primary ">Services</span>
+ <span className="text-primary">Services</span>
  </h2>
  <p className="text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed ">
  Transform your business operations with our comprehensive AI and automation solutions designed to drive unprecedented growth and efficiency.
@@ -314,7 +314,7 @@ const AIDevelopmentServices = () => {
  <div className="text-center space-y-4 mb-16 ">
  <h2 className="text-3xl lg:text-5xl font-bold text-foreground ">
  ImpTrax{""}
- <span className="text-primary ">Differentiators</span>
+ <span className="text-primary">Differentiators</span>
  </h2>
  <p className="text-xl text-muted-foreground max-w-3xl mx-auto ">
  What sets ImpTrax apart in delivering exceptional AI and automation solutions that drive real business value.
@@ -344,7 +344,7 @@ const AIDevelopmentServices = () => {
  <div className="text-center space-y-4 mb-16 ">
  <h2 className="text-3xl lg:text-5xl font-bold text-foreground ">
  Benefits of{""}
- <span className="text-primary ">AI Automation</span>
+ <span className="text-primary">AI Automation</span>
  </h2>
  <p className="text-xl text-muted-foreground max-w-3xl mx-auto ">
  AI-enabled machine learning, coupled with process automation, has taken center stage and is fueling incomparable growth. Discover the key benefits of AI automation for your business.
@@ -374,7 +374,7 @@ const AIDevelopmentServices = () => {
  <div className="text-center space-y-4 mb-16 ">
  <h2 className="text-3xl lg:text-5xl font-bold text-foreground ">
  Industries We{""}
- <span className="text-primary ">Transform</span>
+ <span className="text-primary">Transform</span>
  </h2>
  <p className="text-xl text-muted-foreground max-w-3xl mx-auto ">
  ImpTrax is transforming industries with AI Innovation. Let's take your industry to the next level with our cutting-edge AI Solutions.
@@ -408,7 +408,7 @@ const AIDevelopmentServices = () => {
  Partner with ImpTrax to unlock the full potential of artificial intelligence and automation for your organization. Our expert team has developed a technological knack for delivering quicker business outcomes and adding strategic value to your business.
  </p>
  <div className="flex flex-col sm:flex-row gap-4 justify-center ">
- <Button variant="accent" size="xl" className="group " onClick={handleGetStartedTodayClick}>
+ <Button variant="accent" size="xl" className="group" onClick={handleGetStartedTodayClick}>
  Tell Us About Your Project
  <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-" />
  </Button>

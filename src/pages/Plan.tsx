@@ -67,10 +67,10 @@ const initialOrganizations = [
 ];
 
 const taskStatusColors: Record<string, string> = {
-  "Active": "bg-primary/10 text-primary border-primary/20",
-  "In Progress": "bg-primary/10 text-primary border-primary/20",
-  "Pending": "bg-primary/10 text-primary border-primary/20",
-  "Blocked": "bg-primary/10 text-primary border-primary/20"
+  "Active":"bg-primary/10 text-primary border-primary/20",
+  "In Progress":"bg-primary/10 text-primary border-primary/20",
+  "Pending":"bg-primary/10 text-primary border-primary/20",
+  "Blocked":"bg-primary/10 text-primary border-primary/20"
 };
 
 const Plan = () => {
@@ -119,9 +119,9 @@ const Plan = () => {
   if (loading || isLoggingIn) {
     return (
       <div className="min-h-screen flex items-center justify-center bg-muted ">
-        <div className="text-center ">
+        <div className="text-center">
           <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-primary mx-auto mb-4 "></div>
-          <p className="text-gray-600 ">Loading plan hub...</p>
+          <p className="text-gray-600">Loading plan hub...</p>
         </div>
       </div>
     );
@@ -145,12 +145,12 @@ const Plan = () => {
           <Card className="border-0 shadow-2xl bg-white/80 backdrop-blur-sm ">
             <CardHeader>
               <CardTitle className="text-2xl text-center ">Sign In Required</CardTitle>
-              <CardDescription className="text-center ">
+              <CardDescription className="text-center">
                 Please authenticate to access the planning dashboard
               </CardDescription>
             </CardHeader>
             <CardContent>
-              <form onSubmit={handleLogin} className="space-y-4 ">
+              <form onSubmit={handleLogin} className="space-y-4">
                 <div>
                   <Input
                     type="email"
@@ -218,11 +218,11 @@ const Plan = () => {
     switch (activeTab) {
       case "organizations":
         return (
-          <div className="space-y-6 ">
+          <div className="space-y-6">
             <div className="flex items-center justify-between ">
               <div>
                 <h2 className="text-2xl font-bold text-gray-900 ">Organizations</h2>
-                <p className="text-gray-600 ">Manage ImpTrax portfolio companies and brands</p>
+                <p className="text-gray-600">Manage ImpTrax portfolio companies and brands</p>
               </div>
               <Button className="bg-primary hover:bg-primary/90 ">
                 Add Organization
@@ -239,7 +239,7 @@ const Plan = () => {
                         <CardTitle className="text-xl font-bold text-gray-900 group-hover:text-primary transition-colors ">
                           {org.name}
                         </CardTitle>
-                        <CardDescription className="mt-1 ">{org.type}</CardDescription>
+                        <CardDescription className="mt-1">{org.type}</CardDescription>
                       </div>
                       <Badge variant="outline" className={taskStatusColors[org.status]}>
                         {org.status}
@@ -247,21 +247,21 @@ const Plan = () => {
                     </div>
                   </CardHeader>
                   <CardContent>
-                    <div className="space-y-4 ">
+                    <div className="space-y-4">
                       <div className="flex items-center text-sm text-gray-600 ">
                         <Users className="w-4 h-4 mr-2 " />
                         Owner: <span className="font-medium ml-1 ">{org.owner}</span>
                       </div>
                       <div className="flex items-center text-sm text-gray-600 ">
                         <Briefcase className="w-4 h-4 mr-2 " />
-                        {org.brands.length} brand{org.brands.length !== 1 ? "s " : ""}
+                        {org.brands.length} brand{org.brands.length !== 1 ? "s" : ""}
                       </div>
                       <div className="border-t pt-4 ">
                         <p className="text-sm font-medium text-gray-700 mb-2 ">Active Initiatives</p>
-                        <div className="space-y-2 ">
+                        <div className="space-y-2">
                           {org.brands.map((brand, idx) => (
                             <div key={idx} className="flex items-center justify-between text-sm ">
-                              <span className="text-gray-600 ">{brand.name}</span>
+                              <span className="text-gray-600">{brand.name}</span>
                               <span className="text-xs text-gray-400 ">{brand.tasks.length} tasks</span>
                             </div>
                           ))}
@@ -277,11 +277,11 @@ const Plan = () => {
 
       case "tasks":
         return (
-          <div className="space-y-6 ">
+          <div className="space-y-6">
             <div className="flex items-center justify-between ">
               <div>
                 <h2 className="text-2xl font-bold text-gray-900 ">Task Board</h2>
-                <p className="text-gray-600 ">Track progress across all organizations</p>
+                <p className="text-gray-600">Track progress across all organizations</p>
               </div>
               <Button className="bg-primary hover:bg-primary/90 ">
                 New Task
@@ -291,10 +291,10 @@ const Plan = () => {
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 ">
               {["To Do", "In Progress", "Done"].map((column) => (
                 <Card key={column} className="border-0 shadow-lg bg-gray-50/50 ">
-                  <CardHeader className="pb-3 ">
+                  <CardHeader className="pb-3">
                     <CardTitle className="text-sm font-bold uppercase tracking-wide text-gray-600 ">{column}</CardTitle>
                   </CardHeader>
-                  <CardContent className="space-y-3 ">
+                  <CardContent className="space-y-3">
                     {organizations.flatMap((org) =>
                       org.brands.flatMap((brand) =>
                         brand.tasks.map((task, idx) => {
@@ -311,7 +311,7 @@ const Plan = () => {
                             >
                               <div className="flex items-start justify-between mb-2 ">
                                 <p className="font-medium text-gray-900 text-sm ">{task}</p>
-                                <Badge variant="outline" className="text-xs ">
+                                <Badge variant="outline" className="text-xs">
                                   {org.name}
                                 </Badge>
                               </div>
@@ -347,10 +347,10 @@ const Plan = () => {
 
       case "companies":
         return (
-          <div className="space-y-6 ">
+          <div className="space-y-6">
             <div>
               <h2 className="text-2xl font-bold text-gray-900 ">Companies</h2>
-              <p className="text-gray-600 ">Entity portfolio and ownership structure</p>
+              <p className="text-gray-600">Entity portfolio and ownership structure</p>
             </div>
 
             <Card className="border-0 shadow-lg ">
@@ -359,8 +359,8 @@ const Plan = () => {
                 <CardDescription>Consolidated view of all ImpTrax entities</CardDescription>
               </CardHeader>
               <CardContent>
-                <div className="overflow-x-auto ">
-                  <table className="w-full ">
+                <div className="overflow-x-auto">
+                  <table className="w-full">
                     <thead>
                       <tr className="border-b border-gray-100 ">
                         <th className="text-left py-3 px-4 text-sm font-medium text-gray-600 ">Company</th>
@@ -398,15 +398,15 @@ const Plan = () => {
 
       case "team":
         return (
-          <div className="space-y-6 ">
+          <div className="space-y-6">
             <div>
               <h2 className="text-2xl font-bold text-gray-900 ">Team</h2>
-              <p className="text-gray-600 ">Plan hub members and roles</p>
+              <p className="text-gray-600">Plan hub members and roles</p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 ">
               <Card className="border-0 shadow-lg ">
-                <CardContent className="p-6 ">
+                <CardContent className="p-6">
                   <div className="flex items-center space-x-4 ">
                     <Avatar className="w-14 h-14 ">
                       <AvatarFallback className="bg-primary text-white text-lg ">
@@ -425,7 +425,7 @@ const Plan = () => {
               </Card>
 
               <Card className="border-0 shadow-lg bg-secondary ">
-                <CardContent className="p-6 ">
+                <CardContent className="p-6">
                   <div className="flex items-center space-x-3 mb-3 ">
                     <Shield className="w-6 h-6 text-primary " />
                     <h3 className="font-bold text-gray-900 ">Role & Access</h3>
@@ -443,7 +443,7 @@ const Plan = () => {
       case "overview":
       default:
         return (
-          <div className="space-y-6 ">
+          <div className="space-y-6">
             {/* Welcome Banner */}
             <div className="bg-primary rounded-xl p-6 text-white shadow-lg ">
               <div className="flex flex-col md:flex-row md:items-center md:justify-between ">
@@ -451,7 +451,7 @@ const Plan = () => {
                   <h2 className="text-2xl md:text-3xl font-bold mb-2 ">
                     Welcome back, {userDisplayName}
                   </h2>
-                  <p className="text-white/70 ">
+                  <p className="text-white/70">
                     Here's your strategic planning overview for ImpTrax portfolio.
                   </p>
                 </div>
@@ -470,15 +470,15 @@ const Plan = () => {
             {/* Stats Cards */}
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 ">
               {[
-                { title: "Organizations", value: organizations.length.toString(), icon: Building2, color: "bg-primary " },
-                { title: "Total Brands", value: organizations.reduce((acc, org) => acc + org.brands.length, 0).toString(), icon: Globe, color: "bg-primary " },
-                { title: "Open Tasks", value: totalTasks.toString(), icon: CheckSquare, color: "bg-primary " },
-                { title: "Completion", value: `${progressPercentage}%`, icon: Target, color: "bg-primary " }
+                { title: "Organizations", value: organizations.length.toString(), icon: Building2, color: "bg-primary" },
+                { title: "Total Brands", value: organizations.reduce((acc, org) => acc + org.brands.length, 0).toString(), icon: Globe, color: "bg-primary" },
+                { title: "Open Tasks", value: totalTasks.toString(), icon: CheckSquare, color: "bg-primary" },
+                { title: "Completion", value: `${progressPercentage}%`, icon: Target, color: "bg-primary" }
               ].map((stat, index) => {
                 const Icon = stat.icon;
                 return (
                   <Card key={index} className="border-0 shadow-lg hover:shadow-lg transition-shadow ">
-                    <CardContent className="p-6 ">
+                    <CardContent className="p-6">
                       <div className="flex items-center justify-between ">
                         <div>
                           <p className="text-sm font-medium text-gray-600 ">{stat.title}</p>
@@ -502,7 +502,7 @@ const Plan = () => {
                   <CardDescription>Strategic initiatives across all organizations</CardDescription>
                 </CardHeader>
                 <CardContent>
-                  <div className="space-y-6 ">
+                  <div className="space-y-6">
                     {organizations.map((org) => (
                       <div key={org.id}>
                         <div className="flex items-center justify-between mb-2 ">
@@ -515,7 +515,7 @@ const Plan = () => {
                           </span>
                         </div>
                         <Progress
-                          value={org.status === "Active " ? 65 : org.status === "In Progress " ? 35 : 10}
+                          value={org.status === "Active" ? 65 : org.status === "In Progress " ? 35 : 10}
                           className="h-2"
                         />
                       </div>
@@ -530,7 +530,7 @@ const Plan = () => {
                   <CardDescription>Latest planning updates</CardDescription>
                 </CardHeader>
                 <CardContent>
-                  <div className="space-y-4 ">
+                  <div className="space-y-4">
                     {organizations.slice(0, 3).map((org) => (
                       <div key={org.id} className="flex items-start space-x-3 p-3 rounded-lg bg-primary/5 ">
                         <Calendar className="w-5 h-5 text-primary mt-0.5 " />
@@ -548,7 +548,7 @@ const Plan = () => {
             </div>
 
             {/* Quick Access Tabs */}
-            <Tabs defaultValue="organizations " className="w-full ">
+            <Tabs defaultValue="organizations" className="w-full">
               <TabsList className="bg-white shadow-md mb-6 ">
                 <TabsTrigger value="organizations" onClick={() => setActiveTab("organizations")}>
                   Organizations
@@ -564,13 +564,13 @@ const Plan = () => {
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-6 ">
                   {organizations.map((org) => (
                     <Card key={org.id} className="border-0 shadow-md hover:shadow-lg transition-shadow cursor-pointer " onClick={() => setActiveTab("organizations")}>
-                      <CardHeader className="pb-3 ">
-                        <CardTitle className="text-lg ">{org.name}</CardTitle>
+                      <CardHeader className="pb-3">
+                        <CardTitle className="text-lg">{org.name}</CardTitle>
                         <CardDescription>{org.type}</CardDescription>
                       </CardHeader>
                       <CardContent>
                         <div className="flex items-center justify-between text-sm ">
-                          <span className="text-gray-600 ">{org.brands.length} brands</span>
+                          <span className="text-gray-600">{org.brands.length} brands</span>
                           <ArrowRight className="w-4 h-4 text-primary " />
                         </div>
                       </CardContent>
@@ -580,7 +580,7 @@ const Plan = () => {
               </TabsContent>
               <TabsContent value="tasks">
                 <Card className="border-0 shadow-md ">
-                  <CardContent className="p-6 ">
+                  <CardContent className="p-6">
                     <p className="text-gray-600 mb-4 ">Open the Tasks tab for the full task board.</p>
                     <Button
                       onClick={() => setActiveTab("tasks")}
@@ -593,7 +593,7 @@ const Plan = () => {
               </TabsContent>
               <TabsContent value="companies">
                 <Card className="border-0 shadow-md ">
-                  <CardContent className="p-6 ">
+                  <CardContent className="p-6">
                     <p className="text-gray-600 mb-4 ">View detailed company information and ownership structure.</p>
                     <Button
                       onClick={() => setActiveTab("companies")}
@@ -621,7 +621,7 @@ const Plan = () => {
               <Target className="w-4 h-4 text-white " />
             </div>
             {!sidebarCollapsed && (
-              <div className="overflow-hidden ">
+              <div className="overflow-hidden">
                 <span className="font-semibold text-gray-800 block truncate ">Plan Hub</span>
                 <span className="text-xs text-gray-500 block truncate ">imptrax.com</span>
               </div>
@@ -631,7 +631,7 @@ const Plan = () => {
 
         {/* Navigation */}
         <nav className="flex-1 p-4 ">
-          <ul className="space-y-2 ">
+          <ul className="space-y-2">
             {menuItems.map((item) => {
               const Icon = item.icon;
               return (
@@ -645,7 +645,7 @@ const Plan = () => {
                     }`}
                   >
                     <Icon className="w-5 h-5 flex-shrink-0 " />
-                    {!sidebarCollapsed && <span className="truncate ">{item.label}</span>}
+                    {!sidebarCollapsed && <span className="truncate">{item.label}</span>}
                   </button>
                 </li>
               );
@@ -699,7 +699,7 @@ const Plan = () => {
               </div>
 
               {/* Notifications */}
-              <Button variant="ghost" size="sm" className="relative ">
+              <Button variant="ghost" size="sm" className="relative">
                 <Bell className="w-5 h-5 " />
                 <span className="absolute -top-1 -right-1 w-3 h-3 bg-primary rounded-full text-xs "></span>
               </Button>

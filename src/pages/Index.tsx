@@ -46,7 +46,7 @@ const Index = () => {
  <h2 className="text-5xl md:text-6xl font-bold text-foreground mb-8 leading-tight ">
  Trusted by the World's
  <br className="hidden md:block " />
- <span className="text-primary ">Leading Companies</span>
+ <span className="text-primary">Leading Companies</span>
  </h2>
  <p className="text-xl md:text-2xl text-gray-600 max-w-4xl mx-auto leading-relaxed font-light ">
  Join the ranks of industry leaders who trust ImpTrax to deliver exceptional digital solutions{''}
@@ -66,7 +66,7 @@ const Index = () => {
  <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkJhbmsgb2YgQW1lcmljYTwvdGV4dD4KPC9zdmc+Cg==" alt="Bank of America " className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
  </div>
  <div className="group relative ">
- <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkNpdGlncm91cDwvdGV4dD4KPC9zdmc+Cg==" alt="Citigroup " className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
+ <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkNpdGlncm91cDwvdGV4dD4KPC9zdmc+Cg==" alt="Citigroup" className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
  </div>
  <div className="group relative ">
  <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkFtZXJpY2FuIEV4cHJlc3M8L3RleHQ+Cjwvc3ZnPgo=" alt="American Express " className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
@@ -78,13 +78,13 @@ const Index = () => {
  <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkJheWVyIEhlYWx0aGNhcmU8L3RleHQ+Cjwvc3ZnPgo=" alt="Bayer Healthcare " className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
  </div>
  <div className="group relative ">
- <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkhvbmRhPC90ZXh0Pgo8L3N2Zz4K " alt="Honda " className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
+ <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkhvbmRhPC90ZXh0Pgo8L3N2Zz4K " alt="Honda" className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
  </div>
  <div className="group relative ">
- <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlRveW90YTwvdGV4dD4KPC9zdmc+Cg==" alt="Toyota " className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
+ <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlRveW90YTwvdGV4dD4KPC9zdmc+Cg==" alt="Toyota" className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
  </div>
  <div className="group relative ">
- <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkh5dW5kYWk8L3RleHQ+Cjwvc3ZnPgo=" alt="Hyundai " className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
+ <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkh5dW5kYWk8L3RleHQ+Cjwvc3ZnPgo=" alt="Hyundai" className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
  </div>
  <div className="group relative ">
  <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPklISCBIZWFsdGhjYXJlPC90ZXh0Pgo8L3N2Zz4K " alt="IHH Healthcare " className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
@@ -100,7 +100,7 @@ const Index = () => {
  <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkJhbmsgb2YgQW1lcmljYTwvdGV4dD4KPC9zdmc+Cg==" alt="Bank of America " className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
  </div>
  <div className="group relative ">
- <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkNpdGlncm91cDwvdGV4dD4KPC9zdmc+Cg==" alt="Citigroup " className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
+ <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkNpdGlncm91cDwvdGV4dD4KPC9zdmc+Cg==" alt="Citigroup" className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
  </div>
  <div className="group relative ">
  <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkFtZXJpY2FuIEV4cHJlc3M8L3RleHQ+Cjwvc3ZnPgo=" alt="American Express " className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
@@ -112,13 +112,13 @@ const Index = () => {
  <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkJheWVyIEhlYWx0aGNhcmU8L3RleHQ+Cjwvc3ZnPgo=" alt="Bayer Healthcare " className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
  </div>
  <div className="group relative ">
- <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkhvbmRhPC90ZXh0Pgo8L3N2Zz4K " alt="Honda " className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
+ <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkhvbmRhPC90ZXh0Pgo8L3N2Zz4K " alt="Honda" className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
  </div>
  <div className="group relative ">
- <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlRveW90YTwvdGV4dD4KPC9zdmc+Cg==" alt="Toyota " className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
+ <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlRveW90YTwvdGV4dD4KPC9zdmc+Cg==" alt="Toyota" className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
  </div>
  <div className="group relative ">
- <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkh5dW5kYWk8L3RleHQ+Cjwvc3ZnPgo=" alt="Hyundai " className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
+ <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkh5dW5kYWk8L3RleHQ+Cjwvc3ZnPgo=" alt="Hyundai" className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
  </div>
  <div className="group relative ">
  <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPklISCBIZWFsdGhjYXJlPC90ZXh0Pgo8L3N2Zz4K " alt="IHH Healthcare " className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
@@ -129,9 +129,9 @@ const Index = () => {
 
  <div className="text-center mt-12 ">
  <a href="/clients" className="group inline-flex items-center px-8 py-4 bg-primary text-primary-foreground font-semibold rounded-full shadow-lg hover:shadow-lg transition-all duration-300 hover:bg-primary/90 ">
- <span className="mr-2 ">View All Our Clients</span>
- <svg className="w-5 h-5 group-hover:translate-x-1 transition duration-300 " fill="none " stroke="currentColor " viewBox="0 0 24 24 ">
- <path strokeLinecap="round " strokeLinejoin="round " strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6 " />
+ <span className="mr-2">View All Our Clients</span>
+ <svg className="w-5 h-5 group-hover:translate-x-1 transition duration-300 " fill="none" stroke="currentColor" viewBox="0 0 24 24 ">
+ <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6 " />
  </svg>
  </a>
  </div>
@@ -147,8 +147,8 @@ const Index = () => {
  <div className="container mx-auto px-4 relative z-10 ">
  <div className="text-center mb-16 ">
  <div className="inline-flex items-center px-4 py-2 bg-secondary rounded-full text-primary font-medium text-sm mb-4 ">
- <svg className="w-4 h-4 mr-2 " fill="currentColor " viewBox="0 0 20 20 ">
- <path fillRule="evenodd " d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z " clipRule="evenodd " />
+ <svg className="w-4 h-4 mr-2 " fill="currentColor" viewBox="0 0 20 20 ">
+ <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z " clipRule="evenodd" />
  </svg>
  Why Choose Us
  </div>
@@ -290,7 +290,7 @@ const Index = () => {
  <CardTitle className="text-xl font-bold text-gray-900 mb-4 group-hover:text-primary transition-colors duration-300 ">
  Development Frameworks
  </CardTitle>
- <div className="space-y-3 ">
+ <div className="space-y-3">
  <p className="text-gray-600 text-sm leading-relaxed mb-4 ">
  Modern, scalable frameworks for robust application development
  </p>
@@ -315,7 +315,7 @@ const Index = () => {
  <CardTitle className="text-xl font-bold text-gray-900 mb-4 group-hover:text-primary transition-colors duration-300 ">
  Database Technologies
  </CardTitle>
- <div className="space-y-3 ">
+ <div className="space-y-3">
  <p className="text-gray-600 text-sm leading-relaxed mb-4 ">
  High-performance databases for reliable data management
  </p>
@@ -340,7 +340,7 @@ const Index = () => {
  <CardTitle className="text-xl font-bold text-gray-900 mb-4 group-hover:text-primary transition-colors duration-300 ">
  Cloud Platforms
  </CardTitle>
- <div className="space-y-3 ">
+ <div className="space-y-3">
  <p className="text-gray-600 text-sm leading-relaxed mb-4 ">
  Enterprise-grade cloud infrastructure for scalable solutions
  </p>
@@ -365,7 +365,7 @@ const Index = () => {
  <CardTitle className="text-xl font-bold text-gray-900 mb-4 group-hover:text-primary transition-colors duration-300 ">
  Mobile Development
  </CardTitle>
- <div className="space-y-3 ">
+ <div className="space-y-3">
  <p className="text-gray-600 text-sm leading-relaxed mb-4 ">
  Cross-platform mobile solutions for seamless user experiences
  </p>
@@ -390,7 +390,7 @@ const Index = () => {
  <CardTitle className="text-xl font-bold text-gray-900 mb-4 group-hover:text-primary transition-colors duration-300 ">
  Integration & APIs
  </CardTitle>
- <div className="space-y-3 ">
+ <div className="space-y-3">
  <p className="text-gray-600 text-sm leading-relaxed mb-4 ">
  Seamless connectivity and data exchange solutions
  </p>
@@ -415,7 +415,7 @@ const Index = () => {
  <CardTitle className="text-xl font-bold text-gray-900 mb-4 group-hover:text-primary transition-colors duration-300 ">
  AI & Machine Learning
  </CardTitle>
- <div className="space-y-3 ">
+ <div className="space-y-3">
  <p className="text-gray-600 text-sm leading-relaxed mb-4 ">
  Intelligent solutions powered by advanced AI and ML technologies
  </p>

@@ -95,10 +95,10 @@ const ProfileSettings = () => {
 
   if (loading) {
     return (
-      <div className="space-y-6 ">
-        <div className="animate-pulse ">
+      <div className="space-y-6">
+        <div className="animate-pulse">
           <div className="h-8 bg-gray-200 rounded w-1/4 mb-4 "></div>
-          <div className="space-y-4 ">
+          <div className="space-y-4">
             <div className="h-20 bg-gray-200 rounded "></div>
             <div className="h-20 bg-gray-200 rounded "></div>
           </div>
@@ -108,7 +108,7 @@ const ProfileSettings = () => {
   }
 
   return (
-    <div className="space-y-6 ">
+    <div className="space-y-6">
       <div className="flex items-center space-x-2 ">
         <User className="w-6 h-6 text-blue-600 " />
         <h2 className="text-2xl font-bold text-gray-900 ">Profile Information</h2>
@@ -126,10 +126,10 @@ const ProfileSettings = () => {
               Update your personal details and contact information
             </CardDescription>
           </CardHeader>
-          <CardContent className="space-y-4 ">
+          <CardContent className="space-y-4">
             <div className="grid grid-cols-2 gap-4 ">
-              <div className="space-y-2 ">
-                <Label htmlFor="firstName ">First Name</Label>
+              <div className="space-y-2">
+                <Label htmlFor="firstName">First Name</Label>
                 <Input
                   id="firstName"
                   value={profile.first_name}
@@ -137,8 +137,8 @@ const ProfileSettings = () => {
                   placeholder="Enter your first name"
                 />
               </div>
-              <div className="space-y-2 ">
-                <Label htmlFor="lastName ">Last Name</Label>
+              <div className="space-y-2">
+                <Label htmlFor="lastName">Last Name</Label>
                 <Input
                   id="lastName"
                   value={profile.last_name}
@@ -147,9 +147,9 @@ const ProfileSettings = () => {
                 />
               </div>
             </div>
-            <div className="space-y-2 ">
-              <Label htmlFor="email ">Email Address</Label>
-              <div className="relative ">
+            <div className="space-y-2">
+              <Label htmlFor="email">Email Address</Label>
+              <div className="relative">
                 <Mail className="w-4 h-4 absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400 " />
                 <Input
                   id="email"
@@ -176,10 +176,10 @@ const ProfileSettings = () => {
               Manage how you receive notifications and updates
             </CardDescription>
           </CardHeader>
-          <CardContent className="space-y-6 ">
+          <CardContent className="space-y-6">
             <div className="flex items-center justify-between ">
-              <div className="space-y-0.5 ">
-                <Label className="text-base ">Enable Notifications</Label>
+              <div className="space-y-0.5">
+                <Label className="text-base">Enable Notifications</Label>
                 <p className="text-sm text-gray-500 ">Receive notifications about system updates</p>
               </div>
               <Switch
@@ -189,8 +189,8 @@ const ProfileSettings = () => {
             </div>
             
             <div className="flex items-center justify-between ">
-              <div className="space-y-0.5 ">
-                <Label className="text-base ">Email Notifications</Label>
+              <div className="space-y-0.5">
+                <Label className="text-base">Email Notifications</Label>
                 <p className="text-sm text-gray-500 ">Get notified via email for important updates</p>
               </div>
               <Switch
@@ -201,8 +201,8 @@ const ProfileSettings = () => {
             </div>
             
             <div className="flex items-center justify-between ">
-              <div className="space-y-0.5 ">
-                <Label className="text-base ">Push Notifications</Label>
+              <div className="space-y-0.5">
+                <Label className="text-base">Push Notifications</Label>
                 <p className="text-sm text-gray-500 ">Receive push notifications in your browser</p>
               </div>
               <Switch

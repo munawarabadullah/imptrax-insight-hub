@@ -56,9 +56,9 @@ const Admin = () => {
  if (loading || isLoggingIn) {
  return (
  <div className="min-h-screen flex items-center justify-center bg-gray-50 ">
- <div className="text-center ">
+ <div className="text-center">
  <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-blue-600 mx-auto mb-4 "></div>
- <p className="text-gray-600 ">Loading...</p>
+ <p className="text-gray-600">Loading...</p>
  </div>
  </div>
  );
@@ -80,12 +80,12 @@ const Admin = () => {
  <Card className="w-full max-w-md ">
  <CardHeader>
  <h1 className="text-2xl font-semibold tracking-tight text-center ">Admin Login</h1>
- <CardDescription className="text-center ">
+ <CardDescription className="text-center">
  Access the ImpTrax CRM Dashboard
  </CardDescription>
  </CardHeader>
  <CardContent>
- <form onSubmit={handleLogin} className="space-y-4 ">
+ <form onSubmit={handleLogin} className="space-y-4">
  <div>
  <Input
  type="email"
@@ -104,7 +104,7 @@ const Admin = () => {
  required
  />
  </div>
- <Button type="submit" className="w-full " disabled={isLoggingIn}>
+ <Button type="submit" className="w-full" disabled={isLoggingIn}>
  {isLoggingIn ?"Logging in..." :"Login"}
  </Button>
  </form>
@@ -123,14 +123,14 @@ const Admin = () => {
  <Card className="w-full max-w-md ">
  <CardHeader>
  <CardTitle className="text-2xl text-center text-red-600 ">Access Denied</CardTitle>
- <CardDescription className="text-center ">
+ <CardDescription className="text-center">
  You don't have permission to access this area.
  <br />Your role: {userRole || 'No role assigned'}
  <br />User ID: {user?.id}
  </CardDescription>
  </CardHeader>
  <CardContent>
- <Button onClick={handleLogout} className="w-full ">
+ <Button onClick={handleLogout} className="w-full">
  Logout
  </Button>
  </CardContent>

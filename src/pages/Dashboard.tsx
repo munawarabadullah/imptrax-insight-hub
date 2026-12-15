@@ -136,7 +136,7 @@ const Dashboard = () => {
  title:"Total Leads",
  value: leadStatusBreakdown.total.toString(),
  change: `${newLeadsThisWeek} new this week`,
- changeType: newLeadsThisWeek > 0 ?"positive " :"neutral",
+ changeType: newLeadsThisWeek > 0 ?"positive" :"neutral",
  icon: Users,
  color:"bg-primary"
  },
@@ -144,7 +144,7 @@ const Dashboard = () => {
  title:"New Leads",
  value: leadStatusBreakdown.new.toString(),
  change: `${leadStatusBreakdown.highPriority} high priority`,
- changeType: leadStatusBreakdown.highPriority > 0 ?"positive " :"neutral",
+ changeType: leadStatusBreakdown.highPriority > 0 ?"positive" :"neutral",
  icon: Activity,
  color:"bg-primary"
  },
@@ -160,7 +160,7 @@ const Dashboard = () => {
  title:"Converted",
  value: leadStatusBreakdown.converted.toString(),
  change:"Successful conversions",
- changeType: leadStatusBreakdown.converted > 0 ?"positive " :"neutral",
+ changeType: leadStatusBreakdown.converted > 0 ?"positive" :"neutral",
  icon: DollarSign,
  color:"bg-primary"
  },
@@ -175,9 +175,9 @@ const Dashboard = () => {
  case 'password':
  return <PasswordSettings />;
  case 'roles':
- return (userRole && userRole.toLowerCase() === 'admin') ? <RoleManagement /> : <div className="text-center py-8 "><p className="text-gray-500 ">Access denied. Admin role required.</p></div>;
+ return (userRole && userRole.toLowerCase() === 'admin') ? <RoleManagement /> : <div className="text-center py-8 "><p className="text-gray-500">Access denied. Admin role required.</p></div>;
  case 'users':
- return (userRole && userRole.toLowerCase() === 'admin') ? <UserManagement /> : <div className="text-center py-8 "><p className="text-gray-500 ">Access denied. Admin role required.</p></div>;
+ return (userRole && userRole.toLowerCase() === 'admin') ? <UserManagement /> : <div className="text-center py-8 "><p className="text-gray-500">Access denied. Admin role required.</p></div>;
  case 'dashboard':
  default:
  return (
@@ -200,7 +200,7 @@ const Dashboard = () => {
  const Icon = stat.icon;
  return (
  <Card key={index}>
- <CardContent className="p-6 ">
+ <CardContent className="p-6">
  <div className="flex items-center justify-between ">
  <div>
  <p className="text-sm font-medium text-gray-600 ">{stat.title}</p>
@@ -241,7 +241,7 @@ const Dashboard = () => {
  <CardTitle>Performance Summary</CardTitle>
  </CardHeader>
  <CardContent>
- <div className="space-y-2 ">
+ <div className="space-y-2">
  <div className="text-sm text-gray-600 ">Conversion Rate</div>
  <div className="text-sm text-gray-600 ">VIP Ratio</div>
  <div className="text-sm text-gray-600 ">Active Pipeline</div>
@@ -259,14 +259,14 @@ const Dashboard = () => {
  <CardContent>
  {loading ? (
  <div className="text-center py-4 ">
- <p className="text-gray-500 ">Loading recent activity...</p>
+ <p className="text-gray-500">Loading recent activity...</p>
  </div>
  ) : submissions.length === 0 ? (
  <div className="text-center py-4 ">
- <p className="text-gray-500 ">No recent inquiries found</p>
+ <p className="text-gray-500">No recent inquiries found</p>
  </div>
  ) : (
- <div className="space-y-4 ">
+ <div className="space-y-4">
  {submissions.slice(0, 5).map((submission) => {
  const urgencyColor = submission.urgency === 'Immediate' ? 'text-primary' :
  submission.urgency === 'High' ? 'text-primary' :
@@ -280,8 +280,8 @@ const Dashboard = () => {
  : 'bg-primary/10' // Light blue for updated/older inquiries
  }`}>
  <Users className="w-5 h-5 text-primary " />
- <div className="flex-1 ">
- <p className="font-medium ">
+ <div className="flex-1">
+ <p className="font-medium">
  {submission.first_name} {submission.last_name}
  </p>
  <p className="text-sm text-gray-500 ">
@@ -301,7 +301,7 @@ const Dashboard = () => {
  </span>
  )}
  {submission.lead_status && (
- <Badge variant="outline" className="text-xs ">
+ <Badge variant="outline" className="text-xs">
  {submission.lead_status}
  </Badge>
  )}
@@ -337,7 +337,7 @@ const Dashboard = () => {
 
  {/* Navigation */}
  <nav className="flex-1 p-4 ">
- <ul className="space-y-2 ">
+ <ul className="space-y-2">
  {menuItems.map((item) => {
  const Icon = item.icon;
  return (
@@ -465,7 +465,7 @@ const Dashboard = () => {
 
  <div className="flex items-center space-x-4 ">
  {/* Search */}
- <div className="relative ">
+ <div className="relative">
  <Search className="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 " />
  <Input
  placeholder="Search funds, companies, transactions..."
@@ -474,7 +474,7 @@ const Dashboard = () => {
  </div>
 
  {/* Notifications */}
- <Button variant="ghost" size="sm" className="relative " aria-label="Notifications " title="Notifications " onClick={() => navigate('/dashboard')}>
+ <Button variant="ghost" size="sm" className="relative" aria-label="Notifications" title="Notifications" onClick={() => navigate('/dashboard')}>
  <Bell className="w-5 h-5 " />
  <span className="absolute -top-1 -right-1 w-3 h-3 bg-primary rounded-full text-xs "></span>
  </Button>

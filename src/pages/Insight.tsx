@@ -95,7 +95,7 @@ const articles = [
  readTime: "12 min read",
  publishDate: "2025-08-10"
  },
- { id: 8, title: "AI in Healthcare RCM: How Intelligent Automation Revolutionizes Revenue Cycles", category: "Healthcare Technology", excerpt: "Discover how AI-powered automation is transforming healthcare revenue cycle management, reducing claim denials by 40% and accelerating payment cycles for medical practices nationwide.", image:"/images/ai-healthcare-rcm-automation.svg", slug: "ai-healthcare-revenue-cycle-management-automation", readTime: "12 min read", publishDate: "2025-08-09 " }, { id: 9, title: "AI Transforms Healthcare RCM: 2025 Revolution in Revenue Cycles", category: "Healthcare Technology", excerpt: "Discover how AI revolutionizes healthcare revenue cycle management in 2025, reducing errors by 85%, accelerating claims processing, and boosting financial performance through intelligent automation.", image:"/images/ai-healthcare-rcm-2025-transformation.svg", slug: "ai-transforming-healthcare-rcm-2025", readTime: "30 min read", publishDate: "2025-08-12 " },
+ { id: 8, title: "AI in Healthcare RCM: How Intelligent Automation Revolutionizes Revenue Cycles", category: "Healthcare Technology", excerpt: "Discover how AI-powered automation is transforming healthcare revenue cycle management, reducing claim denials by 40% and accelerating payment cycles for medical practices nationwide.", image:"/images/ai-healthcare-rcm-automation.svg", slug: "ai-healthcare-revenue-cycle-management-automation", readTime: "12 min read", publishDate: "2025-08-09" }, { id: 9, title: "AI Transforms Healthcare RCM: 2025 Revolution in Revenue Cycles", category: "Healthcare Technology", excerpt: "Discover how AI revolutionizes healthcare revenue cycle management in 2025, reducing errors by 85%, accelerating claims processing, and boosting financial performance through intelligent automation.", image:"/images/ai-healthcare-rcm-2025-transformation.svg", slug: "ai-transforming-healthcare-rcm-2025", readTime: "30 min read", publishDate: "2025-08-12" },
  {
  id: 10,
  title: "AI & Automation in Healthcare RCM: Benefits, Challenges & Implementation",
@@ -223,22 +223,22 @@ const Insight = () => {
 
  // JSON-LD Structured Data for Blog/Website
  const structuredData = {
- "@context": "https://schema.org",
- "@type": "Blog",
- "name": "ImpTrax Insights & Analysis",
- "description": "Expert insights on AI, automation, and digital transformation from ImpTrax specialists",
+ "@context":"https://schema.org",
+ "@type":"Blog",
+ "name":"ImpTrax Insights & Analysis",
+ "description":"Expert insights on AI, automation, and digital transformation from ImpTrax specialists",
  "url": window.location.origin +'/insight',
  "publisher": {
- "@type": "Organization",
- "name": "ImpTrax",
+ "@type":"Organization",
+ "name":"ImpTrax",
  "url": window.location.origin,
  "logo": {
- "@type": "ImageObject",
+ "@type":"ImageObject",
  "url": window.location.origin +'/logo.png'
  }
  },
  "mainEntityOfPage": {
- "@type": "WebPage",
+ "@type":"WebPage",
  "@id": window.location.origin +'/insight'
  }
  };
@@ -260,13 +260,13 @@ const Insight = () => {
 
  <main className="min-h-screen bg-secondary ">
  {/* Hero Section */}
- <section className="py-20 ">
+ <section className="py-20">
  <div className="container mx-auto px-4 ">
  <div className="text-center max-w-4xl mx-auto ">
- <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6 " itemProp="headline ">
+ <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6 " itemProp="headline">
  Insights & Analysis
  </h1>
- <p className="text-xl text-gray-600 mb-8 " itemProp="description ">
+ <p className="text-xl text-gray-600 mb-8 " itemProp="description">
  Stay ahead of the curve with expert insights, industry trends, and strategic analysis from our team of AI and automation specialists.
  </p>
  </div>
@@ -274,7 +274,7 @@ const Insight = () => {
  </section>
 
  {/* Articles Grid */}
- <section className="py-16 ">
+ <section className="py-16">
  <div className="container mx-auto px-4 ">
  <div className="max-w-7xl mx-auto ">
  <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 ">
@@ -291,8 +291,8 @@ const Insight = () => {
  e.currentTarget.style.display = 'none';
  e.currentTarget.parentElement.innerHTML = `
  <div class="w-full h-full flex items-center justify-center ">
- <svg class="w-16 h-16 text-white/80 " fill="none " stroke="currentColor " viewBox="0 0 24 24 ">
- <path stroke-linecap="round " stroke-linejoin="round " stroke-width="2 " d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z "></path>
+ <svg class="w-16 h-16 text-white/80 " fill="none" stroke="currentColor" viewBox="0 0 24 24 ">
+ <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z "></path>
  </svg>
  </div>
  `;
@@ -301,7 +301,7 @@ const Insight = () => {
  </div>
 
  {/* Article Content */}
- <div className="p-6 ">
+ <div className="p-6">
  {/* Category */}
  <div className="flex items-center mb-3 ">
  <span className="text-sm font-medium text-primary uppercase tracking-wide ">
@@ -314,18 +314,18 @@ const Insight = () => {
  </div>
 
  {/* Title */}
- <h3 className="text-xl font-bold text-gray-900 mb-3 line-clamp-2 " itemProp="headline ">
+ <h3 className="text-xl font-bold text-gray-900 mb-3 line-clamp-2 " itemProp="headline">
  {article.title}
  </h3>
 
  {/* Excerpt */}
- <p className="text-gray-600 mb-4 line-clamp-3 " itemProp="description ">
+ <p className="text-gray-600 mb-4 line-clamp-3 " itemProp="description">
  {article.excerpt}
  </p>
 
  {/* Meta Info */}
  <div className="flex items-center justify-between mb-4 ">
- <time className="text-sm text-gray-500 " itemProp="datePublished " dateTime={article.publishDate}>
+ <time className="text-sm text-gray-500 " itemProp="datePublished" dateTime={article.publishDate}>
  {new Date(article.publishDate).toLocaleDateString('en-US', {
  year: 'numeric',
  month: 'long',
@@ -344,8 +344,8 @@ const Insight = () => {
  itemProp="url"
  >
  Read More
- <svg className="ml-2 w-4 h-4 " fill="none " stroke="currentColor " viewBox="0 0 24 24 ">
- <path strokeLinecap="round " strokeLinejoin="round " strokeWidth={2} d="M9 5l7 7-7 7 " />
+ <svg className="ml-2 w-4 h-4 " fill="none" stroke="currentColor" viewBox="0 0 24 24 ">
+ <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7 " />
  </svg>
  </Link>
  </div>

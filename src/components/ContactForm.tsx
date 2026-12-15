@@ -153,7 +153,7 @@ export const ContactForm = () => {
  </CardHeader>
  <CardContent>
  <Form {...form}>
- <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6 ">
+ <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
  {/* Contact Information */}
  <div className="grid grid-cols-1 md:grid-cols-2 gap-6 ">
  <FormField
@@ -319,8 +319,8 @@ export const ContactForm = () => {
  name="servicesInterested"
  render={() => (
  <FormItem>
- <div className="mb-4 ">
- <FormLabel className="text-base ">Services of Interest *</FormLabel>
+ <div className="mb-4">
+ <FormLabel className="text-base">Services of Interest *</FormLabel>
  </div>
  <div className="grid grid-cols-1 md:grid-cols-2 gap-4 ">
  {[
@@ -357,7 +357,7 @@ export const ContactForm = () => {
  }}
  />
  </FormControl>
- <FormLabel className="font-normal ">
+ <FormLabel className="font-normal">
  {service}
  </FormLabel>
  </FormItem>

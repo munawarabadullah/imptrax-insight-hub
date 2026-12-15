@@ -104,24 +104,24 @@ const PasswordSettings = () => {
 
   const getPasswordStrength = (password: string) => {
     if (password.length === 0) return { strength: 0, label: "" };
-    if (password.length < 6) return { strength: 1, label: "Weak " };
-    if (password.length < 8) return { strength: 2, label: "Fair " };
+    if (password.length < 6) return { strength: 1, label: "Weak" };
+    if (password.length < 8) return { strength: 2, label: "Fair" };
     if (password.length >= 8 && /(?=.*[a-z])(?=.*[A-Z])(?=.*\d)/.test(password)) {
-      return { strength: 4, label: "Strong " };
+      return { strength: 4, label: "Strong" };
     }
-    return { strength: 3, label: "Good " };
+    return { strength: 3, label: "Good" };
   };
 
   const passwordStrength = getPasswordStrength(passwords.new);
 
   return (
-    <div className="space-y-6 ">
+    <div className="space-y-6">
       <div className="flex items-center space-x-2 ">
         <Lock className="w-6 h-6 text-blue-600 " />
         <h2 className="text-2xl font-bold text-gray-900 ">Change Password</h2>
       </div>
 
-      <Card className="max-w-2xl ">
+      <Card className="max-w-2xl">
         <CardHeader>
           <CardTitle className="flex items-center space-x-2 ">
             <Shield className="w-5 h-5 " />
@@ -132,14 +132,14 @@ const PasswordSettings = () => {
           </CardDescription>
         </CardHeader>
         <CardContent>
-          <form onSubmit={handleSubmit} className="space-y-6 ">
+          <form onSubmit={handleSubmit} className="space-y-6">
             {/* Current Password */}
-            <div className="space-y-2 ">
-              <Label htmlFor="currentPassword ">Current Password</Label>
-              <div className="relative ">
+            <div className="space-y-2">
+              <Label htmlFor="currentPassword">Current Password</Label>
+              <div className="relative">
                 <Input
                   id="currentPassword"
-                  type={showPasswords.current ? "text " : "password"}
+                  type={showPasswords.current ? "text" : "password"}
                   value={passwords.current}
                   onChange={(e) => handlePasswordChange('current', e.target.value)}
                   placeholder="Enter your current password"
@@ -157,12 +157,12 @@ const PasswordSettings = () => {
             </div>
 
             {/* New Password */}
-            <div className="space-y-2 ">
-              <Label htmlFor="newPassword ">New Password</Label>
-              <div className="relative ">
+            <div className="space-y-2">
+              <Label htmlFor="newPassword">New Password</Label>
+              <div className="relative">
                 <Input
                   id="newPassword"
-                  type={showPasswords.new ? "text " : "password"}
+                  type={showPasswords.new ? "text" : "password"}
                   value={passwords.new}
                   onChange={(e) => handlePasswordChange('new', e.target.value)}
                   placeholder="Enter your new password"
@@ -180,7 +180,7 @@ const PasswordSettings = () => {
               
               {/* Password Strength Indicator */}
               {passwords.new && (
-                <div className="space-y-2 ">
+                <div className="space-y-2">
                   <div className="flex items-center space-x-2 ">
                     <div className="flex-1 bg-gray-200 rounded-full h-2 ">
                       <div 
@@ -209,12 +209,12 @@ const PasswordSettings = () => {
             </div>
 
             {/* Confirm Password */}
-            <div className="space-y-2 ">
-              <Label htmlFor="confirmPassword ">Confirm New Password</Label>
-              <div className="relative ">
+            <div className="space-y-2">
+              <Label htmlFor="confirmPassword">Confirm New Password</Label>
+              <div className="relative">
                 <Input
                   id="confirmPassword"
-                  type={showPasswords.confirm ? "text " : "password"}
+                  type={showPasswords.confirm ? "text" : "password"}
                   value={passwords.confirm}
                   onChange={(e) => handlePasswordChange('confirm', e.target.value)}
                   placeholder="Confirm your new password"
@@ -250,9 +250,9 @@ const PasswordSettings = () => {
       </Card>
 
       {/* Security Tips */}
-      <Card className="max-w-2xl ">
+      <Card className="max-w-2xl">
         <CardHeader>
-          <CardTitle className="text-lg ">Security Tips</CardTitle>
+          <CardTitle className="text-lg">Security Tips</CardTitle>
         </CardHeader>
         <CardContent>
           <ul className="space-y-2 text-sm text-gray-600 ">

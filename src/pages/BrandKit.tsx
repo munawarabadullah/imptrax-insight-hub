@@ -51,14 +51,14 @@ const CopyButton = ({ value }: { value: string }) => {
  className="inline-flex items-center gap-1.5 rounded-md border border-border px-2.5 py-1 text-xs font-medium text-muted-foreground transition-colors hover:border-primary/40 hover:text-primary"
  >
  {status === "copied" ? <Check className="h-3.5 w-3.5 " /> : <Copy className="h-3.5 w-3.5 " />}
- {status === "copied" ? "Copied " : status === "error" ? "Copy failed " : "Copy"}
+ {status === "copied" ? "Copied" : status === "error" ? "Copy failed " : "Copy"}
  </button>
  );
 };
 
 const Swatch = ({ color }: { color: BrandColor }) => (
  <Card className="overflow-hidden border-border ">
- <div className="h-24 w-full " style={{ backgroundColor: color.hex }} aria-hidden="true " />
+ <div className="h-24 w-full " style={{ backgroundColor: color.hex }} aria-hidden="true" />
  <CardContent className="space-y-2 p-5 ">
  <div className="flex items-start justify-between gap-2 ">
  <div>
@@ -70,15 +70,15 @@ const Swatch = ({ color }: { color: BrandColor }) => (
  <dl className="space-y-1 text-sm text-muted-foreground ">
  <div className="flex justify-between gap-4 ">
  <dt className="font-medium text-foreground ">HEX</dt>
- <dd className="font-mono ">{color.hex}</dd>
+ <dd className="font-mono">{color.hex}</dd>
  </div>
  <div className="flex justify-between gap-4 ">
  <dt className="font-medium text-foreground ">RGB</dt>
- <dd className="font-mono ">{color.rgb}</dd>
+ <dd className="font-mono">{color.rgb}</dd>
  </div>
  <div className="flex justify-between gap-4 ">
  <dt className="font-medium text-foreground ">HSL</dt>
- <dd className="font-mono ">{color.hsl}</dd>
+ <dd className="font-mono">{color.hsl}</dd>
  </div>
  </dl>
  <p className="pt-1 text-sm leading-relaxed text-muted-foreground ">{color.usage}</p>
@@ -108,7 +108,7 @@ const BrandKit = () => {
  </section>
 
  {/* Logo and wordmark */}
- <section className="py-16 ">
+ <section className="py-16">
  <div className="container mx-auto px-4 ">
  <h2 className="mb-2 text-3xl font-bold text-foreground ">Logo and wordmark</h2>
  <p className="mb-10 max-w-2xl text-muted-foreground ">
@@ -117,7 +117,7 @@ const BrandKit = () => {
  </p>
 
  <div className="grid gap-6 lg:grid-cols-3 ">
- <Card className="lg:col-span-2 ">
+ <Card className="lg:col-span-2">
  <CardContent className="flex min-h-[220px] flex-wrap items-center justify-center gap-6 p-10 ">
  <div className="flex items-center gap-4 rounded-xl border border-border bg-white px-6 py-5 ">
  <img src="/imptrax-emblem.png" alt="ImpTrax emblem " className="h-16 w-16 object-contain " />
@@ -213,7 +213,7 @@ const BrandKit = () => {
  </section>
 
  {/* Typography */}
- <section className="py-16 ">
+ <section className="py-16">
  <div className="container mx-auto px-4 ">
  <h2 className="mb-2 text-3xl font-bold text-foreground ">Typography</h2>
  <p className="mb-8 max-w-2xl text-muted-foreground ">
@@ -221,7 +221,7 @@ const BrandKit = () => {
  weight 800, the closest available match to the custom ImpTrax logotype. Use it only for the wordmark.
  </p>
 
- <Card className="mb-8 ">
+ <Card className="mb-8">
  <CardContent className="space-y-3 p-6 ">
  <div className="flex items-center justify-between gap-3 ">
  <h3 className="font-semibold text-foreground ">Interface font stack</h3>
@@ -234,7 +234,7 @@ const BrandKit = () => {
  </CardContent>
  </Card>
 
- <Card className="mb-8 ">
+ <Card className="mb-8">
  <CardContent className="space-y-3 p-6 ">
  <div className="flex items-center justify-between gap-3 ">
  <h3 className="font-semibold text-foreground ">Logotype font</h3>
@@ -314,7 +314,7 @@ const BrandKit = () => {
  </div>
  </section>
 
- <section className="py-12 ">
+ <section className="py-12">
  <div className="container mx-auto px-4 ">
  <p className="text-sm text-muted-foreground ">
  Questions about brand usage? <Link to="/schedule-consultation" className="font-medium text-primary hover:underline ">Contact the team</Link>.

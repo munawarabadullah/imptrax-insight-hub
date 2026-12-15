@@ -211,7 +211,7 @@ const DataWarehouseServices = () => {
  </div>
 
  {/* Floating Elements */}
- <div className="hidden ">
+ <div className="hidden">
  <div className="absolute top-32 left-20 ">
  <div className="w-16 h-16 bg-white/60 backdrop-blur-sm rounded-2xl shadow-lg flex items-center justify-center ">
  <Database className="w-8 h-8 text-primary " />
@@ -280,19 +280,19 @@ const DataWarehouseServices = () => {
  <div className="mt-16 flex flex-wrap justify-center items-center gap-8 text-sm text-slate-600 ">
  <div className="flex items-center gap-2 ">
  <Shield className="w-5 h-5 text-primary " />
- <span className="font-medium ">Enterprise Security</span>
+ <span className="font-medium">Enterprise Security</span>
  </div>
  <div className="flex items-center gap-2 ">
  <CheckCircle className="w-5 h-5 text-primary " />
- <span className="font-medium ">99.9% Uptime SLA</span>
+ <span className="font-medium">99.9% Uptime SLA</span>
  </div>
  <div className="flex items-center gap-2 ">
  <Users className="w-5 h-5 text-primary " />
- <span className="font-medium ">300+ Successful Projects</span>
+ <span className="font-medium">300+ Successful Projects</span>
  </div>
  <div className="flex items-center gap-2 ">
  <Clock className="w-5 h-5 text-primary " />
- <span className="font-medium ">24/7 Support</span>
+ <span className="font-medium">24/7 Support</span>
  </div>
  </div>
  </div>
@@ -300,7 +300,7 @@ const DataWarehouseServices = () => {
 
  {/* Bottom Wave */}
  <div className="absolute bottom-0 left-0 right-0 ">
- <svg viewBox="0 0 1200 120 " preserveAspectRatio="none " className="w-full h-16 fill-background ">
+ <svg viewBox="0 0 1200 120 " preserveAspectRatio="none" className="w-full h-16 fill-background ">
  <path d="M0,60 C300,120 900,0 1200,60 L1200,120 L0,120 Z "></path>
  </svg>
  </div>
@@ -325,7 +325,7 @@ const DataWarehouseServices = () => {
 
  <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12 ">
  {stats.map((stat, index) => (
- <div key={index} className="group ">
+ <div key={index} className="group">
  <div className="bg-white/80 backdrop-blur-sm border border-primary/20 rounded-2xl p-8 text-center hover:shadow-lg transition-all duration-300 hover:bg-white/90 relative overflow-hidden ">
  {/* Shimmer Effect */}
  <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 ">
@@ -351,7 +351,7 @@ const DataWarehouseServices = () => {
  </div>
 
  {/* Floating Particles */}
- <div className="hidden ">
+ <div className="hidden">
  </div>
  </div>
  </div>
@@ -362,7 +362,7 @@ const DataWarehouseServices = () => {
  <div className="mt-16 text-center ">
  <div className="inline-flex items-center gap-2 text-sm text-slate-500 ">
  <div className="w-8 h-px "></div>
- <span className="font-medium ">Delivering Excellence Since 2001</span>
+ <span className="font-medium">Delivering Excellence Since 2001</span>
  <div className="w-8 h-px "></div>
  </div>
  </div>
@@ -411,7 +411,7 @@ const DataWarehouseServices = () => {
  {services.map((service, index) => {
  const IconComponent = service.icon;
  return (
- <div key={index} className="group ">
+ <div key={index} className="group">
  <div className="bg-white/90 backdrop-blur-sm border border-primary/20 rounded-2xl p-8 h-full hover:shadow-corporate transition-all duration-300 hover:border-primary/20 hover:bg-white relative overflow-hidden ">
  {/* Shimmer Effect */}
  <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 ">
@@ -439,15 +439,15 @@ const DataWarehouseServices = () => {
  <div className="mt-6 opacity-0 group-hover:opacity-100 transition-all duration-300 translate-y-2 group-">
  <div className="inline-flex items-center text-primary font-medium text-sm ">
  <span>Learn More</span>
- <svg className="w-4 h-4 ml-2 group-hover:translate-x-1 transition duration-300 " fill="none " stroke="currentColor " viewBox="0 0 24 24 ">
- <path strokeLinecap="round " strokeLinejoin="round " strokeWidth={2} d="M9 5l7 7-7 7 " />
+ <svg className="w-4 h-4 ml-2 group-hover:translate-x-1 transition duration-300 " fill="none" stroke="currentColor" viewBox="0 0 24 24 ">
+ <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7 " />
  </svg>
  </div>
  </div>
  </div>
 
  {/* Floating Particles */}
- <div className="hidden ">
+ <div className="hidden">
  </div>
  </div>
  </div>
@@ -460,8 +460,8 @@ const DataWarehouseServices = () => {
  <div className="inline-flex items-center gap-3 border border-primary/20 rounded-full px-8 py-4 hover:shadow-lg transition-all duration-300 cursor-pointer group bg-primary/5 ">
  <div className="w-3 h-3 rounded-full transition duration-300 bg-primary "></div>
  <span className="text-slate-700 font-medium ">Need a custom solution? Let's discuss your requirements</span>
- <svg className="w-5 h-5 text-primary group-hover:translate-x-1 transition duration-300 " fill="none " stroke="currentColor " viewBox="0 0 24 24 ">
- <path strokeLinecap="round " strokeLinejoin="round " strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3 " />
+ <svg className="w-5 h-5 text-primary group-hover:translate-x-1 transition duration-300 " fill="none" stroke="currentColor" viewBox="0 0 24 24 ">
+ <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3 " />
  </svg>
  </div>
  </div>
@@ -475,7 +475,7 @@ const DataWarehouseServices = () => {
  </div>
 
  {/* Geometric Patterns */}
- <div className="hidden ">
+ <div className="hidden">
  </div>
 
  <div className="container mx-auto px-4 relative z-10 ">
@@ -487,7 +487,7 @@ const DataWarehouseServices = () => {
 
  <h2 className="text-4xl lg:text-5xl font-bold text-slate-800 mb-8 leading-tight ">
  Data Warehouse{""}
- <span className="text-primary ">
+ <span className="text-primary">
  Deployment Options
  </span>
  </h2>
@@ -515,7 +515,7 @@ const DataWarehouseServices = () => {
  {deploymentOptions.map((option, index) => {
  const IconComponent = option.icon;
  return (
- <div key={index} className="group ">
+ <div key={index} className="group">
  <div className="bg-white/90 backdrop-blur-sm border border-primary/20 rounded-3xl p-10 h-full hover:shadow-corporate transition-all duration-300 hover:border-white/50/80 hover:bg-white relative overflow-hidden ">
  {/* Enhanced Shimmer Effect */}
  <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 ">
@@ -541,13 +541,13 @@ const DataWarehouseServices = () => {
  {option.description}
  </p>
 
- <ul className="space-y-4 ">
+ <ul className="space-y-4">
  {option.features.map((feature, idx) => (
  <li key={idx} className="flex items-start text-slate-700 group-hover:text-slate-800 transition-colors duration-300 ">
  <div className="bg-primary/10 rounded-full p-1 mr-3 mt-0.5 group-hover:bg-primary/10 transition-colors duration-300 ">
  <CheckCircle className="w-4 h-4 text-primary flex-shrink-0 " />
  </div>
- <span className="font-medium ">{feature}</span>
+ <span className="font-medium">{feature}</span>
  </li>
  ))}
  </ul>
@@ -556,15 +556,15 @@ const DataWarehouseServices = () => {
  <div className="mt-8 opacity-0 group-hover:opacity-100 transition-all duration-300 translate-y-2 group-">
  <div className="inline-flex items-center text-primary font-semibold text-sm bg-primary/5 rounded-full px-4 py-2 hover:bg-primary/10 transition-colors duration-200 ">
  <span>Explore {option.title}</span>
- <svg className="w-4 h-4 ml-2 group-hover:translate-x-1 transition duration-300 " fill="none " stroke="currentColor " viewBox="0 0 24 24 ">
- <path strokeLinecap="round " strokeLinejoin="round " strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6 " />
+ <svg className="w-4 h-4 ml-2 group-hover:translate-x-1 transition duration-300 " fill="none" stroke="currentColor" viewBox="0 0 24 24 ">
+ <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6 " />
  </svg>
  </div>
  </div>
  </div>
 
  {/* Enhanced Floating Particles */}
- <div className="hidden ">
+ <div className="hidden">
  </div>
  </div>
  </div>
@@ -577,8 +577,8 @@ const DataWarehouseServices = () => {
  <div className="inline-flex items-center gap-4 bg-white/90 backdrop-blur-sm border border-primary/20 rounded-full px-10 py-5 hover:shadow-lg transition-all duration-300 cursor-pointer group ">
  <div className="w-4 h-4 rounded-full transition duration-300 shadow-lg bg-primary "></div>
  <span className="text-slate-800 font-semibold text-lg ">Not sure which option fits? Get personalized recommendations</span>
- <svg className="w-6 h-6 text-primary group-hover:translate-x-2 transition duration-300 " fill="none " stroke="currentColor " viewBox="0 0 24 24 ">
- <path strokeLinecap="round " strokeLinejoin="round " strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3 " />
+ <svg className="w-6 h-6 text-primary group-hover:translate-x-2 transition duration-300 " fill="none" stroke="currentColor" viewBox="0 0 24 24 ">
+ <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3 " />
  </svg>
  </div>
  </div>
@@ -605,7 +605,7 @@ const DataWarehouseServices = () => {
 
  <h2 className="text-4xl lg:text-5xl font-bold text-slate-800 mb-8 leading-tight ">
  Our Data Warehouse{""}
- <span className="text-primary ">
+ <span className="text-primary">
  Implementation Process
  </span>
  </h2>
@@ -684,7 +684,7 @@ const DataWarehouseServices = () => {
  </div>
 
  {/* Floating Particles */}
- <div className="hidden ">
+ <div className="hidden">
  </div>
  </div>
  </div>
@@ -697,8 +697,8 @@ const DataWarehouseServices = () => {
  <div className="inline-flex items-center gap-4 border border-primary/20 rounded-full px-10 py-5 hover:shadow-lg transition-all duration-300 cursor-pointer group bg-primary/5 ">
  <div className="w-4 h-4 rounded-full transition duration-300 shadow-lg bg-primary "></div>
  <span className="text-slate-800 font-semibold text-lg ">Typical implementation: 8-16 weeks from start to production</span>
- <svg className="w-6 h-6 text-primary group-hover:translate-x-2 transition duration-300 " fill="none " stroke="currentColor " viewBox="0 0 24 24 ">
- <path strokeLinecap="round " strokeLinejoin="round " strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z " />
+ <svg className="w-6 h-6 text-primary group-hover:translate-x-2 transition duration-300 " fill="none" stroke="currentColor" viewBox="0 0 24 24 ">
+ <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z " />
  </svg>
  </div>
  </div>
@@ -712,13 +712,13 @@ const DataWarehouseServices = () => {
  </div>
 
  {/* Industry Network Pattern */}
- <div className="hidden ">
+ <div className="hidden">
  {/* Connecting lines */}
- <svg className="absolute inset-0 w-full h-full " viewBox="0 0 100 100 " preserveAspectRatio="none ">
- <path d="M25,25 Q50,15 75,33 " stroke="rgb(59 130 246 / 0.2)" strokeWidth="0.1 " fill="none " />
- <path d="M75,33 Q85,50 75,67 " stroke="rgb(6 182 212 / 0.2)" strokeWidth="0.1 " fill="none " />
- <path d="M75,67 Q50,85 25,67 " stroke="rgb(59 130 246 / 0.2)" strokeWidth="0.1 " fill="none " />
- <path d="M25,67 Q15,50 25,25 " stroke="rgb(6 182 212 / 0.2)" strokeWidth="0.1 " fill="none " />
+ <svg className="absolute inset-0 w-full h-full " viewBox="0 0 100 100 " preserveAspectRatio="none">
+ <path d="M25,25 Q50,15 75,33 " stroke="rgb(59 130 246 / 0.2)" strokeWidth="0.1" fill="none" />
+ <path d="M75,33 Q85,50 75,67 " stroke="rgb(6 182 212 / 0.2)" strokeWidth="0.1" fill="none" />
+ <path d="M75,67 Q50,85 25,67 " stroke="rgb(59 130 246 / 0.2)" strokeWidth="0.1" fill="none" />
+ <path d="M25,67 Q15,50 25,25 " stroke="rgb(6 182 212 / 0.2)" strokeWidth="0.1" fill="none" />
  </svg>
  </div>
 
@@ -731,7 +731,7 @@ const DataWarehouseServices = () => {
 
  <h2 className="text-4xl lg:text-5xl font-bold text-slate-800 mb-8 leading-tight ">
  Industries We{""}
- <span className="text-primary ">
+ <span className="text-primary">
  Serve
  </span>
  </h2>
@@ -744,17 +744,17 @@ const DataWarehouseServices = () => {
  {/* Industry Stats */}
  <div className="flex justify-center mt-10 ">
  <div className="flex items-center gap-6 ">
- <div className="text-center ">
+ <div className="text-center">
  <div className="text-2xl font-bold text-primary ">23+</div>
  <div className="text-sm text-slate-600 ">Years</div>
  </div>
  <div className="w-px h-8 bg-primary/10 "></div>
- <div className="text-center ">
+ <div className="text-center">
  <div className="text-2xl font-bold text-primary ">8</div>
  <div className="text-sm text-slate-600 ">Industries</div>
  </div>
  <div className="w-px h-8 bg-primary/10 "></div>
- <div className="text-center ">
+ <div className="text-center">
  <div className="text-2xl font-bold text-primary ">500+</div>
  <div className="text-sm text-slate-600 ">Projects</div>
  </div>
@@ -766,7 +766,7 @@ const DataWarehouseServices = () => {
  {industries.map((industry, index) => {
  const IconComponent = industry.icon;
  return (
- <div key={index} className="group ">
+ <div key={index} className="group">
  <div className="bg-white/90 backdrop-blur-sm border border-primary/20 rounded-2xl p-8 text-center h-full hover:shadow-corporate transition-all duration-300 hover:border-primary/20 hover:bg-white relative overflow-hidden ">
  {/* Shimmer Effect */}
  <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 ">
@@ -810,7 +810,7 @@ const DataWarehouseServices = () => {
  </div>
 
  {/* Floating Particles */}
- <div className="hidden ">
+ <div className="hidden">
  </div>
  </div>
  </div>
@@ -823,8 +823,8 @@ const DataWarehouseServices = () => {
  <div className="inline-flex items-center gap-4 bg-white/90 backdrop-blur-sm border border-primary/20 rounded-full px-10 py-5 hover:shadow-lg transition-all duration-300 cursor-pointer group ">
  <div className="w-4 h-4 rounded-full transition duration-300 shadow-lg bg-primary "></div>
  <span className="text-slate-800 font-semibold text-lg ">Don't see your industry? We adapt to any sector's requirements</span>
- <svg className="w-6 h-6 text-primary group-hover:translate-x-2 transition duration-300 " fill="none " stroke="currentColor " viewBox="0 0 24 24 ">
- <path strokeLinecap="round " strokeLinejoin="round " strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3 " />
+ <svg className="w-6 h-6 text-primary group-hover:translate-x-2 transition duration-300 " fill="none" stroke="currentColor" viewBox="0 0 24 24 ">
+ <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3 " />
  </svg>
  </div>
  </div>
@@ -838,14 +838,14 @@ const DataWarehouseServices = () => {
  </div>
 
  {/* Benefits Network Pattern */}
- <div className="hidden ">
+ <div className="hidden">
  {/* Benefit connections */}
- <svg className="absolute inset-0 w-full h-full " viewBox="0 0 100 100 " preserveAspectRatio="none ">
- <path d="M20,25 Q40,10 60,25 Q80,40 60,55 Q40,70 20,55 Q10,40 20,25 " stroke="rgb(59 130 246 / 0.15)" strokeWidth="0.2 " fill="none " strokeDasharray="2,2 " />
- <circle cx="20 " cy="25 " r="0.5 " fill="rgb(59 130 246 / 0.3)" />
- <circle cx="60 " cy="25 " r="0.5 " fill="rgb(6 182 212 / 0.3)" />
- <circle cx="60 " cy="55 " r="0.5 " fill="rgb(59 130 246 / 0.3)" />
- <circle cx="20 " cy="55 " r="0.5 " fill="rgb(6 182 212 / 0.3)" />
+ <svg className="absolute inset-0 w-full h-full " viewBox="0 0 100 100 " preserveAspectRatio="none">
+ <path d="M20,25 Q40,10 60,25 Q80,40 60,55 Q40,70 20,55 Q10,40 20,25 " stroke="rgb(59 130 246 / 0.15)" strokeWidth="0.2" fill="none" strokeDasharray="2,2 " />
+ <circle cx="20" cy="25" r="0.5" fill="rgb(59 130 246 / 0.3)" />
+ <circle cx="60" cy="25" r="0.5" fill="rgb(6 182 212 / 0.3)" />
+ <circle cx="60" cy="55" r="0.5" fill="rgb(59 130 246 / 0.3)" />
+ <circle cx="20" cy="55" r="0.5" fill="rgb(6 182 212 / 0.3)" />
  </svg>
  </div>
 
@@ -858,7 +858,7 @@ const DataWarehouseServices = () => {
 
  <h2 className="text-4xl lg:text-5xl font-bold text-slate-800 mb-8 leading-tight ">
  Benefits of{""}
- <span className="text-primary ">
+ <span className="text-primary">
  Data Warehousing
  </span>
  </h2>
@@ -871,17 +871,17 @@ const DataWarehouseServices = () => {
  {/* Value Metrics */}
  <div className="flex justify-center mt-10 ">
  <div className="flex items-center gap-6 ">
- <div className="text-center ">
+ <div className="text-center">
  <div className="text-2xl font-bold text-primary ">10x</div>
  <div className="text-sm text-slate-600 ">Faster Queries</div>
  </div>
  <div className="w-px h-8 bg-primary/10 "></div>
- <div className="text-center ">
+ <div className="text-center">
  <div className="text-2xl font-bold text-primary ">85%</div>
  <div className="text-sm text-slate-600 ">Better Decisions</div>
  </div>
  <div className="w-px h-8 bg-primary/10 "></div>
- <div className="text-center ">
+ <div className="text-center">
  <div className="text-2xl font-bold text-primary ">60%</div>
  <div className="text-sm text-slate-600 ">Time Savings</div>
  </div>
@@ -922,8 +922,8 @@ const DataWarehouseServices = () => {
  {/* Value Indicator */}
  <div className="mt-6 opacity-0 group-hover:opacity-100 transition-all duration-300 translate-y-2 group-">
  <div className="inline-flex items-center gap-2 bg-primary/5 rounded-full px-4 py-2 text-xs font-medium text-primary ">
- <svg className="w-3 h-3 " fill="currentColor " viewBox="0 0 20 20 ">
- <path fillRule="evenodd " d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z " clipRule="evenodd " />
+ <svg className="w-3 h-3 " fill="currentColor" viewBox="0 0 20 20 ">
+ <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z " clipRule="evenodd" />
  </svg>
  <span>Proven Results</span>
  </div>
@@ -945,7 +945,7 @@ const DataWarehouseServices = () => {
  </div>
 
  {/* Floating Elements */}
- <div className="hidden ">
+ <div className="hidden">
  </div>
  </div>
  </div>
@@ -958,8 +958,8 @@ const DataWarehouseServices = () => {
  <div className="max-w-4xl mx-auto rounded-3xl p-12 border border-primary/20 shadow-xl shadow-primary/10 bg-primary/5 ">
  <div className="flex items-center justify-center gap-4 mb-6 ">
  <div className="w-12 h-12 rounded-full flex items-center justify-center shadow-lg bg-primary ">
- <svg className="w-6 h-6 text-white " fill="none " stroke="currentColor " viewBox="0 0 24 24 ">
- <path strokeLinecap="round " strokeLinejoin="round " strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z " />
+ <svg className="w-6 h-6 text-white " fill="none" stroke="currentColor" viewBox="0 0 24 24 ">
+ <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z " />
  </svg>
  </div>
  <h3 className="text-2xl font-bold text-slate-800 ">Ready to Unlock These Benefits?</h3>
@@ -990,32 +990,32 @@ const DataWarehouseServices = () => {
  </div>
 
  {/* Geometric Pattern */}
- <div className="hidden ">
- <svg className="absolute inset-0 w-full h-full " viewBox="0 0 100 100 " preserveAspectRatio="none ">
+ <div className="hidden">
+ <svg className="absolute inset-0 w-full h-full " viewBox="0 0 100 100 " preserveAspectRatio="none">
  <defs>
  <pattern id="ctaGrid" width="10" height="10" patternUnits="userSpaceOnUse">
- <path d="M 10 0 L 0 0 0 10 " fill="none " stroke="white " strokeWidth="0.5"/>
+ <path d="M 10 0 L 0 0 0 10 " fill="none" stroke="white" strokeWidth="0.5"/>
  </pattern>
  </defs>
- <rect width="100 " height="100 " fill="url(#ctaGrid)" />
+ <rect width="100" height="100" fill="url(#ctaGrid)" />
  </svg>
  </div>
 
  {/* Floating Icons */}
- <div className="hidden ">
+ <div className="hidden">
  <div className="absolute top-1/4 left-1/6 w-8 h-8 bg-white/20 rounded-lg flex items-center justify-center ">
- <svg className="w-4 h-4 text-white " fill="currentColor " viewBox="0 0 20 20 ">
+ <svg className="w-4 h-4 text-white " fill="currentColor" viewBox="0 0 20 20 ">
  <path d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z " />
  </svg>
  </div>
  <div className="absolute top-1/3 right-1/5 w-6 h-6 bg-primary/20 rounded-full flex items-center justify-center ">
- <svg className="w-3 h-3 text-white " fill="currentColor " viewBox="0 0 20 20 ">
- <path fillRule="evenodd " d="M6 2a2 2 0 00-2 2v12a2 2 0 002 2h8a2 2 0 002-2V4a2 2 0 00-2-2H6zm1 2a1 1 0 000 2h6a1 1 0 100-2H7zm6 7a1 1 0 011 1v3a1 1 0 11-2 0v-3a1 1 0 011-1zm-3 3a1 1 0 100 2h.01a1 1 0 100-2H10zm-4 1a1 1 0 011-1h.01a1 1 0 110 2H7a1 1 0 01-1-1zm1-4a1 1 0 100 2h.01a1 1 0 100-2H7zm2 0a1 1 0 100 2h.01a1 1 0 100-2H9zm2 0a1 1 0 100 2h.01a1 1 0 100-2H11z " clipRule="evenodd " />
+ <svg className="w-3 h-3 text-white " fill="currentColor" viewBox="0 0 20 20 ">
+ <path fillRule="evenodd" d="M6 2a2 2 0 00-2 2v12a2 2 0 002 2h8a2 2 0 002-2V4a2 2 0 00-2-2H6zm1 2a1 1 0 000 2h6a1 1 0 100-2H7zm6 7a1 1 0 011 1v3a1 1 0 11-2 0v-3a1 1 0 011-1zm-3 3a1 1 0 100 2h.01a1 1 0 100-2H10zm-4 1a1 1 0 011-1h.01a1 1 0 110 2H7a1 1 0 01-1-1zm1-4a1 1 0 100 2h.01a1 1 0 100-2H7zm2 0a1 1 0 100 2h.01a1 1 0 100-2H9zm2 0a1 1 0 100 2h.01a1 1 0 100-2H11z " clipRule="evenodd" />
  </svg>
  </div>
  <div className="absolute bottom-1/4 left-1/4 w-7 h-7 bg-white/15 rounded-lg flex items-center justify-center ">
- <svg className="w-4 h-4 text-white " fill="currentColor " viewBox="0 0 20 20 ">
- <path fillRule="evenodd " d="M3 3a1 1 0 000 2v8a2 2 0 002 2h2.586l-1.293 1.293a1 1 0 101.414 1.414L10 15.414l2.293 2.293a1 1 0 001.414-1.414L12.414 15H15a2 2 0 002-2V5a1 1 0 100-2H3zm11.707 4.707a1 1 0 00-1.414-1.414L10 9.586 8.707 8.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z " clipRule="evenodd " />
+ <svg className="w-4 h-4 text-white " fill="currentColor" viewBox="0 0 20 20 ">
+ <path fillRule="evenodd" d="M3 3a1 1 0 000 2v8a2 2 0 002 2h2.586l-1.293 1.293a1 1 0 101.414 1.414L10 15.414l2.293 2.293a1 1 0 001.414-1.414L12.414 15H15a2 2 0 002-2V5a1 1 0 100-2H3zm11.707 4.707a1 1 0 00-1.414-1.414L10 9.586 8.707 8.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z " clipRule="evenodd" />
  </svg>
  </div>
  </div>
@@ -1035,7 +1035,7 @@ const DataWarehouseServices = () => {
 
  <h2 className="text-4xl lg:text-6xl font-bold text-white mb-8 leading-tight ">
  Ready to Transform Your{""}
- <span className="text-white/80 ">
+ <span className="text-white/80">
  Data Infrastructure?
  </span>
  </h2>
@@ -1050,8 +1050,8 @@ const DataWarehouseServices = () => {
  <div className="grid md:grid-cols-3 gap-8 mb-12 max-w-4xl mx-auto ">
  <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 ">
  <div className="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center mx-auto mb-4 ">
- <svg className="w-6 h-6 text-white " fill="none " stroke="currentColor " viewBox="0 0 24 24 ">
- <path strokeLinecap="round " strokeLinejoin="round " strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z " />
+ <svg className="w-6 h-6 text-white " fill="none" stroke="currentColor" viewBox="0 0 24 24 ">
+ <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z " />
  </svg>
  </div>
  <h3 className="text-white font-semibold text-lg mb-2 ">Quick Implementation</h3>
@@ -1060,8 +1060,8 @@ const DataWarehouseServices = () => {
 
  <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 ">
  <div className="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center mx-auto mb-4 ">
- <svg className="w-6 h-6 text-white " fill="none " stroke="currentColor " viewBox="0 0 24 24 ">
- <path strokeLinecap="round " strokeLinejoin="round " strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z " />
+ <svg className="w-6 h-6 text-white " fill="none" stroke="currentColor" viewBox="0 0 24 24 ">
+ <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z " />
  </svg>
  </div>
  <h3 className="text-white font-semibold text-lg mb-2 ">Proven Results</h3>
@@ -1070,8 +1070,8 @@ const DataWarehouseServices = () => {
 
  <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20 ">
  <div className="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center mx-auto mb-4 ">
- <svg className="w-6 h-6 text-white " fill="none " stroke="currentColor " viewBox="0 0 24 24 ">
- <path strokeLinecap="round " strokeLinejoin="round " strokeWidth={2} d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192L5.636 18.364M12 2.25a9.75 9.75 0 109.75 9.75c0-5.385-4.365-9.75-9.75-9.75z " />
+ <svg className="w-6 h-6 text-white " fill="none" stroke="currentColor" viewBox="0 0 24 24 ">
+ <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192L5.636 18.364M12 2.25a9.75 9.75 0 109.75 9.75c0-5.385-4.365-9.75-9.75-9.75z " />
  </svg>
  </div>
  <h3 className="text-white font-semibold text-lg mb-2 ">24/7 Support</h3>
@@ -1085,8 +1085,8 @@ const DataWarehouseServices = () => {
  className="bg-white text-primary hover:bg-primary/5 px-10 py-6 text-lg font-semibold rounded-2xl shadow-corporate transition-all duration-300 border-0"
  onClick={handleScheduleConsultationClick}
  >
- <svg className="w-6 h-6 mr-3 " fill="none " stroke="currentColor " viewBox="0 0 24 24 ">
- <path strokeLinecap="round " strokeLinejoin="round " strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z " />
+ <svg className="w-6 h-6 mr-3 " fill="none" stroke="currentColor" viewBox="0 0 24 24 ">
+ <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z " />
  </svg>
  Schedule Free Consultation
  <ArrowRight className="w-6 h-6 ml-3 " />
@@ -1098,8 +1098,8 @@ const DataWarehouseServices = () => {
  className="bg-transparent text-white border-2 border-white/50 hover:bg-white/10 px-10 py-6 text-lg font-semibold rounded-2xl backdrop-blur-sm transition-all duration-300"
  onClick={handleDownloadGuideClick}
  >
- <svg className="w-6 h-6 mr-3 " fill="none " stroke="currentColor " viewBox="0 0 24 24 ">
- <path strokeLinecap="round " strokeLinejoin="round " strokeWidth={2} d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z " />
+ <svg className="w-6 h-6 mr-3 " fill="none" stroke="currentColor" viewBox="0 0 24 24 ">
+ <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z " />
  </svg>
  Download Data Warehouse Guide
  </Button>
@@ -1111,8 +1111,8 @@ const DataWarehouseServices = () => {
  <div className="flex flex-col sm:flex-row gap-6 justify-center items-center ">
  <a href="tel:+1-555-0123" className="flex items-center gap-3 text-white hover:text-white/80 transition-colors duration-300 ">
  <div className="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center ">
- <svg className="w-5 h-5 " fill="none " stroke="currentColor " viewBox="0 0 24 24 ">
- <path strokeLinecap="round " strokeLinejoin="round " strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z " />
+ <svg className="w-5 h-5 " fill="none" stroke="currentColor" viewBox="0 0 24 24 ">
+ <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z " />
  </svg>
  </div>
  <span className="font-semibold text-lg ">Call: +1 212.233.0300</span>
@@ -1120,8 +1120,8 @@ const DataWarehouseServices = () => {
 
  <a href="mailto:info@imptrax.com" className="flex items-center gap-3 text-white hover:text-white/80 transition-colors duration-300 ">
  <div className="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center ">
- <svg className="w-5 h-5 " fill="none " stroke="currentColor " viewBox="0 0 24 24 ">
- <path strokeLinecap="round " strokeLinejoin="round " strokeWidth={2} d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z " />
+ <svg className="w-5 h-5 " fill="none" stroke="currentColor" viewBox="0 0 24 24 ">
+ <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z " />
  </svg>
  </div>
  <span className="font-semibold text-lg ">Email: info@imptrax.com</span>
@@ -1139,12 +1139,12 @@ const DataWarehouseServices = () => {
  </div>
 
  {/* FAQ Pattern */}
- <div className="hidden ">
+ <div className="hidden">
  {/* Question mark pattern */}
- <svg className="absolute inset-0 w-full h-full " viewBox="0 0 100 100 " preserveAspectRatio="none ">
- <text x="20 " y="30 " fontSize="8 " fill="rgb(59 130 246 / 0.1)" fontFamily="serif ">?</text>
- <text x="70 " y="50 " fontSize="6 " fill="rgb(6 182 212 / 0.1)" fontFamily="serif ">?</text>
- <text x="40 " y="70 " fontSize="7 " fill="rgb(59 130 246 / 0.1)" fontFamily="serif ">?</text>
+ <svg className="absolute inset-0 w-full h-full " viewBox="0 0 100 100 " preserveAspectRatio="none">
+ <text x="20" y="30" fontSize="8" fill="rgb(59 130 246 / 0.1)" fontFamily="serif">?</text>
+ <text x="70" y="50" fontSize="6" fill="rgb(6 182 212 / 0.1)" fontFamily="serif">?</text>
+ <text x="40" y="70" fontSize="7" fill="rgb(59 130 246 / 0.1)" fontFamily="serif">?</text>
  </svg>
  </div>
 
@@ -1158,7 +1158,7 @@ const DataWarehouseServices = () => {
 
  <h2 className="text-4xl lg:text-5xl font-bold text-slate-800 mb-8 leading-tight ">
  Frequently Asked{""}
- <span className="text-primary ">
+ <span className="text-primary">
  Questions
  </span>
  </h2>
@@ -1168,7 +1168,7 @@ const DataWarehouseServices = () => {
  </p>
  </div>
 
- <div className="space-y-6 ">
+ <div className="space-y-6">
  {faqs.map((faq, index) => (
  <div key={index} className="bg-white/90 backdrop-blur-sm border border-primary/20 rounded-2xl overflow-hidden shadow-lg hover:shadow-lg transition-all duration-300 group ">
  <button
@@ -1177,15 +1177,15 @@ const DataWarehouseServices = () => {
  >
  <div className="flex items-center gap-4 ">
  <div className="w-10 h-10 rounded-xl flex items-center justify-center transition-all duration-300 bg-primary/10 group-hover:bg-primary/10 ">
- <svg className="w-5 h-5 text-primary " fill="none " stroke="currentColor " viewBox="0 0 24 24 ">
- <path strokeLinecap="round " strokeLinejoin="round " strokeWidth={2} d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z " />
+ <svg className="w-5 h-5 text-primary " fill="none" stroke="currentColor" viewBox="0 0 24 24 ">
+ <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z " />
  </svg>
  </div>
  <h3 className="text-lg font-semibold text-slate-800 pr-4 group-hover:text-primary transition-colors duration-300 ">
  {faq.question}
  </h3>
  </div>
- <div className="flex-shrink-0 ">
+ <div className="flex-shrink-0">
  <div className="w-8 h-8 bg-primary/10 rounded-full flex items-center justify-center group-hover:bg-primary/10 transition-all duration-300 ">
  {openFAQ === index ? (
  <Minus className="w-4 h-4 text-primary transition duration-300 " />
@@ -1207,8 +1207,8 @@ const DataWarehouseServices = () => {
  {/* Answer indicator */}
  <div className="flex items-center gap-2 mt-4 pt-4 border-t border-primary/20 ">
  <div className="w-6 h-6 bg-primary/10 rounded-full flex items-center justify-center ">
- <svg className="w-3 h-3 text-primary " fill="currentColor " viewBox="0 0 20 20 ">
- <path fillRule="evenodd " d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z " clipRule="evenodd " />
+ <svg className="w-3 h-3 text-primary " fill="currentColor" viewBox="0 0 20 20 ">
+ <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z " clipRule="evenodd" />
  </svg>
  </div>
  <span className="text-sm text-slate-600 font-medium ">Answered by our experts</span>
@@ -1226,8 +1226,8 @@ const DataWarehouseServices = () => {
  <div className="rounded-3xl p-10 border border-primary/20 shadow-xl shadow-primary/10 bg-primary/5 ">
  <div className="flex items-center justify-center gap-3 mb-6 ">
  <div className="w-10 h-10 rounded-full flex items-center justify-center shadow-lg bg-primary ">
- <svg className="w-5 h-5 text-white " fill="none " stroke="currentColor " viewBox="0 0 24 24 ">
- <path strokeLinecap="round " strokeLinejoin="round " strokeWidth={2} d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z " />
+ <svg className="w-5 h-5 text-white " fill="none" stroke="currentColor" viewBox="0 0 24 24 ">
+ <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z " />
  </svg>
  </div>
  <h3 className="text-2xl font-bold text-slate-800 ">Still Have Questions?</h3>
@@ -1242,8 +1242,8 @@ const DataWarehouseServices = () => {
  onClick={handleScheduleConsultationClick}
  className="text-white px-8 py-4 rounded-xl font-semibold transition-all duration-300 shadow-lg hover:shadow-lg bg-primary"
  >
- <svg className="w-5 h-5 mr-2 " fill="none " stroke="currentColor " viewBox="0 0 24 24 ">
- <path strokeLinecap="round " strokeLinejoin="round " strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z " />
+ <svg className="w-5 h-5 mr-2 " fill="none" stroke="currentColor" viewBox="0 0 24 24 ">
+ <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z " />
  </svg>
  Schedule a Consultation
  <ArrowRight className="w-5 h-5 ml-2 " />
@@ -1255,17 +1255,17 @@ const DataWarehouseServices = () => {
  <p className="text-sm text-slate-600 mb-3 ">Or reach out directly:</p>
  <div className="flex flex-col sm:flex-row gap-4 justify-center items-center text-sm ">
  <a href="tel:+1-555-0123" className="flex items-center gap-2 text-primary hover:text-primary transition-colors ">
- <svg className="w-4 h-4 " fill="none " stroke="currentColor " viewBox="0 0 24 24 ">
- <path strokeLinecap="round " strokeLinejoin="round " strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z " />
+ <svg className="w-4 h-4 " fill="none" stroke="currentColor" viewBox="0 0 24 24 ">
+ <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z " />
  </svg>
- <span className="font-medium ">+1 212.233.0300</span>
+ <span className="font-medium">+1 212.233.0300</span>
  </a>
  <div className="hidden sm:block w-px h-4 bg-primary/10 "></div>
  <a href="mailto:info@imptrax.com" className="flex items-center gap-2 text-primary hover:text-primary transition-colors ">
- <svg className="w-4 h-4 " fill="none " stroke="currentColor " viewBox="0 0 24 24 ">
- <path strokeLinecap="round " strokeLinejoin="round " strokeWidth={2} d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z " />
+ <svg className="w-4 h-4 " fill="none" stroke="currentColor" viewBox="0 0 24 24 ">
+ <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z " />
  </svg>
- <span className="font-medium ">info@imptrax.com</span>
+ <span className="font-medium">info@imptrax.com</span>
  </a>
  </div>
  </div>
