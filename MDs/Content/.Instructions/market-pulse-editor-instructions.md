@@ -57,6 +57,8 @@ Two clearly separated blocks:
 2. **Market Pulse Article** - full publish-ready Markdown with the hub frontmatter contract.
 3. **Next-Version / New Article Brief** - decision (`Create New Article` | `Write v2 Update` | `Hold/No Spin-Out`), rationale, working title, outline.
 
+**Where the brief goes:** the brief is an internal editorial artifact. It is delivered in the metadata file and recorded in `.SEO\SEO-Target-Registry.md` (reserved queue) - **never in the published article body**. The public page carries only the article, its figure, and the author block.
+
 ## Frontmatter contract for Market Pulse posts
 
 ```yaml

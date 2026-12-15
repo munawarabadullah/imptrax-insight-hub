@@ -75,15 +75,6 @@ The fifth move is economics. When three-quarters of requests carry tools and uni
 5. Do not raise autonomy until the verifier for the next level has held in production.
 6. Name one accountable human per agent. An agent without an owner is an unowned risk.
 
-## Next-version / new article brief
-
-- **Decision:** `Create New Article`
-- **Rationale:** Agent identity (mailboxes, calendars, tokens, delegated access) is a distinct topic that no current article covers; the existing matrix and guardrails pieces reference access control but do not define agent identity boundaries.
-- **Working title:** Agent Identity and Access Boundaries
-- **Target length:** 1,400-1,800 words
-- **Core thesis:** An agent is a non-human principal; it needs the same identity lifecycle as an employee - issuance, least privilege, review, revocation - plus an action gate no identity provider can supply.
-- **Outline:** 1. What an agent identity is (and is not). 2. The mailbox problem. 3. Delegated access vs shared credentials. 4. Action gates and proof bundles. 5. The audit record. 6. A 30-day implementation checklist.
-
 ## About the author
 
 Munawar Abadullah is the founder and Chief Technology Officer of ImpTrax Corporation. He started programming in 1992, has 27 years in the technology world, implemented machine learning in healthcare in 2011 before it became a buzzword, and still works hands-on in advanced technical implementation. This piece reflects experience building claims, financial, and regulated data systems where an agent with ungoverned access is not a productivity gain but a liability.

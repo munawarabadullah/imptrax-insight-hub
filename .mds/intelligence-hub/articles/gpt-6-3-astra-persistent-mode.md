@@ -78,15 +78,6 @@ The ImpTrax Enterprise AI Maturity Matrix grades ownership in five levels - manu
 5. Measure cost per verified outcome, with energy and token cost attached to the run, not the prompt.
 6. Do not raise the autonomy level until the verifier has held on long-horizon tasks - 27.6% is the honest baseline to beat.
 
-## Next-version / new article brief
-
-- **Decision:** `Create New Article`
-- **Rationale:** persistence introduces a control problem no current article covers: budgets, checkpoints, and kill switches for agents that run unattended for hours.
-- **Working title:** The 24-Hour Agent: Budgets, Checkpoints, and Kill Switches
-- **Target length:** 1,400-1,800 words
-- **Core thesis:** A long-running agent is managed like a long-running job, not a chat: resource budgets, durable checkpoints, verifier gates, and an owner who can stop it.
-- **Outline:** 1. What changes at 24 hours. 2. Budgets and cost ceilings. 3. Checkpoints and state ownership. 4. Verifier gates at transitions. 5. Kill switches and incident response. 6. A reference configuration.
-
 ## About the author
 
 Munawar Abadullah is the founder and Chief Technology Officer of ImpTrax Corporation. He started programming in 1992, has 27 years in the technology world, implemented machine learning in healthcare in 2011 before it became a buzzword, and still works hands-on in advanced technical implementation. This piece reflects experience building claims, financial, and regulated data systems where an unattended agent is only as safe as the gates around it.
