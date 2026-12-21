@@ -1,0 +1,374 @@
+<section class="hero" aria-labelledby="hero-title">
+<svg class="hero-rings" viewBox="0 0 860 860" fill="none" aria-hidden="true" focusable="false">
+        <circle cx="430" cy="430" r="150" stroke="rgba(186,215,251,.55)" stroke-width="1.2"/>
+        <circle cx="430" cy="430" r="240" stroke="rgba(186,215,251,.42)" stroke-width="1.2"/>
+        <circle cx="430" cy="430" r="340" stroke="rgba(186,215,251,.30)" stroke-width="1.2"/>
+        <circle cx="430" cy="430" r="430" stroke="rgba(186,215,251,.20)" stroke-width="1.2"/>
+      </svg>
+<div class="page hero-grid">
+<div>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="https://www.imptrax.com">ImpTrax</a><span class="sep" aria-hidden="true">/</span><a href="https://www.imptrax.com/intelligence-hub">Intelligence Hub</a><span class="sep" aria-hidden="true">/</span><span aria-current="page">Framework</span></nav>
+<div class="hero-badges"><span class="pill pill-solid">X-Y-T Series · 01 / 03</span><span class="pill">Foundational model</span><span class="pill pill-green">Specification v1.0.0</span></div>
+<h1 id="hero-title">The X‑Y‑T Framework</h1>
+<p class="hero-sub">Classification is not authorization. A boundary model for agents that work across the different parts of a human life, without treating access to one part as permission to touch the rest.</p>
+<div class="hero-meta">
+<div class="author"><span class="avatar" aria-hidden="true">MA</span><div><strong>Munawar Abadullah</strong><span>ImpTrax Architecture · 21 December 2026</span></div></div>
+<div class="hero-facts"><span>Specification 1.0.0</span><span>CC BY 4.0</span><span>16 policy cells</span><span>DET calibration</span></div>
+</div>
+<div class="hero-actions"><a class="btn btn-light" href="#abstract">Read the paper <svg viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="btn btn-ghost" href="/intelligence-hub/xyt-research-thesis">Next: Research thesis</a></div>
+</div>
+<figure class="hero-figure" aria-labelledby="hero-fig-cap">
+<div class="hero-plate"><button class="hero-zoom" type="button" aria-label="Enlarge figure: Cover plate, Trust-Exposure-Matrix-Hero-Munawar-Abadullah.png: four quadrants of the X-Y-T Trust and"><img src="/intelligence-hub/xyt/Trust-Exposure-Matrix-Hero-Munawar-Abadullah.png" alt="Cover plate, Trust-Exposure-Matrix-Hero-Munawar-Abadullah.png: four quadrants of the X-Y-T Trust and Exposure Matrix, each showing four tiers from T1 to T4, with T1 darkest and most protective."></button></div>
+<figcaption id="hero-fig-cap">Cover plate. Four quadrants, four tiers each: sixteen policy cells, shade encoding exposure depth. <b>Image: Munawar Abadullah, ImpTrax Architecture · CC BY 4.0</b></figcaption>
+</figure>
+</div>
+</section>
+
+<main id="content">
+<section class="chapter" id="abstract" aria-labelledby="abstract-title">
+<div class="page chapter-grid">
+<div class="margin"><p><span class="m-num">§ 0</span></p><p>Abstract</p><p><a href="#toc">Contents</a></p></div>
+<div class="body">
+<div class="chapter-head reveal"><p class="chapter-num">§ 0 · Abstract</p><h2 id="abstract-title">Framework</h2></div>
+<p class="lede">This page is the foundation of the X-Y-T series. It defines the coordinate, the sixteen policy cells, and the governance principles that the <a href="/intelligence-hub/xyt-research-thesis">research thesis</a> then tests and the <a href="/intelligence-hub/xyt-technical-architecture">technical architecture</a> then implements. It is written to be used, not merely read: every definition here is meant to survive contact with a real agent, a real calendar, a real inbox, and a real human life that does not divide neatly into “personal” and “work.”</p>
+
+<div class="stats">
+<div class="stat"><b>16</b><span>Policy cells</span></div>
+<div class="stat"><b>3</b><span>Coordinate axes</span></div>
+<div class="stat"><b>4</b><span>Decision outcomes</span></div>
+<div class="stat"><b>1</b><span>Protective pole (T1)</span></div>
+</div>
+
+<div class="axiom">The coordinate describes the boundary. It does not grant the authority.</div>
+</div>
+<div class="wide"></div>
+</div>
+</section>
+
+<section class="chapter" id="toc" aria-labelledby="toc-title">
+<div class="page chapter-grid">
+<div class="margin"><p><span class="m-num">§ ·</span></p><p>Contents</p></div>
+<div class="body">
+<div class="chapter-head reveal"><p class="chapter-num">Contents</p><h2 id="toc-title">Contents</h2></div>
+<div class="toc-grid">
+<div class="toc-group"><p class="toc-part">In this publication</p><nav class="toc-list" aria-label="Contents">
+<a href="#abstract"><span class="t-num">§0</span><span class="t-name">Abstract</span></a>
+<a href="#01"><span class="t-num">§1</span><span class="t-name">The problem: permission is not a switch</span></a>
+<a href="#02"><span class="t-num">§2</span><span class="t-name">Origin and status of this framework</span></a>
+<a href="#03"><span class="t-num">§3</span><span class="t-name">The coordinate: X · Y · T</span></a>
+<a href="#04"><span class="t-num">§4</span><span class="t-name">Classification ≠ authorization</span></a>
+<a href="#05"><span class="t-num">§5</span><span class="t-name">From label to decision</span></a>
+<a href="#06"><span class="t-num">§6</span><span class="t-name">The sixteen policy cells</span></a>
+<a href="#07"><span class="t-num">§7</span><span class="t-name">T1, the protective pole, and DET calibration</span></a>
+<a href="#08"><span class="t-num">§8</span><span class="t-name">Information follows its sources: flows and transitions</span></a>
+<a href="#09"><span class="t-num">§9</span><span class="t-name">Approval proportionate to risk</span></a>
+<a href="#10"><span class="t-num">§10</span><span class="t-name">Delegation, lifecycle, and honest exceptions</span></a>
+<a href="#11"><span class="t-num">§11</span><span class="t-name">Worked examples end-to-end</span></a>
+</nav></div>
+<div class="toc-group"><p class="toc-part">X-Y-T series</p><nav class="toc-list" aria-label="X-Y-T series"><a href="/intelligence-hub/xyt-framework" aria-current="page"><span class="t-num">●</span><span class="t-name">Framework</span></a>
+<a href="/intelligence-hub/xyt-research-thesis"><span class="t-num">→</span><span class="t-name">Research thesis</span></a>
+<a href="/intelligence-hub/xyt-technical-architecture"><span class="t-num">→</span><span class="t-name">Technical architecture</span></a>
+</nav></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="chapter" id="01" aria-labelledby="01-title">
+<div class="page chapter-grid">
+<div class="margin"><p><span class="m-num">§1</span></p><p>The problem: permission is not a switch</p><p><a href="#toc">Contents</a></p></div>
+<div class="body">
+<div class="chapter-head reveal"><p class="chapter-num">Section §1 · Framework</p><h2 id="01-title">The problem: permission is not a switch</h2></div>
+<p class="lede">Most agent systems still speak a binary language: a tool is connected or it is not; a token is valid or expired; an action is allowed or blocked. That vocabulary cannot express the distinctions a person actually lives by.</p>
+<p>An agent may be permitted to read a personal calendar without being permitted to disclose it to a professional workspace. It may summarize a confidential business report without copying source material into personal memory. It may draft a message while lacking authority to send it. It may be entirely trustworthy for scheduling and entirely unqualified to move money. A single “connected” state collapses all of these into one fiction, and the collapse is where harm begins: not usually from a malicious agent, but from an obedient one doing a permitted thing in an impermissible context.</p>
+<p>The central governance question is therefore never simply <em>“is the tool available?”</em> It is: <strong>may this agent, acting for this principal, perform this operation on this resource, for this purpose, in this context, with these information-flow consequences, at this time?</strong> Every clause of that sentence is load-bearing. Remove the purpose and a research summary becomes a publication. Remove the destination and a private note becomes a shared document. Remove the time and yesterday’s consent becomes today’s standing permission. X-Y-T exists to keep those clauses visible, in a form compact enough for a human to read at a glance and structured enough for software to evaluate.</p>
+<p>Three failures of the binary model recur in practice, and the framework is designed against each of them:</p>
+<div class="table-wrap"><table>
+<tr><th>Binary failure</th><th>What happens in a real life</th><th>X-Y-T response</th></tr>
+<tr><td><strong>Domain collapse</strong></td><td>An assistant connected for work email quietly gains the family photo library, the medical portal, and the household finances because “the agent” was authorized.</td><td>Domain (X) classifies <em>whose</em> life-context the resource belongs to before any tool is bound to it.</td></tr>
+<tr><td><strong>Exposure collapse</strong></td><td>A draft intended for one trusted colleague is summarized, quoted, or forwarded into a public channel because the tool could reach both.</td><td>Exposure (Y) classifies the publication state of the information, and every crossing is evaluated as a <em>transition</em>, not assumed.</td></tr>
+<tr><td><strong>Trust collapse</strong></td><td>Because an agent behaved well for six months, it is handed irreversible authority. It can now send, delete, pay, and publish, although its history justified none of those powers.</td><td>Tier (T) encodes the <em>boundary envelope</em>, never a reward for good behaviour. Authority is granted per operation and expires.</td></tr>
+</table></div>
+<p>None of this requires the agent to be hostile to be dangerous. The ordinary, helpful, well-meaning agent is precisely the risk: it follows instructions across boundaries the human never intended to cross, because nobody wrote the boundaries down in a form it could be held to.</p>
+</div>
+</div>
+</section>
+<section class="chapter" id="02" aria-labelledby="02-title">
+<div class="page chapter-grid">
+<div class="margin"><p><span class="m-num">§2</span></p><p>Origin and status of this framework</p><p><a href="#toc">Contents</a></p></div>
+<div class="body">
+<div class="chapter-head reveal"><p class="chapter-num">Section §2 · Framework</p><h2 id="02-title">Origin and status of this framework</h2></div>
+<p>I am <strong>Munawar Abadullah</strong>. I developed and implemented the initial X-Y-T concept in my own agentic work management to solve a practical problem I was living with: coordinating personal and professional responsibilities through AI agents without giving those agents unrestricted access to everything, in both directions, all the time. The framework is the written form of a practice that already worked in my own environment; I am publishing it so that other people, software engineers, agent builders, automation practitioners, researchers, and ordinary users of AI assistants, can examine it, adapt it, test it, and improve it.</p>
+<p>That origin sets the status of everything that follows, and I state it plainly so that no reader mistakes this page for something it is not:</p>
+<ul class="check">
+<li><strong>Practitioner-originated, not institutionally validated.</strong> Personal implementation is evidence that a design can work in one environment, under one person’s habits and stakes. It is not independent scientific validation, and this series does not claim otherwise.</li>
+<li><strong>Offered without warranty.</strong> There is no guarantee of security, privacy, legal compliance, or fitness for any particular environment. Suitability must be assessed in yours.</li>
+<li><strong>Intended first for ordinary, comparatively low-stakes automation</strong>, task organization, calendars, drafting, routine knowledge work, where the cost of a mistake is recoverable and the benefit of good boundaries is immediate. High-impact and regulated uses require additional professional, technical, and legal safeguards, and exceptions are discussed openly in §10 and in the linked architecture.</li>
+<li><strong>A starting point for a majority of everyday agent use, not a universal standard.</strong> Most people do not need a four-party quorum to summarize their own notes. They need their boundaries written down, respected by their tools, and revisable when life changes. That is the gap X-Y-T fills.</li>
+</ul>
+<p>Where this series proposes more than one person’s practice, formal models, hypotheses, experimental programmes, the <a href="/intelligence-hub/xyt-research-thesis">research thesis page</a> marks those proposals as proposals, with the tests that would confirm or refute them. Differentiating “what I implemented,” “what I propose,” and “what remains to be validated” is itself one of the framework’s governance principles, applied to the framework.</p>
+</div>
+</div>
+</section>
+<section class="chapter" id="03" aria-labelledby="03-title">
+<div class="page chapter-grid">
+<div class="margin"><p><span class="m-num">§3</span></p><p>The coordinate: X · Y · T</p><p><a href="#toc">Contents</a></p></div>
+<div class="body">
+<div class="chapter-head reveal"><p class="chapter-num">Section §3 · Framework</p><h2 id="03-title">The coordinate: X · Y · T</h2></div>
+<p>An X-Y-T coordinate classifies one action, memory space, or information asset at one moment. It has three independent axes:</p>
+<div class="table-wrap"><table>
+<tr><th>Axis</th><th>Values</th><th>What it answers</th><th>What it does <em>not</em> mean</th></tr>
+<tr><td><strong>X: Domain</strong></td><td><span class="mono">X1</span> Personal<br><span class="mono">X2</span> Professional</td><td>Whose context governs this resource, the human’s life, or their role obligations?</td><td>Importance, sensitivity, or permission. A personal record can be trivial; a professional one can be existential.</td></tr>
+<tr><td><strong>Y: Exposure</strong></td><td><span class="mono">Y1</span> Private / controlled<br><span class="mono">Y2</span> Public / external</td><td>Who can reach this information, and through what boundary?</td><td>“Published” as a permanent state. Exposure is a property of a <em>transition</em>, and it can be gained, lost, and leaked.</td></tr>
+<tr><td><strong>T: Boundary tier</strong></td><td><span class="mono">T1</span> Protect … <span class="mono">T4</span> Broadest permitted boundary</td><td>Which control envelope contains this resource, how deeply it is protected, and who may approach it?</td><td>A trustworthiness score for the agent. T describes the <em>boundary</em>, not the agent’s virtue.</td></tr>
+</table></div>
+<p>Written out, a coordinate reads <span class="mono">X1Y1T2</span>; written numerically for telemetry and logs, it is the six-digit form <span class="mono">101020</span>, <span class="mono">[X]0[Y]0[T]0</span>. The numeric form is a display and logging convention. The canonical model uses named fields (see the <a href="/intelligence-hub/xyt-technical-architecture#03">request schema</a>); a compact code must never become a silent substitute for the full request context.</p>
+<p>Three consequences follow immediately:</p>
+<ol>
+<li><strong>Coordinates classify; they do not authorize.</strong> <span class="mono">X2Y2T4</span> tells you that you are looking at the broadest professional-public boundary. It does not tell you that <em>this</em> agent may publish <em>this</em> content <em>now</em>. That decision requires the full evaluation in §5.</li>
+<li><strong>Axes are independent.</strong> Domain says nothing about exposure; exposure says nothing about sensitivity; tier says nothing about the agent’s assurance. Collapsing them into one score is the single most common way such systems become unauditable.</li>
+<li><strong>Coordinates are per-resource and per-moment.</strong> The same document can begin as X2Y1 (a confidential internal draft), become X2Y2T1 (embargoed, pre-launch), and end as X2Y2T4 (published). Governing the asset means governing its path, not stamping it once.</li>
+</ol>
+<figure class="diagram"><div class="diagram-scroll"><svg viewBox="0 0 760 570" role="img" aria-labelledby="mxTitle mxDesc"><title id="mxTitle">Sixteen-cell X-Y-T classification matrix</title><desc id="mxDesc">Four domain and exposure quadrants, each containing four boundary tiers.</desc><defs><linearGradient id="mgrad" x2="1" y2="1"><stop stop-color="#EAF2FD"/><stop offset="1" stop-color="#D7E9FA"/></linearGradient></defs><rect width="760" height="570" rx="22" fill="#F6F9FE"/><text x="30" y="38" class="svgtxt" font-size="13" font-weight="700">X1 · PERSONAL / Y1 · PRIVATE</text><rect x="30" y="55" width="68" height="108" rx="10" fill="#EAF2FD"/><text x="64" y="102" text-anchor="middle" fill="#123" font-size="16" font-weight="800">T1</text><text x="64" y="125" text-anchor="middle" fill="#123" font-size="10">Protect</text><rect x="108" y="55" width="68" height="108" rx="10" fill="#BFD7F5"/><text x="142" y="102" text-anchor="middle" fill="#123" font-size="16" font-weight="800">T2</text><text x="142" y="125" text-anchor="middle" fill="#123" font-size="10">Restrict</text><rect x="186" y="55" width="68" height="108" rx="10" fill="#6F9FD6"/><text x="220" y="102" text-anchor="middle" fill="#fff" font-size="16" font-weight="800">T3</text><text x="220" y="125" text-anchor="middle" fill="#fff" font-size="10">Collaborate</text><rect x="264" y="55" width="68" height="108" rx="10" fill="#064A9B"/><text x="298" y="102" text-anchor="middle" fill="#fff" font-size="16" font-weight="800">T4</text><text x="298" y="125" text-anchor="middle" fill="#fff" font-size="10">External</text><text x="390" y="38" class="svgtxt" font-size="13" font-weight="700">X1 · PERSONAL / Y2 · PUBLIC</text><rect x="390" y="55" width="68" height="108" rx="10" fill="#EAF2FD"/><text x="424" y="102" text-anchor="middle" fill="#123" font-size="16" font-weight="800">T1</text><text x="424" y="125" text-anchor="middle" fill="#123" font-size="10">Protect</text><rect x="468" y="55" width="68" height="108" rx="10" fill="#BFD7F5"/><text x="502" y="102" text-anchor="middle" fill="#123" font-size="16" font-weight="800">T2</text><text x="502" y="125" text-anchor="middle" fill="#123" font-size="10">Restrict</text><rect x="546" y="55" width="68" height="108" rx="10" fill="#6F9FD6"/><text x="580" y="102" text-anchor="middle" fill="#fff" font-size="16" font-weight="800">T3</text><text x="580" y="125" text-anchor="middle" fill="#fff" font-size="10">Collaborate</text><rect x="624" y="55" width="68" height="108" rx="10" fill="#064A9B"/><text x="658" y="102" text-anchor="middle" fill="#fff" font-size="16" font-weight="800">T4</text><text x="658" y="125" text-anchor="middle" fill="#fff" font-size="10">External</text><text x="30" y="288" class="svgtxt" font-size="13" font-weight="700">X2 · PROFESSIONAL / Y1 · PRIVATE</text><rect x="30" y="305" width="68" height="108" rx="10" fill="#EAF2FD"/><text x="64" y="352" text-anchor="middle" fill="#123" font-size="16" font-weight="800">T1</text><text x="64" y="375" text-anchor="middle" fill="#123" font-size="10">Protect</text><rect x="108" y="305" width="68" height="108" rx="10" fill="#BFD7F5"/><text x="142" y="352" text-anchor="middle" fill="#123" font-size="16" font-weight="800">T2</text><text x="142" y="375" text-anchor="middle" fill="#123" font-size="10">Restrict</text><rect x="186" y="305" width="68" height="108" rx="10" fill="#6F9FD6"/><text x="220" y="352" text-anchor="middle" fill="#fff" font-size="16" font-weight="800">T3</text><text x="220" y="375" text-anchor="middle" fill="#fff" font-size="10">Collaborate</text><rect x="264" y="305" width="68" height="108" rx="10" fill="#064A9B"/><text x="298" y="352" text-anchor="middle" fill="#fff" font-size="16" font-weight="800">T4</text><text x="298" y="375" text-anchor="middle" fill="#fff" font-size="10">External</text><text x="390" y="288" class="svgtxt" font-size="13" font-weight="700">X2 · PROFESSIONAL / Y2 · PUBLIC</text><rect x="390" y="305" width="68" height="108" rx="10" fill="#EAF2FD"/><text x="424" y="352" text-anchor="middle" fill="#123" font-size="16" font-weight="800">T1</text><text x="424" y="375" text-anchor="middle" fill="#123" font-size="10">Protect</text><rect x="468" y="305" width="68" height="108" rx="10" fill="#BFD7F5"/><text x="502" y="352" text-anchor="middle" fill="#123" font-size="16" font-weight="800">T2</text><text x="502" y="375" text-anchor="middle" fill="#123" font-size="10">Restrict</text><rect x="546" y="305" width="68" height="108" rx="10" fill="#6F9FD6"/><text x="580" y="352" text-anchor="middle" fill="#fff" font-size="16" font-weight="800">T3</text><text x="580" y="375" text-anchor="middle" fill="#fff" font-size="10">Collaborate</text><rect x="624" y="305" width="68" height="108" rx="10" fill="#064A9B"/><text x="658" y="352" text-anchor="middle" fill="#fff" font-size="16" font-weight="800">T4</text><text x="658" y="375" text-anchor="middle" fill="#fff" font-size="10">External</text></svg></div><figcaption><span class="fig-tag">Figure 1</span><p class="fig-cap">The sixteen cells: four domain/exposure quadrants, each containing four boundary tiers from T1 (most protective) to T4 (broadest permitted boundary). The policy engine still evaluates the full action context. The coordinate describes the boundary, it does not grant the authority. Diagram: Munawar Abadullah, ImpTrax Architecture.</p></figcaption></figure>
+</div>
+</div>
+</section>
+<section class="chapter" id="04" aria-labelledby="04-title">
+<div class="page chapter-grid">
+<div class="margin"><p><span class="m-num">§4</span></p><p>Classification ≠ authorization</p><p><a href="#toc">Contents</a></p></div>
+<div class="body">
+<div class="chapter-head reveal"><p class="chapter-num">Section §4 · Framework</p><h2 id="04-title">Classification ≠ authorization</h2></div>
+<p>This is the framework’s most important correction to its own earlier formulations, and it is worth stating without abbreviation: <strong>four different questions are being asked, and they must never be merged into one coordinate.</strong></p>
+<div class="table-wrap"><table>
+<tr><th>Question</th><th>Asked by</th><th>Governed by</th><th>Example of separation</th></tr>
+<tr><td><em>What are we handling?</em></td><td>Classification</td><td>X-Y-T + sensitivity</td><td>A medical record is X1Y1, sensitivity <em>high</em>, regardless of who asks for it.</td></tr>
+<tr><td><em>Who is asking, and how sure are we?</em></td><td>Assurance</td><td>Identity &amp; attestation, evidence, posture</td><td>A fully attested agent may still have no grant for this operation.</td></tr>
+<tr><td><em>What may they do?</em></td><td>Authorization</td><td>Scoped, expiring grants; purpose; operation</td><td>“Read and summarize” granted; “copy to memory” and “send” not granted.</td></tr>
+<tr><td><em>Where may it travel, and at what risk?</em></td><td>Exposure &amp; risk governance</td><td>Transition policy; reversibility; impact</td><td>Comparing two datasets internally is reversible; publishing the comparison is not.</td></tr>
+</table></div>
+<p>In formal terms, the coordinate <span class="mono">D = (X, Y, T)</span> is <em>one input</em> to a policy decision function that also takes the subject, resource, operation, context and purpose, evidence, and time (§5). A highly trusted agent handling extremely sensitive information may still lack authority to disclose it; a relatively untrusted agent may legitimately read public information. Both statements are coherent only because the attributes are kept separate. The research page develops this model formally; the architecture page implements it.</p>
+<div class="axiom">Trust in an agent is never, by itself, authority over an asset. The two are evaluated separately, every time.</div>
+<h3 class="sub">The independent attributes, side by side</h3>
+<div class="table-wrap"><table>
+<tr><th>Attribute</th><th>Measures</th><th>Set by</th><th>Changes when</th></tr>
+<tr><td><strong>Boundary tier (T)</strong></td><td>Depth of the control envelope around the resource</td><td>Policy / DET calibration (§7)</td><td>The boundary is deliberately re-drawn</td></tr>
+<tr><td><strong>Data sensitivity</strong></td><td>Harm if disclosed, altered, or inferred</td><td>Data owner / classification policy</td><td>Content changes (e.g., aggregation raises it)</td></tr>
+<tr><td><strong>Agent assurance</strong></td><td>Confidence in identity, integrity, and execution environment</td><td>Attestation, evidence, history</td><td>Posture changes, compromise is suspected</td></tr>
+<tr><td><strong>Granted authority</strong></td><td>Operations this subject may perform on this resource</td><td>Principal, via scoped grant</td><td>Grant expires, is narrowed, or is revoked</td></tr>
+<tr><td><strong>Contextual risk</strong></td><td>Expected harm of <em>this</em> action <em>now</em></td><td>Policy evaluation over impact, likelihood, reversibility, exposure</td><td>Every request: it is computed, not stored</td></tr>
+</table></div>
+</div>
+</div>
+</section>
+<section class="chapter" id="05" aria-labelledby="05-title">
+<div class="page chapter-grid">
+<div class="margin"><p><span class="m-num">§5</span></p><p>From label to decision</p><p><a href="#toc">Contents</a></p></div>
+<div class="body">
+<div class="chapter-head reveal"><p class="chapter-num">Section §5 · Framework</p><h2 id="05-title">From label to decision</h2></div>
+<p>Every protected action, read, write, copy, summarize into memory, export, tool call, external side effect, passes through an explicit decision:</p>
+<div class="formula">Decision = Policy( subject, principal, resource, operation, purpose, destination, context, provenance, policy-version, time )<small>Exactly four outcomes: <strong>PERMIT</strong> · <strong>DENY</strong> · <strong>REQUIRE_APPROVAL</strong> · <strong>DEFER_FOR_EVIDENCE</strong>. There is no silent fifth.</small></div>
+<p><strong>PERMIT</strong> means every applicable obligation is satisfied within an active grant. <strong>DENY</strong> means a higher-priority restriction, an expired or revoked grant, or a failed check forbids it. <strong>REQUIRE_APPROVAL</strong> escalates to a human (or, where genuinely applicable, a multi-party control (§8)) whose scope and expiry are recorded. <strong>DEFER_FOR_EVIDENCE</strong> pauses the action until a missing fact, identity, provenance, destination, consent, is produced; it is the framework’s refusal to guess. The enforcement point must mediate the actual operation: an agent that can bypass the decision by using a different tool has not been governed, merely advised.</p>
+<h3 class="sub">Contextual trust, continuously evaluated</h3>
+<p>Trust in X-Y-T is not a fixed rating attached to an agent. It is a function of the relationship among an identity, an action, a data asset, and a boundary, re-evaluated as circumstances change:</p>
+<div class="formula">Trust<sub>effective</sub> = f( Identity, Context, Purpose, Evidence, Time )<small>A proposed formalization, developed in the research thesis. Its practical meaning: trust expires, can be revoked, and must be recalculated when context changes.</small></div>
+<p>Concretely: the same agent may hold permission to read your calendar, permission to draft an email, and no permission to send that email; permission to access a company financial report and no permission to transfer it into personal memory. The agent has not changed. Its authority legitimately differs by operation, purpose, and destination. Any model that assigns the agent one trust level and derives all permissions from it will be wrong in exactly the cases that matter.</p>
+</div>
+</div>
+</section>
+<section class="chapter" id="06" aria-labelledby="06-title">
+<div class="page chapter-grid">
+<div class="margin"><p><span class="m-num">§6</span></p><p>The sixteen policy cells</p><p><a href="#toc">Contents</a></p></div>
+<div class="body">
+<div class="chapter-head reveal"><p class="chapter-num">Section §6 · Framework</p><h2 id="06-title">The sixteen policy cells</h2></div>
+<p>The matrix is four quadrants (X × Y) by four tiers (T). Each cell supplies a <em>default policy profile</em>, the starting envelope of controls, and a shared vocabulary: when a human and an agent both say “X2Y1T3,” they are pointing at the same boundary. Defaults are starting points, never ceilings on protection: a more restrictive obligation always takes precedence over a cell default.</p>
+<p>Select any cell to see its profile. The governing-approval column reflects the original specification’s per-cell wording, now read through the risk-adaptive approval model in §8: high-consequence cells call for multiple independent approvers <em>where independent parties genuinely exist</em>.</p>
+<figure class="plate" aria-labelledby="fig1-cap"><button class="plate-zoom" type="button" aria-label="Enlarge figure 1: Sixteen-Cell-Matrix-Munawar-Abadullah.png: sixteen policy cells arranged in four quadrants by domain and expos"><img src="/intelligence-hub/xyt/Sixteen-Cell-Matrix-Munawar-Abadullah.png" alt="Sixteen-Cell-Matrix-Munawar-Abadullah.png: sixteen policy cells arranged in four quadrants by domain and exposure, with the T1 shade darkest and the T4 shade lightest."></button><figcaption id="fig1-cap"><span class="fig-tag">Figure 1</span><p class="fig-cap">The matrix as a plate: sixteen policy cells in four quadrants. <span class="mono">Sixteen-Cell-Matrix-Munawar-Abadullah.png</span> · Image: Munawar Abadullah, ImpTrax Architecture · CC BY 4.0</p></figcaption></figure>
+<div class="matrix-toolbar">
+          <div class="shade-controls" role="radiogroup" aria-label="Tier shade ladder">
+            <label class="shade-opt"><input type="radio" name="shade" value="spec" checked><span>Spec v1.0.0</span><code>.42 / .28 / .16 / .08</code></label>
+            <label class="shade-opt"><input type="radio" name="shade" value="protoA"><span>Prototype ladder A</span><code>.32 / .22 / .14 / .08</code></label>
+            <label class="shade-opt"><input type="radio" name="shade" value="protoB"><span>Prototype ladder B</span><code>.30 / .20 / .12 / .06</code></label>
+          </div>
+          <p class="shade-readout" id="shadeReadout" aria-live="polite">Ladder: 0.42 / 0.28 / 0.16 / 0.08 (borders 0.65 / 0.45 / 0.30 / 0.18)</p>
+        </div>
+
+        <div class="matrix" id="matrixFig" style="--a1:.42;--a2:.28;--a3:.16;--a4:.08;--b1:.65;--b2:.45;--b3:.30;--b4:.18;">
+          <div class="quad q-pubp">
+            <div class="quad-head">
+              <h3>Personal Public</h3>
+              <span class="coord"><span class="dot" style="--c: currentColor"></span>X1Y2</span>
+            </div>
+            <div class="tier-row" style="--a: var(--a1); --b: var(--b1);"><span class="tier-id">T1</span><div><div class="tier-name">Core Identity / Pre-Public Draft</div><div class="tier-meta">Real-name linkage, drafts, staging. Control: identity separation, no-index.</div></div></div>
+            <div class="tier-row" style="--a: var(--a2); --b: var(--b2);"><span class="tier-id">T2</span><div><div class="tier-name">Trusted Audience / Peer Circle</div><div class="tier-meta">Friends, collaborators. Control: allowlist, E2E group.</div></div></div>
+            <div class="tier-row" style="--a: var(--a3); --b: var(--b3);"><span class="tier-id">T3</span><div><div class="tier-name">Niche Public / Pseudonymous</div><div class="tier-meta">Hobby community, alias. Control: pseudonymity, metadata stripping.</div></div></div>
+            <div class="tier-row" style="--a: var(--a4); --b: var(--b4);"><span class="tier-id">T4</span><div><div class="tier-name">Broad Personal Brand / Persona</div><div class="tier-meta">Portfolio, monetized content. Control: impersonation guard, DLP.</div></div></div>
+          </div>
+
+          <div class="quad q-pubpr">
+            <div class="quad-head">
+              <h3>Professional Public</h3>
+              <span class="coord"><span class="dot" style="--c: currentColor"></span>X2Y2</span>
+            </div>
+            <div class="tier-row" style="--a: var(--a1); --b: var(--b1);"><span class="tier-id">T1</span><div><div class="tier-name">Pre-Launch / Embargoed</div><div class="tier-meta">Unreleased product, pricing. Control: NDA, embargo timer.</div></div></div>
+            <div class="tier-row" style="--a: var(--a2); --b: var(--b2);"><span class="tier-id">T2</span><div><div class="tier-name">Partner / Early Access</div><div class="tier-meta">Pilot customers, partner portal. Control: contract ABAC, consent log.</div></div></div>
+            <div class="tier-row" style="--a: var(--a3); --b: var(--b3);"><span class="tier-id">T3</span><div><div class="tier-name">Market Launch / Campaign</div><div class="tier-meta">Ads, product pages, PR. Control: brand governance, compliance review.</div></div></div>
+            <div class="tier-row" style="--a: var(--a4); --b: var(--b4);"><span class="tier-id">T4</span><div><div class="tier-name">Mass / Regulated Disclosure</div><div class="tier-meta">Filings, safety notices. Control: legal sign-off, immutable publish.</div></div></div>
+          </div>
+
+          <div class="quad q-pp">
+            <div class="quad-head">
+              <h3>Personal Private</h3>
+              <span class="coord"><span class="dot" style="--c: currentColor"></span>X1Y1</span>
+            </div>
+            <div class="tier-row" style="--a: var(--a1); --b: var(--b1);"><span class="tier-id">T1</span><div><div class="tier-name">Solo Enclave / Self-Only</div><div class="tier-meta">Medical, biometrics, passwords. Control: local-only, zero egress.</div></div></div>
+            <div class="tier-row" style="--a: var(--a2); --b: var(--b2);"><span class="tier-id">T2</span><div><div class="tier-name">Household / Family Circle</div><div class="tier-meta">Family money, dependents. Control: E2E vault, explicit consent.</div></div></div>
+            <div class="tier-row" style="--a: var(--a3); --b: var(--b3);"><span class="tier-id">T3</span><div><div class="tier-name">Delegated Professionals &amp; Agents</div><div class="tier-meta">Doctor, lawyer, agent. Control: ephemeral tokens, audit log.</div></div></div>
+            <div class="tier-row" style="--a: var(--a4); --b: var(--b4);"><span class="tier-id">T4</span><div><div class="tier-name">Regulated / Emergency Disclosure</div><div class="tier-meta">Insurance, discovery, break-glass. Control: multi-sig, immutable audit.</div></div></div>
+          </div>
+
+          <div class="quad q-pr">
+            <div class="quad-head">
+              <h3>Professional Private</h3>
+              <span class="coord"><span class="dot" style="--c: currentColor"></span>X2Y1</span>
+            </div>
+            <div class="tier-row" style="--a: var(--a1); --b: var(--b1);"><span class="tier-id">T1</span><div><div class="tier-name">Principal / Founder Secrets</div><div class="tier-meta">Cap table, M&amp;A, root keys. Control: HSM, solo enclave, no egress.</div></div></div>
+            <div class="tier-row" style="--a: var(--a2); --b: var(--b2);"><span class="tier-id">T2</span><div><div class="tier-name">Core Team / Project Room</div><div class="tier-meta">Source code, financials. Control: private VPC, least privilege.</div></div></div>
+            <div class="tier-row" style="--a: var(--a3); --b: var(--b3);"><span class="tier-id">T3</span><div><div class="tier-name">Need-to-Know / Regulated Client</div><div class="tier-meta">Client PII/PHI, holds. Control: ABAC, DLP, region lock.</div></div></div>
+            <div class="tier-row" style="--a: var(--a4); --b: var(--b4);"><span class="tier-id">T4</span><div><div class="tier-name">Board / Auditor Enclave</div><div class="tier-meta">Audit, regulator, counsel. Control: clean room, watermark, retention lock.</div></div></div>
+          </div>
+        </div>
+<p class="fig-cap" id="fig-3"><b>Figure 2.</b> The interactive sixteen-cell matrix, as HTML under the plate. Shade ladders switch between the specification and the two prototype implementations. The T1 to T4 order is identical in every variant; only opacity changes. Select any row to read its full cell profile below.</p>
+
+
+<div id="celldetail" aria-live="polite"></div>
+
+
+
+<h3 class="sub">How to read the shades</h3>
+<p>In the original specification, cell colour is an <em>alpha ladder</em>: deeper shade, deeper restriction. Colour is a presentation aid: it makes exposure depth readable at a glance in a dashboard or a printed plate. It is <strong>not</strong> a security signal, never travels into telemetry as authority, and must never be the mechanism by which a decision is made. Software decides on fields and policy; humans may enjoy the shading. (Where earlier corpus copies disagreed on exact base hues, this series preserves the disagreement honestly rather than silently merging it (see the research page, §11).</p>
+</div>
+</div>
+</section>
+<section class="chapter" id="07" aria-labelledby="07-title">
+<div class="page chapter-grid">
+<div class="margin"><p><span class="m-num">§7</span></p><p>T1, the protective pole, and DET calibration</p><p><a href="#toc">Contents</a></p></div>
+<div class="body">
+<div class="chapter-head reveal"><p class="chapter-num">Section §7 · Framework</p><h2 id="07-title">T1, the protective pole, and DET calibration</h2></div>
+<h3 class="sub">Autonomy is granted, never assumed</h3>
+<p>T1 is fixed as the protective pole: the innermost boundary, defined by maximum containment rather than by anyone’s trust. Whatever else is calibrated, T1 does not loosen because an agent has behaved well, because a deadline is near, or because a coordinate “looks” public. <strong>Core principle: autonomy is granted, never assumed</strong>: it is granted explicitly, scoped narrowly, and withdrawn when its conditions end. The practical default for any new resource, agent, or memory space is T1, and movement outward is the event that requires justification.</p>
+<h3 class="sub">DET: calibrating T2–T4 reproducibly</h3>
+<p>DET is the joint reading of <strong>D</strong>omain, <strong>E</strong>xposure, and <strong>T</strong>rust-tier that places an action on the tier ladder. In its earlier form DET was a sound intuition without a reproducible procedure: two honest operators could read the same action and place it differently. The procedure below is the reproducible form used throughout this series:</p>
+<ol>
+<li><strong>Resolve T1 first.</strong> Ask whether the action touches the protective pole: irreplaceable identity material, secrets whose disclosure cannot be undone, resources with no recovery path. If yes, the placement is T1 and calibration stops.</li>
+<li><strong>Draw the triangle.</strong> Domain (top), Exposure (left), and T-tier pull (right) each exert a reading on the placement. No single vertex may loosen a placement on its own.</li>
+<li><strong>Read the three pulls.</strong> Domain pull: whose context governs, and does it cross another? Exposure pull: how far can this travel, and can travel be recalled? Tier pull: what envelope does the operation actually need?</li>
+<li><strong>Loosening requires two vertices to agree.</strong> A move outward from the more protective reading is permitted only when at least two of the three readings independently support it. Disagreement resolves to the more protective tier.</li>
+<li><strong>Choose the most protective tier that still works.</strong> Among placements that allow the legitimate task, pick the deepest boundary, then grant only the operations the task needs.</li>
+</ol>
+<figure class="plate" aria-labelledby="fig1-cap"><button class="plate-zoom" type="button" aria-label="Enlarge figure 1: Trust-Triangle-DET-Munawar-Abadullah.png: the DET trust triangle with Domain, Exposure and Trust at its vertic"><img src="/intelligence-hub/xyt/Trust-Triangle-DET-Munawar-Abadullah.png" alt="Trust-Triangle-DET-Munawar-Abadullah.png: the DET trust triangle with Domain, Exposure and Trust at its vertices and concentric tier rings."></button><figcaption id="fig1-cap"><span class="fig-tag">Figure 1</span><p class="fig-cap">The DET trust triangle. Trust at the top in the original plate; in the revised reading the three vertices are Domain, Exposure, and tier pull, and loosening requires two-vertex agreement. <span class="mono">Trust-Triangle-DET-Munawar-Abadullah.png</span> · Image: Munawar Abadullah, ImpTrax Architecture · CC BY 4.0</p></figcaption></figure>
+<h3 class="sub">Worked readings</h3>
+<div class="table-wrap"><table>
+<tr><th>Action</th><th>Reading</th><th>Placement</th></tr>
+<tr><td>Family medical reminder summarized for tomorrow’s household chat</td><td>Domain: personal. Exposure: controlled circle, but health content. Tier pull: low need.</td><td><span class="mono">X1Y1T2</span>, Household / Family Circle; health sensitivity still attaches to every copy (§8).</td></tr>
+<tr><td>Founder’s cap-table sent to an external accountant</td><td>Domain: professional. Exposure: crosses to a third party. Tier pull: high containment need.</td><td><span class="mono">X2Y1T3</span> need-to-know handling; transition to Y2-equivalent disclosure evaluated explicitly, scoped grant, expiry.</td></tr>
+<tr><td>Product announcement drafted, embargoed until launch</td><td>Domain: professional. Exposure: destined public, currently controlled. Tier pull: time-bounded.</td><td><span class="mono">X2Y2T1</span> (Pre-Launch / Embargoed) until the embargo event, then re-evaluated, never auto-promoted by the timer alone.</td></tr>
+</table></div>
+<h3 class="sub">What DET does not decide</h3>
+<p>DET places a boundary; it does not grant authority, set sensitivity, approve risk, or substitute for evidence. A DET placement is an input to the §5 decision, reproducible, auditable, and contestable, not the decision itself. Any implementation that treats a DET score as a permission has reintroduced the collapse this framework exists to prevent.</p>
+</div>
+</div>
+</section>
+<section class="chapter" id="08" aria-labelledby="08-title">
+<div class="page chapter-grid">
+<div class="margin"><p><span class="m-num">§8</span></p><p>Information follows its sources: flows and transitions</p><p><a href="#toc">Contents</a></p></div>
+<div class="body">
+<div class="chapter-head reveal"><p class="chapter-num">Section §8 · Framework</p><h2 id="08-title">Information follows its sources: flows and transitions</h2></div>
+<p>Real agent work is movement. Consider one ordinary task: an agent reads personal bank statements, reads a professional investment company’s records, compares both, drafts a recommendation, sends it to an accountant, and updates a professional dashboard. Which quadrant does that operation “belong” to? All of them, in sequence, and the danger lives in that sequence. A matrix that only labels locations will miss the moment a private personal record becomes professional intelligence, or a professional document quietly carries personal information into a public summary.</p>
+<p>X-Y-T therefore governs <strong>transitions</strong>: every movement of information across a domain, exposure, or tier boundary is an explicit, evaluated event.</p>
+<div class="table-wrap"><table>
+<tr><th>Transition</th><th>Governing question</th><th>Minimum evaluation</th></tr>
+<tr><td>Personal-private → Professional-private</td><td>Should personal material serve a work purpose, and who decided?</td><td>Purpose check, source restrictions carried, destination classification</td></tr>
+<tr><td>Professional-private → Professional-public</td><td>What leaves the controlled boundary, to whom, irreversibly?</td><td>Approval proportionate to risk (§9), minimization, recipient verification</td></tr>
+<tr><td>Private → Public (any domain)</td><td>Can this be recalled? Can it be inferred back to a source?</td><td>Disclosure review; aggregation &amp; inference check; declassification record</td></tr>
+<tr><td>Multi-source derivation</td><td>What restrictions do the combined sources inherit?</td><td>Provenance union: the derived item carries the <em>most restrictive</em> applicable obligations of its sources until an authorized declassification says otherwise</td></tr>
+<tr><td>Into agent memory</td><td>What may persist, for how long, retrievable by whom?</td><td>Memory write treated as a protected operation with its own grant and expiry</td></tr>
+</table></div>
+<p>The inheritance rule is absolute until formally changed: <strong>summarizing, paraphrasing, embedding, aggregating, or transforming information does not remove its restrictions.</strong> Anonymizing a medical record does not automatically make every derived dataset safe to publish; a summary of a confidential report is still confidential. Declassification is a deliberate, authorized, auditable policy transition, never a side effect of transformation, and never achieved by routing the same content through a different tool or a subordinate agent. A denied transition remains denied by delegation.</p>
+<p>Formally, the architecture is a policy-controlled information-flow graph: coordinates attach to nodes (assets) <em>and</em> to edges (movements), and each edge carries its own evaluation. The technical architecture page specifies the graph, the provenance records, and the memory controls that implement this section.</p>
+</div>
+</div>
+</section>
+<section class="chapter" id="09" aria-labelledby="09-title">
+<div class="page chapter-grid">
+<div class="margin"><p><span class="m-num">§9</span></p><p>Approval proportionate to risk</p><p><a href="#toc">Contents</a></p></div>
+<div class="body">
+<div class="chapter-head reveal"><p class="chapter-num">Section §9 · Framework</p><h2 id="09-title">Approval proportionate to risk</h2></div>
+<p>The original specification’s four-party majority quorum: four distinct roles (principal, privacy, security, legal), fail-closed, no person holding two roles for the same action, remains valuable <em>where four genuinely independent parties exist</em>: a company approving a regulated disclosure, a board releasing embargoed results. Separation of duties is a real protection, and for high-consequence, irreversible actions it should stay.</p>
+<p>But as a <em>universal</em> mechanism it fails on contact with ordinary life. A personal assistant at 2 a.m. does not have four independent approvers for a medical record; it has one tired human who is the principal, the privacy officer, and the legal department. Forcing the quorum there produces one of two outcomes, both bad: the system becomes unusable and is bypassed, or the same person signs four imaginary roles and the control becomes theatre. Approval must therefore be <strong>risk-adaptive</strong>, proportionate to impact, likelihood, reversibility, and exposure:</p>
+<figure class="plate" aria-labelledby="fig1-cap"><button class="plate-zoom" type="button" aria-label="Enlarge figure 1: Four-Party-Majority-Quorum-Munawar-Abadullah.png: four quorum roles, principal, privacy, security, and legal, "><img src="/intelligence-hub/xyt/Four-Party-Majority-Quorum-Munawar-Abadullah.png" alt="Four-Party-Majority-Quorum-Munawar-Abadullah.png: four quorum roles, principal, privacy, security, and legal, arranged around a fail-closed four-signature approval seal."></button><figcaption id="fig1-cap"><span class="fig-tag">Figure 1</span><p class="fig-cap">The four-party majority quorum: four distinct roles, fail-closed, no person holding two roles for the same action. Powerful where independent parties genuinely exist; replaced by risk-adaptive approval where they do not (see table below). <span class="mono">Four-Party-Majority-Quorum-Munawar-Abadullah.png</span> · Image: Munawar Abadullah, ImpTrax Architecture · CC BY 4.0</p></figcaption></figure>
+<div class="table-wrap"><table>
+<tr><th>Risk class</th><th>Authorization</th><th>Typical examples</th></tr>
+<tr><td>Routine, reversible</td><td>Pre-authorized policy within a scoped grant</td><td>Organizing files, drafting, calendar holds</td></tr>
+<tr><td>Sensitive, reversible</td><td>Scoped, expiring consent for this purpose/destination</td><td>Sharing a summary with a named collaborator</td></tr>
+<tr><td>High-impact</td><td>Explicit human approval, recorded with scope &amp; expiry</td><td>Sending on your behalf; cross-domain transfer</td></tr>
+<tr><td>Irreversible / legally consequential</td><td>Multi-party approval where independent parties exist; otherwise the strongest available independent check, with the limitation recorded</td><td>Regulated disclosure; cap-table release; deletion of sole copies</td></tr>
+<tr><td>Emergency</td><td>Restricted break-glass: minimum necessary access, fully logged, retrospective review mandatory</td><td>Medical emergency access; incident containment</td></tr>
+</table></div>
+<p>Two rules survive every adaptation: <strong>fail closed</strong>, a missing signature, stale approval, or unevaluated destination denies or defers, never silently permits, and <strong>never self-approve</strong>: an agent may not approve its own request, widen its own envelope, or rewrite the policy that governs it. The break-glass path is not an exception to logging; it is the case where logging and retrospective review matter most.</p>
+</div>
+</div>
+</section>
+<section class="chapter" id="10" aria-labelledby="10-title">
+<div class="page chapter-grid">
+<div class="margin"><p><span class="m-num">§10</span></p><p>Delegation, lifecycle, and honest exceptions</p><p><a href="#toc">Contents</a></p></div>
+<div class="body">
+<div class="chapter-head reveal"><p class="chapter-num">Section §10 · Framework</p><h2 id="10-title">Delegation, lifecycle, and honest exceptions</h2></div>
+<h3 class="sub">Delegation narrows; it never amplifies</h3>
+<p>Agents routinely delegate, a coordinator spawns a researcher, a researcher calls a tool-agent. Authority must behave like a narrowing cone: a child inherits <em>at most</em> the parent’s permissions, further restricted by resource, operation, purpose, destination, and expiry, and every grant is attributable and revocable. Revoking the parent propagates to dependents within a defined, measurable objective (the architecture page sets the default: dependent grants invalid within minutes, not “eventually”). When a principal changes their mind, when an agent is compromised, when a third-party tool retains what it processed. The lifecycle answers in grants and expiries, not in intentions. A grant that cannot expire hands control to the agent.</p>
+<h3 class="sub">Where X-Y-T is not enough: exceptions stated openly</h3>
+<p>A framework that claims universality is lying. X-Y-T, especially in its personal, low-stakes form, is <strong>not sufficient on its own</strong> for: regulated industries’ compliance determinations; medical, legal, or financial decisions (as opposed to administrative support around them); systems where the approver roles cannot be made genuinely independent; or any environment whose legal obligations the implementer has not independently assessed. Exceptions are published alongside the framework as boundary conditions, so adopters can see the edge before they step over it. Human approval, likewise, supports professional judgment; it never replaces it.</p>
+<div class="warn"><b>Disclosure.</b> This framework is practitioner-originated and has not been independently validated across diverse environments. It is not a guarantee of security, privacy, legal compliance, or fitness for purpose. It is offered as a useful starting point, strongest, in its author’s experience, for ordinary personal and administrative automation where stakes are comparatively low and mistakes are recoverable. Implementers remain responsible for threat modelling, testing, monitoring, incident response, and applicable legal obligations in their own environments.</div>
+<h3 class="sub">Adopting X-Y-T in one working week</h3>
+<ul class="check">
+<li><strong>Day 1, Inventory.</strong> List the resources your agents touch; classify each on X, Y, T, and sensitivity. Most people find the surprises on day 1, not day 30.</li>
+<li><strong>Day 2, Grants.</strong> Replace standing connections with scoped, expiring grants per operation and destination.</li>
+<li><strong>Day 3, Transitions.</strong> Write down the five moves your agents make most; add the §8 evaluation to each.</li>
+<li><strong>Day 4, Approvals.</strong> Sort actions into the §9 risk classes; reserve interruptions for the classes that deserve them.</li>
+<li><strong>Day 5, Memory &amp; audit.</strong> Treat memory writes as protected operations; switch on decision receipts you can actually review.</li>
+</ul>
+<p>That week will not make a system “secure.” It will make its boundaries <em>visible, discussable, and enforceable</em>, which is the precondition for every stronger control, and the honest sense in which this framework “worked for me” and may help others.</p>
+</div>
+</div>
+</section>
+<section class="chapter" id="11" aria-labelledby="11-title">
+<div class="page chapter-grid">
+<div class="margin"><p><span class="m-num">§11</span></p><p>Worked examples end-to-end</p><p><a href="#toc">Contents</a></p></div>
+<div class="body">
+<div class="chapter-head reveal"><p class="chapter-num">Section §11 · Framework</p><h2 id="11-title">Worked examples end-to-end</h2></div>
+<p><strong>Example A, the family calendar.</strong> Request: “Tell the household chat tomorrow’s appointments from my personal calendar.” Classification: X1Y1, T2 (Household circle). Evaluation: subject = household agent; operation = read + disclose-to-circle; destination = family chat (controlled, named members); sensitivity attaches to any health-related entries, which are minimized out of the summary rather than copied. Decision: PERMIT within the scoped grant; the calendar itself never leaves Y1. The failure this prevents: the same request answered by forwarding the raw calendar to a work channel “because the agent was connected to both.”</p>
+<p><strong>Example B, founder material to an external accountant.</strong> Request: “Send the cap table and last quarter’s statements to our accountant.” Classification: X2Y1T1 transitioning toward external disclosure. Evaluation: destination verified; purpose recorded; transfer minimized to the two named documents; approval required (high-impact class) from the principal, recorded with expiry and no retention rights beyond the engagement letter. Decision: REQUIRE_APPROVAL → approved → PERMIT with receipt. The accountant’s copy carries its restrictions in the provenance record even after receipt.</p>
+<p><strong>Example C, private notes become a public post.</strong> Request: “Turn my research notes into a public article.” Classification: source X1Y1 (sensitivity high, personal research), destination X1Y2. Evaluation: derivation does not declassify; the draft is produced inside Y1, reviewed, and only the explicitly approved text crosses. Anything the model inferred back toward private sources is caught in the disclosure review. Decision: DEFER_FOR_EVIDENCE until the human approves the exact text that crosses, so nothing private is inferred into the public version.</p>
+<p>Each example runs the same machinery: classify, evaluate the full context, decide in one of four outcomes, enforce outside the agent, and write the receipt. The <a href="/intelligence-hub/xyt-research-thesis">research page</a> asks whether this machinery measurably outperforms simpler baselines; the <a href="/intelligence-hub/xyt-technical-architecture">architecture page</a> specifies the components a builder needs to implement it.</p>
+</div>
+</div>
+</section>
+
+<div class="page chapter-grid"><div class="margin"></div><div class="body"><div class="bottomnav"><span></span><a href="/intelligence-hub/xyt-research-thesis">Next: Research thesis →</a></div></div></div>
+</main>
+
+<section class="part-band" aria-label="X-Y-T series"><div class="page">
+<span class="part-roman">X-Y-T Series</span><span class="part-title">Continue through the X-Y-T series</span>
+<div class="cards">
+<a class="card" href="/intelligence-hub/xyt-framework"><small>01 / 03</small><b>Framework</b><span>Current page, the boundary model and its sixteen cells.</span></a>
+<a class="card" href="/intelligence-hub/xyt-research-thesis"><small>02 / 03</small><b>Research thesis</b><span>Formal model, hypotheses, methodology and the experimental programme. →</span></a>
+<a class="card" href="/intelligence-hub/xyt-technical-architecture"><small>03 / 03</small><b>Technical architecture</b><span>Components, schemas, lifecycle and conformance tests for builders. →</span></a>
+</div>
+</div></section>
+<button class="back-top" id="backTop" type="button" aria-label="Back to top"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false"><path d="M10 16V4M5 9l5-5 5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<dialog class="lightbox" id="lightbox" aria-labelledby="lightboxCaption">
+<div class="lightbox-inner">
+<button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close enlarged figure">&times;</button>
+<div class="lightbox-img-wrap"><img id="lightboxImg" alt=""></div>
+<p class="lightbox-cap" id="lightboxCaption"></p>
+</div>
+</dialog>

@@ -197,6 +197,40 @@ const HubPage = ({ category }: { category?: Category }) => {
             </>
           )}
 
+          {!category && (
+            <section className="mb-12" aria-label="X-Y-T series">
+              <div className="mb-4 flex flex-wrap items-center gap-2">
+                <Badge className="bg-primary text-primary-foreground">X-Y-T Series</Badge>
+                <span className="font-mono text-xs uppercase tracking-wide text-muted-foreground">Trust & Exposure Matrix · Munawar Abadullah</span>
+              </div>
+              <h2 className="mb-2 text-xl font-bold text-foreground">The X-Y-T Trust & Exposure Matrix</h2>
+              <p className="mb-6 max-w-3xl text-sm leading-relaxed text-muted-foreground">
+                A three-part specification for governing AI agents across personal and professional life: the
+                foundational framework, the research thesis behind it, and the technical architecture for builders.
+              </p>
+              <div className="grid gap-6 md:grid-cols-3">
+                {[
+                  { to: "/intelligence-hub/xyt-framework", num: "01 / 03", title: "The X-Y-T Framework", desc: "Classification is not authorization: the sixteen-cell boundary model, DET calibration and information-flow transitions." },
+                  { to: "/intelligence-hub/xyt-research-thesis", num: "02 / 03", title: "The X-Y-T Research Thesis", desc: "Formal model, hypotheses H1-H6, design-science methodology and the four-part experimental programme." },
+                  { to: "/intelligence-hub/xyt-technical-architecture", num: "03 / 03", title: "The X-Y-T Technical Architecture", desc: "Components, schemas, policy precedence, lifecycle, fail-closed controls and conformance tests CT-01 to CT-12." },
+                ].map((p) => (
+                  <Link key={p.to} to={p.to} className="group block h-full">
+                    <Card className="h-full border-border transition-colors group-hover:border-primary/40">
+                      <CardContent className="flex h-full flex-col p-6">
+                        <span className="mb-3 font-mono text-xs uppercase tracking-wide text-primary">{p.num}</span>
+                        <h3 className="mb-3 text-lg font-semibold leading-snug text-foreground group-hover:text-primary">{p.title}</h3>
+                        <p className="flex-1 text-sm leading-relaxed text-muted-foreground">{p.desc}</p>
+                        <span className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-primary">
+                          Read the paper <ArrowRight className="h-4 w-4" />
+                        </span>
+                      </CardContent>
+                    </Card>
+                  </Link>
+                ))}
+              </div>
+            </section>
+          )}
+
           <h2 className="mb-6 text-xl font-bold text-foreground ">
             {category ? `All ${category.name} dispatches` : "All dispatches"}
           </h2>

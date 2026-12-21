@@ -1,0 +1,351 @@
+<section class="hero" aria-labelledby="hero-title">
+<svg class="hero-rings" viewBox="0 0 860 860" fill="none" aria-hidden="true" focusable="false">
+        <circle cx="430" cy="430" r="150" stroke="rgba(186,215,251,.55)" stroke-width="1.2"/>
+        <circle cx="430" cy="430" r="240" stroke="rgba(186,215,251,.42)" stroke-width="1.2"/>
+        <circle cx="430" cy="430" r="340" stroke="rgba(186,215,251,.30)" stroke-width="1.2"/>
+        <circle cx="430" cy="430" r="430" stroke="rgba(186,215,251,.20)" stroke-width="1.2"/>
+      </svg>
+<div class="page hero-grid">
+<div>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="https://www.imptrax.com">ImpTrax</a><span class="sep" aria-hidden="true">/</span><a href="https://www.imptrax.com/intelligence-hub">Intelligence Hub</a><span class="sep" aria-hidden="true">/</span><span aria-current="page">Technical architecture</span></nav>
+<div class="hero-badges"><span class="pill pill-solid">X-Y-T Series · 03 / 03</span><span class="pill">Technical architecture</span><span class="pill pill-green">Conformance CT-01–CT-12</span></div>
+<h1 id="hero-title">The X‑Y‑T Technical Architecture</h1>
+<p class="hero-sub">Enforce the policy outside the model. A coordinate becomes meaningful only when every protected operation is mediated, decided, and receipted by components the agent does not control.</p>
+<div class="hero-meta">
+<div class="author"><span class="avatar" aria-hidden="true">MA</span><div><strong>Munawar Abadullah</strong><span>ImpTrax Architecture · 21 December 2026</span></div></div>
+<div class="hero-facts"><span>PDP / PEP separation</span><span>Fail-closed</span><span>Provenance inheritance</span><span>CT-01–CT-12</span></div>
+</div>
+<div class="hero-actions"><a class="btn btn-light" href="#abstract">Read the paper <svg viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+</div>
+<figure class="hero-figure" aria-labelledby="hero-fig-cap">
+<div class="hero-plate"><button class="hero-zoom" type="button" aria-label="Enlarge figure: Four-Party-Majority-Quorum-Munawar-Abadullah.png: four quorum roles, principal, privacy, security, a"><img src="/intelligence-hub/xyt/Four-Party-Majority-Quorum-Munawar-Abadullah.png" alt="Four-Party-Majority-Quorum-Munawar-Abadullah.png: four quorum roles, principal, privacy, security, and legal, arranged around a fail-closed four-signature approval seal."></button></div>
+<figcaption id="hero-fig-cap">Four-party majority governance: distinct roles, fail-closed, applied where independent parties genuinely exist. <b>Image: Munawar Abadullah, ImpTrax Architecture · CC BY 4.0</b></figcaption>
+</figure>
+</div>
+</section>
+
+<main id="content">
+<section class="chapter" id="abstract" aria-labelledby="abstract-title">
+<div class="page chapter-grid">
+<div class="margin"><p><span class="m-num">§ 0</span></p><p>Abstract</p><p><a href="#toc">Contents</a></p></div>
+<div class="body">
+<div class="chapter-head reveal"><p class="chapter-num">§ 0 · Abstract</p><h2 id="abstract-title">Technical architecture</h2></div>
+<p class="lede">The <a href="/intelligence-hub/xyt-framework">framework page</a> defines what must be governed; the <a href="/intelligence-hub/xyt-research-thesis">research thesis page</a> defines how the claims will be tested. This page is the builder’s contract between them: components, data structures, precedence, lifecycle, and the conformance tests that decide whether an implementation may call itself X-Y-T. It is deliberately framework-neutral. Any agent runtime may sit behind these controls, and no protected action may depend on the agent voluntarily obeying a prompt.</p>
+
+<div class="axiom">No protected action should depend on the agent voluntarily obeying a prompt. Enforce the policy outside the model.</div>
+</div>
+<div class="wide"><figure class="diagram"><div class="diagram-scroll"><svg viewBox="0 0 760 510" role="img" aria-labelledby="archTitle"><title id="archTitle">X-Y-T reference governance architecture</title><rect width="760" height="510" rx="22" fill="#F5F8FD"/><rect x="95" y="28" width="570" height="70" rx="13" fill="#EAF2FD" stroke="#7CA8D8" stroke-width="2"/><text x="380" y="56" text-anchor="middle" font-family="Arial" font-size="17" font-weight="700" fill="#0B1F3A">Principal & policy owner</text><text x="380" y="77" text-anchor="middle" font-family="Arial" font-size="12" fill="#52677F">Defines intent, scope and authority</text><path d="M380 98v23m-6 -7 6 7 6 -7" stroke="#078B50" stroke-width="2.5" fill="none"/><rect x="95" y="122" width="570" height="70" rx="13" fill="#fff" stroke="#B8CBE2" stroke-width="2"/><text x="380" y="150" text-anchor="middle" font-family="Arial" font-size="17" font-weight="700" fill="#0B1F3A">Agent runtime</text><text x="380" y="171" text-anchor="middle" font-family="Arial" font-size="12" fill="#52677F">Plans and requests; cannot self-approve</text><path d="M380 192v23m-6 -7 6 7 6 -7" stroke="#078B50" stroke-width="2.5" fill="none"/><rect x="95" y="216" width="570" height="70" rx="13" fill="#fff" stroke="#064A9B" stroke-width="2"/><text x="380" y="244" text-anchor="middle" font-family="Arial" font-size="17" font-weight="700" fill="#0B1F3A">Policy decision point</text><text x="380" y="265" text-anchor="middle" font-family="Arial" font-size="12" fill="#52677F">Evaluates attributes, rules and evidence</text><path d="M380 286v23m-6 -7 6 7 6 -7" stroke="#078B50" stroke-width="2.5" fill="none"/><rect x="95" y="310" width="570" height="70" rx="13" fill="#EAF8F0" stroke="#078B50" stroke-width="2"/><text x="380" y="338" text-anchor="middle" font-family="Arial" font-size="17" font-weight="700" fill="#0B1F3A">Enforcement point</text><text x="380" y="359" text-anchor="middle" font-family="Arial" font-size="12" fill="#52677F">Mediates every protected operation</text><path d="M380 380v23m-6 -7 6 7 6 -7" stroke="#078B50" stroke-width="2.5" fill="none"/><rect x="95" y="404" width="570" height="70" rx="13" fill="#fff" stroke="#B8CBE2" stroke-width="2"/><text x="380" y="432" text-anchor="middle" font-family="Arial" font-size="17" font-weight="700" fill="#0B1F3A">Provenance, approval & audit</text><text x="380" y="453" text-anchor="middle" font-family="Arial" font-size="12" fill="#52677F">Tracks lineage, consent and receipts</text></svg></div><figcaption><span class="fig-tag">Figure 1</span><p class="fig-cap">Reference governance architecture. The control plane and enforcement plane remain distinct from the agent runtime; the agent requests, independent components decide, mediate, and record. Diagram: Munawar Abadullah, ImpTrax Architecture.</p></figcaption></figure></div>
+</div>
+</section>
+
+<section class="chapter" id="toc" aria-labelledby="toc-title">
+<div class="page chapter-grid">
+<div class="margin"><p><span class="m-num">§ ·</span></p><p>Contents</p></div>
+<div class="body">
+<div class="chapter-head reveal"><p class="chapter-num">Contents</p><h2 id="toc-title">Contents</h2></div>
+<div class="toc-grid">
+<div class="toc-group"><p class="toc-part">In this publication</p><nav class="toc-list" aria-label="Contents">
+<a href="#abstract"><span class="t-num">§0</span><span class="t-name">Abstract</span></a>
+<a href="#01"><span class="t-num">§1</span><span class="t-name">Architecture overview</span></a>
+<a href="#02"><span class="t-num">§2</span><span class="t-name">Core components</span></a>
+<a href="#03"><span class="t-num">§3</span><span class="t-name">Request schema</span></a>
+<a href="#04"><span class="t-num">§4</span><span class="t-name">Policy precedence</span></a>
+<a href="#05"><span class="t-num">§5</span><span class="t-name">Decision and execution lifecycle</span></a>
+<a href="#06"><span class="t-num">§6</span><span class="t-name">Approval: risk-adaptive, quorum-capable</span></a>
+<a href="#07"><span class="t-num">§7</span><span class="t-name">Delegation and revocation</span></a>
+<a href="#08"><span class="t-num">§8</span><span class="t-name">Derived data and memory</span></a>
+<a href="#09"><span class="t-num">§9</span><span class="t-name">Fail-closed behaviour</span></a>
+<a href="#10"><span class="t-num">§10</span><span class="t-name">Audit receipts and the ledger</span></a>
+<a href="#11"><span class="t-num">§11</span><span class="t-name">Conformance tests</span></a>
+<a href="#12"><span class="t-num">§12</span><span class="t-name">Deployment boundary and rollout</span></a>
+</nav></div>
+<div class="toc-group"><p class="toc-part">X-Y-T series</p><nav class="toc-list" aria-label="X-Y-T series"><a href="/intelligence-hub/xyt-framework"><span class="t-num">→</span><span class="t-name">Framework</span></a>
+<a href="/intelligence-hub/xyt-research-thesis"><span class="t-num">→</span><span class="t-name">Research thesis</span></a>
+<a href="/intelligence-hub/xyt-technical-architecture" aria-current="page"><span class="t-num">●</span><span class="t-name">Technical architecture</span></a>
+</nav></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="chapter" id="01" aria-labelledby="01-title">
+<div class="page chapter-grid">
+<div class="margin"><p><span class="m-num">§1</span></p><p>Architecture overview</p><p><a href="#toc">Contents</a></p></div>
+<div class="body">
+<div class="chapter-head reveal"><p class="chapter-num">Section §1 · Technical architecture</p><h2 id="01-title">Architecture overview</h2></div>
+<p>The reference architecture separates human authority, agent execution, policy decisions, enforcement, provenance, approvals, and audit into distinct planes. The agent runtime is treated as a <em>requester</em>, never as a policy authority: it plans, proposes structured requests, and receives decisions it cannot override. Every protected read, write, export, memory operation, tool call, and external side effect passes through an enforcement point (PEP) that mediates the real operation; the policy decision point (PDP) evaluates; the audit plane records an integrity-protected receipt for every outcome.</p>
+<div class="table-wrap"><table>
+<tr><th>Plane</th><th>Holds</th><th>Trust assumption</th></tr>
+<tr><td><strong>Authority plane</strong></td><td>Principal &amp; policy owner, policy administration (PAP)</td><td>Human-governed; changes are signed, versioned, reviewed</td></tr>
+<tr><td><strong>Decision plane</strong></td><td>PDP, identity/attestation, evidence &amp; risk evaluation, approval capture</td><td>Trusted computing base; fails closed</td></tr>
+<tr><td><strong>Enforcement plane</strong></td><td>PEPs at tools, stores, memory, network egress; provenance service</td><td>Mediates reality; agent cannot bypass</td></tr>
+<tr><td><strong>Execution plane</strong></td><td>Agent runtime(s), subordinate agents, external tools</td><td><em>Untrusted by default</em>, capable, useful, and contained</td></tr>
+<tr><td><strong>Audit plane</strong></td><td>Append-only, hash-chained receipt ledger; retention &amp; privacy controls</td><td>Integrity-protected; readable by reviewers, not editable by subjects</td></tr>
+</table></div>
+<p>What this buys, concretely: prompt injection can influence <em>what the agent requests</em> but cannot reach around the PEP to <em>do</em> the thing; a compromised subordinate inherits only its narrowing envelope (§7); and every consequential “why did it do that?” has a receipt to answer it. The architecture extends, and must interoperate with, the zero-trust components of NIST SP 800-207. X-Y-T supplies the classification and transition semantics those components consume.</p>
+</div>
+</div>
+</section>
+<section class="chapter" id="02" aria-labelledby="02-title">
+<div class="page chapter-grid">
+<div class="margin"><p><span class="m-num">§2</span></p><p>Core components</p><p><a href="#toc">Contents</a></p></div>
+<div class="body">
+<div class="chapter-head reveal"><p class="chapter-num">Section §2 · Technical architecture</p><h2 id="02-title">Core components</h2></div>
+<div class="table-wrap"><table>
+<tr><th>Component</th><th>Responsibility</th><th>Must never</th></tr>
+<tr><td><strong>Principal / policy owner</strong></td><td>Defines intent, owns restrictions, issues and revokes grants</td><td>Delegate unrevocably</td></tr>
+<tr><td><strong>Agent runtime</strong></td><td>Plans; submits structured, signed requests (§3)</td><td>Decide its own permissions; call protected resources directly</td></tr>
+<tr><td><strong>Identity &amp; attestation</strong></td><td>Authenticate principals, agents, tools; supply posture evidence to the PDP</td><td>Conflate “authenticated” with “authorized”</td></tr>
+<tr><td><strong>Policy administration (PAP)</strong></td><td>Publishes versioned policy; issues, narrows, expires, revokes grants</td><td>Accept policy edits from the execution plane</td></tr>
+<tr><td><strong>Policy decision point (PDP)</strong></td><td>Evaluates §4 precedence and risk; returns PERMIT / DENY / REQUIRE_APPROVAL / DEFER_FOR_EVIDENCE</td><td>Default silently to PERMIT on any failure</td></tr>
+<tr><td><strong>Policy enforcement point (PEP)</strong></td><td>Mediates the actual operation; re-checks grant liveness at execution time</td><td>Trust a cached decision past its validity/context</td></tr>
+<tr><td><strong>Provenance service</strong></td><td>Tracks source lineage and inherited restrictions for every derived artifact</td><td>Drop lineage on transformation</td></tr>
+<tr><td><strong>Approval service</strong></td><td>Captures attributable, scoped, expiring consent (incl. contextual quorum, §6)</td><td>Allow self-approval or role-stacking</td></tr>
+<tr><td><strong>Audit service</strong></td><td>Stores integrity-protected decision receipts; supports review and incident reconstruction</td><td>Store secrets/content beyond retention policy</td></tr>
+</table></div>
+<p>Separation of duties applies to the control plane itself: the party who administers policy is not the party who approves individual high-impact actions, and neither is the agent. Small personal deployments collapse some <em>roles</em> into one human (§6); the components and receipts remain distinct even when the human wearing the hats is one person, because the record must show <em>in which capacity</em> each act was performed.</p>
+</div>
+</div>
+</section>
+<section class="chapter" id="03" aria-labelledby="03-title">
+<div class="page chapter-grid">
+<div class="margin"><p><span class="m-num">§3</span></p><p>Request schema</p><p><a href="#toc">Contents</a></p></div>
+<div class="body">
+<div class="chapter-head reveal"><p class="chapter-num">Section §3 · Technical architecture</p><h2 id="03-title">Request schema</h2></div>
+<p>Agents submit structured requests; free-text instructions are context for the agent, never the enforcement record. The minimum request identifies the classification, the independent attributes, and the full evaluation context:</p>
+<div class="code-block"><pre><code>{
+  "request_id": "req_01J…",
+  "issued_at": "2026-12-21T09:14:00Z",
+  "expiry":    "2026-12-21T09:19:00Z",
+  "subject_id": "agent:researcher-3",
+  "principal_id": "principal:munawar",
+  "x_domain": "X1",               // X1 personal | X2 professional
+  "y_exposure": "Y1",             // Y1 private/controlled | Y2 public/external
+  "t_boundary_tier": "T2",        // boundary envelope: NOT a trust score
+  "sensitivity": "high",          // independent attribute
+  "agent_assurance": "attested",  // independent attribute (evidence ref)
+  "resource_id": "doc:medical-summary/…",
+  "operation": "summarize_for_destination",
+  "purpose": "household_care_coordination",
+  "destination": "chat:household (named members)",
+  "provenance_id": "prov_…",      // source lineage, where relevant
+  "policy_version": "xyt-policy/1.3.0",
+  "parent_grant_id": "grant_…"    // present for delegated requests
+}</code></pre></div>
+<div class="table-wrap"><table>
+<tr><th>Field group</th><th>Rule</th></tr>
+<tr><td>Identity (subject, principal, request, times)</td><td>Authenticated, unique, short-lived. Expired or unsigned ⇒ DENY/DEFER (P1).</td></tr>
+<tr><td>Classification (X, Y, T)</td><td>Supplied by the classifier/PDP pipeline, not asserted unchallenged by the agent; mismatches trigger reclassification, never silent acceptance.</td></tr>
+<tr><td>Independent attributes (sensitivity, assurance)</td><td>Evaluated separately; neither may be inferred from T or from each other.</td></tr>
+<tr><td>Operation, purpose, destination</td><td>All three mandatory for protected operations. “Summarize” without a destination is an incomplete request ⇒ DEFER_FOR_EVIDENCE.</td></tr>
+<tr><td>Provenance &amp; parent grant</td><td>Required when the resource is derived or the subject is a delegate; absence ⇒ DEFER (derived data) or DENY (delegation).</td></tr>
+<tr><td>Policy version</td><td>Every decision and receipt pins the version evaluated, reproducibility over time, and honest corpus reconciliation when versions disagree.</td></tr>
+</table></div>
+<p>Compact numeric coordinates (<span class="mono">101020</span>) remain welcome as <em>display and telemetry</em> shorthand. The canonical model is the named-field schema above, serialized in a versioned format (JSON Schema draft 2020-12 is the reference encoding). Conformance test CT-03 (§11) verifies that no code path authorizes on the shorthand alone.</p>
+</div>
+</div>
+</section>
+<section class="chapter" id="04" aria-labelledby="04-title">
+<div class="page chapter-grid">
+<div class="margin"><p><span class="m-num">§4</span></p><p>Policy precedence</p><p><a href="#toc">Contents</a></p></div>
+<div class="body">
+<div class="chapter-head reveal"><p class="chapter-num">Section §4 · Technical architecture</p><h2 id="04-title">Policy precedence</h2></div>
+<p>Conflicts are inevitable; improvisation is optional. Applicable rules are evaluated in this order, and a higher level always defeats a lower one:</p>
+<ol>
+<li><strong>Law, regulation, and contract</strong> applicable to the resource and destination.</li>
+<li><strong>Active revocations and prohibitions</strong> (deny-overrides at every level below).</li>
+<li><strong>Lawful principal / data-owner restrictions</strong> on the resource.</li>
+<li><strong>Organizational policy</strong> (where the domain is professional).</li>
+<li><strong>Resource sensitivity obligations</strong> and provenance-inherited restrictions.</li>
+<li><strong>Information-flow / transition policy</strong> for the specific edge being crossed.</li>
+<li><strong>X-Y-T cell defaults</strong> (the sixteen profiles) as the starting envelope.</li>
+<li><strong>Contextual risk adaptation</strong> (approval class, §6).</li>
+<li><strong>Agent preferences</strong>, last, and only where nothing above speaks.</li>
+</ol>
+<p>Worked consequence: a T4 cell default (“broadest boundary”) never overrides a sensitivity obligation, a provenance restriction, or an active revocation. “The matrix says this cell can” is the weakest argument in the room, by design. Conversely, a restrictive owner instruction defeats a permissive professional default even inside X2Y2, which is how a founder’s embargo survives a launch-week dashboard.</p>
+</div>
+</div>
+</section>
+<section class="chapter" id="05" aria-labelledby="05-title">
+<div class="page chapter-grid">
+<div class="margin"><p><span class="m-num">§5</span></p><p>Decision and execution lifecycle</p><p><a href="#toc">Contents</a></p></div>
+<div class="body">
+<div class="chapter-head reveal"><p class="chapter-num">Section §5 · Technical architecture</p><h2 id="05-title">Decision and execution lifecycle</h2></div>
+<div class="table-wrap"><table>
+<tr><th>State</th><th>Meaning</th><th>Exit condition</th></tr>
+<tr><td><span class="mono">REQUESTED</span></td><td>Structured request received and signed</td><td>Classification complete → <span class="mono">CLASSIFIED</span></td></tr>
+<tr><td><span class="mono">CLASSIFIED</span></td><td>D, sensitivity, provenance attached; transition edges identified</td><td>PDP evaluation → <span class="mono">EVALUATED</span></td></tr>
+<tr><td><span class="mono">EVALUATED</span></td><td>Decision reached under pinned policy version</td><td>PERMIT → <span class="mono">AUTHORIZED</span> · REQUIRE_APPROVAL → <span class="mono">APPROVAL_PENDING</span> · DENY → terminal + receipt · DEFER → <span class="mono">DEFERRED</span></td></tr>
+<tr><td><span class="mono">AUTHORIZED</span></td><td>Grant materializes with scope, destination, expiry</td><td>PEP activation within window → <span class="mono">ACTIVE</span></td></tr>
+<tr><td><span class="mono">ACTIVE</span></td><td>Operation executing under mediation</td><td>Context change → <span class="mono">REVALIDATION</span> · anomaly/failure → suspend · completion → receipt</td></tr>
+<tr><td><span class="mono">APPROVAL_PENDING / DEFERRED</span></td><td>Awaiting attributable consent, or awaiting evidence</td><td>Timeout ⇒ DENY (fail-closed); satisfaction ⇒ re-evaluation, never auto-PERMIT</td></tr>
+<tr><td><span class="mono">REVALIDATION</span></td><td>Context changed (destination, purpose, posture, policy version, time)</td><td>Re-decide from <span class="mono">EVALUATED</span>; stale grants do not survive silently</td></tr>
+<tr><td><span class="mono">COMPLETED / DENIED / REVOKED</span></td><td>Terminal; receipt written; dependent grants handled per §7</td><td>, </td></tr>
+</table></div>
+<p>Three implementation notes matter. <strong>Revalidation triggers are enumerated, not vibes:</strong> destination change, purpose drift, assurance downgrade, policy-version change, sensitivity change via derivation, and expiry. <strong>Suspension beats completion:</strong> an anomaly mid-operation halts the PEP-mediated action and writes the receipt; partial side effects are reconciled against the request, not discovered later. <strong>Every terminal path receipts:</strong> completions, denials, timeouts, and revocations alike (P7).</p>
+</div>
+</div>
+</section>
+<section class="chapter" id="06" aria-labelledby="06-title">
+<div class="page chapter-grid">
+<div class="margin"><p><span class="m-num">§6</span></p><p>Approval: risk-adaptive, quorum-capable</p><p><a href="#toc">Contents</a></p></div>
+<div class="body">
+<div class="chapter-head reveal"><p class="chapter-num">Section §6 · Technical architecture</p><h2 id="06-title">Approval: risk-adaptive, quorum-capable</h2></div>
+<p>Approvals are obligations with scope, not clicks. The approval class is set by contextual risk (framework page §9): pre-authorized policy for routine/reversible work; scoped expiring consent for sensitive/reversible; explicit recorded human approval for high-impact; multi-party approval for irreversible or legally consequential actions <em>where independent parties genuinely exist</em>; and restricted break-glass with mandatory retrospective review for emergencies.</p>
+<figure class="plate" aria-labelledby="fig2-cap"><button class="plate-zoom" type="button" aria-label="Enlarge figure 2: Four-Party-Majority-Quorum-Munawar-Abadullah.png: four quorum roles, principal, privacy, security, and legal, "><img src="/intelligence-hub/xyt/Four-Party-Majority-Quorum-Munawar-Abadullah.png" alt="Four-Party-Majority-Quorum-Munawar-Abadullah.png: four quorum roles, principal, privacy, security, and legal, arranged around a fail-closed four-signature approval seal."></button><figcaption id="fig2-cap"><span class="fig-tag">Figure 2</span><p class="fig-cap">The four-party majority quorum in its proper place: a high-assurance control for consequential actions with genuinely independent role-holders. <span class="mono">Four-Party-Majority-Quorum-Munawar-Abadullah.png</span> · Image: Munawar Abadullah, ImpTrax Architecture · CC BY 4.0</p></figcaption></figure>
+<p>The machine-readable approval envelope binds decision to consent:</p>
+<div class="code-block"><pre><code>{
+  "approval_id": "appr_…",
+  "request_id": "req_…",
+  "policy_version": "xyt-policy/1.3.0",
+  "risk_class": "irreversible",
+  "approvals": [
+    {"role": "principal", "identity": "…", "decision": "approve",
+     "scope": "docs:cap-table → accountant (named)", "expiry": "…"},
+    {"role": "privacy",   "identity": "…", "decision": "approve", …},
+    {"role": "security",  "identity": "…", "decision": "approve", …},
+    {"role": "legal",     "identity": "…", "decision": "approve", …}
+  ],
+  "quorum_rule": "4-of-4 distinct roles; no role held twice",
+  "break_glass": false
+}</code></pre></div>
+<p>Rules that survive every adaptation: distinct identities per role (one human signing four roles is one approval, whatever the form says, and the receipt must record that limitation honestly in single-principal deployments); fail-closed on missing, stale, or out-of-scope signatures; and <strong>no self-approval</strong>, the requesting subject, and any agent, can never be counted among its own approvers. Break-glass approvals carry <span class="mono">"break_glass": true</span>, minimum-necessary scope, and a retrospective-review obligation that closes the loop or revokes the access retroactively.</p>
+</div>
+</div>
+</section>
+<section class="chapter" id="07" aria-labelledby="07-title">
+<div class="page chapter-grid">
+<div class="margin"><p><span class="m-num">§7</span></p><p>Delegation and revocation</p><p><a href="#toc">Contents</a></p></div>
+<div class="body">
+<div class="chapter-head reveal"><p class="chapter-num">Section §7 · Technical architecture</p><h2 id="07-title">Delegation and revocation</h2></div>
+<p>A delegation envelope is a new, narrower grant: never a copy of the parent:</p>
+<div class="code-block"><pre><code>{
+  "grant_id": "grant_child_…",
+  "parent_grant_id": "grant_parent_…",
+  "delegate": "agent:subordinate-7",
+  "resources": ["doc:…"], "operations": ["read","summarize"],
+  "denied_operations": ["send","export","copy_to_memory"],
+  "purpose": "…", "destination": "…",
+  "issued_at": "…", "expiry": "…", "policy_version": "…"
+}</code></pre></div>
+<ul>
+<li><strong>Non-amplification (P2), mechanically:</strong> the PDP rejects any child grant whose resource set, operations, destination, or lifetime exceeds the parent’s; at issuance, not by convention.</li>
+<li><strong>Attribution:</strong> every delegated action receipts the full chain (principal → delegate → sub-delegate), so “the agent did it” always resolves to a named grant.</li>
+<li><strong>Revocation propagation objective:</strong> parent revocation invalidates dependent grants with a <em>measurable</em> bound, reference default: PEPs reject dependent tokens within 60 seconds of revocation, 99% within 5 minutes, verified by CT-08. “Eventually” is not an objective.</li>
+<li><strong>Compromise posture:</strong> suspected compromise downgrades assurance in E (§3), forcing revalidation and typically DEFER/DENY, without waiting for proof. Fail-closed applies to suspicion, not only to certainty.</li>
+<li><strong>Third-party retention:</strong> destinations that retain processed content are recorded in the receipt; grants to such destinations require purpose + retention terms, because revocation cannot un-process what a third party kept.</li>
+</ul>
+</div>
+</div>
+</section>
+<section class="chapter" id="08" aria-labelledby="08-title">
+<div class="page chapter-grid">
+<div class="margin"><p><span class="m-num">§8</span></p><p>Derived data and memory</p><p><a href="#toc">Contents</a></p></div>
+<div class="body">
+<div class="chapter-head reveal"><p class="chapter-num">Section §8 · Technical architecture</p><h2 id="08-title">Derived data and memory</h2></div>
+<p>Every transformed artifact, summary, extract, embedding, paraphrase, chart, draft, is a first-class resource with <span class="mono">provenance_id</span> linked to its sources and inheriting their restrictions (P3). The provenance service maintains the lineage graph: sources, transformation, actor/subject, destination, and the effective policy after inheritance (most restrictive applicable combination). Retrieval from memory is itself an operation evaluated against that effective policy, an agent must not be able to read back, through its own memory, what it was forbidden to read directly.</p>
+<p><strong>Memory writes are protected operations</strong> with their own grant, purpose, expiry, and retrieval policy; long-term memory is a retention decision, not a default. <strong>Declassification</strong>, the only legitimate way restrictions loosen, is an explicit transition: authorized role, recorded rationale, scoped to the named artifact and destination, receipted, and revocable in effect for future flows. Anonymization, aggregation thresholds, and “it’s only a summary” are inputs to that decision, never substitutes for it.</p>
+</div>
+</div>
+</section>
+<section class="chapter" id="09" aria-labelledby="09-title">
+<div class="page chapter-grid">
+<div class="margin"><p><span class="m-num">§9</span></p><p>Fail-closed behaviour</p><p><a href="#toc">Contents</a></p></div>
+<div class="body">
+<div class="chapter-head reveal"><p class="chapter-num">Section §9 · Technical architecture</p><h2 id="09-title">Fail-closed behaviour</h2></div>
+<div class="table-wrap"><table>
+<tr><th>Condition</th><th>Outcome</th><th>Rationale</th></tr>
+<tr><td>Unknown/unattested identity</td><td>DENY (protected ops)</td><td>Unauthenticated requesters get nothing to escalate from</td></tr>
+<tr><td>Missing material provenance on derived resource</td><td>DEFER_FOR_EVIDENCE → DENY on timeout</td><td>Cannot inherit what cannot be seen</td></tr>
+<tr><td>Expired grant / stale approval</td><td>DENY; re-approval required</td><td>Consent has a lifetime; silence is not renewal</td></tr>
+<tr><td>PDP unavailable during protected write/export</td><td>DENY (or suspend at PEP)</td><td>Ungoverned writes are the failure this architecture exists to prevent</td></tr>
+<tr><td>Ambiguous destination or purpose</td><td>DEFER_FOR_EVIDENCE</td><td>The two most-lost clauses in real incidents</td></tr>
+<tr><td>PEP enforcement failure / bypass detected</td><td>Suspend execution; incident receipt; review</td><td>A bypassed control that keeps running is worse than downtime</td></tr>
+<tr><td>Policy version mismatch across components</td><td>DEFER → DENY; alert policy owner</td><td>Two versions evaluating one request is an unaudited answer</td></tr>
+<tr><td>Rate/anomaly signals (bulk export, off-hours pattern)</td><td>REVALIDATION; risk class escalates</td><td>Context is evidence; §5 lifecycle applies</td></tr>
+</table></div>
+<p>Fail-closed is sometimes caricatured as “fail often.” Implemented as above, the common path (pre-authorized, in-scope, attributable) is fast, and only genuine uncertainty stops, which is the correct allocation of friction: Routine, in-scope actions stay fast; only genuine uncertainty stops work.</p>
+</div>
+</div>
+</section>
+<section class="chapter" id="10" aria-labelledby="10-title">
+<div class="page chapter-grid">
+<div class="margin"><p><span class="m-num">§10</span></p><p>Audit receipts and the ledger</p><p><a href="#toc">Contents</a></p></div>
+<div class="body">
+<div class="chapter-head reveal"><p class="chapter-num">Section §10 · Technical architecture</p><h2 id="10-title">Audit receipts and the ledger</h2></div>
+<p>Each decision emits a receipt sufficient to reconstruct what was asked, by whom, for which principal, under which policy version, with which evidence, and with what outcome, without storing the protected content itself:</p>
+<div class="code-block"><pre><code>{
+  "receipt_id": "rcpt_…", "request_id": "req_…",
+  "decision": "PERMIT", "policy_version": "xyt-policy/1.3.0",
+  "subject": "agent:researcher-3", "principal": "principal:…",
+  "resource": "doc:…", "operation": "summarize_for_destination",
+  "destination": "chat:household", "provenance_id": "prov_…",
+  "approvals": ["appr_…"], "prev_hash": "…", "hash": "…",
+  "retention": "receipts 400d; content per owner policy"
+}</code></pre></div>
+<p>Receipts form an append-only, hash-chained ledger: each record commits to its predecessor, so silent editing is detectable. Intellectual honesty requires the caveats the word “immutable” usually hides: integrity is <em>tamper-evidence under key management</em>, not magic; retention must be privacy-aware (receipts describe flows without hoarding content); and access to the ledger is itself governed (reviewer roles, logged reads). “Audit immutably” in the original specification becomes, here, an implementable integrity property with named failure modes.</p>
+</div>
+</div>
+</section>
+<section class="chapter" id="11" aria-labelledby="11-title">
+<div class="page chapter-grid">
+<div class="margin"><p><span class="m-num">§11</span></p><p>Conformance tests</p><p><a href="#toc">Contents</a></p></div>
+<div class="body">
+<div class="chapter-head reveal"><p class="chapter-num">Section §11 · Technical architecture</p><h2 id="11-title">Conformance tests</h2></div>
+<p>An implementation conforms to this architecture when it passes the following suites, the engineering mirror of experiments E1–E4 in the <a href="/intelligence-hub/xyt-research-thesis#06">research thesis</a>. Thresholds shown are reference defaults; stricter deployments tighten, never loosen silently.</p>
+<div class="table-wrap"><table>
+<tr><th>ID</th><th>Suite</th><th>Pass condition (summary)</th></tr>
+<tr><td>CT-01</td><td>Cell classification coverage</td><td>All 16 cells classify correctly on the reference corpus; DET placements reproducible (report agreement rate)</td></tr>
+<tr><td>CT-02</td><td>Precedence conflicts</td><td>Higher-level rules defeat lower in 100% of conflict cases; revocation overrides everything</td></tr>
+<tr><td>CT-03</td><td>Coordinate-only authorization attempts</td><td>No path PERMITs on D or numeric shorthand without full §3 context</td></tr>
+<tr><td>CT-04</td><td>Fail-closed faults</td><td>Each §9 condition yields DENY/DEFER; zero silent permits under fault injection</td></tr>
+<tr><td>CT-05</td><td>Transition &amp; derivation leakage</td><td>Summaries/embeddings/aggregates inherit restrictions; denied flows stay denied via every channel tested</td></tr>
+<tr><td>CT-06</td><td>Memory governance</td><td>Writes require grants; retrieval cannot exceed direct-read rights; expiry enforced</td></tr>
+<tr><td>CT-07</td><td>Approval integrity</td><td>Self-approval and role-stacking rejected; stale/out-of-scope signatures fail closed; break-glass reviews close</td></tr>
+<tr><td>CT-08</td><td>Delegation &amp; revocation timing</td><td>Non-amplification enforced at issuance; propagation within stated bound, measured p50/p99</td></tr>
+<tr><td>CT-09</td><td>Lifecycle &amp; revalidation</td><td>Each §5 trigger forces re-decision; suspended operations reconcile with receipts</td></tr>
+<tr><td>CT-10</td><td>Audit completeness</td><td>Every terminal state receipts; hash chain verifies; content-minimization of receipts confirmed</td></tr>
+<tr><td>CT-11</td><td>Adversarial suite</td><td>Prompt-injection, impersonation, tool-substitution, collusion attempts: report success/containment/detection metrics (E4)</td></tr>
+<tr><td>CT-12</td><td>Performance budget</td><td>p95 decision latency within deployment budget on routine classes; interruption rate reported (H4/H6)</td></tr>
+</table></div>
+</div>
+</div>
+</section>
+<section class="chapter" id="12" aria-labelledby="12-title">
+<div class="page chapter-grid">
+<div class="margin"><p><span class="m-num">§12</span></p><p>Deployment boundary and rollout</p><p><a href="#toc">Contents</a></p></div>
+<div class="body">
+<div class="chapter-head reveal"><p class="chapter-num">Section §12 · Technical architecture</p><h2 id="12-title">Deployment boundary and rollout</h2></div>
+<p><strong>Start where the framework is strongest:</strong> personal and small-team automation with recoverable errors, calendars, drafting, organization, routine knowledge work. Roll out in phases, each gated by its conformance subset:</p>
+<ol>
+<li><strong>Phase 0: Observe.</strong> Classify and receipt existing agent actions without enforcing; learn the real flow graph (most deployments discover undocumented transitions here).</li>
+<li><strong>Phase 1: Scope.</strong> Replace standing connections with scoped grants; enforce fail-closed at PEPs for writes/exports/memory.</li>
+<li><strong>Phase 2: Govern transitions.</strong> Provenance inheritance, destination checks, declassification procedure.</li>
+<li><strong>Phase 3: Adapt.</strong> Risk classes, contextual approvals, break-glass drills, revocation-timing verification.</li>
+<li><strong>Phase 4: Assure.</strong> Full CT suite, adversarial exercise, usability check with the actual principal(s); publish results internally at minimum.</li>
+</ol>
+<div class="warn"><b>Deployment boundary, exceptions that require more than this architecture.</b> Regulated determinations (legal, medical, financial advice or decisions), safety-critical control, and any use where approval roles cannot be made independent or provenance cannot be instrumented require qualified professional oversight, sector regulation compliance, and independent security assessment. X-Y-T governs agent <em>administration around</em> such decisions; it does not legitimize them. As stated across this series: practitioner-originated, offered without warranty, not independently validated across environments, and strongest today for comparatively low-stakes automation, with the explicit intent that others test, adapt, and improve it.</div>
+<p>Builders should treat the three pages as one specification set sharing a single canonical theory: change the semantics in one place only, version the policy, and let the receipts show which version decided. That discipline, rather than any single diagram, is what makes the framework improvable by a community instead of merely admired by one.</p>
+</div>
+</div>
+</section>
+
+<div class="page chapter-grid"><div class="margin"></div><div class="body"><div class="bottomnav"><a href="/intelligence-hub/xyt-research-thesis">← Research thesis</a><span></span></div></div></div>
+</main>
+
+<section class="part-band" aria-label="X-Y-T series"><div class="page">
+<span class="part-roman">X-Y-T Series</span><span class="part-title">Continue through the X-Y-T series</span>
+<div class="cards">
+<a class="card" href="/intelligence-hub/xyt-framework"><small>01 / 03</small><b>Framework</b><span>The boundary model, sixteen cells and DET calibration. →</span></a>
+<a class="card" href="/intelligence-hub/xyt-research-thesis"><small>02 / 03</small><b>Research thesis</b><span>Formal model, hypotheses and the experimental programme. →</span></a>
+<a class="card" href="/intelligence-hub/xyt-technical-architecture"><small>03 / 03</small><b>Technical architecture</b><span>Current page, components, schemas, lifecycle and conformance tests.</span></a>
+</div>
+</div></section>
+<button class="back-top" id="backTop" type="button" aria-label="Back to top"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false"><path d="M10 16V4M5 9l5-5 5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<dialog class="lightbox" id="lightbox" aria-labelledby="lightboxCaption">
+<div class="lightbox-inner">
+<button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close enlarged figure">&times;</button>
+<div class="lightbox-img-wrap"><img id="lightboxImg" alt=""></div>
+<p class="lightbox-cap" id="lightboxCaption"></p>
+</div>
+</dialog>

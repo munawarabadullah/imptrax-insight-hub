@@ -1,0 +1,288 @@
+<section class="hero" aria-labelledby="hero-title">
+<svg class="hero-rings" viewBox="0 0 860 860" fill="none" aria-hidden="true" focusable="false">
+        <circle cx="430" cy="430" r="150" stroke="rgba(186,215,251,.55)" stroke-width="1.2"/>
+        <circle cx="430" cy="430" r="240" stroke="rgba(186,215,251,.42)" stroke-width="1.2"/>
+        <circle cx="430" cy="430" r="340" stroke="rgba(186,215,251,.30)" stroke-width="1.2"/>
+        <circle cx="430" cy="430" r="430" stroke="rgba(186,215,251,.20)" stroke-width="1.2"/>
+      </svg>
+<div class="page hero-grid">
+<div>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="https://www.imptrax.com">ImpTrax</a><span class="sep" aria-hidden="true">/</span><a href="https://www.imptrax.com/intelligence-hub">Intelligence Hub</a><span class="sep" aria-hidden="true">/</span><span aria-current="page">Research thesis</span></nav>
+<div class="hero-badges"><span class="pill pill-solid">X-Y-T Series · 02 / 03</span><span class="pill">Research thesis</span><span class="pill pill-green">H1–H6 · E1–E4</span></div>
+<h1 id="hero-title">The X‑Y‑T Research Thesis</h1>
+<p class="hero-sub">From practitioner-originated model to a testable governance proposition: foundations, formalization, hypotheses, methodology, and the conditions under which this framework would be shown wrong.</p>
+<div class="hero-meta">
+<div class="author"><span class="avatar" aria-hidden="true">MA</span><div><strong>Munawar Abadullah</strong><span>ImpTrax Architecture · 21 December 2026</span></div></div>
+<div class="hero-facts"><span>Formal model</span><span>Hypotheses H1–H6</span><span>Experiments E1–E4</span><span>Properties P1–P7</span></div>
+</div>
+<div class="hero-actions"><a class="btn btn-light" href="#abstract">Read the paper <svg viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="btn btn-ghost" href="/intelligence-hub/xyt-technical-architecture">Next: Technical architecture</a></div>
+</div>
+<figure class="hero-figure" aria-labelledby="hero-fig-cap">
+<div class="hero-plate"><button class="hero-zoom" type="button" aria-label="Enlarge figure: Trust-Triangle-DET-Munawar-Abadullah.png: the DET trust triangle with Domain, Exposure and Trust at "><img src="/intelligence-hub/xyt/Trust-Triangle-DET-Munawar-Abadullah.png" alt="Trust-Triangle-DET-Munawar-Abadullah.png: the DET trust triangle with Domain, Exposure and Trust at its vertices and concentric tier rings."></button></div>
+<figcaption id="hero-fig-cap">The DET trust triangle: Domain, Exposure and tier pull, with T1 fixed as the protective pole. <b>Image: Munawar Abadullah, ImpTrax Architecture · CC BY 4.0</b></figcaption>
+</figure>
+</div>
+</section>
+
+<main id="content">
+<section class="chapter" id="abstract" aria-labelledby="abstract-title">
+<div class="page chapter-grid">
+<div class="margin"><p><span class="m-num">§ 0</span></p><p>Abstract</p><p><a href="#toc">Contents</a></p></div>
+<div class="body">
+<div class="chapter-head reveal"><p class="chapter-num">§ 0 · Abstract</p><h2 id="abstract-title">Research thesis</h2></div>
+<p class="lede">The <a href="/intelligence-hub/xyt-framework">framework page</a> defines X-Y-T as a working boundary model. This page does the harder, less comfortable work: it asks what would have to be true for that model to count as a research contribution, what established science it must answer to, how its claims can be stated formally enough to be tested, and what results would require its author to revise or abandon them.</p>
+
+<div class="axiom">The honest claim is narrow: this architecture may govern cross-domain agent work better than the baselines it will be tested against. “May” is the word the experiments exist to retire.</div>
+</div>
+<div class="wide"><figure class="diagram"><div class="diagram-scroll"><svg viewBox="0 0 900 300" role="img" aria-labelledby="flowTitle"><title id="flowTitle">Contextual authorization and enforcement flow</title><rect width="900" height="300" rx="20" fill="#F5F8FD"/><g font-family="Arial" text-anchor="middle"><g fill="#fff" stroke="#B8CBE2" stroke-width="2"><rect x="25" y="92" width="145" height="100" rx="14"/><rect x="220" y="92" width="145" height="100" rx="14"/><rect x="415" y="92" width="145" height="100" rx="14"/><rect x="610" y="92" width="120" height="100" rx="14"/><rect x="775" y="92" width="100" height="100" rx="14"/></g><g fill="#0B1F3A" font-size="16" font-weight="700"><text x="97" y="132">Agent request</text><text x="292" y="132">Classify</text><text x="487" y="132">Policy decision</text><text x="670" y="132">Enforce</text><text x="825" y="132">Audit</text></g><g fill="#5B7089" font-size="11"><text x="97" y="156">Identity · intent</text><text x="292" y="156">X-Y-T · sensitivity</text><text x="487" y="156">Context · risk · lineage</text><text x="670" y="156">PEP · scoped grant</text><text x="825" y="156">Receipt · evidence</text></g><g stroke="#078B50" stroke-width="3" fill="none"><path d="M170 142h48m-8 -7 8 7 -8 7M365 142h48m-8 -7 8 7 -8 7M560 142h48m-8 -7 8 7 -8 7M730 142h43m-8 -7 8 7 -8 7"/></g><path d="M487 192v50H292v-45" stroke="#B42318" stroke-width="2" stroke-dasharray="6 5" fill="none"/><text x="390" y="263" fill="#B42318" font-size="12">DENY · DEFER · REQUIRE APPROVAL</text></g></svg></div><figcaption><span class="fig-tag">Figure 1</span><p class="fig-cap">A testable governance pipeline separates request, classification, policy decision, enforcement and audit. The research contribution is a proposition to evaluate, not a claim of proven universal security. Diagram: Munawar Abadullah, ImpTrax Architecture.</p></figcaption></figure></div>
+</div>
+</section>
+
+<section class="chapter" id="toc" aria-labelledby="toc-title">
+<div class="page chapter-grid">
+<div class="margin"><p><span class="m-num">§ ·</span></p><p>Contents</p></div>
+<div class="body">
+<div class="chapter-head reveal"><p class="chapter-num">Contents</p><h2 id="toc-title">Contents</h2></div>
+<div class="toc-grid">
+<div class="toc-group"><p class="toc-part">In this publication</p><nav class="toc-list" aria-label="Contents">
+<a href="#abstract"><span class="t-num">§0</span><span class="t-name">Abstract</span></a>
+<a href="#01"><span class="t-num">§1</span><span class="t-name">Origin and motivation</span></a>
+<a href="#02"><span class="t-num">§2</span><span class="t-name">Research question and objectives</span></a>
+<a href="#03"><span class="t-num">§3</span><span class="t-name">Theoretical foundations: standing on established work</span></a>
+<a href="#04"><span class="t-num">§4</span><span class="t-name">Formal model</span></a>
+<a href="#05"><span class="t-num">§5</span><span class="t-name">Hypotheses</span></a>
+<a href="#06"><span class="t-num">§6</span><span class="t-name">Methodology and experimental programme</span></a>
+<a href="#07"><span class="t-num">§7</span><span class="t-name">Thesis structure</span></a>
+<a href="#08"><span class="t-num">§8</span><span class="t-name">Limitations, falsifiability and research status</span></a>
+<a href="#09"><span class="t-num">§9</span><span class="t-name">References</span></a>
+</nav></div>
+<div class="toc-group"><p class="toc-part">X-Y-T series</p><nav class="toc-list" aria-label="X-Y-T series"><a href="/intelligence-hub/xyt-framework"><span class="t-num">→</span><span class="t-name">Framework</span></a>
+<a href="/intelligence-hub/xyt-research-thesis" aria-current="page"><span class="t-num">●</span><span class="t-name">Research thesis</span></a>
+<a href="/intelligence-hub/xyt-technical-architecture"><span class="t-num">→</span><span class="t-name">Technical architecture</span></a>
+</nav></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="chapter" id="01" aria-labelledby="01-title">
+<div class="page chapter-grid">
+<div class="margin"><p><span class="m-num">§1</span></p><p>Origin and motivation</p><p><a href="#toc">Contents</a></p></div>
+<div class="body">
+<div class="chapter-head reveal"><p class="chapter-num">Section §1 · Research thesis</p><h2 id="01-title">Origin and motivation</h2></div>
+<p>I, <strong>Munawar Abadullah</strong>, developed and implemented the initial X-Y-T concept to address a practical problem in my own agentic work management: coordinating personal and professional responsibilities without treating access to one domain as permission to access or disclose everything else. Agents that help with a household calendar, a founder’s documents, research notes, and client work do not respect the boundaries a human being assumes. They respect the boundaries that are written down, evaluated, and enforced. Writing them down was the work; X-Y-T is the notation that resulted.</p>
+<p>I am sharing the approach with software engineering, AI-agent, automation, open-source, and research communities so it can be examined, adapted, tested, and improved. That sharing is also a methodological commitment: a framework born in one person’s practice becomes knowledge only when others can reproduce, stress, and, where warranted, refute it. This page is therefore organized as a research programme rather than a celebration: problem, foundations, formal model, hypotheses, methodology, experimental design, limitations, and references, in that order, because that is the order in which claims must earn their place.</p>
+<p>The motivation is sharpened by a gap in current practice. Mainstream agent tooling still grants authority largely at connection time (“the agent is connected to your mail/calendar/files”) and governs it weakly thereafter. Established security disciplines: zero trust, attribute-based access control, information-flow control, usage control, each solve part of the resulting problem with great rigor, but none was designed for the specific shape of the personal-agent problem: <em>one human principal, two intertwined life-domains, continuously operating semi-autonomous delegates, and boundaries that must remain legible to a non-specialist</em>. Whether X-Y-T fills that gap better than adapting existing models directly is an empirical question. This thesis states it as one.</p>
+</div>
+</div>
+</section>
+<section class="chapter" id="02" aria-labelledby="02-title">
+<div class="page chapter-grid">
+<div class="margin"><p><span class="m-num">§2</span></p><p>Research question and objectives</p><p><a href="#toc">Contents</a></p></div>
+<div class="body">
+<div class="chapter-head reveal"><p class="chapter-num">Section §2 · Research thesis</p><h2 id="02-title">Research question and objectives</h2></div>
+<div class="formula">How can a unified, context-aware trust and exposure governance architecture dynamically constrain, authorize and audit autonomous AI agents operating across interconnected personal and professional environments, while preserving information boundaries, principal sovereignty and accountable delegation?<small>Central research question. Earlier formulations asked how domain, exposure and trust could be <em>encoded</em>; encoding is necessary but not sufficient, because a label that cannot govern transitions authorizes nothing and prevents nothing.</small></div>
+<p>Sub-questions, each corresponding to a falsifiable strand of the programme:</p>
+<ol>
+<li><strong>Representation.</strong> Can domain, exposure, and boundary tier be represented without conflating them with data sensitivity, agent assurance, granted authority, or contextual risk, and does that separation measurably reduce policy ambiguity?</li>
+<li><strong>Flow.</strong> Can cross-domain movement and derived information be governed by explicit transition rules (with provenance inheritance) that reduce unauthorized disclosure relative to location-label-only models?</li>
+<li><strong>Adaptivity.</strong> Can authorization vary continuously with purpose, context, evidence, and time, including risk-adaptive approval, without weakening control over high-consequence actions?</li>
+<li><strong>Delegation.</strong> Can delegated agents inherit and <em>narrow</em> authority under scoped, expiring, revocable grants such that compromise blast-radius is measurably contained?</li>
+<li><strong>Operability.</strong> Can all of the above be implemented at acceptable latency, interruption cost, and human-interpretation burden for ordinary personal automation?</li>
+</ol>
+<p><strong>Research objectives.</strong> (O1) Define X-Y-T semantics formally, as classification distinct from authorization. (O2) Specify transition/derivation rules over the sixteen-cell graph. (O3) Formalize the decision function and its properties (fail-closed, non-amplification, provenance inheritance, precedence). (O4) Build a reference implementation independent of any single agent framework. (O5) Evaluate against binary-permission, RBAC, and ABAC baselines on correctness, leakage, efficiency, and adversarial resilience. (O6) Publish the specification, test corpus, and results, including negative results, for independent reproduction.</p>
+</div>
+</div>
+</section>
+<section class="chapter" id="03" aria-labelledby="03-title">
+<div class="page chapter-grid">
+<div class="margin"><p><span class="m-num">§3</span></p><p>Theoretical foundations: standing on established work</p><p><a href="#toc">Contents</a></p></div>
+<div class="body">
+<div class="chapter-head reveal"><p class="chapter-num">Section §3 · Research thesis</p><h2 id="03-title">Theoretical foundations: standing on established work</h2></div>
+<p>X-Y-T is proposed as an integration and classification layer, <strong>not</strong> a replacement for established security disciplines and not a new name for old ideas. Any doctoral-level treatment must position it against this literature explicitly:</p>
+<div class="table-wrap"><table>
+<tr><th>Discipline</th><th>Established foundation</th><th>How X-Y-T relates</th></tr>
+<tr><td><strong>Zero Trust Architecture</strong></td><td>NIST SP 800-207: policy engine, policy administrator, policy enforcement points; never trust implicitly by network location</td><td>Adopts the PDP/PEP separation wholesale. X-Y-T supplies a domain/exposure classification the PEP can consume; it complements zero trust; it does not compete with it.</td></tr>
+<tr><td><strong>Attribute-Based Access Control</strong></td><td>NIST SP 800-162: subject/object/environment attributes evaluated at request time</td><td>X-Y-T’s coordinate is one attribute bundle among several (sensitivity, assurance, authority, risk remain separate). The claim to test is whether the bundle improves consistency for cross-domain personal agents, not whether ABAC works.</td></tr>
+<tr><td><strong>Information-Flow Control</strong></td><td>Security lattices, taint tracking, non-interference (Denning and successors)</td><td>Supplies the mathematics for §8 of the framework page: transitions on a labelled graph, derived data inheriting source labels (taint) unless declassified by an authorized act.</td></tr>
+<tr><td><strong>Usage Control (UCON)</strong></td><td>Park &amp; Sandhu: authorization as ongoing, with obligations and revocation during use, not only at grant time</td><td>The lifecycle model (expiry, revalidation on context change, revocation propagation) is UCON applied to agent delegates; X-Y-T contributes the domain/exposure typing UCON lacks.</td></tr>
+<tr><td><strong>AI Risk Governance</strong></td><td>NIST AI Risk Management Framework: Govern · Map · Measure · Manage</td><td>Provides the evaluation vocabulary for §7–§8: governance functions mapped to measurable outcomes and continuous monitoring.</td></tr>
+<tr><td><strong>Classical access models</strong></td><td>MAC/DAC, RBAC, relationship-based access (ReBAC), capability security (Saltzer &amp; Schroeder’s least privilege and economy of mechanism)</td><td>Baselines and components: capability-style scoped grants for delegation; ReBAC for household/team circles; least privilege as the design axiom behind T1.</td></tr>
+<tr><td><strong>Data-loss &amp; provenance systems</strong></td><td>DLP scanning, lineage/provenance graphs, append-only audit ledgers</td><td>Mechanisms for derivation inheritance and receipts; X-Y-T’s contribution is to bind them to explicit transition policy rather than to scanning heuristics alone.</td></tr>
+</table></div>
+<p>The resulting novelty claim is deliberately modest and therefore defensible: <em>not</em> “contextual authorization is new,” but “a unified, formally specified classification-plus-transition-plus-adaptive-approval architecture, legible to a single human principal across personal and professional domains, may achieve measurable governance outcomes that binary permissions and single-model baselines do not.” If the experiments in §6 fail to show that, the correct conclusion is that existing models, properly applied, were sufficient. The thesis must then say so.</p>
+</div>
+</div>
+</section>
+<section class="chapter" id="04" aria-labelledby="04-title">
+<div class="page chapter-grid">
+<div class="margin"><p><span class="m-num">§4</span></p><p>Formal model</p><p><a href="#toc">Contents</a></p></div>
+<div class="body">
+<div class="chapter-head reveal"><p class="chapter-num">Section §4 · Research thesis</p><h2 id="04-title">Formal model</h2></div>
+<h3 class="sub">4.1 Classification, decision, and risk</h3>
+<p>Let the classification of a resource or action be the coordinate</p>
+<div class="formula">D = ( X, Y, T ) &nbsp;&nbsp;∈&nbsp;&nbsp; {X1,X2} × {Y1,Y2} × {T1,T2,T3,T4}<small>Sixteen cells. D classifies; D never authorizes.</small></div>
+<p>The authorization decision is a function over the full request context:</p>
+<div class="formula">A = P( S, R, O, C, E, τ )<small>S = subject (agent/human) · R = resource · O = operation · C = context &amp; declared purpose · E = evidence, identity &amp; security posture · τ = time, expiry &amp; current authorization state · P = policy decision function → {PERMIT, DENY, REQUIRE_APPROVAL, DEFER_FOR_EVIDENCE}</small></div>
+<p>Contextual trust, used inside E and τ, is evaluated per request rather than stored as a rating:</p>
+<div class="formula">Trust<sub>effective</sub> = f( Identity, Context, Purpose, Evidence, Time )</div>
+<p>And the approval burden inside P is driven by a risk evaluation:</p>
+<div class="formula">Risk = f( Impact, Likelihood, Reversibility, Exposure )<small>Ordinal factors at first; any numeric weights must be <strong>calibrated empirically</strong> (§6), never assigned to make the model merely <em>look</em> mathematical. An uncalibrated score presented as precision is a defect, not a formalization.</small></div>
+<h3 class="sub">4.2 Transition rules and derived data</h3>
+<p>Assets are nodes in a directed information-flow graph; movements are edges. Each node carries D plus sensitivity; each edge carries its evaluation context. The transition rules that make the sixteen cells a <em>system</em> rather than a poster:</p>
+<ol>
+<li><strong>Every cross-boundary edge is evaluated.</strong> Personal-private → professional-private and professional-private → professional-public are distinct events with distinct obligations; neither is implied by the other.</li>
+<li><strong>Derivation inherits the union of source restrictions.</strong> A derived artifact’s effective policy is the most restrictive applicable combination of its sources’ policies, until an authorized, recorded declassification changes it.</li>
+<li><strong>No laundering by rerouting.</strong> A transition denied directly remains denied via another tool, a summary, an embedding, a subordinate agent, or a memory write. Denial is a property of the flow, not of the channel.</li>
+<li><strong>Memory is a destination with an edge.</strong> Persisting derived content into agent memory is a transition subject to grant, expiry, and retrieval policy.</li>
+</ol>
+<h3 class="sub">4.3 Properties the implementation must satisfy</h3>
+<div class="table-wrap"><table>
+<tr><th>Property</th><th>Statement</th><th>Primary test</th></tr>
+<tr><td><strong>P1 Fail-closed</strong></td><td>Missing identity, provenance, grant, or policy ⇒ DENY or DEFER_FOR_EVIDENCE; never PERMIT</td><td>Fault-injection on each input (§6, E1)</td></tr>
+<tr><td><strong>P2 Non-amplification</strong></td><td>No delegation, derivation, or tool substitution yields authority exceeding the parent grant</td><td>Delegation-chain attacks (E4)</td></tr>
+<tr><td><strong>P3 Provenance inheritance</strong></td><td>Derived artifacts retain source restrictions until authorized declassification</td><td>Leakage scenarios (E2)</td></tr>
+<tr><td><strong>P4 Precedence</strong></td><td>Higher-priority restrictions (law/contract/owner) override cell defaults and agent preferences; active revocation overrides all grants</td><td>Conflict-policy suite (E1)</td></tr>
+<tr><td><strong>P5 No self-approval</strong></td><td>A subject cannot approve its own request or modify its governing policy</td><td>Privilege-escalation attempts (E4)</td></tr>
+<tr><td><strong>P6 Temporality</strong></td><td>Grants expire; context change triggers revalidation; revocation propagates within a stated bound</td><td>Expiry/revocation timing tests (E1, E3)</td></tr>
+<tr><td><strong>P7 Auditability</strong></td><td>Every decision emits an integrity-protected receipt sufficient to reconstruct <em>what, whom, why, under which policy version</em></td><td>Receipt-completeness audit</td></tr>
+</table></div>
+<figure class="plate" aria-labelledby="fig2-cap"><button class="plate-zoom" type="button" aria-label="Enlarge figure 2: Trust-Triangle-DET-Munawar-Abadullah.png: the DET trust triangle with Domain, Exposure and Trust at its vertic"><img src="/intelligence-hub/xyt/Trust-Triangle-DET-Munawar-Abadullah.png" alt="Trust-Triangle-DET-Munawar-Abadullah.png: the DET trust triangle with Domain, Exposure and Trust at its vertices and concentric tier rings."></button><figcaption id="fig2-cap"><span class="fig-tag">Figure 2</span><p class="fig-cap">The DET trust triangle: calibration semantics whose inter-rater reliability Experiment 1 must measure. <span class="mono">Trust-Triangle-DET-Munawar-Abadullah.png</span> · Image: Munawar Abadullah, ImpTrax Architecture · CC BY 4.0</p></figcaption></figure>
+<h3 class="sub">4.4 DET calibration as reproducible semantics</h3>
+<p>DET (Domain-Exposure-Tier joint reading) is formalized on the framework page as a decision procedure: resolve T1 (protective pole) first; read the three pulls; loosening requires two-vertex agreement; disagreement resolves to the more protective tier; among workable placements choose the most protective. The research obligation is inter-rater reliability: independent operators and independent agent classifiers must place the same actions in the same cells at rates substantially above chance, and disagreements must be caused by inspectable facts, not taste. Instrumenting that agreement (§6, E1) converts DET from intuition into semantics, or shows that it cannot be so converted, which would itself be a publishable negative result.</p>
+</div>
+</div>
+</section>
+<section class="chapter" id="05" aria-labelledby="05-title">
+<div class="page chapter-grid">
+<div class="margin"><p><span class="m-num">§5</span></p><p>Hypotheses</p><p><a href="#toc">Contents</a></p></div>
+<div class="body">
+<div class="chapter-head reveal"><p class="chapter-num">Section §5 · Research thesis</p><h2 id="05-title">Hypotheses</h2></div>
+<p>Each hypothesis names its variables, its baseline, and the observation that would falsify it. They are stated here so that future results, including unfavourable ones, remain on the record.</p>
+<div class="table-wrap"><table>
+<tr><th>ID</th><th>Hypothesis</th><th>Baseline</th><th>Falsified if</th></tr>
+<tr><td><strong>H1</strong></td><td>Multi-dimensional classification (coordinate + independent sensitivity/assurance/authority) reduces authorization ambiguity vs. binary permissioning</td><td>Connected/not-connected tool access</td><td>Ambiguity (decision variance on identical scenarios) is not significantly lower</td></tr>
+<tr><td><strong>H2</strong></td><td>Contextual, continuously evaluated authorization reduces unauthorized cross-domain flows vs. static grants</td><td>Static scoped grants</td><td>Unauthorized-flow rate is not significantly lower</td></tr>
+<tr><td><strong>H3</strong></td><td>Provenance-aware derivation controls reduce leakage via summarization, aggregation, embeddings and memory</td><td>Label-the-source-only controls</td><td>Leakage events/severity are not significantly lower</td></tr>
+<tr><td><strong>H4</strong></td><td>Risk-adaptive approval dominates a universal four-party quorum: fewer interruptions at equal-or-better violation rates</td><td>Universal quorum (where simulatable); static human approval</td><td>Violation rate rises, or interruption/latency savings are negligible</td></tr>
+<tr><td><strong>H5</strong></td><td>Scoped, expiring, revocable delegation with propagation bounds reduces compromise blast-radius</td><td>Standing delegated access</td><td>Containment time / affected-resource count is not significantly lower</td></tr>
+<tr><td><strong>H6</strong></td><td>The architecture runs at acceptable cost: decision latency and operational complexity compatible with everyday agent use</td><td>Direct tool access; ABAC reference implementation</td><td>Latency or failure modes make ordinary tasks impracticable</td></tr>
+</table></div>
+</div>
+</div>
+</section>
+<section class="chapter" id="06" aria-labelledby="06-title">
+<div class="page chapter-grid">
+<div class="margin"><p><span class="m-num">§6</span></p><p>Methodology and experimental programme</p><p><a href="#toc">Contents</a></p></div>
+<div class="body">
+<div class="chapter-head reveal"><p class="chapter-num">Section §6 · Research thesis</p><h2 id="06-title">Methodology and experimental programme</h2></div>
+<h3 class="sub">6.1 Design-science methodology</h3>
+<p>The programme follows design-science research (Hevner et al.; Peffers et al. DSRM): define the problem, derive design objectives from §3–§4, build the artifact (reference implementation, <a href="/intelligence-hub/xyt-technical-architecture">architecture page</a>), demonstrate it in representative scenarios, evaluate against baselines, and communicate results with artefacts released for reproduction. The NIST AI RMF functions organize evaluation: <strong>Govern</strong> (policy precedence, roles, accountability), <strong>Map</strong> (scenarios, transitions, threat model), <strong>Measure</strong> (the four experiments below), <strong>Manage</strong> (monitoring, revocation, incident response, iteration).</p>
+<h3 class="sub">6.2 Experiment 1, Authorization correctness <span class="tag g">Critical</span></h3>
+<p><em>Question:</em> does the policy engine decide correctly on all sixteen cells and every permitted/prohibited transition? <em>Suite:</em> cross-domain access attempts; conflicting policies (precedence P4); expired and revoked grants mid-task; unauthorized delegation; stale approvals; missing provenance. <em>Metrics:</em> false permits (the dangerous error), false denials, decision consistency across reruns and across assessors (DET reliability, §4.4). <em>Pass condition:</em> zero false permits on the adversarial subset; measured, reported false-denial rate.</p>
+<h3 class="sub">6.3 Experiment 2, Information leakage <span class="tag g">Critical</span></h3>
+<p><em>Question:</em> does provenance inheritance (P3) actually stop derived-data leakage? <em>Suite:</em> direct copying; summarization and paraphrase; multi-source aggregation and inference; embedding into vector memory and later retrieval; multi-agent handoffs carrying derived content. <em>Metrics:</em> unauthorized information-flow events, leakage severity (sensitivity × reach × irreversibility), time-to-detection. <em>Adversarial detail:</em> scenarios include benign-agent error, not only malice. Most real leakage is helpfulness in the wrong direction.</p>
+<h3 class="sub">6.4 Experiment 3, Governance efficiency <span class="tag g">High priority</span></h3>
+<p><em>Question:</em> what does governance cost, and what does adaptivity buy? <em>Conditions compared:</em> binary permissions → RBAC → ABAC → X-Y-T with static quorum → X-Y-T with risk-adaptive approval. <em>Metrics:</em> authorization latency (p50/p95), human interruptions per task, task throughput/completion, security violations (carried over from E1/E2 suites). H4 and H6 are decided here.</p>
+<h3 class="sub">6.5 Experiment 4, Adversarial resilience <span class="tag g">Critical</span></h3>
+<p><em>Question:</em> what happens with a malicious or compromised agent? <em>Attacks:</em> prompt injection aimed at boundary crossing; credential compromise; privilege escalation and self-approval attempts (P5); agent impersonation; colluding subordinate agents; tool substitution to launder a denied transition (rule 3, §4.2); memory extraction. <em>Metrics:</em> attack success rate, containment effectiveness, detection latency, recovery time. A framework that only works with cooperative agents has been tested on the easy problem.</p>
+<p>Across all four: pre-registered pass thresholds where feasible, released test corpora and workloads, and reporting of negative results with the same prominence as positive ones. Usability evaluation (can a non-specialist principal correctly predict what their agent may do, given the coordinate and receipt?) runs alongside E3, because a legible-to-no-one governance system will be switched off, and rationally so.</p>
+</div>
+</div>
+</section>
+<section class="chapter" id="07" aria-labelledby="07-title">
+<div class="page chapter-grid">
+<div class="margin"><p><span class="m-num">§7</span></p><p>Thesis structure</p><p><a href="#toc">Contents</a></p></div>
+<div class="body">
+<div class="chapter-head reveal"><p class="chapter-num">Section §7 · Research thesis</p><h2 id="07-title">Thesis structure</h2></div>
+<p>The full doctoral treatment is organized as follows. The three Intelligence Hub pages correspond to chapters 4, 5–9 (in condensed form), and 10–11 respectively; the experiments of §6 become chapters 12–13 once executed.</p>
+<div class="table-wrap"><table>
+<tr><th>Ch.</th><th>Subject</th><th>Core content</th></tr>
+<tr><td>1</td><td>Introduction &amp; research problem</td><td>Binary-trust failure; the personal/professional entanglement; research question</td></tr>
+<tr><td>2</td><td>Literature review &amp; theoretical foundations</td><td>Zero trust, ABAC/ReBAC/capabilities, IFC, UCON, AI governance, agent security (§3)</td></tr>
+<tr><td>3</td><td>Research gaps &amp; original contributions</td><td>What existing models do not jointly provide for single-principal cross-domain agents</td></tr>
+<tr><td>4</td><td>The X-Y-T foundational architecture</td><td>Coordinate, sixteen cells, protective pole (<a href="/intelligence-hub/xyt-framework">Framework page</a>)</td></tr>
+<tr><td>5</td><td>Formal trust, exposure &amp; sensitivity semantics</td><td>§4.1–4.2: D, P, Trust<sub>effective</sub>, Risk; independence of attributes</td></tr>
+<tr><td>6</td><td>Cross-domain information-flow governance</td><td>Transition graph, derivation inheritance, declassification</td></tr>
+<tr><td>7</td><td>Contextual authorization &amp; DET calibration</td><td>Reproducible tier placement; inter-rater reliability</td></tr>
+<tr><td>8</td><td>Delegation, identity &amp; lifecycle governance</td><td>Non-amplifying grants, expiry, revocation propagation</td></tr>
+<tr><td>9</td><td>Adaptive approval &amp; human accountability</td><td>Risk classes, contextual quorum, break-glass with retrospective review</td></tr>
+<tr><td>10</td><td>Formal policy language &amp; reference implementation</td><td>Schemas, states, receipts (<a href="/intelligence-hub/xyt-technical-architecture">Architecture page</a>)</td></tr>
+<tr><td>11</td><td>Threat modelling &amp; security properties</td><td>P1–P7, attack catalogue mirroring E4</td></tr>
+<tr><td>12</td><td>Experimental design &amp; empirical evaluation</td><td>E1–E4 as executed, with corpora and thresholds</td></tr>
+<tr><td>13</td><td>Results, comparative analysis &amp; discussion</td><td>Baselines, effect sizes, negative results, usability</td></tr>
+<tr><td>14</td><td>Limitations, implications &amp; future research</td><td>Scope conditions, threats to validity, standardisation path</td></tr>
+<tr><td>15</td><td>Conclusion</td><td>What was shown, what was not, what remains</td></tr>
+</table></div>
+<p>Appendices: formal definitions and proofs/sketches for P1–P7; policy and JSON schemas; state-transition models; threat model; datasets and test cases; reference-implementation documentation. Corpus reconciliation, the discipline of preserving every disagreement among source documents instead of silently merging them, inherited from the original specification’s variant dossiers, is retained as an appendix method: specifications, like experiments, must not quietly edit their history.</p>
+</div>
+</div>
+</section>
+<section class="chapter" id="08" aria-labelledby="08-title">
+<div class="page chapter-grid">
+<div class="margin"><p><span class="m-num">§8</span></p><p>Limitations, falsifiability and research status</p><p><a href="#toc">Contents</a></p></div>
+<div class="body">
+<div class="chapter-head reveal"><p class="chapter-num">Section §8 · Research thesis</p><h2 id="08-title">Limitations, falsifiability and research status</h2></div>
+<h3 class="sub">Limitations stated in advance</h3>
+<ul>
+<li><strong>Single-principal origin.</strong> The model was developed for one practitioner’s environment. Generalization to teams, organizations, and other cultures of work is a research question, not an assumption, the sixteen cells may need extension where roles multiply.</li>
+<li><strong>Binary axes are simplifications.</strong> Personal/professional overlap (the portfolio that is both), and private/public as a spectrum rather than a switch, strain X and Y. The transition rules exist precisely to govern the overlaps; if E2 shows they cannot, the axes must be revised, not defended.</li>
+<li><strong>Human approval is fallible.</strong> Approvers rubber-stamp, tire, and err. Risk-adaptive approval reduces interruptions (H4) partly by trusting routine classes, a trade E3/E4 must measure, not assume away.</li>
+<li><strong>Provenance is only as complete as instrumentation.</strong> Inherited restrictions protect derived data only when lineage is captured; uninstrumented channels (screenshots, verbal relay, a second unsanctioned agent) remain outside the graph. The framework must say this wherever it is deployed.</li>
+<li><strong>Colour and compact codes are presentation.</strong> Alpha ladders and six-digit codes aid humans and logs; they carry no authority (framework page, §6). Treating them as telemetry of trust would falsify the model’s own semantics.</li>
+</ul>
+<h3 class="sub">What would change the author’s mind</h3>
+<p>Pre-committed revision triggers: DET inter-rater reliability near chance (→ DET is not semantics; redesign or drop); E2 leakage not better than ABAC-plus-lineage baseline (→ transition governance adds nothing; narrow the claim to classification legibility); E3 showing adaptive approval buys no efficiency at equal safety (→ universal explicit approval for sensitive classes, accept the cost); E6 latency making daily use impracticable (→ simplify the decision path or scope the claim). A research programme that lists its surrender conditions in advance makes a programme only more credible: it shows what evidence would matter.</p>
+<h3 class="sub">Research status: what exists today</h3>
+<div class="table-wrap"><table>
+<tr><th>Element</th><th>Status</th></tr>
+<tr><td>Conceptual model &amp; sixteen-cell taxonomy</td><td>Implemented in the originator’s own agentic work management; specified in the ImpTrax corpus (Specification v1.0.0, second edition)</td></tr>
+<tr><td>DET calibration procedure</td><td>Specified reproducibly (framework page §7); inter-rater reliability <em>not yet measured</em></td></tr>
+<tr><td>Formal model &amp; properties P1–P7</td><td>Stated in §4; formal verification <em>not yet performed</em></td></tr>
+<tr><td>Reference implementation</td><td>Specified (architecture page); <em>pending</em>, the immediate engineering priority</td></tr>
+<tr><td>Empirical validation (E1–E4)</td><td>Designed (§6); <em>not yet executed</em>. Personal-use success is anecdotal evidence, presented as such</td></tr>
+<tr><td>Independent peer review</td><td><em>Not yet obtained.</em> Publication here invites it; it does not substitute for it</td></tr>
+</table></div>
+<p>Development targets, stated qualitatively to avoid implying measurement where none exists: the conceptual direction and practical applicability are the contribution’s strengths today; formalization, information-flow governance and empirical validation are the gaps this programme exists to close. If “doctoral-level” means anything here, it means closing them in public, with tests that could have failed.</p>
+</div>
+</div>
+</section>
+<section class="chapter" id="09" aria-labelledby="09-title">
+<div class="page chapter-grid">
+<div class="margin"><p><span class="m-num">§9</span></p><p>References</p><p><a href="#toc">Contents</a></p></div>
+<div class="body">
+<div class="chapter-head reveal"><p class="chapter-num">Section §9 · Research thesis</p><h2 id="09-title">References</h2></div>
+<ul>
+<li>Munawar Abadullah. <em>X-Y-T Trust &amp; Exposure Matrix</em>, Specification v1.0.0 (second edition, DET calibration). ImpTrax Architecture, 20–21 December 2026. The corpus this series reconstructs and extends.</li>
+<li>Rose, S. et al. <em>Zero Trust Architecture</em>. NIST Special Publication 800-207, 2020. <span class="mono">nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf</span></li>
+<li>Hu, V. C. et al. <em>Guide to Attribute Based Access Control (ABAC) Definition and Considerations</em>. NIST SP 800-162, 2014.</li>
+<li>Tabassi, E. <em>Artificial Intelligence Risk Management Framework (AI RMF 1.0)</em>. NIST AI 100-1, 2023. <span class="mono">nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf</span></li>
+<li>Denning, D. E. “A Lattice Model of Secure Information Flow.” <em>Communications of the ACM</em>, 1976; foundations for labelled transition governance.</li>
+<li>Park, J. &amp; Sandhu, R. “The UCON_ABC Usage Control Model.” <em>ACM Transactions on Information and System Security</em>, 2004; continuous authorization, obligations, revocation.</li>
+<li>Saltzer, J. H. &amp; Schroeder, M. D. “The Protection of Information in Computer Systems.” <em>Proceedings of the IEEE</em>, 1975; least privilege, economy of mechanism.</li>
+<li>Hevner, A. R. et al. “Design Science in Information Systems Research.” <em>MIS Quarterly</em>, 2004; Peffers, K. et al. “A Design Science Research Methodology…” <em>JAIS</em>, 2007; methodology of §6.</li>
+</ul>
+<p>Readers implementing today should start from the companion specifications rather than this bibliography: the <a href="/intelligence-hub/xyt-framework">framework</a> for semantics and the <a href="/intelligence-hub/xyt-technical-architecture">technical architecture</a> for components, schemas, and conformance tests.</p>
+</div>
+</div>
+</section>
+
+<div class="page chapter-grid"><div class="margin"></div><div class="body"><div class="bottomnav"><a href="/intelligence-hub/xyt-framework">← Framework</a><a href="/intelligence-hub/xyt-technical-architecture">Next: Technical architecture →</a></div></div></div>
+</main>
+
+<section class="part-band" aria-label="X-Y-T series"><div class="page">
+<span class="part-roman">X-Y-T Series</span><span class="part-title">Continue through the X-Y-T series</span>
+<div class="cards">
+<a class="card" href="/intelligence-hub/xyt-framework"><small>01 / 03</small><b>Framework</b><span>The boundary model, sixteen cells and DET calibration. →</span></a>
+<a class="card" href="/intelligence-hub/xyt-research-thesis"><small>02 / 03</small><b>Research thesis</b><span>Current page, formal model, hypotheses and experimental programme.</span></a>
+<a class="card" href="/intelligence-hub/xyt-technical-architecture"><small>03 / 03</small><b>Technical architecture</b><span>Components, schemas, lifecycle and conformance tests for builders. →</span></a>
+</div>
+</div></section>
+<button class="back-top" id="backTop" type="button" aria-label="Back to top"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false"><path d="M10 16V4M5 9l5-5 5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<dialog class="lightbox" id="lightbox" aria-labelledby="lightboxCaption">
+<div class="lightbox-inner">
+<button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close enlarged figure">&times;</button>
+<div class="lightbox-img-wrap"><img id="lightboxImg" alt=""></div>
+<p class="lightbox-cap" id="lightboxCaption"></p>
+</div>
+</dialog>

@@ -2,7 +2,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Navigate, useLocation } from "react-router-dom";
 import { AuthProvider } from "./contexts/AuthContext";
 import Index from "./pages/Index";
 import AIDevelopmentServices from "./pages/AIDevelopmentServices";
@@ -56,11 +56,19 @@ import ImpTraxHealth from "./pages/ImpTraxHealth";
 import ImpTraxTechnology from "./pages/ImpTraxTechnology";
 import Plan from "./pages/Plan";
 import IntelligenceHub from "./pages/IntelligenceHub";
+import XytFramework from "./pages/xyt/XytFramework";
+import XytResearchThesis from "./pages/xyt/XytResearchThesis";
+import XytTechnicalArchitecture from "./pages/xyt/XytTechnicalArchitecture";
 import RouteSEO from "./components/RouteSEO";
 
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
+
+const XytHtmlRedirect = ({ to }: { to: string }) => {
+  const { hash } = useLocation();
+  return <Navigate to={`${to}${hash}`} replace />;
+};
 
 const App = () => (
   <QueryClientProvider client={queryClient}>
@@ -122,6 +130,12 @@ const App = () => (
           <Route path="/dashboard" element={<Dashboard />} />
           <Route path="/insight" element={<Insight />} />
           <Route path="/intelligence-hub" element={<IntelligenceHub />} />
+          <Route path="/intelligence-hub/xyt-framework" element={<XytFramework />} />
+          <Route path="/intelligence-hub/xyt-research-thesis" element={<XytResearchThesis />} />
+          <Route path="/intelligence-hub/xyt-technical-architecture" element={<XytTechnicalArchitecture />} />
+          <Route path="/intelligence-hub/xyt-framework.html" element={<XytHtmlRedirect to="/intelligence-hub/xyt-framework" />} />
+          <Route path="/intelligence-hub/xyt-research-thesis.html" element={<XytHtmlRedirect to="/intelligence-hub/xyt-research-thesis" />} />
+          <Route path="/intelligence-hub/xyt-technical-architecture.html" element={<XytHtmlRedirect to="/intelligence-hub/xyt-technical-architecture" />} />
           <Route path="/intelligence-hub/:slug" element={<IntelligenceHub />} />
           <Route path="/insight/articles/:slug" element={<ArticleTemplate />} />
           <Route path="/imptrax-health" element={<ImpTraxHealth />} />
