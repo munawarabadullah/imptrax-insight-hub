@@ -10,9 +10,10 @@ date: 2026-12-23
 tags: architecture, guardrails, verification, mcp, model-agnostic
 pillar: enterprise-ai-maturity-matrix
 service: /ai-development-services
+heroEyebrow: An engineering perspective · December 2026
+heroTitle: Beyond the Model
+heroDeck: Why dependable AI software engineering requires semantic context, runtime governance, independent verification and evidence - regardless of which model is doing the work.
 ---
-
-*Why dependable AI software engineering requires semantic context, runtime governance, independent verification and evidence - regardless of which model is doing the work.*
 
 I have spent much of my career around enterprise software, technology architecture and the practical consequences of systems that work in demonstrations but fail at the boundary between components. My current work with coding agents has brought an old lesson into sharper focus: intelligence is valuable, but dependable execution is an engineered property.
 
@@ -74,7 +75,7 @@ One of the most instructive parts of my experiment involved the Model Context Pr
 
 That distinction is fundamental. An MCP server can offer a policy-checking tool, a repository map or a verification command. But if the coding host can independently read files, edit files or execute shell commands without consulting that server, the MCP service is advisory unless the host's execution path is explicitly mediated.
 
-In my testing, I used ChatGPT to help design and operate the experiment, and OpenCode as the coding-agent host. I first explored the OpenCode CLI and then tried to isolate the experiment in OpenCode Desktop so that my existing CLI setup would remain untouched. The project configuration, host version, application packaging and MCP discovery behavior did not line up as expected. A local server responding to a separate client was not proof that the Desktop agent had native access to its tools.
+In my testing, I used GPT-6.2 Sol to help design and operate the experiment, and OpenCode as the coding-agent host. I first explored the OpenCode CLI and then tried to isolate the experiment in OpenCode Desktop so that my existing CLI setup would remain untouched. The project configuration, host version, application packaging and MCP discovery behavior did not line up as expected. A local server responding to a separate client was not proof that the Desktop agent had native access to its tools.
 
 This was not a dramatic failure. It was a useful systems lesson: configuration present is not configuration loaded; a process running is not a tool registered; a tool registered is not a tool invoked; and a tool invoked is not proof that the requested operation was enforced.
 
@@ -150,7 +151,7 @@ That is the direction I am pursuing with Smart Coder: not another model, not ano
 - **Model Context Protocol:** [modelcontextprotocol.io](https://modelcontextprotocol.io/). Open protocol for connecting AI applications to tools and context providers.
 - **Smart Coder:** An independent project under development by Munawar Abadullah. The architecture and implementation status described here reflect the state of the work at the time of writing.
 
-*Disclosure:* ChatGPT was used as an AI assistant in researching, structuring and drafting this article, and in supporting the Smart Coder experiment. The article distinguishes documented project capabilities from my proposed architecture and from implementation work that remains incomplete. Repository credits are acknowledgements, not endorsements or claims of affiliation.
+*Disclosure:* GPT-6.2 Sol was used as an AI assistant in researching, structuring and drafting this article, and in supporting the Smart Coder experiment. The article distinguishes documented project capabilities from my proposed architecture and from implementation work that remains incomplete. Repository credits are acknowledgements, not endorsements or claims of affiliation.
 
 ## About the author
 

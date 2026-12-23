@@ -64,6 +64,52 @@ const IntelligenceArticle = ({ article }: { article: Article }) => {
       />
       <Header />
       <main>
+        {article.heroDeck ? (
+          <section className="bg-gradient-hero py-16 text-primary-foreground sm:py-20">
+            <div className="container mx-auto px-4">
+              <nav aria-label="Breadcrumb" className="mb-5 flex flex-wrap items-center gap-2 text-sm text-primary-foreground/70">
+                <Link to="/" className="hover:text-primary-foreground">Home</Link>
+                <span>/</span>
+                <Link to="/intelligence-hub" className="hover:text-primary-foreground">Intelligence Hub</Link>
+                {category && (
+                  <>
+                    <span>/</span>
+                    <Link to={`/intelligence-hub/${category.slug}`} className="hover:text-primary-foreground">{category.name}</Link>
+                  </>
+                )}
+              </nav>
+              <div className="mb-4 flex flex-wrap items-center gap-2 font-mono text-xs uppercase tracking-wide">
+                <span className="rounded-full border border-white/40 px-3 py-1">{article.id}</span>
+                {category && <span className="rounded-full border border-white/40 px-3 py-1">{category.name}</span>}
+              </div>
+              {article.heroEyebrow && (
+                <p className="mb-4 font-mono text-xs uppercase tracking-[0.16em] text-[#8fdde2]">{article.heroEyebrow}</p>
+              )}
+              <h1 className="max-w-4xl">{article.heroTitle ?? article.title}</h1>
+              <p className="mt-5 max-w-3xl text-lg leading-relaxed text-primary-foreground/85">{article.heroDeck}</p>
+              <div className="mt-8 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-primary-foreground/80">
+                <span>By {article.author}</span>
+                <span>·</span>
+                <span>Chief Solution Architect</span>
+                <span>·</span>
+                <span>ImpTrax</span>
+                <span>·</span>
+                <span>{article.readTime}</span>
+                <span>·</span>
+                <span>Verified {article.verified}</span>
+              </div>
+              <div className="mt-6">
+                <button
+                  type="button"
+                  onClick={() => window.print()}
+                  className="rounded-full border border-white/50 bg-white/10 px-4 py-2 text-sm font-semibold text-primary-foreground transition-colors hover:bg-white/20"
+                >
+                  Print / Save as PDF
+                </button>
+              </div>
+            </div>
+          </section>
+        ) : (
         <section className="border-b border-border bg-secondary/40 py-10 ">
           <div className="container mx-auto px-4 ">
             <nav aria-label="Breadcrumb " className="mb-4 flex flex-wrap items-center gap-2 text-sm text-muted-foreground ">
@@ -103,6 +149,7 @@ const IntelligenceArticle = ({ article }: { article: Article }) => {
             </div>
           </div>
         </section>
+        )}
 
         <article className="container mx-auto max-w-3xl px-4 py-12 ">
           <Markdown content={article.body} />

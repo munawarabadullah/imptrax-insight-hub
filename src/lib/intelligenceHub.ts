@@ -29,6 +29,9 @@ export interface Article {
   tags: string[];
   pillar: string;
   service: string;
+  heroEyebrow?: string;
+  heroTitle?: string;
+  heroDeck?: string;
   body: string;
 }
 
@@ -108,6 +111,9 @@ export const articles: Article[] = Object.entries(articleModules)
       tags: (meta.tags ?? "").split(",").map((t) => t.trim()).filter(Boolean),
       pillar: meta.pillar ?? "",
       service: meta.service ?? "",
+      heroEyebrow: meta.heroEyebrow,
+      heroTitle: meta.heroTitle,
+      heroDeck: meta.heroDeck,
       body,
     };
   })
