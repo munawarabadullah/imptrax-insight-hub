@@ -195,7 +195,7 @@ const HealthcareAutomation = () => {
  {coreProcesses.map((process, index) => {
  const IconComponent = process.icon;
  return (
- <Card key={index} className="hover:shadow-lg transition-all duration-300 border-0 bg-white ">
+ <Card key={index} className="hover:shadow-lg transition-all duration-200 border-0 bg-white ">
  <CardHeader className="pb-4 ">
  <div className="flex items-center mb-4 ">
  <div className="p-3 bg-primary/10 rounded-lg mr-4 ">
@@ -260,7 +260,7 @@ const HealthcareAutomation = () => {
 
  <div className="grid grid-cols-1 md:grid-cols-2 gap-8 ">
  {keyTechnologies.map((tech, index) => (
- <Card key={index} className="bg-white border-0 shadow-lg hover:shadow-lg transition-all duration-300 ">
+ <Card key={index} className="bg-white border-0 shadow-lg hover:shadow-lg transition-all duration-200 ">
  <CardHeader>
  <div className="flex items-center mb-4 ">
  <Brain className="h-8 w-8 text-primary mr-3 " />
@@ -303,7 +303,7 @@ const HealthcareAutomation = () => {
  {benefits.map((benefit, index) => {
  const IconComponent = benefit.icon;
  return (
- <Card key={index} className="text-center border-0 hover:shadow-lg transition-all duration-300 bg-primary/5 ">
+ <Card key={index} className="text-center border-0 hover:shadow-lg transition-all duration-200 bg-primary/5 ">
  <CardHeader className="text-center ">
  <div className="p-4 bg-primary/10 rounded-full w-16 h-16 mx-auto mb-4 flex items-center justify-center ">
  <IconComponent className="h-8 w-8 text-primary " />
@@ -342,7 +342,7 @@ const HealthcareAutomation = () => {
 
  <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 ">
  {useCases.map((useCase, index) => (
- <Card key={index} className="bg-white border-0 shadow-lg hover:shadow-lg transition-all duration-300 ">
+ <Card key={index} className="bg-white border-0 shadow-lg hover:shadow-lg transition-all duration-200 ">
  <CardHeader>
  <div className="flex items-center mb-4 ">
  <Award className="h-6 w-6 text-primary mr-2 " />

@@ -146,7 +146,7 @@ const FinancialWorkflowProcess = () => {
  size="lg"
  variant="corporate"
  onClick={handleGetStartedClick}
- className="text-lg px-8 py-6 font-semibold shadow-xl hover:shadow-corporate transition-all duration-300"
+ className="text-lg px-8 py-6 font-semibold shadow-xl hover:shadow-corporate transition-all duration-200"
  >
  Optimize Your Workflows
  <ArrowRight className="ml-2 w-5 h-5 " />
@@ -155,7 +155,7 @@ const FinancialWorkflowProcess = () => {
  size="lg"
  variant="outline"
  onClick={handleScheduleConsultationClick}
- className="text-lg px-8 py-6 font-semibold border-2 hover:bg-primary/5 backdrop-blur-sm"
+ className="text-lg px-8 py-6 font-semibold border hover:bg-primary/5 backdrop-blur-sm"
  >
  Schedule Consultation
  </Button>

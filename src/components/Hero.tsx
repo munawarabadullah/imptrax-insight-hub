@@ -49,7 +49,7 @@ const Hero = () => {
               <Button
                 variant="accent"
                 size="xl"
-                className="group bg-white text-primary hover:bg-white/90"
+                className="group bg-white text-primary hover:bg-white"
                 onClick={handleStartTransformationClick}
               >
                 <span>Start Your Digital Transformation</span>
@@ -58,7 +58,7 @@ const Hero = () => {
               <Button
                 variant="outline"
                 size="xl"
-                className="bg-transparent border-2 border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary"
+                className="bg-transparent border border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary"
                 onClick={handleConsultNowClick}
               >
                 Consult Now

@@ -94,7 +94,7 @@ const Clients = () => {
  rel="noopener noreferrer"
  className="block"
  >
- <Card className="group hover:shadow-lg transition-all duration-300 border border-gray-200 hover:border-white/50 cursor-pointer ">
+ <Card className="group hover:shadow-lg transition-all duration-200 border border-gray-200 hover:border-white/50 cursor-pointer ">
  <CardContent className="p-4 text-center ">
  <img 
  src={generateLogoSVG(company.name)} 
@@ -129,7 +129,7 @@ const Clients = () => {
  rel="noopener noreferrer"
  className="block"
  >
- <Card className="group hover:shadow-lg transition-all duration-300 border border-gray-200 hover:border-white/50 cursor-pointer ">
+ <Card className="group hover:shadow-lg transition-all duration-200 border border-gray-200 hover:border-white/50 cursor-pointer ">
  <CardContent className="p-4 text-center ">
  <img 
  src={generateLogoSVG(company.name)} 
@@ -164,7 +164,7 @@ const Clients = () => {
  rel="noopener noreferrer"
  className="block"
  >
- <Card className="group hover:shadow-lg transition-all duration-300 border border-gray-200 hover:border-white/50 cursor-pointer ">
+ <Card className="group hover:shadow-lg transition-all duration-200 border border-gray-200 hover:border-white/50 cursor-pointer ">
  <CardContent className="p-4 text-center ">
  <img 
  src={generateLogoSVG(company.name)} 

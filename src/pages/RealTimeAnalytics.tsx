@@ -274,7 +274,7 @@ const RealTimeAnalytics = () => {
  <div className="max-w-6xl mx-auto text-center ">
  {/* Enhanced Badge with Glow Effect */}
  <div className="inline-flex items-center justify-center mb-12 animate-fade-in ">
- <Badge variant="outline" className="mb-0 px-8 py-4 text-base font-medium bg-background/90 backdrop-blur-md border-primary/30 hover:border-primary/50 hover:shadow-lg hover:shadow-primary/20 transition-all duration-300 group relative overflow-hidden ">
+ <Badge variant="outline" className="mb-0 px-8 py-4 text-base font-medium bg-background border-primary/30 hover:border-primary/50 hover:shadow-lg hover:shadow-primary/20 transition-all duration-200 group relative overflow-hidden ">
  <Activity className="w-5 h-5 mr-3 text-primary relative z-10 transition duration-300 " />
  <span className="relative z-10 ">Real-time Analytics Solutions</span>
  </Badge>
@@ -283,7 +283,7 @@ const RealTimeAnalytics = () => {
  {/* Enhanced Heading with Better Typography */}
  <h1 className="text-5xl md:text-6xl lg:text-8xl font-extrabold text-foreground mb-12 animate-fade-in-up tracking-tight leading-normal relative overflow-visible ">
  <span className="block mb-4 ">Harness the Power of</span>
- <span className="drop-shadow-2xl relative inline-block pb-4 pt-2 overflow-visible text-primary ">
+ <span className="drop-shadow-corporate relative inline-block pb-4 pt-2 overflow-visible text-primary ">
  Real-time Insights
  </span>
  </h1>
@@ -302,7 +302,7 @@ const RealTimeAnalytics = () => {
  <div className="flex flex-col sm:flex-row gap-6 justify-center items-center animate-fade-in-up ">
  <Button
  size="lg"
- className="bg-primary hover:bg-primary/90 text-white px-10 py-5 text-xl font-bold shadow-2xl hover:shadow-3xl hover:shadow-primary/30 transition-all duration-300 group relative overflow-hidden min-w-[280px]"
+ className="bg-primary hover:bg-primary/90 text-white px-10 py-5 text-xl font-bold shadow-corporate hover:shadow-corporate hover:shadow-primary/30 transition-all duration-200 group relative overflow-hidden min-w-[280px]"
  onClick={() => handleConsultationClick('get-started')}
  >
  <span className="relative z-10 flex items-center ">
@@ -313,7 +313,7 @@ const RealTimeAnalytics = () => {
  <Button
  variant="outline"
  size="lg"
- className="border-2 border-primary/30 hover:border-primary hover:bg-primary/10 px-10 py-5 text-xl font-bold backdrop-blur-md transition-all duration-300 hover:shadow-lg min-w-[200px] group relative overflow-hidden"
+ className="border border-primary/30 hover:border-primary hover:bg-primary/10 px-10 py-5 text-xl font-bold backdrop-blur-md transition-all duration-200 hover:shadow-lg min-w-[200px] group relative overflow-hidden"
  onClick={() => handleConsultationClick('learn-more')}
  >
  <span className="relative z-10 ">Learn More</span>
@@ -370,7 +370,7 @@ const RealTimeAnalytics = () => {
  return (
  <Card
  key={index}
- className="border-border/50 hover:border-primary/30 transition-all duration-300 hover:shadow-lg hover:shadow-primary/10 group relative overflow-hidden backdrop-blur-sm bg-background/80 animate-fade-in-up"
+ className="border-border/50 hover:border-primary/30 transition-all duration-200 hover:shadow-lg hover:shadow-primary/10 group relative overflow-hidden bg-background animate-fade-in-up"
  style={{ animationDelay: `${index * 150}ms` }}
  >
  {/* Card Background Glow */}
@@ -378,7 +378,7 @@ const RealTimeAnalytics = () => {
  {/* Floating Icon Background */}
 
  <CardHeader className="text-center relative z-10 pb-4 ">
- <div className="mx-auto mb-6 p-4 bg-secondary rounded-2xl w-fit group-hover: group-hover: transition-all duration-300 shadow-lg ">
+ <div className="mx-auto mb-6 p-4 bg-secondary rounded-2xl w-fit group-hover: group-hover: transition-all duration-200 shadow-lg ">
  <Icon className="w-10 h-10 text-primary transition duration-300 " />
  </div>
  <CardTitle className="text-xl font-bold group-hover:text-primary transition-colors duration-300 mb-3 ">
@@ -443,7 +443,7 @@ const RealTimeAnalytics = () => {
  return (
  <Card
  key={index}
- className="border-border/50 hover:border-primary/30 transition-all duration-300 hover:shadow-lg hover:shadow-primary/10 group relative overflow-hidden backdrop-blur-sm bg-background/90 animate-fade-in-up"
+ className="border-border/50 hover:border-primary/30 transition-all duration-200 hover:shadow-lg hover:shadow-primary/10 group relative overflow-hidden bg-background animate-fade-in-up"
  style={{ animationDelay: `${index * 200}ms` }}
  >
  {/* Card Glow Effect */}
@@ -452,7 +452,7 @@ const RealTimeAnalytics = () => {
 
  <CardHeader className="relative z-10 pb-6 ">
  <div className="flex items-center gap-6 mb-6 ">
- <div className="p-4 bg-secondary rounded-2xl group-hover: group-hover: transition-all duration-300 shadow-lg ">
+ <div className="p-4 bg-secondary rounded-2xl group-hover: group-hover: transition-all duration-200 shadow-lg ">
  <Icon className="w-8 h-8 text-primary transition duration-300 " />
  </div>
  <CardTitle className="text-2xl font-bold group-hover:text-primary transition-colors duration-300 ">
@@ -470,7 +470,7 @@ const RealTimeAnalytics = () => {
  key={featureIndex}
  className="flex items-center gap-3 p-2 rounded-lg hover:bg-primary/5 transition-colors duration-200 group/feature"
  >
- <CheckCircle className="w-5 h-5 text-primary group-hover/feature:scale-110 transition duration-200 " />
+ <CheckCircle className="w-5 h-5 text-primary group-hover/feature:transition duration-200 " />
  <span className="text-muted-foreground group-hover/feature:text-foreground transition-colors duration-200 font-medium ">
  {feature}
  </span>
@@ -544,7 +544,7 @@ const RealTimeAnalytics = () => {
  return (
  <Card
  key={index}
- className="border-border/50 hover:border-primary/30 transition-all duration-300 hover:shadow-lg hover:shadow-primary/10 group text-center relative overflow-hidden backdrop-blur-sm bg-background/90 animate-fade-in-up"
+ className="border-border/50 hover:border-primary/30 transition-all duration-200 hover:shadow-lg hover:shadow-primary/10 group text-center relative overflow-hidden bg-background animate-fade-in-up"
  style={{ animationDelay: `${index * 100}ms` }}
  >
  {/* Card Background Glow */}
@@ -552,7 +552,7 @@ const RealTimeAnalytics = () => {
  {/* Floating Background Element */}
 
  <CardHeader className="relative z-10 pb-4 ">
- <div className="mx-auto mb-6 p-4 bg-secondary rounded-2xl w-fit group-hover: group-hover: transition-all duration-300 shadow-lg ">
+ <div className="mx-auto mb-6 p-4 bg-secondary rounded-2xl w-fit group-hover: group-hover: transition-all duration-200 shadow-lg ">
  <Icon className="w-10 h-10 text-primary transition duration-300 " />
  </div>
  <CardTitle className="text-xl font-bold group-hover:text-primary transition-colors duration-300 mb-3 ">
@@ -565,7 +565,7 @@ const RealTimeAnalytics = () => {
  </p>
  <Badge
  variant="secondary"
- className="bg-secondary text-primary border-primary/20 font-semibold px-3 py-1 group-hover: group-hover: transition-all duration-300"
+ className="bg-secondary text-primary border-primary/20 font-semibold px-3 py-1 group-hover: group-hover: transition-all duration-200"
  >
  {benefit.impact}
  </Badge>
@@ -643,7 +643,7 @@ const RealTimeAnalytics = () => {
  return (
  <Card
  key={index}
- className="border-border/50 hover:border-primary/30 transition-all duration-300 hover:shadow-lg hover:shadow-primary/10 group relative overflow-hidden backdrop-blur-sm bg-background/90 animate-fade-in-up"
+ className="border-border/50 hover:border-primary/30 transition-all duration-200 hover:shadow-lg hover:shadow-primary/10 group relative overflow-hidden bg-background animate-fade-in-up"
  style={{ animationDelay: `${index * 120}ms` }}
  >
  {/* Card Background Effects */}
@@ -654,7 +654,7 @@ const RealTimeAnalytics = () => {
 
  <CardHeader className="relative z-10 pb-6 ">
  <div className="flex items-center gap-4 mb-4 ">
- <div className="p-3 bg-secondary rounded-xl group-hover: group-hover: transition-all duration-300 shadow-lg ">
+ <div className="p-3 bg-secondary rounded-xl group-hover: group-hover: transition-all duration-200 shadow-lg ">
  <Icon className="w-6 h-6 text-primary transition duration-300 " />
  </div>
  <CardTitle className="text-xl font-bold group-hover:text-primary transition-colors duration-300 ">
@@ -731,7 +731,7 @@ const RealTimeAnalytics = () => {
  return (
  <div
  key={index}
- className="text-center group relative p-6 rounded-2xl border border-border/50 hover:border-primary/30 transition-all duration-300 hover:shadow-lg hover:shadow-primary/10 backdrop-blur-sm bg-background/90 animate-fade-in-up"
+ className="text-center group relative p-6 rounded-2xl border border-border/50 hover:border-primary/30 transition-all duration-200 hover:shadow-lg hover:shadow-primary/10 bg-background animate-fade-in-up"
  style={{ animationDelay: `${index * 100}ms` }}
  >
  {/* Card Background Effects */}
@@ -741,7 +741,7 @@ const RealTimeAnalytics = () => {
  {/* Feature Icon Background */}
 
  <div className="relative z-10 ">
- <div className="mx-auto mb-6 p-5 bg-secondary rounded-2xl w-fit group-hover: group-hover: transition-all duration-300 shadow-lg ">
+ <div className="mx-auto mb-6 p-5 bg-secondary rounded-2xl w-fit group-hover: group-hover: transition-all duration-200 shadow-lg ">
  <Icon className="w-10 h-10 text-primary transition duration-300 " />
  </div>
  <h3 className="text-xl font-bold mb-3 group-hover:text-primary transition-colors duration-300 ">
@@ -833,7 +833,7 @@ const RealTimeAnalytics = () => {
  return (
  <Card
  key={index}
- className="border-border/50 hover:border-accent/30 transition-all duration-300 hover:shadow-lg hover:shadow-accent/10 group text-center relative overflow-hidden backdrop-blur-sm bg-background/90 animate-fade-in-up"
+ className="border-border/50 hover:border-accent/30 transition-all duration-200 hover:shadow-lg hover:shadow-accent/10 group text-center relative overflow-hidden bg-background animate-fade-in-up"
  style={{ animationDelay: `${index * 120}ms` }}
  >
  {/* Card Background Effects */}
@@ -843,7 +843,7 @@ const RealTimeAnalytics = () => {
  {/* Industry Icon Background */}
 
  <CardHeader className="relative z-10 pb-4 ">
- <div className="mx-auto mb-6 p-4 bg-secondary rounded-2xl w-fit group-hover: group-hover: transition-all duration-300 shadow-lg ">
+ <div className="mx-auto mb-6 p-4 bg-secondary rounded-2xl w-fit group-hover: group-hover: transition-all duration-200 shadow-lg ">
  <Icon className="w-10 h-10 text-accent transition duration-300 " />
  </div>
  <CardTitle className="text-xl font-bold group-hover:text-accent transition-colors duration-300 mb-2 ">
@@ -920,7 +920,7 @@ const RealTimeAnalytics = () => {
  <div className="flex flex-col sm:flex-row gap-4 justify-center items-center ">
  <Button
  size="lg"
- className="bg-primary hover:bg-primary/90 text-white px-8 py-4 text-lg font-semibold shadow-lg hover:shadow-lg hover:shadow-primary/25 transition-all duration-300 group"
+ className="bg-primary hover:bg-primary/90 text-white px-8 py-4 text-lg font-semibold shadow-lg hover:shadow-lg hover:shadow-primary/25 transition-all duration-200 group"
  onClick={() => handleConsultationClick('schedule-consultation')}
  >
  Schedule Free Consultation
@@ -978,7 +978,7 @@ const RealTimeAnalytics = () => {
  answer: "Yes, we provide comprehensive training programs for your team, including technical training for administrators and user training for business stakeholders. Our ongoing support includes 24/7 monitoring, regular system optimization, updates, and dedicated support channels."
  }
  ].map((faq, index) => (
- <Card key={index} className="border-border/50 hover:border-primary/20 transition-all duration-300 ">
+ <Card key={index} className="border-border/50 hover:border-primary/20 transition-all duration-200 ">
  <button
  className="w-full text-left"
  onClick={() => {

@@ -202,24 +202,24 @@ const ProcessAutomation = () => {
  </div>
 
  <div className="container mx-auto px-4 relative ">
- <div className={`max-w-4xl mx-auto text-center transition-all duration-300 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-2'}`}>
- <Badge variant="outline" className="mb-6 px-4 py-2 hover:animate-none transition-all duration-300 ">
+ <div className={`max-w-4xl mx-auto text-center transition-all duration-200 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-2'}`}>
+ <Badge variant="outline" className="mb-6 px-4 py-2 hover:animate-none transition-all duration-200 ">
  <Zap className="w-4 h-4 mr-2 " />
  Process Automation Solutions
  </Badge>
  <h1 className="text-5xl md:text-6xl font-bold mb-6 text-primary ">
  Process Automation Solutions - Transform Your Business with Intelligent Automation
  </h1>
- <p className={`text-xl text-muted-foreground mb-8 leading-relaxed transition-all duration-300 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-5'}`}>
+ <p className={`text-xl text-muted-foreground mb-8 leading-relaxed transition-all duration-200 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-5'}`}>
  Streamline operations, reduce costs, and eliminate errors with ImpTrax's comprehensive process automation solutions.
  From simple task automation to complex workflow orchestration, we help businesses achieve operational excellence.
  </p>
- <div className={`flex flex-col sm:flex-row gap-4 justify-center transition-all duration-300 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-5'}`}>
+ <div className={`flex flex-col sm:flex-row gap-4 justify-center transition-all duration-200 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-5'}`}>
  <Button
  size="lg"
  variant="corporate"
  onClick={handleGetStartedClick}
- className="text-lg px-8 py-6 transition-all duration-300 hover:shadow-lg group"
+ className="text-lg px-8 py-6 transition-all duration-200 hover:shadow-lg group"
  >
  Tell Us About Your Project
  <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition duration-300 " />
@@ -228,7 +228,7 @@ const ProcessAutomation = () => {
  size="lg"
  variant="outline"
  onClick={handleScheduleConsultationClick}
- className="text-lg px-8 py-6 transition-all duration-300 hover:shadow-lg hover:bg-primary/5"
+ className="text-lg px-8 py-6 transition-all duration-200 hover:shadow-lg hover:bg-primary/5"
  >
  Schedule Consultation
  </Button>
@@ -245,14 +245,14 @@ const ProcessAutomation = () => {
  <div className="max-w-4xl mx-auto ">
  <h2 className="text-4xl font-bold text-center mb-12 hover:text-primary transition-colors duration-300 ">What is Process Automation?</h2>
  <div className="prose prose-lg max-w-none text-muted-foreground space-y-6 ">
- <div className="transition-all duration-300 hover:shadow-lg bg-white/50 backdrop-blur-sm rounded-lg p-6 border border-primary/10 ">
+ <div className="transition-all duration-200 hover:shadow-lg bg-white/50 backdrop-blur-sm rounded-lg p-6 border border-primary/10 ">
  <p className="text-xl leading-relaxed mb-0 ">
  Process automation streamlines business operations by removing manual inputs, which decreases errors,
  increases delivery speed, boosts quality, minimizes costs, and simplifies workflows. It incorporates
  software tools, people, and processes to create completely automated workflows.
  </p>
  </div>
- <div className="transition-all duration-300 hover:shadow-lg bg-white/50 backdrop-blur-sm rounded-lg p-6 border border-accent/10 ">
+ <div className="transition-all duration-200 hover:shadow-lg bg-white/50 backdrop-blur-sm rounded-lg p-6 border border-accent/10 ">
  <p className="text-lg leading-relaxed mb-0 ">
  Think of it like a modern car wash system - from payment processing to the final rinse, every step
  is seamlessly automated using sensors, software, and mechanical systems. Similarly, ImpTrax helps
@@ -275,9 +275,9 @@ const ProcessAutomation = () => {
  </div>
  <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 ">
  {benefits.map((benefit, index) => (
- <Card key={index} className="text-center hover:shadow-lg transition-all duration-300 group border-0 bg-white hover: hover:">
+ <Card key={index} className="text-center hover:shadow-lg transition-all duration-200 group border-0 bg-white hover: hover:">
  <CardHeader>
- <div className="mx-auto w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center text-primary mb-4 group-hover:bg-primary group-hover:text-white transition-all duration-300 ">
+ <div className="mx-auto w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center text-primary mb-4 group-hover:bg-primary group-hover:text-white transition-all duration-200 ">
  {benefit.icon}
  </div>
  <CardTitle className="text-xl group-hover:text-primary transition-colors duration-300 ">{benefit.title}</CardTitle>
@@ -306,7 +306,7 @@ const ProcessAutomation = () => {
  </div>
  <div className="grid lg:grid-cols-3 gap-8 ">
  {automationTypes.map((type, index) => (
- <Card key={index} className="hover:shadow-lg transition-all duration-300 group border-0 bg-white hover: hover: backdrop-blur-sm ">
+ <Card key={index} className="hover:shadow-lg transition-all duration-200 group border-0 bg-white hover: hover: ">
  <CardHeader className="relative ">
  <CardTitle className="text-xl text-primary group-hover:text-accent transition-colors duration-300 relative z-10 ">{type.title}</CardTitle>
  <CardDescription className="text-base group-hover:text-foreground transition-colors duration-300 relative z-10 ">{type.description}</CardDescription>
@@ -315,7 +315,7 @@ const ProcessAutomation = () => {
  <ul className="space-y-3 ">
  {type.features.map((feature, idx) => (
  <li key={idx} className="flex items-center group-hover:translate-x-2 transition duration-300 " style={{transitionDelay: `${idx * 100}ms`}}>
- <CheckCircle className="w-4 h-4 text-primary mr-3 flex-shrink-0 group-hover:text-primary transition-all duration-300 " />
+ <CheckCircle className="w-4 h-4 text-primary mr-3 flex-shrink-0 group-hover:text-primary transition-all duration-200 " />
  <span className="text-sm group-hover:text-foreground transition-colors duration-300 ">{feature}</span>
  </li>
  ))}
@@ -340,7 +340,7 @@ const ProcessAutomation = () => {
  </div>
  <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 ">
  {useCases.map((useCase, index) => (
- <Card key={index} className="hover:shadow-lg transition-all duration-300 group border-0 bg-white hover: hover: relative overflow-hidden ">
+ <Card key={index} className="hover:shadow-lg transition-all duration-200 group border-0 bg-white hover: hover: relative overflow-hidden ">
  {/* Card Background Animation */}
 
  <CardHeader className="relative z-10 ">
@@ -350,7 +350,7 @@ const ProcessAutomation = () => {
  <ul className="space-y-3 ">
  {useCase.processes.map((process, idx) => (
  <li key={idx} className="flex items-start group-hover:translate-x-1 transition duration-300 " style={{transitionDelay: `${idx * 75}ms`}}>
- <Target className="w-4 h-4 text-accent mr-3 mt-0.5 flex-shrink-0 group-hover:text-primary transition-all duration-300 " />
+ <Target className="w-4 h-4 text-accent mr-3 mt-0.5 flex-shrink-0 group-hover:text-primary transition-all duration-200 " />
  <span className="text-sm group-hover:text-foreground transition-colors duration-300 ">{process}</span>
  </li>
  ))}
@@ -388,7 +388,7 @@ const ProcessAutomation = () => {
  { step: "5", title: "Deploy", desc: "Implement solutions with minimal disruption to operations " }
  ].map((phase, index) => (
  <div key={index} className="text-center group ">
- <div className="w-16 h-16 text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4 transition-all duration-300 shadow-lg group-hover:shadow-lg relative bg-primary ">
+ <div className="w-16 h-16 text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4 transition-all duration-200 shadow-lg group-hover:shadow-lg relative bg-primary ">
  <span className="relative z-10 ">{phase.step}</span>
  </div>
  <h3 className="text-lg font-semibold mb-2 group-hover:text-primary transition-colors duration-300 ">{phase.title}</h3>
@@ -417,7 +417,7 @@ const ProcessAutomation = () => {
  size="lg"
  variant="secondary"
  onClick={handleScheduleConsultationClick}
- className="text-lg px-8 py-6 transition-all duration-300 hover:shadow-lg group"
+ className="text-lg px-8 py-6 transition-all duration-200 hover:shadow-lg group"
  >
  Schedule Free Consultation
  <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition duration-300 " />
@@ -426,7 +426,7 @@ const ProcessAutomation = () => {
  size="lg"
  variant="outline"
  onClick={handleLearnMoreClick}
- className="text-lg px-8 py-6 border-white text-white bg-white/10 backdrop-blur-sm hover:bg-white hover:text-primary transition-all duration-300 hover:shadow-lg"
+ className="text-lg px-8 py-6 border-white text-white bg-white/10 hover:bg-white hover:text-primary transition-all duration-200 hover:shadow-lg"
  >
  Learn More
  </Button>

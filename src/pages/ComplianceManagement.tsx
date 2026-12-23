@@ -185,7 +185,7 @@ const ComplianceManagement = () => {
  </section>
 
  {/* Solutions Overview */}
- <section id="solutions " className="py-20 bg-gray-50 scroll-mt-24 ">
+ <section id="solutions" className="py-20 bg-gray-50 scroll-mt-24 ">
  <div className="container mx-auto px-4 ">
  <div className="text-center mb-16 ">
  <h2 className="text-4xl font-bold text-gray-900 mb-6 ">Comprehensive Compliance Solutions</h2>
@@ -196,7 +196,7 @@ const ComplianceManagement = () => {
 
  <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 ">
  {solutions.map((solution, index) => (
- <Card key={index} className="group hover:shadow-lg transition-all duration-300 border-0 shadow-lg ">
+ <Card key={index} className="group hover:shadow-lg transition-all duration-200 border-0 shadow-lg ">
  <CardHeader className="pb-4 ">
  <div className="mb-4 transition duration-300 ">
  {solution.icon}
@@ -595,7 +595,7 @@ const ComplianceManagement = () => {
 
  <div className="grid lg:grid-cols-2 gap-8 ">
  {complianceAreas.map((area, index) => (
- <Card key={index} className="p-8 hover:shadow-lg transition-all duration-300 ">
+ <Card key={index} className="p-8 hover:shadow-lg transition-all duration-200 ">
  <CardHeader className="pb-6 ">
  <CardTitle className="text-2xl font-bold text-gray-900 ">{area.title}</CardTitle>
  <CardDescription className="text-lg text-gray-600 ">{area.description}</CardDescription>
@@ -641,7 +641,7 @@ const ComplianceManagement = () => {
 
  <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 ">
  {technologies.map((tech, index) => (
- <Card key={index} className="p-6 text-center hover:shadow-lg transition-all duration-300 ">
+ <Card key={index} className="p-6 text-center hover:shadow-lg transition-all duration-200 ">
  <CardHeader>
  <CardTitle className="text-lg font-bold text-gray-900 ">{tech.name}</CardTitle>
  </CardHeader>
@@ -666,7 +666,7 @@ const ComplianceManagement = () => {
 
  <div className="grid lg:grid-cols-3 gap-8 ">
  {useCases.map((useCase, index) => (
- <Card key={index} className="p-6 hover:shadow-lg transition-all duration-300 ">
+ <Card key={index} className="p-6 hover:shadow-lg transition-all duration-200 ">
  <CardHeader>
  <CardTitle className="text-xl font-bold text-gray-900 mb-4 ">{useCase.title}</CardTitle>
  </CardHeader>

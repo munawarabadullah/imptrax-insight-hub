@@ -248,7 +248,7 @@ const CaseStudies = () => {
 
  <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 ">
  {caseStudies.map((study) => (
- <Card key={study.id} className="group hover:shadow-elegant transition-all duration-300 border-border/50 ">
+ <Card key={study.id} className="group hover:shadow-elegant transition-all duration-200 border-border/50 ">
  <CardHeader>
  <div className="flex items-start justify-between mb-4 ">
  <Badge variant="secondary" className="mb-2 ">

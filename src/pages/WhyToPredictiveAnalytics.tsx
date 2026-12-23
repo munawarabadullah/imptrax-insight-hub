@@ -197,7 +197,7 @@ const WhyToPredictiveAnalytics = () => {
               const IconComponent = benefit.icon;
               return (
                 <div key={index} className="group ">
-                  <div className="bg-card border border-border rounded-lg p-8 h-full hover:shadow-lg transition-all duration-300 hover:border-primary/50 ">
+                  <div className="bg-card border border-border rounded-lg p-8 h-full hover:shadow-lg transition-all duration-200 hover:border-primary/50 ">
                     <div className="bg-primary/10 w-12 h-12 rounded-lg flex items-center justify-center mb-6 group-hover:bg-primary/20 transition-colors ">
                       <IconComponent className="w-6 h-6 text-primary " />
                     </div>
@@ -235,7 +235,7 @@ const WhyToPredictiveAnalytics = () => {
             {businessAdvantages.map((advantage, index) => {
               const IconComponent = advantage.icon;
               return (
-                <div key={index} className="bg-card border border-border rounded-lg p-8 text-center hover:shadow-lg transition-all duration-300 ">
+                <div key={index} className="bg-card border border-border rounded-lg p-8 text-center hover:shadow-lg transition-all duration-200 ">
                   <div className="bg-primary/10 w-16 h-16 rounded-lg flex items-center justify-center mx-auto mb-6 ">
                     <IconComponent className="w-8 h-8 text-primary " />
                   </div>

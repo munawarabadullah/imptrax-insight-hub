@@ -154,7 +154,7 @@ const NaturalLanguageProcessing: React.FC = () => {
  <section className="relative pt-28 md:pt-40 pb-32 md:pb-40 px-4 sm:px-6 lg:px-8 overflow-hidden ">
  {/* Premium corporate background */}
  <div className="hidden ">
- {/* Primary gradient foundation */}
+ {/* Primary background foundation */}
 
  {/* Corporate radial highlights */}
 
@@ -202,7 +202,7 @@ const NaturalLanguageProcessing: React.FC = () => {
  <div className="flex flex-col lg:flex-row gap-8 justify-center items-center mb-12 ">
  <Button
  size="lg"
- className="text-white px-12 py-5 rounded-2xl text-xl font-semibold shadow-2xl hover:shadow-3xl transition-all duration-300 group relative overflow-hidden bg-primary"
+ className="text-white px-12 py-5 rounded-2xl text-xl font-semibold shadow-corporate hover:shadow-corporate transition-all duration-200 group relative overflow-hidden bg-primary"
  onClick={handleStartNLPProjectClick}
  >
  <span className="relative z-10 ">Start Your NLP Journey</span>
@@ -211,7 +211,7 @@ const NaturalLanguageProcessing: React.FC = () => {
  <Button
  size="lg"
  variant="outline"
- className="border-2 border-gray-300 text-gray-700 hover:border-primary hover:text-primary px-12 py-5 rounded-2xl text-xl font-semibold hover:shadow-lg transition-all duration-300 bg-white/90 backdrop-blur-md hover:bg-white group"
+ className="border border-gray-300 text-gray-700 hover:border-primary hover:text-primary px-12 py-5 rounded-2xl text-xl font-semibold hover:shadow-lg transition-all duration-200 bg-white hover:bg-white group"
  onClick={handleConsultExpertsClick}
  >
  <span className="group-hover:text-primary transition-colors duration-300 ">Consult Our Experts</span>
@@ -236,14 +236,14 @@ const NaturalLanguageProcessing: React.FC = () => {
  </div>
  </div>
 
- {/* Decorative gradient fade to next section */}
+ {/* Decorative background fade to next section */}
  </section>
 
  {/* Services Section */}
  <section className="relative py-32 px-4 sm:px-6 lg:px-8 overflow-hidden ">
  {/* Sophisticated background */}
  <div className="hidden ">
- {/* Premium gradient foundation */}
+ {/* Premium background foundation */}
 
  {/* Corporate geometric patterns */}
 
@@ -257,7 +257,7 @@ const NaturalLanguageProcessing: React.FC = () => {
  <div className="text-center mb-20 ">
  {/* Corporate badge */}
  <div className="animate-fade-in-up mb-8 ">
- <div className="inline-flex items-center px-6 py-3 rounded-full bg-white/80 backdrop-blur-md border border-primary/20 shadow-lg ">
+ <div className="inline-flex items-center px-6 py-3 rounded-full bg-white border border-primary/20 shadow-lg ">
  <div className="w-2 h-2 rounded-full mr-3 bg-primary " />
  <span className="text-sm font-semibold text-gray-700 tracking-wide uppercase ">Comprehensive Solutions</span>
  </div>
@@ -313,7 +313,7 @@ const NaturalLanguageProcessing: React.FC = () => {
  return (
  <div
  key={index}
- className="group relative bg-white/90 backdrop-blur-md rounded-2xl p-8 lg:p-10 shadow-xl hover:shadow-lg transition-all duration-300 border border-white/50 hover:border-primary/20 hover:scale-[1.02]"
+ className="group relative bg-white rounded-2xl p-8 lg:p-10 shadow-xl hover:shadow-lg transition-all duration-200 border border-white/50 hover:border-primary/20 hover:scale-[1.02]"
  >
  {/* Premium card background */}
 
@@ -321,7 +321,7 @@ const NaturalLanguageProcessing: React.FC = () => {
  <div className="relative z-10 ">
  {/* Enhanced icon */}
  <div className="relative mb-8 ">
- <div className="w-16 h-16 rounded-2xl flex items-center justify-center shadow-lg group-hover:shadow-lg transition-all duration-300 bg-primary ">
+ <div className="w-16 h-16 rounded-2xl flex items-center justify-center shadow-lg group-hover:shadow-lg transition-all duration-200 bg-primary ">
  <IconComponent className="w-8 h-8 text-white " />
  </div>
  {/* Subtle glow effect */}
@@ -350,7 +350,7 @@ const NaturalLanguageProcessing: React.FC = () => {
  <div className="inline-flex items-center px-8 py-4 rounded-2xl backdrop-blur-md border border-primary/20 bg-primary/10 ">
  <span className="text-lg font-medium text-gray-700 mr-4 ">Ready to your text data?</span>
  <Button
- className="text-white px-8 py-3 rounded-xl font-semibold shadow-lg hover:shadow-lg transition-all duration-300 bg-primary"
+ className="text-white px-8 py-3 rounded-xl font-semibold shadow-lg hover:shadow-lg transition-all duration-200 bg-primary"
  onClick={() => navigate('/schedule-consultation', {
  state: {
  source: 'Natural Language Processing',
@@ -431,7 +431,7 @@ const NaturalLanguageProcessing: React.FC = () => {
  {features.map((feature, index) => (
  <div
  key={index}
- className="group relative bg-white/80 backdrop-blur-md rounded-2xl p-8 shadow-xl hover:shadow-lg transition-all duration-300 border border-white/60 hover:border-primary/20 hover:scale-[1.05]"
+ className="group relative bg-white rounded-2xl p-8 shadow-xl hover:shadow-lg transition-all duration-200 border border-white/60 hover:border-primary/20 hover:scale-[1.05]"
  >
  {/* Premium card background */}
 
@@ -441,7 +441,7 @@ const NaturalLanguageProcessing: React.FC = () => {
  <div className="relative z-10 text-center ">
  {/* Enhanced icon */}
  <div className="relative mb-8 ">
- <div className="w-20 h-20 rounded-2xl flex items-center justify-center mx-auto shadow-lg group-hover:shadow-lg transition-all duration-300 bg-primary ">
+ <div className="w-20 h-20 rounded-2xl flex items-center justify-center mx-auto shadow-lg group-hover:shadow-lg transition-all duration-200 bg-primary ">
  <Brain className="w-10 h-10 text-white " />
  </div>
  {/* Glow effect */}
@@ -458,7 +458,7 @@ const NaturalLanguageProcessing: React.FC = () => {
 
  {/* Progress indicator */}
  <div className="mt-6 w-full bg-gray-100 rounded-full h-1 opacity-0 group-hover:opacity-100 transition-opacity duration-300 ">
- <div className="h-1 rounded-full transition-all duration-300 group-hover:w-full w-0 bg-primary " />
+ <div className="h-1 rounded-full transition-all duration-200 group-hover:w-full w-0 bg-primary " />
  </div>
  </div>
 
@@ -561,7 +561,7 @@ const NaturalLanguageProcessing: React.FC = () => {
  <Button
  size="lg"
  variant="outline"
- className="border-white text-white hover:bg-white hover:text-primary bg-white/10 backdrop-blur-sm"
+ className="border-white text-white hover:bg-white hover:text-primary bg-white/10 "
  onClick={handleScheduleConsultationClick}
  >
  Schedule Consultation

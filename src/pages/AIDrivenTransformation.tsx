@@ -65,7 +65,7 @@ const AIDrivenTransformation = () => {
  </button>
  <button
  onClick={handleScheduleConsultationClick}
- className="border-2 border-white text-white hover:bg-white hover:text-primary px-8 py-4 rounded-lg font-semibold text-lg transition-colors"
+ className="border border-white text-white hover:bg-white hover:text-primary px-8 py-4 rounded-lg font-semibold text-lg transition-colors"
  >
  Schedule Consultation
  </button>
@@ -673,7 +673,7 @@ const AIDrivenTransformation = () => {
  </button>
  <button
  onClick={handleScheduleAIReadinessAssessmentClick}
- className="border-2 border-white text-white hover:bg-white hover:text-primary px-8 py-4 rounded-lg font-semibold text-lg transition-colors"
+ className="border border-white text-white hover:bg-white hover:text-primary px-8 py-4 rounded-lg font-semibold text-lg transition-colors"
  >
  Schedule AI Readiness Assessment
  </button>

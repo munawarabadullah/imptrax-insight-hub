@@ -33,104 +33,32 @@ const Index = () => {
  <Industries />
 
  {/* Trusted by Leading Companies Section */}
- <section className="py-24 bg-muted/50 relative overflow-hidden ">
- {/* Background decorative elements */}
- <div className="absolute inset-0 opacity-30 ">
- </div>
+ <section className="py-24 bg-muted/40 ">
 
  <div className="container mx-auto px-4 relative z-10 ">
- <div className="text-center mb-20 ">
- <div className="inline-flex items-center justify-center p-2 bg-secondary rounded-full mb-6 ">
- <span className="text-primary font-semibold text-sm px-4 py-1 bg-white rounded-full shadow-sm ">TRUSTED WORLDWIDE</span>
- </div>
- <h2 className="text-5xl md:text-6xl font-bold text-foreground mb-8 leading-tight ">
- Trusted by the World's
- <br className="hidden md:block " />
- <span className="text-primary">Leading Companies</span>
+ <div className="mb-12 text-center ">
+ <h2 className="mb-4 text-foreground ">
+ Trusted by the World's Leading Companies
  </h2>
- <p className="text-xl md:text-2xl text-gray-600 max-w-4xl mx-auto leading-relaxed font-light ">
- Join the ranks of industry leaders who trust ImpTrax to deliver exceptional digital solutions{''}
- <span className="text-primary font-medium ">that drive growth and innovation</span> across the globe.
+ <p className="mx-auto max-w-2xl text-lg text-muted-foreground ">
+ Industry leaders trust ImpTrax to deliver digital solutions
+ that drive growth and innovation.
  </p>
  </div>
 
- {/* Enhanced Scrolling Logos */}
- <div className="relative overflow-hidden bg-white/70 backdrop-blur-sm rounded-2xl shadow-xl border border-white/20 p-8 ">
- <div className="flex animate-scroll space-x-16 items-center ">
- {/* First set of logos */}
- <div className="flex space-x-16 items-center min-w-max ">
- <div className="group relative ">
- <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkpQTW9yZ2FuIENoYXNlPC90ZXh0Pgo8L3N2Zz4K " alt="JPMorgan Chase " className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
- </div>
- <div className="group relative ">
- <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkJhbmsgb2YgQW1lcmljYTwvdGV4dD4KPC9zdmc+Cg==" alt="Bank of America " className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
- </div>
- <div className="group relative ">
- <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkNpdGlncm91cDwvdGV4dD4KPC9zdmc+Cg==" alt="Citigroup" className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
- </div>
- <div className="group relative ">
- <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkFtZXJpY2FuIEV4cHJlc3M8L3RleHQ+Cjwvc3ZnPgo=" alt="American Express " className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
- </div>
- <div className="group relative ">
- <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlNpZW1lbnMgSGVhbHRoaW5lZXJzPC90ZXh0Pgo8L3N2Zz4K " alt="Siemens Healthineers " className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
- </div>
- <div className="group relative ">
- <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkJheWVyIEhlYWx0aGNhcmU8L3RleHQ+Cjwvc3ZnPgo=" alt="Bayer Healthcare " className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
- </div>
- <div className="group relative ">
- <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkhvbmRhPC90ZXh0Pgo8L3N2Zz4K " alt="Honda" className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
- </div>
- <div className="group relative ">
- <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlRveW90YTwvdGV4dD4KPC9zdmc+Cg==" alt="Toyota" className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
- </div>
- <div className="group relative ">
- <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkh5dW5kYWk8L3RleHQ+Cjwvc3ZnPgo=" alt="Hyundai" className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
- </div>
- <div className="group relative ">
- <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPklISCBIZWFsdGhjYXJlPC90ZXh0Pgo8L3N2Zz4K " alt="IHH Healthcare " className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
- </div>
- </div>
-
- {/* Duplicate set for seamless scrolling */}
- <div className="flex space-x-16 items-center min-w-max ">
- <div className="group relative ">
- <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkpQTW9yZ2FuIENoYXNlPC90ZXh0Pgo8L3N2Zz4K " alt="JPMorgan Chase " className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
- </div>
- <div className="group relative ">
- <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkJhbmsgb2YgQW1lcmljYTwvdGV4dD4KPC9zdmc+Cg==" alt="Bank of America " className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
- </div>
- <div className="group relative ">
- <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkNpdGlncm91cDwvdGV4dD4KPC9zdmc+Cg==" alt="Citigroup" className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
- </div>
- <div className="group relative ">
- <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkFtZXJpY2FuIEV4cHJlc3M8L3RleHQ+Cjwvc3ZnPgo=" alt="American Express " className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
- </div>
- <div className="group relative ">
- <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlNpZW1lbnMgSGVhbHRoaW5lZXJzPC90ZXh0Pgo8L3N2Zz4K " alt="Siemens Healthineers " className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
- </div>
- <div className="group relative ">
- <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkJheWVyIEhlYWx0aGNhcmU8L3RleHQ+Cjwvc3ZnPgo=" alt="Bayer Healthcare " className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
- </div>
- <div className="group relative ">
- <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkhvbmRhPC90ZXh0Pgo8L3N2Zz4K " alt="Honda" className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
- </div>
- <div className="group relative ">
- <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlRveW90YTwvdGV4dD4KPC9zdmc+Cg==" alt="Toyota" className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
- </div>
- <div className="group relative ">
- <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkh5dW5kYWk8L3RleHQ+Cjwvc3ZnPgo=" alt="Hyundai" className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
- </div>
- <div className="group relative ">
- <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTIwIDQwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8dGV4dCB4PSI2MCIgeT0iMjQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMDVEQUEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPklISCBIZWFsdGhjYXJlPC90ZXh0Pgo8L3N2Zz4K " alt="IHH Healthcare " className="h-10 opacity-70 group-hover:opacity-100 transition-all duration-300 filter grayscale group-hover:grayscale-0 " />
- </div>
- </div>
- </div>
+ {/* Quiet static client list */}
+ <div className="mt-12 grid grid-cols-2 gap-x-8 gap-y-6 border-y border-border py-8 sm:grid-cols-5 ">
+ {["JPMorgan Chase", "Bank of America", "Citigroup", "American Express", "Siemens Healthineers", "Bayer Healthcare", "Honda", "Toyota", "Hyundai", "IHH Healthcare"].map((name) => (
+ <span key={name} className="text-center text-sm font-medium text-muted-foreground ">
+ {name}
+ </span>
+ ))}
  </div>
 
  <div className="text-center mt-12 ">
- <a href="/clients" className="group inline-flex items-center px-8 py-4 bg-primary text-primary-foreground font-semibold rounded-full shadow-lg hover:shadow-lg transition-all duration-300 hover:bg-primary/90 ">
+ <a href="/clients" className="group inline-flex items-center rounded-lg bg-primary px-6 py-3 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90 ">
  <span className="mr-2">View All Our Clients</span>
- <svg className="w-5 h-5 group-hover:translate-x-1 transition duration-300 " fill="none" stroke="currentColor" viewBox="0 0 24 24 ">
+ <svg className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 " fill="none" stroke="currentColor" viewBox="0 0 24 24 ">
  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6 " />
  </svg>
  </a>
@@ -139,119 +67,110 @@ const Index = () => {
  </section>
 
  {/* What Makes Us the Top Choice Section */}
- <section className="py-20 bg-background relative overflow-hidden ">
- {/* Background decorative elements */}
- <div className="absolute inset-0 opacity-30 ">
- </div>
+ <section className="py-24 bg-background ">
 
  <div className="container mx-auto px-4 relative z-10 ">
- <div className="text-center mb-16 ">
- <div className="inline-flex items-center px-4 py-2 bg-secondary rounded-full text-primary font-medium text-sm mb-4 ">
- <svg className="w-4 h-4 mr-2 " fill="currentColor" viewBox="0 0 20 20 ">
- <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z " clipRule="evenodd" />
- </svg>
- Why Choose Us
- </div>
- <h2 className="text-5xl font-bold text-gray-900 mb-6 text-foreground ">
+ <div className="mb-12 text-center ">
+ <h2 className="mb-4 text-foreground ">
  What Makes Us the Top Choice
  </h2>
- <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed ">
- We combine deep technical expertise with proven methodologies to deliver exceptional results that drive your business forward.
+ <p className="mx-auto max-w-2xl text-lg text-muted-foreground ">
+ Deep technical expertise and proven methodologies, applied to your business goals.
  </p>
  </div>
 
- <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 ">
- <Card className="group hover:shadow-corporate transition-all duration-300 border-0 shadow-lg bg-white/80 backdrop-blur-sm hover:bg-white relative overflow-hidden ">
- <CardHeader className="pb-6 relative z-10 ">
- <div className="mb-6 transition duration-300 ">
- <div className="w-16 h-16 bg-primary rounded-2xl flex items-center justify-center shadow-lg group-hover:shadow-lg transition-shadow duration-300 ">
- <Target className="w-8 h-8 text-white " />
+ <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 ">
+ <Card className="border border-border bg-card ">
+ <CardHeader className="p-6 ">
+ <div className="mb-4 ">
+ <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 ">
+ <Target className="h-5 w-5 text-primary " />
  </div>
  </div>
- <CardTitle className="text-xl font-bold text-gray-900 mb-3 group-hover:text-primary transition-colors duration-300 ">
+ <CardTitle className="mb-2 text-lg font-medium text-foreground ">
  Precision-Built for Product Success
  </CardTitle>
- <p className="text-gray-600 leading-relaxed ">
+ <p className="text-sm leading-relaxed text-muted-foreground ">
  Every solution is meticulously crafted with your specific business goals in mind, ensuring maximum impact and ROI.
  </p>
  </CardHeader>
  </Card>
 
- <Card className="group hover:shadow-corporate transition-all duration-300 border-0 shadow-lg bg-white/80 backdrop-blur-sm hover:bg-white relative overflow-hidden ">
- <CardHeader className="pb-6 relative z-10 ">
- <div className="mb-6 transition duration-300 ">
- <div className="w-16 h-16 bg-primary rounded-2xl flex items-center justify-center shadow-lg group-hover:shadow-lg transition-shadow duration-300 ">
- <CheckSquare className="w-8 h-8 text-white " />
+ <Card className="border border-border bg-card ">
+ <CardHeader className="p-6 ">
+ <div className="mb-4 ">
+ <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 ">
+ <CheckSquare className="h-5 w-5 text-primary " />
  </div>
  </div>
- <CardTitle className="text-xl font-bold text-gray-900 mb-3 group-hover:text-primary transition-colors duration-300 ">
+ <CardTitle className="mb-2 text-lg font-medium text-foreground ">
  Dedicated CoEs for Scalable Delivery
  </CardTitle>
- <p className="text-gray-600 leading-relaxed ">
+ <p className="text-sm leading-relaxed text-muted-foreground ">
  Our Centers of Excellence ensure consistent quality and accelerated delivery through specialized expertise and proven frameworks.
  </p>
  </CardHeader>
  </Card>
 
- <Card className="group hover:shadow-corporate transition-all duration-300 border-0 shadow-lg bg-white/80 backdrop-blur-sm hover:bg-white relative overflow-hidden ">
- <CardHeader className="pb-6 relative z-10 ">
- <div className="mb-6 transition duration-300 ">
- <div className="w-16 h-16 bg-primary rounded-2xl flex items-center justify-center shadow-lg group-hover:shadow-lg transition-shadow duration-300 ">
- <Users className="w-8 h-8 text-white " />
+ <Card className="border border-border bg-card ">
+ <CardHeader className="p-6 ">
+ <div className="mb-4 ">
+ <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 ">
+ <Users className="h-5 w-5 text-primary " />
  </div>
  </div>
- <CardTitle className="text-xl font-bold text-gray-900 mb-3 group-hover:text-primary transition-colors duration-300 ">
+ <CardTitle className="mb-2 text-lg font-medium text-foreground ">
  Cross-Functional, Outcome-Focused Teams
  </CardTitle>
- <p className="text-gray-600 leading-relaxed ">
+ <p className="text-sm leading-relaxed text-muted-foreground ">
  Diverse teams with complementary skills work collaboratively to deliver measurable business outcomes, not just technical deliverables.
  </p>
  </CardHeader>
  </Card>
 
- <Card className="group hover:shadow-corporate transition-all duration-300 border-0 shadow-lg bg-white/80 backdrop-blur-sm hover:bg-white relative overflow-hidden ">
- <CardHeader className="pb-6 relative z-10 ">
- <div className="mb-6 transition duration-300 ">
- <div className="w-16 h-16 bg-primary rounded-2xl flex items-center justify-center shadow-lg group-hover:shadow-lg transition-shadow duration-300 ">
- <Settings className="w-8 h-8 text-white " />
+ <Card className="border border-border bg-card ">
+ <CardHeader className="p-6 ">
+ <div className="mb-4 ">
+ <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 ">
+ <Settings className="h-5 w-5 text-primary " />
  </div>
  </div>
- <CardTitle className="text-xl font-bold text-gray-900 mb-3 group-hover:text-primary transition-colors duration-300 ">
+ <CardTitle className="mb-2 text-lg font-medium text-foreground ">
  Robust Architecture, Built to Scale
  </CardTitle>
- <p className="text-gray-600 leading-relaxed ">
+ <p className="text-sm leading-relaxed text-muted-foreground ">
  Future-proof solutions designed with scalability, security, and performance at their core, ready to grow with your business.
  </p>
  </CardHeader>
  </Card>
 
- <Card className="group hover:shadow-corporate transition-all duration-300 border-0 shadow-lg bg-white/80 backdrop-blur-sm hover:bg-white relative overflow-hidden ">
- <CardHeader className="pb-6 relative z-10 ">
- <div className="mb-6 transition duration-300 ">
- <div className="w-16 h-16 bg-primary rounded-2xl flex items-center justify-center shadow-lg group-hover:shadow-lg transition-shadow duration-300 ">
- <Package className="w-8 h-8 text-white " />
+ <Card className="border border-border bg-card ">
+ <CardHeader className="p-6 ">
+ <div className="mb-4 ">
+ <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 ">
+ <Package className="h-5 w-5 text-primary " />
  </div>
  </div>
- <CardTitle className="text-xl font-bold text-gray-900 mb-3 group-hover:text-primary transition-colors duration-300 ">
+ <CardTitle className="mb-2 text-lg font-medium text-foreground ">
  Impeccable Quality, On-Time Delivery
  </CardTitle>
- <p className="text-gray-600 leading-relaxed ">
+ <p className="text-sm leading-relaxed text-muted-foreground ">
  Rigorous quality assurance processes and agile methodologies ensure we deliver exceptional results within agreed timelines.
  </p>
  </CardHeader>
  </Card>
 
- <Card className="group hover:shadow-corporate transition-all duration-300 border-0 shadow-lg bg-white/80 backdrop-blur-sm hover:bg-white relative overflow-hidden ">
- <CardHeader className="pb-6 relative z-10 ">
- <div className="mb-6 transition duration-300 ">
- <div className="w-16 h-16 bg-primary rounded-2xl flex items-center justify-center shadow-lg group-hover:shadow-lg transition-shadow duration-300 ">
- <Palette className="w-8 h-8 text-white " />
+ <Card className="border border-border bg-card ">
+ <CardHeader className="p-6 ">
+ <div className="mb-4 ">
+ <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 ">
+ <Palette className="h-5 w-5 text-primary " />
  </div>
  </div>
- <CardTitle className="text-xl font-bold text-gray-900 mb-3 group-hover:text-primary transition-colors duration-300 ">
+ <CardTitle className="mb-2 text-lg font-medium text-foreground ">
  Human-Centric Design & UX Excellence
  </CardTitle>
- <p className="text-gray-600 leading-relaxed ">
+ <p className="text-sm leading-relaxed text-muted-foreground ">
  User experience is at the heart of everything we create, ensuring intuitive, accessible, and delightful digital experiences.
  </p>
  </CardHeader>
@@ -261,42 +180,36 @@ const Index = () => {
  </section>
 
  {/* Technologies and Platforms We Use Section */}
- <section className="py-20 bg-muted/40 relative overflow-hidden ">
- {/* Background Elements */}
- <div className="absolute inset-0 ">
- </div>
+ <section className="py-24 bg-muted/40 ">
 
  <div className="container mx-auto px-4 relative z-10 ">
- <div className="text-center mb-20 ">
- <div className="inline-flex items-center justify-center px-4 py-2 bg-secondary rounded-full mb-6 ">
- <span className="text-sm font-semibold text-primary">Tech Stack Excellence</span>
- </div>
- <h2 className="text-5xl font-bold text-foreground mb-6 ">
+ <div className="mb-12 text-center ">
+ <h2 className="mb-4 text-foreground ">
  Technologies and Platforms We Use
  </h2>
- <p className="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed ">
- We leverage cutting-edge technologies and industry-leading platforms to deliver robust, scalable solutions that drive business transformation and innovation.
+ <p className="mx-auto max-w-2xl text-lg text-muted-foreground ">
+ The frameworks, databases, clouds and AI tooling we build on.
  </p>
  </div>
 
- <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 ">
- <Card className="group hover:shadow-corporate transition-all duration-300 border-0 shadow-lg bg-white/70 backdrop-blur-sm hover:bg-white relative overflow-hidden ">
- <CardHeader className="pb-6 relative z-10 ">
- <div className="mb-6 transition duration-300 ">
- <div className="w-16 h-16 bg-primary rounded-2xl flex items-center justify-center shadow-lg group-hover:shadow-lg transition-shadow duration-300 ">
- <Code className="w-8 h-8 text-white " />
+ <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 ">
+ <Card className="border border-border bg-card ">
+ <CardHeader className="p-6 ">
+ <div className="mb-4 ">
+ <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 ">
+ <Code className="h-5 w-5 text-primary " />
  </div>
  </div>
- <CardTitle className="text-xl font-bold text-gray-900 mb-4 group-hover:text-primary transition-colors duration-300 ">
+ <CardTitle className="mb-4 text-lg font-medium text-foreground ">
  Development Frameworks
  </CardTitle>
  <div className="space-y-3">
- <p className="text-gray-600 text-sm leading-relaxed mb-4 ">
+ <p className="mb-4 text-sm leading-relaxed text-muted-foreground ">
  Modern, scalable frameworks for robust application development
  </p>
  <div className="flex flex-wrap gap-2 ">
  {['React', 'Angular', 'Vue.js', 'Node.js', '.NET Core', 'Spring Boot'].map((tech, index) => (
- <span key={index} className="px-3 py-1 bg-secondary text-primary text-xs font-medium rounded-full transition duration-200 ">
+ <span key={index} className="rounded-md bg-muted px-2.5 py-1 text-xs font-medium text-muted-foreground ">
  {tech}
  </span>
  ))}
@@ -305,23 +218,23 @@ const Index = () => {
  </CardHeader>
  </Card>
 
- <Card className="group hover:shadow-corporate transition-all duration-300 border-0 shadow-lg bg-white/70 backdrop-blur-sm hover:bg-white relative overflow-hidden ">
- <CardHeader className="pb-6 relative z-10 ">
- <div className="mb-6 transition duration-300 ">
- <div className="w-16 h-16 bg-primary rounded-2xl flex items-center justify-center shadow-lg group-hover:shadow-lg transition-shadow duration-300 ">
- <Database className="w-8 h-8 text-white " />
+ <Card className="border border-border bg-card ">
+ <CardHeader className="p-6 ">
+ <div className="mb-4 ">
+ <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 ">
+ <Database className="h-5 w-5 text-primary " />
  </div>
  </div>
- <CardTitle className="text-xl font-bold text-gray-900 mb-4 group-hover:text-primary transition-colors duration-300 ">
+ <CardTitle className="mb-4 text-lg font-medium text-foreground ">
  Database Technologies
  </CardTitle>
  <div className="space-y-3">
- <p className="text-gray-600 text-sm leading-relaxed mb-4 ">
+ <p className="mb-4 text-sm leading-relaxed text-muted-foreground ">
  High-performance databases for reliable data management
  </p>
  <div className="flex flex-wrap gap-2 ">
  {['PostgreSQL', 'MongoDB', 'MySQL', 'MS SQL Server', 'Oracle', 'Redis', 'Elasticsearch', 'Cassandra'].map((tech, index) => (
- <span key={index} className="px-3 py-1 bg-secondary text-primary text-xs font-medium rounded-full transition duration-200 ">
+ <span key={index} className="rounded-md bg-muted px-2.5 py-1 text-xs font-medium text-muted-foreground ">
  {tech}
  </span>
  ))}
@@ -330,23 +243,23 @@ const Index = () => {
  </CardHeader>
  </Card>
 
- <Card className="group hover:shadow-corporate transition-all duration-300 border-0 shadow-lg bg-white/70 backdrop-blur-sm hover:bg-white relative overflow-hidden ">
- <CardHeader className="pb-6 relative z-10 ">
- <div className="mb-6 transition duration-300 ">
- <div className="w-16 h-16 bg-primary rounded-2xl flex items-center justify-center shadow-lg group-hover:shadow-lg transition-shadow duration-300 ">
- <Cloud className="w-8 h-8 text-white " />
+ <Card className="border border-border bg-card ">
+ <CardHeader className="p-6 ">
+ <div className="mb-4 ">
+ <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 ">
+ <Cloud className="h-5 w-5 text-primary " />
  </div>
  </div>
- <CardTitle className="text-xl font-bold text-gray-900 mb-4 group-hover:text-primary transition-colors duration-300 ">
+ <CardTitle className="mb-4 text-lg font-medium text-foreground ">
  Cloud Platforms
  </CardTitle>
  <div className="space-y-3">
- <p className="text-gray-600 text-sm leading-relaxed mb-4 ">
+ <p className="mb-4 text-sm leading-relaxed text-muted-foreground ">
  Enterprise-grade cloud infrastructure for scalable solutions
  </p>
  <div className="flex flex-wrap gap-2 ">
  {['AWS', 'Azure', 'GCP', 'Docker', 'Kubernetes', 'Terraform'].map((tech, index) => (
- <span key={index} className="px-3 py-1 bg-secondary text-primary text-xs font-medium rounded-full transition duration-200 ">
+ <span key={index} className="rounded-md bg-muted px-2.5 py-1 text-xs font-medium text-muted-foreground ">
  {tech}
  </span>
  ))}
@@ -355,23 +268,23 @@ const Index = () => {
  </CardHeader>
  </Card>
 
- <Card className="group hover:shadow-corporate transition-all duration-300 border-0 shadow-lg bg-white/70 backdrop-blur-sm hover:bg-white relative overflow-hidden ">
- <CardHeader className="pb-6 relative z-10 ">
- <div className="mb-6 transition duration-300 ">
- <div className="w-16 h-16 bg-primary rounded-2xl flex items-center justify-center shadow-lg group-hover:shadow-lg transition-shadow duration-300 ">
- <Smartphone className="w-8 h-8 text-white " />
+ <Card className="border border-border bg-card ">
+ <CardHeader className="p-6 ">
+ <div className="mb-4 ">
+ <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 ">
+ <Smartphone className="h-5 w-5 text-primary " />
  </div>
  </div>
- <CardTitle className="text-xl font-bold text-gray-900 mb-4 group-hover:text-primary transition-colors duration-300 ">
+ <CardTitle className="mb-4 text-lg font-medium text-foreground ">
  Mobile Development
  </CardTitle>
  <div className="space-y-3">
- <p className="text-gray-600 text-sm leading-relaxed mb-4 ">
+ <p className="mb-4 text-sm leading-relaxed text-muted-foreground ">
  Cross-platform mobile solutions for seamless user experiences
  </p>
  <div className="flex flex-wrap gap-2 ">
  {['React Native', 'Flutter', 'Swift', 'Kotlin', 'Xamarin', 'PWA'].map((tech, index) => (
- <span key={index} className="px-3 py-1 bg-secondary text-primary text-xs font-medium rounded-full transition duration-200 ">
+ <span key={index} className="rounded-md bg-muted px-2.5 py-1 text-xs font-medium text-muted-foreground ">
  {tech}
  </span>
  ))}
@@ -380,23 +293,23 @@ const Index = () => {
  </CardHeader>
  </Card>
 
- <Card className="group hover:shadow-corporate transition-all duration-300 border-0 shadow-lg bg-white/70 backdrop-blur-sm hover:bg-white relative overflow-hidden ">
- <CardHeader className="pb-6 relative z-10 ">
- <div className="mb-6 transition duration-300 ">
- <div className="w-16 h-16 bg-primary rounded-2xl flex items-center justify-center shadow-lg group-hover:shadow-lg transition-shadow duration-300 ">
- <Globe className="w-8 h-8 text-white " />
+ <Card className="border border-border bg-card ">
+ <CardHeader className="p-6 ">
+ <div className="mb-4 ">
+ <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 ">
+ <Globe className="h-5 w-5 text-primary " />
  </div>
  </div>
- <CardTitle className="text-xl font-bold text-gray-900 mb-4 group-hover:text-primary transition-colors duration-300 ">
+ <CardTitle className="mb-4 text-lg font-medium text-foreground ">
  Integration & APIs
  </CardTitle>
  <div className="space-y-3">
- <p className="text-gray-600 text-sm leading-relaxed mb-4 ">
+ <p className="mb-4 text-sm leading-relaxed text-muted-foreground ">
  Seamless connectivity and data exchange solutions
  </p>
  <div className="flex flex-wrap gap-2 ">
  {['REST APIs', 'GraphQL', 'Microservices', 'Kafka', 'RabbitMQ', 'Gateway'].map((tech, index) => (
- <span key={index} className="px-3 py-1 bg-secondary text-primary text-xs font-medium rounded-full transition duration-200 ">
+ <span key={index} className="rounded-md bg-muted px-2.5 py-1 text-xs font-medium text-muted-foreground ">
  {tech}
  </span>
  ))}
@@ -405,23 +318,23 @@ const Index = () => {
  </CardHeader>
  </Card>
 
- <Card className="group hover:shadow-corporate transition-all duration-300 border-0 shadow-lg bg-white/70 backdrop-blur-sm hover:bg-white relative overflow-hidden ">
- <CardHeader className="pb-6 relative z-10 ">
- <div className="mb-6 transition duration-300 ">
- <div className="w-16 h-16 bg-primary rounded-2xl flex items-center justify-center shadow-lg group-hover:shadow-lg transition-shadow duration-300 ">
- <Cpu className="w-8 h-8 text-white " />
+ <Card className="border border-border bg-card ">
+ <CardHeader className="p-6 ">
+ <div className="mb-4 ">
+ <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 ">
+ <Cpu className="h-5 w-5 text-primary " />
  </div>
  </div>
- <CardTitle className="text-xl font-bold text-gray-900 mb-4 group-hover:text-primary transition-colors duration-300 ">
+ <CardTitle className="mb-4 text-lg font-medium text-foreground ">
  AI & Machine Learning
  </CardTitle>
  <div className="space-y-3">
- <p className="text-gray-600 text-sm leading-relaxed mb-4 ">
+ <p className="mb-4 text-sm leading-relaxed text-muted-foreground ">
  Intelligent solutions powered by advanced AI and ML technologies
  </p>
  <div className="flex flex-wrap gap-2 ">
  {['TensorFlow', 'PyTorch', 'OpenAI', 'Hugging Face', 'Spark', 'MLflow'].map((tech, index) => (
- <span key={index} className="px-3 py-1 bg-secondary text-primary text-xs font-medium rounded-full transition duration-200 ">
+ <span key={index} className="rounded-md bg-muted px-2.5 py-1 text-xs font-medium text-muted-foreground ">
  {tech}
  </span>
  ))}

@@ -176,7 +176,7 @@ Make all content professional, compelling, and results-focused.`,
 
  <div className="grid gap-8 max-w-6xl mx-auto ">
  {businessDevelopmentPrompts.map((prompt) => (
- <Card key={prompt.id} className="group hover:shadow-lg transition-all duration-300 border-2 hover:border-primary/20 ">
+ <Card key={prompt.id} className="group hover:shadow-lg transition-all duration-200 border hover:border-primary/20 ">
  <CardHeader className="pb-4 ">
  <div className="flex items-start justify-between ">
  <div className="flex items-center gap-4 ">
@@ -196,7 +196,7 @@ Make all content professional, compelling, and results-focused.`,
  onClick={() => copyToClipboard(prompt.prompt, prompt.id)}
  variant="outline"
  size="sm"
- className="shrink-0 group-hover:bg-primary/5 group-hover:border-white/50 transition-all duration-300"
+ className="shrink-0 group-hover:bg-primary/5 group-hover:border-white/50 transition-all duration-200"
  >
  {copiedPrompt === prompt.id ? (
  <>

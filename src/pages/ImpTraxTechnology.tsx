@@ -174,7 +174,7 @@ const ImpTraxTechnology = () => {
 
  <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 ">
  {technologySolutions.map((solution, index) => (
- <Card key={index} className="group hover:shadow-lg transition-all duration-300 border-0 shadow-lg ">
+ <Card key={index} className="group hover:shadow-lg transition-all duration-200 border-0 shadow-lg ">
  <CardHeader className="pb-4 ">
  <div className="mb-4 transition duration-300 ">
  {solution.icon}
@@ -210,7 +210,7 @@ const ImpTraxTechnology = () => {
 
  <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 ">
  {keyBenefits.map((benefit, index) => (
- <Card key={index} className="text-center group hover:shadow-lg transition-all duration-300 ">
+ <Card key={index} className="text-center group hover:shadow-lg transition-all duration-200 ">
  <CardHeader>
  <div className="mx-auto mb-4 transition duration-300 ">
  {benefit.icon}

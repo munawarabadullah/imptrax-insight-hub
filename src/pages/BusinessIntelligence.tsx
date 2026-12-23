@@ -206,14 +206,14 @@ const BusinessIntelligence = () => {
  <div className="min-h-screen bg-white ">
  {/* Hero Section */}
  <section className="relative py-24 overflow-hidden ">
- {/* Enhanced Background with Multiple Gradients */}
+ {/* Enhanced Background with Multiple Backgrounds */}
 
  {/* Animated Background Elements */}
 
  <div className="container mx-auto px-4 relative z-10 ">
  <div className="max-w-5xl mx-auto text-center ">
  {/* Enhanced Badge */}
- <Badge variant="outline" className="mb-8 px-6 py-3 text-sm font-medium border-primary/30 bg-white/80 backdrop-blur-sm shadow-lg hover:shadow-lg transition-all duration-300 ">
+ <Badge variant="outline" className="mb-8 px-6 py-3 text-sm font-medium border-primary/30 bg-white shadow-lg hover:shadow-lg transition-all duration-200 ">
  <BarChart3 className="w-5 h-5 mr-2 text-primary " />
  Business Intelligence Services
  </Badge>
@@ -240,7 +240,7 @@ const BusinessIntelligence = () => {
  size="lg"
  variant="corporate"
  onClick={handleGetStartedClick}
- className="text-lg px-10 py-7 font-semibold shadow-corporate transition-all duration-300 bg-primary hover: hover: border-0 relative overflow-hidden group"
+ className="text-lg px-10 py-7 font-semibold shadow-corporate transition-all duration-200 bg-primary hover: hover: border-0 relative overflow-hidden group"
  >
  <span className="relative z-10 ">Start Your BI Journey</span>
  <ArrowRight className="ml-3 w-5 h-5 relative z-10 group-hover:translate-x-1 transition duration-300 " />
@@ -249,7 +249,7 @@ const BusinessIntelligence = () => {
  size="lg"
  variant="outline"
  onClick={handleScheduleConsultationClick}
- className="text-lg px-10 py-7 font-semibold border-2 border-primary/30 hover:border-primary/60 hover:bg-primary/5 backdrop-blur-sm bg-white/80 shadow-lg hover:shadow-lg transition-all duration-300"
+ className="text-lg px-10 py-7 font-semibold border border-primary/30 hover:border-primary/60 hover:bg-primary/5 bg-white shadow-lg hover:shadow-lg transition-all duration-200"
  >
  Schedule Consultation
  </Button>
@@ -296,7 +296,7 @@ const BusinessIntelligence = () => {
  {stats.map((stat, index) => (
  <div key={index} className="text-center group ">
  {/* Stat Card */}
- <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-8 border border-white/20 hover:bg-white/15 transition-all duration-300 hover:shadow-corporate h-80 flex flex-col justify-center ">
+ <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-8 border border-white/20 hover:bg-white/15 transition-all duration-200 hover:shadow-corporate h-80 flex flex-col justify-center ">
  {/* Icon Background */}
  <div className="w-16 h-16 bg-accent/20 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-accent/30 transition-colors duration-300 ">
  {index === 0 && <Target className="w-8 h-8 text-accent " />}
@@ -315,7 +315,7 @@ const BusinessIntelligence = () => {
  </div>
 
  {/* Decorative Line */}
- <div className="w-12 h-1 bg-accent rounded-full mx-auto mt-4 group-hover:w-16 transition-all duration-300 " />
+ <div className="w-12 h-1 bg-accent rounded-full mx-auto mt-4 group-hover:w-16 transition-all duration-200 " />
  </div>
  </div>
  ))}
@@ -355,12 +355,12 @@ const BusinessIntelligence = () => {
  {/* Enhanced Cards Grid */}
  <div className="grid md:grid-cols-3 gap-8 lg:gap-12 ">
  {challenges.map((challenge, index) => (
- <Card key={index} className="group text-center hover:shadow-corporate transition-all duration-300 border-0 bg-white/80 backdrop-blur-sm hover:bg-white relative overflow-hidden ">
- {/* Card Background Gradient */}
+ <Card key={index} className="group text-center hover:shadow-corporate transition-all duration-200 border-0 bg-white hover:bg-white relative overflow-hidden ">
+ {/* Card Background Background */}
 
  <CardHeader className="relative z-10 pb-4 ">
  {/* Enhanced Icon */}
- <div className="mx-auto w-16 h-16 rounded-2xl flex items-center justify-center text-primary mb-6 transition-all duration-300 shadow-lg bg-primary/10 group-hover:bg-primary/20 ">
+ <div className="mx-auto w-16 h-16 rounded-2xl flex items-center justify-center text-primary mb-6 transition-all duration-200 shadow-lg bg-primary/10 group-hover:bg-primary/20 ">
  <div className="w-8 h-8 flex items-center justify-center ">
  {challenge.icon}
  </div>
@@ -378,7 +378,7 @@ const BusinessIntelligence = () => {
  </p>
 
  {/* Decorative Element */}
- <div className="w-12 h-1 bg-primary rounded-full mx-auto mt-6 group-hover:w-16 transition-all duration-300 " />
+ <div className="w-12 h-1 bg-primary rounded-full mx-auto mt-6 group-hover:w-16 transition-all duration-200 " />
  </CardContent>
 
  {/* Hover Border Effect */}
@@ -422,13 +422,13 @@ const BusinessIntelligence = () => {
  {/* Enhanced Services Grid */}
  <div className="grid md:grid-cols-2 gap-8 lg:gap-12 ">
  {services.map((service, index) => (
- <Card key={index} className="group hover:shadow-corporate transition-all duration-300 border-0 bg-white/90 backdrop-blur-sm hover:bg-white relative overflow-hidden ">
+ <Card key={index} className="group hover:shadow-corporate transition-all duration-200 border-0 bg-white hover:bg-white relative overflow-hidden ">
  {/* Card Background Effects */}
 
  <CardHeader className="relative z-10 pb-6 ">
  {/* Enhanced Header with Icon */}
  <div className="flex items-start mb-6 ">
- <div className="w-16 h-16 rounded-2xl flex items-center justify-center text-primary mr-6 transition-all duration-300 shadow-lg flex-shrink-0 bg-primary/10 group-hover:bg-primary/20 ">
+ <div className="w-16 h-16 rounded-2xl flex items-center justify-center text-primary mr-6 transition-all duration-200 shadow-lg flex-shrink-0 bg-primary/10 group-hover:bg-primary/20 ">
  <div className="w-8 h-8 flex items-center justify-center ">
  {service.icon}
  </div>
@@ -451,7 +451,7 @@ const BusinessIntelligence = () => {
  <ul className="space-y-3 ">
  {service.features.map((feature, idx) => (
  <li key={idx} className="flex items-start group/item ">
- <CheckCircle className="w-5 h-5 text-accent mr-3 flex-shrink-0 mt-0.5 group-hover/item:scale-110 transition duration-200 " />
+ <CheckCircle className="w-5 h-5 text-accent mr-3 flex-shrink-0 mt-0.5 group-hover/item:transition duration-200 " />
  <span className="text-sm md:text-base text-foreground/80 group-hover/item:text-foreground transition-colors duration-200 leading-relaxed ">
  {feature}
  </span>
@@ -508,12 +508,12 @@ const BusinessIntelligence = () => {
  {/* Enhanced Expertise Grid */}
  <div className="grid md:grid-cols-2 gap-8 lg:gap-12 ">
  {expertise.map((area, index) => (
- <Card key={index} className="group hover:shadow-corporate transition-all duration-300 border-0 bg-white/90 backdrop-blur-sm hover:bg-white relative overflow-hidden ">
+ <Card key={index} className="group hover:shadow-corporate transition-all duration-200 border-0 bg-white hover:bg-white relative overflow-hidden ">
  {/* Card Background Effects */}
 
  <CardHeader className="relative z-10 pb-6 ">
  {/* Enhanced Icon */}
- <div className="w-16 h-16 rounded-2xl flex items-center justify-center text-primary mb-6 transition-all duration-300 shadow-lg bg-primary/10 group-hover:bg-primary/20 ">
+ <div className="w-16 h-16 rounded-2xl flex items-center justify-center text-primary mb-6 transition-all duration-200 shadow-lg bg-primary/10 group-hover:bg-primary/20 ">
  <Database className="w-8 h-8 " />
  </div>
 
@@ -531,7 +531,7 @@ const BusinessIntelligence = () => {
  <h4 className="font-semibold text-primary mb-4 text-sm uppercase tracking-wide ">Technologies & Tools</h4>
  <div className="flex flex-wrap gap-2 ">
  {area.technologies.map((tech, idx) => (
- <Badge key={idx} variant="secondary" className="text-xs px-3 py-1 bg-white/80 hover:bg-primary/10 hover:text-primary transition-all duration-200 cursor-default ">
+ <Badge key={idx} variant="secondary" className="text-xs px-3 py-1 bg-white hover:bg-primary/10 hover:text-primary transition-all duration-200 cursor-default ">
  {tech}
  </Badge>
  ))}
@@ -584,7 +584,7 @@ const BusinessIntelligence = () => {
 
  <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 ">
  {benefits.map((benefit, index) => (
- <Card key={index} className="group relative text-center hover:shadow-corporate transition-all duration-300 border-0 bg-white/90 backdrop-blur-sm hover:bg-white overflow-hidden ">
+ <Card key={index} className="group relative text-center hover:shadow-corporate transition-all duration-200 border-0 bg-white hover:bg-white overflow-hidden ">
  {/* Card Background Effects */}
 
  {/* Decorative Corner Elements */}
@@ -592,7 +592,7 @@ const BusinessIntelligence = () => {
  <CardHeader className="relative z-10 ">
  {/* Enhanced Icon with Floating Effect */}
  <div className="relative mb-6 ">
- <div className="relative mx-auto w-16 h-16 rounded-2xl flex items-center justify-center text-primary transition-all duration-300 shadow-lg bg-primary/10 group-hover:bg-primary/20 ">
+ <div className="relative mx-auto w-16 h-16 rounded-2xl flex items-center justify-center text-primary transition-all duration-200 shadow-lg bg-primary/10 group-hover:bg-primary/20 ">
  <div className="w-8 h-8 flex items-center justify-center ">
  {benefit.icon}
  </div>
@@ -635,7 +635,7 @@ const BusinessIntelligence = () => {
  size="lg"
  variant="corporate"
  onClick={handleGetStartedClick}
- className="px-8 py-4 bg-primary hover:shadow-lg transition-all duration-300"
+ className="px-8 py-4 bg-primary hover:shadow-lg transition-all duration-200"
  >
  Start Your BI Journey
  <ArrowRight className="ml-2 w-5 h-5 " />
@@ -649,7 +649,7 @@ const BusinessIntelligence = () => {
  button: 'Tell Us About Your Project'
  }
  })}
- className="px-8 py-4 border-2 border-primary/30 hover:bg-primary/5 transition-all duration-300"
+ className="px-8 py-4 border border-primary/30 hover:bg-primary/5 transition-all duration-200"
  >
  Tell Us About Your Project
  </Button>
@@ -682,14 +682,14 @@ const BusinessIntelligence = () => {
 
  <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 ">
  {industries.map((industry, index) => (
- <Card key={index} className="group relative hover:shadow-corporate transition-all duration-300 border-0 bg-white/90 backdrop-blur-sm hover:bg-white overflow-hidden ">
+ <Card key={index} className="group relative hover:shadow-corporate transition-all duration-200 border-0 bg-white hover:bg-white overflow-hidden ">
  {/* Card Background Effects */}
 
  {/* Decorative Corner */}
 
  <CardHeader className="relative z-10 ">
  {/* Enhanced Icon */}
- <div className="w-12 h-12 rounded-xl flex items-center justify-center text-primary mb-4 transition-all duration-300 shadow-lg bg-primary/10 group-hover:bg-primary/20 ">
+ <div className="w-12 h-12 rounded-xl flex items-center justify-center text-primary mb-4 transition-all duration-200 shadow-lg bg-primary/10 group-hover:bg-primary/20 ">
  <Database className="w-6 h-6 " />
  </div>
 
@@ -728,7 +728,7 @@ const BusinessIntelligence = () => {
  <Button
  size="lg"
  variant="corporate"
- className="px-8 py-4 bg-primary hover:shadow-lg transition-all duration-300"
+ className="px-8 py-4 bg-primary hover:shadow-lg transition-all duration-200"
  >
  Discuss Your Industry
  <ArrowRight className="ml-2 w-5 h-5 " />
@@ -738,7 +738,7 @@ const BusinessIntelligence = () => {
  size="lg"
  variant="outline"
  onClick={() => navigate('/case-studies')}
- className="px-8 py-4 border-2 border-primary/30 hover:bg-primary/5 transition-all duration-300"
+ className="px-8 py-4 border border-primary/30 hover:bg-primary/5 transition-all duration-200"
  >
  Review Case Studies
  </Button>
@@ -771,11 +771,11 @@ const BusinessIntelligence = () => {
 
  <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16 ">
  {/* Proven Track Record */}
- <Card className="group relative hover:shadow-corporate transition-all duration-300 border-0 bg-white/90 backdrop-blur-sm hover:bg-white overflow-hidden ">
+ <Card className="group relative hover:shadow-corporate transition-all duration-200 border-0 bg-white hover:bg-white overflow-hidden ">
 
  <CardHeader className="relative z-10 ">
  <div className="relative mb-6 ">
- <div className="relative w-16 h-16 rounded-2xl flex items-center justify-center text-primary transition-all duration-300 shadow-lg bg-primary/10 group-hover:bg-primary/20 ">
+ <div className="relative w-16 h-16 rounded-2xl flex items-center justify-center text-primary transition-all duration-200 shadow-lg bg-primary/10 group-hover:bg-primary/20 ">
  <CheckCircle className="w-8 h-8 " />
  </div>
  </div>
@@ -797,11 +797,11 @@ const BusinessIntelligence = () => {
  </Card>
 
  {/* Rapid Implementation */}
- <Card className="group relative hover:shadow-corporate transition-all duration-300 border-0 bg-white/90 backdrop-blur-sm hover:bg-white overflow-hidden ">
+ <Card className="group relative hover:shadow-corporate transition-all duration-200 border-0 bg-white hover:bg-white overflow-hidden ">
 
  <CardHeader className="relative z-10 ">
  <div className="relative mb-6 ">
- <div className="relative w-16 h-16 rounded-2xl flex items-center justify-center text-accent transition-all duration-300 shadow-lg bg-accent/10 group-hover:bg-accent/20 ">
+ <div className="relative w-16 h-16 rounded-2xl flex items-center justify-center text-accent transition-all duration-200 shadow-lg bg-accent/10 group-hover:bg-accent/20 ">
  <Zap className="w-8 h-8 " />
  </div>
  </div>
@@ -823,11 +823,11 @@ const BusinessIntelligence = () => {
  </Card>
 
  {/* 24/7 Support */}
- <Card className="group relative hover:shadow-corporate transition-all duration-300 border-0 bg-white/90 backdrop-blur-sm hover:bg-white overflow-hidden ">
+ <Card className="group relative hover:shadow-corporate transition-all duration-200 border-0 bg-white hover:bg-white overflow-hidden ">
 
  <CardHeader className="relative z-10 ">
  <div className="relative mb-6 ">
- <div className="relative w-16 h-16 rounded-2xl flex items-center justify-center text-primary transition-all duration-300 shadow-lg bg-primary/10 group-hover:bg-primary/20 ">
+ <div className="relative w-16 h-16 rounded-2xl flex items-center justify-center text-primary transition-all duration-200 shadow-lg bg-primary/10 group-hover:bg-primary/20 ">
  <Shield className="w-8 h-8 " />
  </div>
  </div>
@@ -874,7 +874,7 @@ const BusinessIntelligence = () => {
  size="lg"
  variant="corporate"
  onClick={handleGetStartedClick}
- className="px-8 py-4 bg-primary hover:shadow-lg transition-all duration-300"
+ className="px-8 py-4 bg-primary hover:shadow-lg transition-all duration-200"
  >
  Experience the Difference
  <ArrowRight className="ml-2 w-5 h-5 " />
@@ -883,7 +883,7 @@ const BusinessIntelligence = () => {
  size="lg"
  variant="outline"
  onClick={handleScheduleConsultationClick}
- className="px-8 py-4 border-2 border-primary/30 hover:bg-primary/5 transition-all duration-300"
+ className="px-8 py-4 border border-primary/30 hover:bg-primary/5 transition-all duration-200"
  >
  Learn More
  </Button>
@@ -928,7 +928,7 @@ const BusinessIntelligence = () => {
  size="lg"
  variant="secondary"
  onClick={handleGetStartedClick}
- className="group text-lg px-10 py-6 bg-white text-primary hover:bg-gray-50 hover:shadow-corporate transition-all duration-300 border-0 font-semibold"
+ className="group text-lg px-10 py-6 bg-white text-primary hover:bg-gray-50 hover:shadow-corporate transition-all duration-200 border-0 font-semibold"
  >
  <Zap className="mr-3 w-5 h-5 group-hover:" />
  Start Your BI Transformation
@@ -939,7 +939,7 @@ const BusinessIntelligence = () => {
  size="lg"
  variant="outline"
  onClick={handleScheduleConsultationClick}
- className="bg-transparent group text-lg px-10 py-6 border-2 border-white/50 text-white hover:bg-white/10 hover:border-white transition-all duration-300 backdrop-blur-sm font-semibold"
+ className="bg-transparent group text-lg px-10 py-6 border border-white/50 text-white hover:bg-white/10 hover:border-white transition-all duration-200 backdrop-blur-sm font-semibold"
  >
  <Calendar className="mr-3 w-5 h-5 " />
  Schedule Free Consultation

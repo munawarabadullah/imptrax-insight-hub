@@ -400,7 +400,7 @@ const DataMigration = () => {
  <div className="hidden ">
  {/* Geometric Grid Pattern */}
 
- {/* Subtle Gradient Orbs */}
+ {/* Subtle Background Orbs */}
  </div>
 
  {/* Floating Tech Icons */}
@@ -431,7 +431,7 @@ const DataMigration = () => {
  <div className="max-w-6xl mx-auto text-center ">
  {/* Modern Badge */}
  <div className="inline-flex items-center justify-center mb-8 animate-fade-in-up ">
- <Badge className="px-4 py-2 bg-white/80 dark:bg-slate-800/80 backdrop-blur-sm border border-primary/20 dark:border-primary text-primary dark:text-white/80 hover:bg-white dark:hover:bg-slate-800 transition-all duration-300 shadow-sm ">
+ <Badge className="px-4 py-2 bg-white dark:bg-slate-800/80 border border-primary/20 dark:border-primary text-primary dark:text-white/80 hover:bg-white dark:hover:bg-slate-800 transition-all duration-200 shadow-sm ">
  <Database className="w-4 h-4 mr-2 " />
  Enterprise Data Migration
  </Badge>
@@ -459,7 +459,7 @@ const DataMigration = () => {
  <div className="flex flex-col sm:flex-row gap-4 justify-center items-center animate-fade-in-up " style={{animationDelay: '0.6s'}}>
  <Button
  size="lg"
- className="px-8 py-4 text-lg font-semibold bg-primary hover: hover: text-white shadow-lg hover:shadow-lg transition-all duration-300 border-0 rounded-xl group"
+ className="px-8 py-4 text-lg font-semibold bg-primary hover: hover: text-white shadow-lg hover:shadow-lg transition-all duration-200 border-0 rounded-xl group"
  onClick={() => handleConsultationClick('hero-primary')}
  >
  Start Migration Project
@@ -468,7 +468,7 @@ const DataMigration = () => {
  <Button
  variant="outline"
  size="lg"
- className="px-8 py-4 text-lg font-semibold border-2 border-slate-300 dark:border-slate-600 text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800 hover:border-slate-400 dark:hover:border-slate-500 transition-all duration-300 rounded-xl"
+ className="px-8 py-4 text-lg font-semibold border border-slate-300 dark:border-slate-600 text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800 hover:border-slate-400 dark:hover:border-slate-500 transition-all duration-200 rounded-xl"
  onClick={() => handleConsultationClick('hero-secondary')}
  >
  View Case Studies
@@ -502,7 +502,7 @@ const DataMigration = () => {
  <section className="py-24 bg-secondary relative overflow-hidden ">
  {/* Enhanced Background Elements */}
  <div className="hidden ">
- {/* Animated gradient orbs */}
+ {/* Animated background orbs */}
 
  {/* Floating geometric shapes */}
  </div>
@@ -510,7 +510,7 @@ const DataMigration = () => {
  <div className="container mx-auto px-4 relative z-10 ">
  <div className="text-center mb-20 ">
  {/* Modern Badge */}
- <div className="inline-flex items-center gap-2 px-4 py-2 bg-white/80 dark:bg-slate-800/80 backdrop-blur-sm border border-primary/20 dark:border-slate-600/50 rounded-full mb-8 shadow-lg animate-fade-in-up ">
+ <div className="inline-flex items-center gap-2 px-4 py-2 bg-white dark:bg-slate-800/80 border border-primary/20 dark:border-slate-600/50 rounded-full mb-8 shadow-lg animate-fade-in-up ">
  <div className="w-2 h-2 bg-primary rounded-full "></div>
  <BarChart3 className="w-4 h-4 text-primary dark:text-white/80 " />
  <span className="text-sm font-semibold text-slate-700 dark:text-slate-300 ">Proven Excellence</span>
@@ -545,8 +545,8 @@ const DataMigration = () => {
  style={{ animationDelay: `${0.6 + index * 0.1}s` }}
  >
  {/* Card with enhanced styling */}
- <div className="relative bg-white/70 dark:bg-slate-800/70 backdrop-blur-xl border border-white/20 dark:border-slate-700/50 rounded-2xl p-8 text-center transition-all duration-300 hover:shadow-corporate dark: group-hover:border-white/50/50 dark:group-hover:border-primary/50 ">
- {/* Hover gradient overlay */}
+ <div className="relative bg-white dark:bg-slate-800/70 border border-white/20 dark:border-slate-700/50 rounded-2xl p-8 text-center transition-all duration-200 hover:shadow-corporate dark: group-hover:border-white/50/50 dark:group-hover:border-primary/50 ">
+ {/* Hover background overlay */}
 
  {/* Icon container with enhanced styling */}
  <div className="relative z-10 mx-auto mb-6 w-16 h-16 rounded-2xl flex items-center justify-center transition duration-300 shadow-lg bg-primary/10 ">
@@ -599,7 +599,7 @@ const DataMigration = () => {
  <section className="py-20 bg-secondary relative overflow-hidden ">
  {/* Enhanced Background Elements */}
  <div className="hidden ">
- {/* Animated gradient orbs */}
+ {/* Animated background orbs */}
 
  {/* Floating geometric shapes */}
 
@@ -609,7 +609,7 @@ const DataMigration = () => {
  <div className="container mx-auto px-4 relative z-10 ">
  <div className="text-center mb-20 ">
  {/* Enhanced Badge */}
- <Badge variant="outline" className="mb-8 px-6 py-3 bg-white/70 dark:bg-slate-800/70 backdrop-blur-md border-primary/20 dark:border-white/30 shadow-lg hover:shadow-lg transition-all duration-300 animate-fade-in-up ">
+ <Badge variant="outline" className="mb-8 px-6 py-3 bg-white dark:bg-slate-800/70 border-primary/20 dark:border-white/30 shadow-lg hover:shadow-lg transition-all duration-200 ">
  <HelpCircle className="w-5 h-5 mr-3 text-primary dark:text-white/80 " />
  <span className="text-primary dark:text-white/80 font-medium ">Migration Drivers</span>
  </Badge>
@@ -640,10 +640,10 @@ const DataMigration = () => {
  return (
  <Card
  key={index}
- className={`group hover:shadow-corporate transition-all duration-300 border-0 bg-white/80 dark:bg-slate-800/80 backdrop-blur-md overflow-hidden relative animate-fade-in-up`}
+ className={`group hover:shadow-corporate transition-all duration-200 border-0 bg-white dark:bg-slate-800/80 overflow-hidden relative animate-fade-in-up`}
  style={{ animationDelay: `${0.6 + index * 0.1}s` }}
  >
- {/* Card background gradient */}
+ {/* Card background background */}
 
  {/* Glass morphism effect */}
 
@@ -651,7 +651,7 @@ const DataMigration = () => {
  <div className="flex items-start gap-4 mb-6 ">
  {/* Enhanced Icon Container */}
  <div className="relative ">
- <div className="p-4 rounded-xl transition-all duration-300 bg-primary/10 group-hover:bg-primary/90 ">
+ <div className="p-4 rounded-xl transition-all duration-200 bg-primary/10 group-hover:bg-primary/90 ">
  <IconComponent className="w-8 h-8 text-primary dark:text-white/80 group-hover:text-primary dark:group-hover:text-white/80 transition-colors duration-300 " />
  </div>
  {/* Icon glow effect */}
@@ -705,7 +705,7 @@ const DataMigration = () => {
  <section className="py-20 bg-secondary relative overflow-hidden ">
  {/* Enhanced Background Elements */}
  <div className="hidden ">
- {/* Animated gradient orbs */}
+ {/* Animated background orbs */}
 
  {/* Floating geometric shapes */}
 
@@ -715,7 +715,7 @@ const DataMigration = () => {
  <div className="container mx-auto px-4 relative z-10 ">
  <div className="text-center mb-20 ">
  {/* Enhanced Badge */}
- <Badge variant="outline" className="mb-8 px-6 py-3 bg-white/70 dark:bg-slate-800/70 backdrop-blur-md border-primary/20 dark:border-white/30 shadow-lg hover:shadow-lg transition-all duration-300 animate-fade-in-up ">
+ <Badge variant="outline" className="mb-8 px-6 py-3 bg-white dark:bg-slate-800/70 border-primary/20 dark:border-white/30 shadow-lg hover:shadow-lg transition-all duration-200 ">
  <Layers className="w-5 h-5 mr-3 text-primary dark:text-white/80 " />
  <span className="text-primary dark:text-white/80 font-medium ">Migration Types</span>
  </Badge>
@@ -745,10 +745,10 @@ const DataMigration = () => {
  return (
  <Card
  key={index}
- className={`group hover:shadow-corporate transition-all duration-300 border-0 bg-white/80 dark:bg-slate-800/80 backdrop-blur-md overflow-hidden relative animate-fade-in-up`}
+ className={`group hover:shadow-corporate transition-all duration-200 border-0 bg-white dark:bg-slate-800/80 overflow-hidden relative animate-fade-in-up`}
  style={{ animationDelay: `${0.6 + index * 0.1}s` }}
  >
- {/* Card background gradient */}
+ {/* Card background background */}
 
  {/* Glass morphism effect */}
 
@@ -756,7 +756,7 @@ const DataMigration = () => {
  <div className="flex items-center gap-4 mb-6 ">
  {/* Enhanced Icon Container */}
  <div className="relative ">
- <div className="p-4 rounded-xl transition-all duration-300 bg-primary/10 group-hover:bg-primary/90 ">
+ <div className="p-4 rounded-xl transition-all duration-200 bg-primary/10 group-hover:bg-primary/90 ">
  <IconComponent className="w-8 h-8 text-primary dark:text-white/80 group-hover:text-primary dark:group-hover:text-white/80 transition-colors duration-300 " />
  </div>
  {/* Icon glow effect */}
@@ -820,7 +820,7 @@ const DataMigration = () => {
  <section className="py-20 bg-secondary relative overflow-hidden ">
  {/* Enhanced Background Elements */}
  <div className="hidden ">
- {/* Animated gradient orbs */}
+ {/* Animated background orbs */}
 
  {/* Floating geometric shapes */}
 
@@ -830,7 +830,7 @@ const DataMigration = () => {
  <div className="container mx-auto px-4 relative z-10 ">
  <div className="text-center mb-20 ">
  {/* Enhanced Badge */}
- <Badge variant="outline" className="mb-8 px-6 py-3 bg-white/70 dark:bg-slate-800/70 backdrop-blur-md border-primary/20 dark:border-white/30 shadow-lg hover:shadow-lg transition-all duration-300 animate-fade-in-up ">
+ <Badge variant="outline" className="mb-8 px-6 py-3 bg-white dark:bg-slate-800/70 border-primary/20 dark:border-white/30 shadow-lg hover:shadow-lg transition-all duration-200 ">
  <AlertTriangle className="w-5 h-5 mr-3 text-primary dark:text-white/80 " />
  <span className="text-primary dark:text-white/80 font-medium ">Migration Challenges</span>
  </Badge>
@@ -861,17 +861,17 @@ const DataMigration = () => {
  return (
  <Card
  key={index}
- className={`group hover:shadow-corporate transition-all duration-300 border-0 bg-white/80 dark:bg-slate-800/80 backdrop-blur-md overflow-hidden relative animate-fade-in-up`}
+ className={`group hover:shadow-corporate transition-all duration-200 border-0 bg-white dark:bg-slate-800/80 overflow-hidden relative animate-fade-in-up`}
  style={{ animationDelay: `${0.6 + index * 0.1}s` }}
  >
- {/* Card background gradient */}
+ {/* Card background background */}
 
  {/* Glass morphism effect */}
 
  <CardHeader className="relative z-10 text-center pb-4 ">
  {/* Enhanced Icon Container */}
  <div className="relative mx-auto mb-6 ">
- <div className="p-4 bg-secondary rounded-xl group-hover: group-hover: transition-all duration-300 w-fit mx-auto ">
+ <div className="p-4 bg-secondary rounded-xl group-hover: group-hover: transition-all duration-200 w-fit mx-auto ">
  <IconComponent className="w-8 h-8 text-primary dark:text-white/80 group-hover:text-primary dark:group-hover:text-white/80 transition-colors duration-300 " />
  </div>
  {/* Icon glow effect */}
@@ -924,7 +924,7 @@ const DataMigration = () => {
  <section className="py-20 bg-secondary relative overflow-hidden ">
  {/* Enhanced Background Elements */}
  <div className="hidden ">
- {/* Animated gradient orbs */}
+ {/* Animated background orbs */}
 
  {/* Floating geometric shapes */}
 
@@ -934,7 +934,7 @@ const DataMigration = () => {
  <div className="container mx-auto px-4 relative z-10 ">
  <div className="text-center mb-20 ">
  {/* Enhanced Badge */}
- <Badge variant="outline" className="mb-8 px-6 py-3 bg-white/70 dark:bg-slate-800/70 backdrop-blur-md border-primary/20 dark:border-white/30 shadow-lg hover:shadow-lg transition-all duration-300 ">
+ <Badge variant="outline" className="mb-8 px-6 py-3 bg-white dark:bg-slate-800/70 border-primary/20 dark:border-white/30 shadow-lg hover:shadow-lg transition-all duration-200 ">
  <Settings className="w-5 h-5 mr-3 text-primary dark:text-white/80 " />
  <span className="text-primary dark:text-white/80 font-medium ">Migration Services</span>
  </Badge>
@@ -965,10 +965,10 @@ const DataMigration = () => {
  return (
  <Card
  key={index}
- className={`group hover:shadow-corporate transition-all duration-300 border-0 bg-white/80 dark:bg-slate-800/80 backdrop-blur-md overflow-hidden relative animate-fade-in-up`}
+ className={`group hover:shadow-corporate transition-all duration-200 border-0 bg-white dark:bg-slate-800/80 overflow-hidden relative animate-fade-in-up`}
  style={{ animationDelay: `${index * 150}ms` }}
  >
- {/* Card background gradient */}
+ {/* Card background background */}
 
  {/* Glass morphism effect */}
 
@@ -976,7 +976,7 @@ const DataMigration = () => {
  <div className="flex items-start gap-4 mb-6 ">
  {/* Enhanced Icon Container */}
  <div className="relative ">
- <div className="p-4 rounded-xl transition-all duration-300 bg-primary/10 group-hover:bg-primary/90 ">
+ <div className="p-4 rounded-xl transition-all duration-200 bg-primary/10 group-hover:bg-primary/90 ">
  <IconComponent className="w-8 h-8 text-primary dark:text-white/80 group-hover:text-primary dark:group-hover:text-white/80 transition-colors duration-300 " />
  </div>
  {/* Icon glow effect */}
@@ -1044,7 +1044,7 @@ const DataMigration = () => {
  <section className="py-20 bg-secondary relative overflow-hidden ">
  {/* Enhanced Background Elements */}
  <div className="hidden ">
- {/* Animated gradient orbs */}
+ {/* Animated background orbs */}
 
  {/* Floating geometric shapes */}
 
@@ -1054,7 +1054,7 @@ const DataMigration = () => {
  <div className="container mx-auto px-4 relative z-10 ">
  <div className="text-center mb-20 ">
  {/* Enhanced Badge */}
- <Badge variant="outline" className="mb-8 px-6 py-3 bg-white/70 dark:bg-slate-800/70 backdrop-blur-md border-primary/20 dark:border-white/30 shadow-lg hover:shadow-lg transition-all duration-300 ">
+ <Badge variant="outline" className="mb-8 px-6 py-3 bg-white dark:bg-slate-800/70 border-primary/20 dark:border-white/30 shadow-lg hover:shadow-lg transition-all duration-200 ">
  <RefreshCw className="w-5 h-5 mr-3 text-primary dark:text-white/80 " />
  <span className="text-primary dark:text-white/80 font-medium ">Migration Process</span>
  </Badge>
@@ -1085,10 +1085,10 @@ const DataMigration = () => {
  return (
  <Card
  key={index}
- className={`group hover:shadow-corporate transition-all duration-300 border-0 bg-white/80 dark:bg-slate-800/80 backdrop-blur-md overflow-hidden relative animate-fade-in-up`}
+ className={`group hover:shadow-corporate transition-all duration-200 border-0 bg-white dark:bg-slate-800/80 overflow-hidden relative animate-fade-in-up`}
  style={{ animationDelay: `${index * 150}ms` }}
  >
- {/* Card background gradient */}
+ {/* Card background background */}
 
  {/* Glass morphism effect */}
 
@@ -1097,7 +1097,7 @@ const DataMigration = () => {
  <CardHeader className="relative z-10 pb-4 ">
  {/* Enhanced Icon Container */}
  <div className="relative mb-6 ">
- <div className="p-4 rounded-xl transition-all duration-300 w-fit bg-primary/10 group-hover:bg-primary/90 ">
+ <div className="p-4 rounded-xl transition-all duration-200 w-fit bg-primary/10 group-hover:bg-primary/90 ">
  <IconComponent className="w-8 h-8 text-primary dark:text-white/80 group-hover:text-primary dark:group-hover:text-white/80 transition-colors duration-300 " />
  </div>
  {/* Icon glow effect */}
@@ -1160,12 +1160,12 @@ const DataMigration = () => {
  <div className="container mx-auto px-4 relative z-10 ">
  <div className="text-center mb-16 ">
  {/* Enhanced Glass Morphism Badge */}
- <Badge variant="outline" className="mb-6 px-6 py-3 backdrop-blur-md border-primary/30 shadow-lg hover:shadow-lg transition-all duration-300 bg-primary/10 ">
+ <Badge variant="outline" className="mb-6 px-6 py-3 backdrop-blur-md border-primary/30 shadow-lg hover:shadow-lg transition-all duration-200 bg-primary/10 ">
  <Lightbulb className="w-4 h-4 mr-2 text-primary dark:text-white/80 " />
  <span className="text-primary dark:text-white/80 font-medium ">Migration Strategies</span>
  </Badge>
 
- {/* Enhanced Heading with Gradient */}
+ {/* Enhanced Heading with Background */}
  <h2 className="text-4xl lg:text-6xl font-bold mb-8 tracking-tight ">
  <span className="text-slate-900 ">
  Flexible Migration
@@ -1187,7 +1187,7 @@ const DataMigration = () => {
  {/* Enhanced Cards Grid */}
  <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 ">
  {migrationApproaches.map((approach, index) => (
- <Card key={index} className="group hover:shadow-corporate transition-all duration-300 border-border/50 hover:border-primary/30 bg-background/80 backdrop-blur-md relative overflow-hidden ">
+ <Card key={index} className="group hover:shadow-corporate transition-all duration-200 border-border/50 hover:border-primary/30 bg-background relative overflow-hidden ">
  {/* Enhanced Shimmer Effect */}
 
  <CardHeader className="relative z-10 ">
@@ -1230,7 +1230,7 @@ const DataMigration = () => {
 
  <div className="container mx-auto px-4 relative z-10 ">
  <div className="text-center mb-16 ">
- <Badge variant="outline" className="mb-6 px-4 py-2 bg-background/80 backdrop-blur-sm border-primary/20 hover:border-primary/40 transition-colors duration-300 ">
+ <Badge variant="outline" className="mb-6 px-4 py-2 bg-background border-primary/20 hover:border-primary/40 transition-colors duration-300 ">
  <Building2 className="w-4 h-4 mr-2 text-primary " />
  <span className="font-medium text-primary ">Industries We Serve</span>
  </Badge>
@@ -1248,7 +1248,7 @@ const DataMigration = () => {
  {industries.map((industry, index) => {
  const IconComponent = industry.icon;
  return (
- <Card key={index} className="group hover:shadow-lg transition-all duration-300 border-border/50 hover:border-primary/30 bg-background/80 backdrop-blur-sm text-center relative overflow-hidden ">
+ <Card key={index} className="group hover:shadow-lg transition-all duration-200 border-border/50 hover:border-primary/30 bg-background text-center relative overflow-hidden ">
  {/* Shimmer Effect */}
 
  <CardHeader className="relative z-10 ">
@@ -1279,7 +1279,7 @@ const DataMigration = () => {
 
  <div className="container mx-auto px-4 relative z-10 ">
  <div className="text-center mb-16 ">
- <Badge variant="outline" className="mb-6 px-4 py-2 bg-background/80 backdrop-blur-sm border-primary/20 hover:border-primary/40 transition-colors duration-300 ">
+ <Badge variant="outline" className="mb-6 px-4 py-2 bg-background border-primary/20 hover:border-primary/40 transition-colors duration-300 ">
  <Award className="w-4 h-4 mr-2 text-primary " />
  <span className="font-medium text-primary ">Migration Benefits</span>
  </Badge>
@@ -1297,7 +1297,7 @@ const DataMigration = () => {
  {benefits.map((benefit, index) => {
  const IconComponent = benefit.icon;
  return (
- <Card key={index} className="group hover:shadow-lg transition-all duration-300 border-border/50 hover:border-primary/30 bg-background/80 backdrop-blur-sm text-center relative overflow-hidden ">
+ <Card key={index} className="group hover:shadow-lg transition-all duration-200 border-border/50 hover:border-primary/30 bg-background text-center relative overflow-hidden ">
  {/* Shimmer Effect */}
 
  <CardHeader className="relative z-10 ">
@@ -1328,7 +1328,7 @@ const DataMigration = () => {
 
  <div className="container mx-auto px-4 relative z-10 ">
  <div className="text-center mb-16 ">
- <Badge variant="outline" className="mb-6 px-4 py-2 bg-background/80 backdrop-blur-sm border-primary/20 hover:border-primary/40 transition-colors duration-300 ">
+ <Badge variant="outline" className="mb-6 px-4 py-2 bg-background border-primary/20 hover:border-primary/40 transition-colors duration-300 ">
  <Award className="w-4 h-4 mr-2 text-primary " />
  <span className="font-medium text-primary ">Why Choose ImpTrax</span>
  </Badge>
@@ -1345,7 +1345,7 @@ const DataMigration = () => {
 
  <div className="grid lg:grid-cols-2 gap-12 items-center ">
  <div className="grid gap-6 ">
- <Card className="group hover:shadow-lg transition-all duration-300 border-border/50 hover:border-primary/30 bg-background/80 backdrop-blur-sm relative overflow-hidden ">
+ <Card className="group hover:shadow-lg transition-all duration-200 border-border/50 hover:border-primary/30 bg-background relative overflow-hidden ">
  {/* Shimmer Effect */}
 
  <CardHeader className="relative z-10 ">
@@ -1365,7 +1365,7 @@ const DataMigration = () => {
  </CardContent>
  </Card>
 
- <Card className="group hover:shadow-lg transition-all duration-300 border-border/50 hover:border-primary/30 bg-background/80 backdrop-blur-sm relative overflow-hidden ">
+ <Card className="group hover:shadow-lg transition-all duration-200 border-border/50 hover:border-primary/30 bg-background relative overflow-hidden ">
  {/* Shimmer Effect */}
 
  <CardHeader className="relative z-10 ">
@@ -1387,7 +1387,7 @@ const DataMigration = () => {
  </div>
 
  <div className="grid gap-6 ">
- <Card className="group hover:shadow-lg transition-all duration-300 border-border/50 hover:border-primary/30 bg-background/80 backdrop-blur-sm relative overflow-hidden ">
+ <Card className="group hover:shadow-lg transition-all duration-200 border-border/50 hover:border-primary/30 bg-background relative overflow-hidden ">
  {/* Shimmer Effect */}
 
  <CardHeader className="relative z-10 ">
@@ -1407,7 +1407,7 @@ const DataMigration = () => {
  </CardContent>
  </Card>
 
- <Card className="group hover:shadow-lg transition-all duration-300 border-border/50 hover:border-accent/30 bg-background/80 backdrop-blur-sm relative overflow-hidden ">
+ <Card className="group hover:shadow-lg transition-all duration-200 border-border/50 hover:border-accent/30 bg-background relative overflow-hidden ">
  {/* Shimmer Effect */}
 
  <CardHeader className="relative z-10 ">
@@ -1433,7 +1433,7 @@ const DataMigration = () => {
  <div className="text-center mt-16 ">
  <Button
  size="lg"
- className="px-8 py-4 text-lg font-medium bg-primary hover:bg-primary/90 text-primary-foreground shadow-lg hover:shadow-lg transition-all duration-300 group"
+ className="px-8 py-4 text-lg font-medium bg-primary hover:bg-primary/90 text-primary-foreground shadow-lg hover:shadow-lg transition-all duration-200 group"
  onClick={() => handleConsultationClick('why-choose-cta')}
  >
  Start Your Migration Journey
@@ -1447,7 +1447,7 @@ const DataMigration = () => {
  <section className="py-20 bg-white relative overflow-hidden ">
  <div className="container mx-auto px-4 relative z-10 ">
  <div className="text-center mb-16 ">
- <Badge variant="outline" className="mb-6 px-4 py-2 bg-background/80 backdrop-blur-sm border-primary/20 ">
+ <Badge variant="outline" className="mb-6 px-4 py-2 bg-background border-primary/20 ">
  <HelpCircle className="w-4 h-4 mr-2 text-primary " />
  Frequently Asked Questions
  </Badge>
@@ -1463,7 +1463,7 @@ const DataMigration = () => {
  <div className="max-w-4xl mx-auto ">
  <div className="space-y-4 ">
  {faqData.map((faq, index) => (
- <Card key={index} className="group hover:shadow-lg transition-all duration-300 border-border/50 hover:border-primary/30 bg-background/80 backdrop-blur-sm overflow-hidden ">
+ <Card key={index} className="group hover:shadow-lg transition-all duration-200 border-border/50 hover:border-primary/30 bg-background overflow-hidden ">
  <CardHeader
  className="cursor-pointer p-6 hover:bg-primary/5 transition-colors duration-300"
  onClick={() => toggleFaq(index)}
@@ -1507,7 +1507,7 @@ const DataMigration = () => {
  <div className="flex flex-col sm:flex-row gap-4 justify-center ">
  <Button
  size="lg"
- className="px-6 py-3 bg-primary hover:bg-primary/90 text-primary-foreground shadow-lg hover:shadow-lg transition-all duration-300 group"
+ className="px-6 py-3 bg-primary hover:bg-primary/90 text-primary-foreground shadow-lg hover:shadow-lg transition-all duration-200 group"
  onClick={() => handleConsultationClick('faq-consultation')}
  >
  <Calendar className="mr-2 w-5 h-5 " />
@@ -1518,9 +1518,9 @@ const DataMigration = () => {
  asChild
  size="lg"
  variant="outline"
- className="px-6 py-3 border-primary/30 hover:border-primary/50 hover:bg-primary/5 transition-all duration-300"
+ className="px-6 py-3 border-primary/30 hover:border-primary/50 hover:bg-primary/5 transition-all duration-200"
  >
- <a href="tel:+1-555-0123">
+ <a href="tel:+1-212-233-0300">
  <Phone className="mr-2 w-5 h-5 " />
  Call Now
  </a>
@@ -1550,7 +1550,7 @@ const DataMigration = () => {
  <Button
  size="lg"
  variant="secondary"
- className="px-8 py-4 text-lg font-medium bg-background text-foreground hover:bg-background/90 shadow-lg hover:shadow-lg transition-all duration-300 group"
+ className="px-8 py-4 text-lg font-medium bg-background text-foreground hover:bg-background shadow-lg hover:shadow-lg transition-all duration-200 group"
  onClick={() => handleConsultationClick('cta-primary')}
  >
  Schedule Consultation
@@ -1559,7 +1559,7 @@ const DataMigration = () => {
  <Button
  size="lg"
  variant="outline"
- className="px-8 py-4 text-lg font-medium border-2 border-gray-800 hover:border-gray-700 hover:bg-gray-800/10 text-gray-800 transition-all duration-300"
+ className="px-8 py-4 text-lg font-medium border border-gray-800 hover:border-gray-700 hover:bg-gray-800/10 text-gray-800 transition-all duration-200"
  onClick={() => navigate('/case-studies')}
  >
  View Case Studies

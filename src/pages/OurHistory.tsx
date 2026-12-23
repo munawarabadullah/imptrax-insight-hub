@@ -147,7 +147,7 @@ const OurHistory = () => {
  {milestones.map((milestone, index) => (
  <div key={index} className={`flex items-center ${index % 2 === 0 ? 'lg:flex-row' : 'lg:flex-row-reverse'} flex-col lg:gap-8`}>
  <div className="lg:w-1/2 w-full ">
- <Card className="group hover:shadow-lg transition-all duration-300 border border-gray-200 hover:border-white/50 ">
+ <Card className="group hover:shadow-lg transition-all duration-200 border border-gray-200 hover:border-white/50 ">
  <CardContent className="p-6 ">
  <div className="flex items-start gap-4 ">
  <div className="flex-shrink-0 ">
@@ -193,7 +193,7 @@ const OurHistory = () => {
 
  <div className="grid md:grid-cols-2 gap-8 ">
  {coreValues.map((value, index) => (
- <Card key={index} className="group hover:shadow-lg transition-all duration-300 border border-gray-200 hover:border-white/50 ">
+ <Card key={index} className="group hover:shadow-lg transition-all duration-200 border border-gray-200 hover:border-white/50 ">
  <CardContent className="p-8 text-center ">
  <div className="mb-6 ">
  {value.icon}
@@ -245,7 +245,7 @@ const OurHistory = () => {
 
  <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 ">
  {achievements.map((achievement, index) => (
- <Card key={index} className="group hover:shadow-lg transition-all duration-300 border border-gray-200 hover:border-white/50 ">
+ <Card key={index} className="group hover:shadow-lg transition-all duration-200 border border-gray-200 hover:border-white/50 ">
  <CardContent className="p-6 text-center ">
  <Award className="w-12 h-12 text-primary mx-auto mb-4 " />
  <h3 className="font-bold text-gray-900 ">{achievement}</h3>

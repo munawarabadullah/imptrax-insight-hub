@@ -224,7 +224,7 @@ const WhatIsProcessAutomation = () => {
  </div>
  <div className="grid lg:grid-cols-3 gap-8 ">
  {automationTypes.map((type, index) => (
- <Card key={index} className="hover:shadow-lg transition-all duration-300 ">
+ <Card key={index} className="hover:shadow-lg transition-all duration-200 ">
  <CardHeader>
  <div className="flex items-center space-x-3 ">
  <div className="rounded-lg p-2 text-white bg-primary ">

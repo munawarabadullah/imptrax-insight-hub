@@ -142,7 +142,7 @@ const Plan = () => {
             <p className="text-gray-600 mt-2 ">Strategic planning hub for ImpTrax organizations</p>
           </div>
 
-          <Card className="border-0 shadow-2xl bg-white/80 backdrop-blur-sm ">
+          <Card className="border-0 shadow-corporate bg-white ">
             <CardHeader>
               <CardTitle className="text-2xl text-center ">Sign In Required</CardTitle>
               <CardDescription className="text-center">
@@ -187,7 +187,7 @@ const Plan = () => {
               onClick={() => navigate("/")}
               className="text-sm text-gray-500 hover:text-primary transition-colors"
             >
-              ← Back to ImpTrax.com
+              � Back to ImpTrax.com
             </button>
           </div>
         </div>
@@ -231,7 +231,7 @@ const Plan = () => {
 
             <div className="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-6 ">
               {organizations.map((org) => (
-                <Card key={org.id} className="group hover:shadow-lg transition-all duration-300 border-0 shadow-lg bg-white overflow-hidden ">
+                <Card key={org.id} className="group hover:shadow-lg transition-all duration-200 border-0 shadow-lg bg-white overflow-hidden ">
                   <div className="h-2 bg-primary "></div>
                   <CardHeader>
                     <div className="flex items-start justify-between ">
@@ -613,7 +613,7 @@ const Plan = () => {
   return (
     <div className="flex h-screen bg-gray-50 ">
       {/* Sidebar */}
-      <div className={`${sidebarCollapsed ? 'w-16' : 'w-64'} bg-white shadow-lg transition-all duration-300 flex flex-col`}>
+      <div className={`${sidebarCollapsed ? 'w-16' : 'w-64'} bg-white shadow-lg transition-all duration-200 flex flex-col`}>
         {/* Logo */}
         <div className="p-4 border-b ">
           <div className="flex items-center space-x-3 ">
@@ -685,7 +685,7 @@ const Plan = () => {
               >
                 {sidebarCollapsed ? <Menu className="w-5 h-5 " /> : <X className="w-5 h-5 " />}
               </Button>
-              <h1 className="text-xl font-semibold text-gray-800 capitalize ">{activeTab}</h1>
+              <h2 className="text-xl font-semibold text-gray-800 capitalize ">{activeTab}</h2>
             </div>
 
             <div className="flex items-center space-x-4 ">

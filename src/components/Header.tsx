@@ -313,7 +313,7 @@ const Header = () => {
                 {/* Mega Menu Dropdown */}
                 {activeDropdown === item.title && (
                   <div className={`absolute top-full left-0 mt-2 bg-white/95 backdrop-blur-sm border border-gray-200/50 rounded-xl shadow-2xl overflow-hidden ${item.title === 'Resources' ? 'w-[630px]' : 'w-[800px]'}`}>
-                    {/* Gradient Header */}
+                    {/* Solid Header */}
                     <div className="px-6 py-4 border-b border-gray-100 bg-primary/5 ">
                       <h2 className="text-lg font-semibold text-gray-800 ">{item.title}</h2>
                       <p className="text-sm text-gray-600 mt-1 ">

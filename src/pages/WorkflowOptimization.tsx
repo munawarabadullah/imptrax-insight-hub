@@ -153,9 +153,9 @@ const WorkflowOptimization = () => {
  </div>
  </div>
 
- <div className={`container mx-auto px-4 relative transition-all duration-300 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-2'}`}>
+ <div className={`container mx-auto px-4 relative transition-all duration-200 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-2'}`}>
  <div className="max-w-4xl mx-auto text-center ">
- <Badge variant="outline" className="mb-6 px-4 py-2 backdrop-blur-sm bg-white/10 border-primary/20 hover:bg-white/20 transition-all duration-300 ">
+ <Badge variant="outline" className="mb-6 px-4 py-2 backdrop-blur-sm bg-white/10 border-primary/20 hover:bg-white/20 transition-all duration-200 ">
  <Workflow className="w-4 h-4 mr-2 " />
  Workflow Optimization Solutions
  </Badge>
@@ -171,7 +171,7 @@ const WorkflowOptimization = () => {
  size="lg"
  variant="corporate"
  onClick={handleGetStartedClick}
- className="text-lg px-8 py-6 font-semibold shadow-xl hover:shadow-lg transition-all duration-300 relative overflow-hidden group"
+ className="text-lg px-8 py-6 font-semibold shadow-xl hover:shadow-lg transition-all duration-200 relative overflow-hidden group"
  >
  <span className="absolute inset-0 bg-primary opacity-0 group-hover:opacity-100 transition-opacity duration-300 " />
  <span className="relative z-10 ">Tell Us About Your Project</span>
@@ -181,7 +181,7 @@ const WorkflowOptimization = () => {
  size="lg"
  variant="outline"
  onClick={handleScheduleConsultationClick}
- className="text-lg px-8 py-6 font-semibold border-2 hover:bg-primary/10 backdrop-blur-sm border-primary/30 hover:border-primary/50 transition-all duration-300 hover:shadow-lg"
+ className="text-lg px-8 py-6 font-semibold border hover:bg-primary/10 backdrop-blur-sm border-primary/30 hover:border-primary/50 transition-all duration-200 hover:shadow-lg"
  >
  Schedule Consultation
  </Button>
@@ -194,7 +194,7 @@ const WorkflowOptimization = () => {
  <section className="py-20 bg-primary text-white relative overflow-hidden ">
  {/* Enhanced Animated Background */}
  <div className="hidden ">
- {/* Gradient Overlay */}
+ {/* Background Overlay */}
 
  {/* Floating Geometric Shapes */}
  {[...Array(8)].map((_, i) => (
@@ -208,7 +208,7 @@ const WorkflowOptimization = () => {
  }}
  >
  {i % 3 === 0 && (
- <div className="w-16 h-16 border-2 border-white rounded-full " style={{ animationDuration: '4s' }} />
+ <div className="w-16 h-16 border border-white rounded-full " style={{ animationDuration: '4s' }} />
  )}
  {i % 3 === 1 && (
  <div className="w-12 h-12 bg-white/20 rotate-45 " style={{ animationDuration: '3s' }} />
@@ -241,7 +241,7 @@ const WorkflowOptimization = () => {
 
  {/* Animated Number */}
  <div className="relative ">
- <div className="text-3xl sm:text-4xl font-bold mb-2 text-white group-hover:text-white/70 transition-all duration-300 ">
+ <div className="text-3xl sm:text-4xl font-bold mb-2 text-white group-hover:text-white/70 transition-all duration-200 ">
  <span className="inline-block animate-fade-in-up " style={{ animationDelay: `${index * 200}ms` }}>
  {stat.number}
  </span>
@@ -251,7 +251,7 @@ const WorkflowOptimization = () => {
  </div>
 
  {/* Label */}
- <div className="text-sm font-medium opacity-90 group-hover:opacity-100 group-hover:text-white/70 transition-all duration-300 ">
+ <div className="text-sm font-medium opacity-90 group-hover:opacity-100 group-hover:text-white/70 transition-all duration-200 ">
  {stat.label}
  </div>
 
@@ -293,13 +293,13 @@ const WorkflowOptimization = () => {
  </div>
  <div className="grid md:grid-cols-3 gap-8 ">
  {challenges.map((challenge, index) => (
- <Card key={index} className="hover:shadow-lg transition-all duration-300 border-l-4 border-white/30 hover:border-white/30 group animate-fade-in-up " style={{ animationDelay: `${400 + index * 150}ms` }}>
+ <Card key={index} className="hover:shadow-lg transition-all duration-200 border-l-4 border-white/30 hover:border-white/30 group " style={{ animationDelay: `${400 + index * 150}ms` }}>
  <CardHeader>
  <CardTitle className="text-xl text-primary group-hover:text-primary transition-colors duration-300 ">{challenge.title}</CardTitle>
  <CardDescription className="text-base group-hover:text-gray-700 transition-colors duration-300 ">{challenge.description}</CardDescription>
  </CardHeader>
  <CardContent>
- <div className="bg-secondary border-l-4 border-white/30 p-4 rounded-lg group-hover: group-hover: transition-all duration-300 ">
+ <div className="bg-secondary border-l-4 border-white/30 p-4 rounded-lg group-hover: group-hover: transition-all duration-200 ">
  <p className="text-sm text-primary font-medium flex items-center ">
  <Shield className="w-4 h-4 mr-2 text-primary " />
  Impact: {challenge.impact}
@@ -328,9 +328,9 @@ const WorkflowOptimization = () => {
  </div>
  <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 ">
  {benefits.map((benefit, index) => (
- <Card key={index} className="text-center hover:shadow-lg transition-all duration-300 group bg-white/80 backdrop-blur-sm border-0 shadow-lg animate-fade-in-up " style={{ animationDelay: `${400 + index * 150}ms` }}>
+ <Card key={index} className="text-center hover:shadow-lg transition-all duration-200 group bg-white border-0 shadow-lg " style={{ animationDelay: `${400 + index * 150}ms` }}>
  <CardHeader>
- <div className="mx-auto w-16 h-16 rounded-xl flex items-center justify-center text-primary mb-4 transition-all duration-300 bg-primary/20 group-hover:bg-primary/30 ">
+ <div className="mx-auto w-16 h-16 rounded-xl flex items-center justify-center text-primary mb-4 transition-all duration-200 bg-primary/20 group-hover:bg-primary/30 ">
  <div className="transition duration-300 ">
  {benefit.icon}
  </div>
@@ -362,7 +362,7 @@ const WorkflowOptimization = () => {
  </div>
  <div className="grid lg:grid-cols-3 gap-8 ">
  {solutions.map((solution, index) => (
- <Card key={index} className="hover:shadow-lg transition-all duration-300 group border-l-4 border-primary/30 hover:border-primary bg-white animate-fade-in-up " style={{ animationDelay: `${400 + index * 200}ms` }}>
+ <Card key={index} className="hover:shadow-lg transition-all duration-200 group border-l-4 border-primary/30 hover:border-primary bg-white " style={{ animationDelay: `${400 + index * 200}ms` }}>
  <CardHeader>
  <CardTitle className="text-xl text-primary group-hover:text-accent transition-colors duration-300 flex items-center ">
  <Settings className="w-5 h-5 mr-2 transition duration-300 " />
@@ -374,7 +374,7 @@ const WorkflowOptimization = () => {
  <ul className="space-y-3 ">
  {solution.features.map((feature, idx) => (
  <li key={idx} className="flex items-center group-hover:translate-x-1 transition duration-300 " style={{ transitionDelay: `${idx * 50}ms` }}>
- <CheckCircle className="w-5 h-5 text-primary mr-3 flex-shrink-0 group-hover:text-primary transition-all duration-300 " />
+ <CheckCircle className="w-5 h-5 text-primary mr-3 flex-shrink-0 group-hover:text-primary transition-all duration-200 " />
  <span className="text-sm group-hover:text-gray-800 transition-colors duration-300 ">{feature}</span>
  </li>
  ))}
@@ -416,7 +416,7 @@ const WorkflowOptimization = () => {
  </div>
  <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 ">
  {industries.map((industry, index) => (
- <Card key={index} className="hover:shadow-lg transition-all duration-300 group bg-white border-2 border-transparent hover:border-primary/30 animate-fade-in-up " style={{ animationDelay: `${400 + index * 150}ms` }}>
+ <Card key={index} className="hover:shadow-lg transition-all duration-200 group bg-white border border-transparent hover:border-primary/30 " style={{ animationDelay: `${400 + index * 150}ms` }}>
  <CardHeader className="relative ">
  <CardTitle className="text-xl text-primary group-hover:text-accent transition-colors duration-300 flex items-center relative z-10 ">
  <BarChart3 className="w-5 h-5 mr-2 transition duration-300 " />
@@ -427,7 +427,7 @@ const WorkflowOptimization = () => {
  <ul className="space-y-3 ">
  {industry.processes.map((process, idx) => (
  <li key={idx} className="flex items-center group-hover:translate-x-1 transition duration-300 " style={{ transitionDelay: `${idx * 100}ms` }}>
- <Target className="w-4 h-4 text-accent mr-3 flex-shrink-0 group-hover:text-primary transition-all duration-300 " />
+ <Target className="w-4 h-4 text-accent mr-3 flex-shrink-0 group-hover:text-primary transition-all duration-200 " />
  <span className="text-sm group-hover:text-gray-800 transition-colors duration-300 ">{process}</span>
  </li>
  ))}
@@ -455,9 +455,9 @@ const WorkflowOptimization = () => {
  </div>
  <div className="grid lg:grid-cols-2 gap-12 ">
  <div className="animate-fade-in-up " style={{ animationDelay: '400ms' }}>
- <div className="bg-white p-8 rounded-2xl border-2 border-primary/20 hover:border-primary/40 transition-all duration-300 hover:shadow-lg group ">
+ <div className="bg-white p-8 rounded-2xl border border-primary/20 hover:border-primary/40 transition-all duration-200 hover:shadow-lg group ">
  <h3 className="text-2xl font-bold mb-6 text-primary flex items-center group-hover:text-accent transition-colors duration-300 ">
- <Settings className="w-6 h-6 mr-3 group-hover:text-primary transition-all duration-300 " />
+ <Settings className="w-6 h-6 mr-3 group-hover:text-primary transition-all duration-200 " />
  Planning Phase
  </h3>
  <div className="space-y-4 ">
@@ -469,7 +469,7 @@ const WorkflowOptimization = () => {
  "Risk assessment and mitigation strategies"
  ].map((item, index) => (
  <div key={index} className="flex items-start group-hover:translate-x-2 transition duration-300 " style={{ transitionDelay: `${index * 100}ms` }}>
- <CheckCircle className="w-5 h-5 text-primary mr-3 mt-0.5 flex-shrink-0 group-hover:text-primary transition-all duration-300 " />
+ <CheckCircle className="w-5 h-5 text-primary mr-3 mt-0.5 flex-shrink-0 group-hover:text-primary transition-all duration-200 " />
  <span className="group-hover:text-gray-800 transition-colors duration-300 ">{item}</span>
  </div>
  ))}
@@ -478,9 +478,9 @@ const WorkflowOptimization = () => {
  </div>
  </div>
  <div className="animate-fade-in-up " style={{ animationDelay: '600ms' }}>
- <div className="bg-white p-8 rounded-2xl border-2 border-accent/20 hover:border-accent/40 transition-all duration-300 hover:shadow-lg group ">
+ <div className="bg-white p-8 rounded-2xl border border-accent/20 hover:border-accent/40 transition-all duration-200 hover:shadow-lg group ">
  <h3 className="text-2xl font-bold mb-6 text-primary flex items-center group-hover:text-accent transition-colors duration-300 ">
- <Zap className="w-6 h-6 mr-3 group-hover:text-primary transition-all duration-300 " />
+ <Zap className="w-6 h-6 mr-3 group-hover:text-primary transition-all duration-200 " />
  Execution Phase
  </h3>
  <div className="space-y-4 ">
@@ -492,7 +492,7 @@ const WorkflowOptimization = () => {
  "Continuous improvement processes"
  ].map((item, index) => (
  <div key={index} className="flex items-start group-hover:translate-x-2 transition duration-300 " style={{ transitionDelay: `${index * 100}ms` }}>
- <CheckCircle className="w-5 h-5 text-primary mr-3 mt-0.5 flex-shrink-0 group-hover:text-primary transition-all duration-300 " />
+ <CheckCircle className="w-5 h-5 text-primary mr-3 mt-0.5 flex-shrink-0 group-hover:text-primary transition-all duration-200 " />
  <span className="group-hover:text-gray-800 transition-colors duration-300 ">{item}</span>
  </div>
  ))}
@@ -539,7 +539,7 @@ const WorkflowOptimization = () => {
  size="lg"
  variant="secondary"
  onClick={handleGetStartedClick}
- className="text-lg px-8 py-6 bg-white text-primary hover:bg-gray-100 transition-all duration-300 hover:shadow-lg group"
+ className="text-lg px-8 py-6 bg-white text-primary hover:bg-gray-100 transition-all duration-200 hover:shadow-lg group"
  >
  Start Your Optimization Journey
  <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition duration-300 " />
@@ -548,7 +548,7 @@ const WorkflowOptimization = () => {
  size="lg"
  variant="outline"
  onClick={handleScheduleConsultationClick}
- className="text-lg px-8 py-6 border-white text-white hover:bg-white/10 transition-all duration-300 hover:shadow-lg group bg-white/10 backdrop-blur-sm"
+ className="text-lg px-8 py-6 border-white text-white hover:bg-white/10 transition-all duration-200 hover:shadow-lg group bg-white/10 backdrop-blur-sm"
  >
  Schedule Free Consultation
  </Button>

@@ -157,7 +157,7 @@ const RoboticProcessAutomation = () => {
 
  <div className="max-w-7xl mx-auto relative z-10 ">
  <div className="text-center ">
- <Badge variant="outline" className="mb-4 px-4 py-2 text-sm font-medium backdrop-blur-sm bg-white/80 border-white/20 shadow-lg hover:shadow-lg transition-all duration-300 ">
+ <Badge variant="outline" className="mb-4 px-4 py-2 text-sm font-medium bg-white border-white/20 shadow-lg hover:shadow-lg transition-all duration-200 ">
  Enterprise Automation Solutions
  </Badge>
  <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6 animate-fade-in-up ">
@@ -170,7 +170,7 @@ const RoboticProcessAutomation = () => {
  <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up ">
  <Button
  size="lg"
- className="shadow-2xl hover:shadow-primary/10 transition-all duration-300 backdrop-blur-sm bg-primary"
+ className="shadow-corporate hover:shadow-primary/10 transition-all duration-200 backdrop-blur-sm bg-primary"
  onClick={() => handleCTAClick('hero', 'get-started')}
  >
  Tell Us About Your Project
@@ -179,7 +179,7 @@ const RoboticProcessAutomation = () => {
  <Button
  variant="outline"
  size="lg"
- className="backdrop-blur-sm bg-white/80 border-white/20 hover:bg-white/90 shadow-lg hover:shadow-lg transition-all duration-300"
+ className="bg-white border-white/20 hover:bg-white shadow-lg hover:shadow-lg transition-all duration-200"
  onClick={() => handleCTAClick('hero', 'schedule-consultation')}
  >
  Schedule Consultation
@@ -203,7 +203,7 @@ const RoboticProcessAutomation = () => {
  </div>
  <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 ">
  {benefits.map((benefit, index) => (
- <Card key={index} className="text-center glass hover:shadow-lg hover:shadow-primary/10 transition-all duration-300 group border-0 animate-fade-in-up " style={{animationDelay: `${index * 0.1 + 0.3}s`}}>
+ <Card key={index} className="text-center bg-card border border-border hover:shadow-lg hover:shadow-primary/10 transition-all duration-200 group border-0 " style={{animationDelay: `${index * 0.1 + 0.3}s`}}>
  <CardHeader>
  <div className="mx-auto mb-4 transition duration-300 ">
  {benefit.icon}
@@ -236,7 +236,7 @@ const RoboticProcessAutomation = () => {
  </div>
  <div className="grid md:grid-cols-3 gap-8 ">
  {capabilities.map((capability, index) => (
- <Card key={index} className="glass-dark hover:shadow-lg hover:shadow-primary/10 transition-all duration-300 group border-0 animate-fade-in-up " style={{animationDelay: `${index * 0.15 + 0.4}s`}}>
+ <Card key={index} className="bg-card border border-border hover:shadow-lg hover:shadow-primary/10 transition-all duration-200 group border-0 " style={{animationDelay: `${index * 0.15 + 0.4}s`}}>
  <CardHeader>
  <CardTitle className="text-xl text-gray-900 group-hover:text-primary transition-colors duration-300 ">{capability.title}</CardTitle>
  <CardDescription className="text-gray-600 group-hover:text-gray-700 transition-colors duration-300 ">
@@ -374,9 +374,9 @@ const RoboticProcessAutomation = () => {
  </div>
  <div className="space-y-4 ">
  {faqs.map((faq, index) => (
- <div key={index} className="glass border-0 rounded-xl overflow-hidden shadow-lg hover:shadow-lg transition-all duration-300 animate-fade-in-up " style={{animationDelay: `${index * 0.1 + 0.3}s`}}>
+ <div key={index} className="bg-card border border-border rounded-xl overflow-hidden shadow-lg hover:shadow-lg transition-all duration-200 animate-fade-in-up " style={{animationDelay: `${index * 0.1 + 0.3}s`}}>
  <button
- className="w-full px-6 py-4 text-left hover:bg-white/30 transition-all duration-300 flex justify-between items-center group"
+ className="w-full px-6 py-4 text-left hover:bg-white/30 transition-all duration-200 flex justify-between items-center group"
  onClick={() => setOpenFAQ(openFAQ === index ? null : index)}
  >
  <span className="text-lg font-semibold text-gray-900 group-hover:text-primary transition-colors duration-300 ">
@@ -422,7 +422,7 @@ const RoboticProcessAutomation = () => {
  <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up ">
  <Button
  size="lg"
- className="bg-white text-primary hover:bg-gray-100 px-8 py-3 text-lg font-semibold transition-all duration-300 shadow-lg hover:shadow-lg"
+ className="bg-white text-primary hover:bg-gray-100 px-8 py-3 text-lg font-semibold transition-all duration-200 shadow-lg hover:shadow-lg"
  onClick={() => handleCTAClick('final', 'get-started')}
  >
  <Zap className="mr-2 h-5 w-5 " />
@@ -431,7 +431,7 @@ const RoboticProcessAutomation = () => {
  <Button
  size="lg"
  variant="outline"
- className="border-gray-800 text-gray-800 hover:bg-gray-800 hover:text-white px-8 py-3 text-lg font-semibold transition-all duration-300 shadow-lg hover:shadow-lg"
+ className="border-gray-800 text-gray-800 hover:bg-gray-800 hover:text-white px-8 py-3 text-lg font-semibold transition-all duration-200 shadow-lg hover:shadow-lg"
  onClick={() => handleCTAClick('final', 'contact-expert')}
  >
  <Users className="mr-2 h-5 w-5 " />

@@ -236,7 +236,7 @@ const SoftwareDevelopmentServices = () => {
  </section>
 
  {/* Core Engineering Capabilities */}
- <section id="solutions " className="py-20 bg-gray-50 scroll-mt-24 ">
+ <section id="solutions" className="py-20 bg-gray-50 scroll-mt-24 ">
  <div className="container mx-auto px-4 ">
  <div className="text-center mb-16 ">
  <h2 className="text-4xl font-bold text-gray-900 mb-6 ">Our Core Engineering Capabilities</h2>
@@ -247,7 +247,7 @@ const SoftwareDevelopmentServices = () => {
 
  <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 ">
  {coreCapabilities.map((capability, index) => (
- <Card key={index} className="group hover:shadow-lg transition-all duration-300 border-0 shadow-lg ">
+ <Card key={index} className="group hover:shadow-lg transition-all duration-200 border-0 shadow-lg ">
  <CardHeader className="pb-4 ">
  <div className="mb-4 transition duration-300 ">
  {capability.icon}
@@ -283,7 +283,7 @@ const SoftwareDevelopmentServices = () => {
 
  <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 ">
  {services.map((service, index) => (
- <Card key={index} className="group hover:shadow-lg transition-all duration-300 text-center ">
+ <Card key={index} className="group hover:shadow-lg transition-all duration-200 text-center ">
  <CardHeader className="pb-4 ">
  <div className="mb-4 transition duration-300 flex justify-center ">
  {service.icon}

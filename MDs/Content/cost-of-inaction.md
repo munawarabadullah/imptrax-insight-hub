@@ -86,7 +86,7 @@ For each line, put three columns side by side: today's annual cost, the cost aft
 | Cycle time | Current delay cost | Shorter, compounding benefit | Grows with delay |
 | Optionality | Constrained | Expanded capacity | Options expire |
 
-The numbers are yours; the columns are the argument. Values in the table are placeholders by design - fill them from the company's own systems, never from industry averages.
+The numbers are yours; the columns are the argument. Fill each cell from the company's own systems, never from industry averages.
 
 ![Three columns decide the meeting](/articles/imptrax-inaction-three-columns.svg)
 

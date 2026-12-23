@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -7,11 +7,6 @@ import { ArrowRight, Brain, Users, Award, Shield, CheckCircle, Star, TrendingUp,
 
 const AIConsulting = () => {
  const navigate = useNavigate();
- const [isVisible, setIsVisible] = useState(false);
-
- useEffect(() => {
- setIsVisible(true);
- }, []);
 
  useEffect(() => {
  // SEO Meta Tags
@@ -139,31 +134,24 @@ const AIConsulting = () => {
  <Header />
 
  {/* Hero Section */}
- <section className="relative py-20 lg:py-32 overflow-hidden " style={{backgroundColor: '#E0F3FF'}}>
- {/* Floating Background Elements */}
- <div className="hidden ">
- </div>
+ <section className="relative py-24 overflow-hidden bg-muted/40 ">
 
  <div className="container mx-auto px-4 relative z-10 ">
- <div className={`max-w-4xl mx-auto text-center transition-all duration-300 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-2'}`}>
- <div className="inline-flex items-center bg-primary/10 text-primary px-4 py-2 rounded-full text-sm font-medium mb-6 hover:bg-primary/20 transition-all duration-300 ">
- <Brain className="w-4 h-4 mr-2 " />
- Expert AI Consulting Services
- </div>
- <h1 className="text-4xl lg:text-6xl font-bold text-foreground mb-6 transition duration-300 ">
+ <div className="mx-auto max-w-4xl text-center ">
+ <h1 className="mb-6 text-foreground ">
  Artificial Intelligence{""}
  <span className="text-primary ">
  Consulting Services
  </span>
  </h1>
- <p className="text-xl text-muted-foreground mb-8 leading-relaxed hover:text-foreground/80 transition-colors duration-300 ">
+ <p className="mx-auto mb-8 max-w-2xl text-lg leading-relaxed text-muted-foreground ">
  Leverage expert guidance on AI technologies and effective integration into business operations.
  ImpTrax designs state-of-the-art solutions tailored to your unique needs, ensuring optimal project cost and minimized risks.
  </p>
  <div className="flex flex-col sm:flex-row gap-4 justify-center ">
- <Button size="lg" className="bg-primary hover:bg-primary/90 transition-all duration-300 hover:shadow-lg " onClick={handleGetAIConsultationClick}>
+ <Button size="lg" onClick={handleGetAIConsultationClick}>
  Get AI Consultation
- <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition duration-300 " />
+ <ArrowRight className="ml-2 h-4 w-4 " />
  </Button>
  </div>
  </div>
@@ -171,15 +159,15 @@ const AIConsulting = () => {
  </section>
 
  {/* Stats Section */}
- <section className="py-16 bg-muted/30 ">
+ <section className="py-12 bg-background ">
  <div className="container mx-auto px-4 ">
  <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 ">
  {stats.map((stat, index) => (
- <div key={index} className={`text-center group transition-all duration-300 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-2'}`} style={{transitionDelay: `${index * 100}ms`}}>
- <div className="text-3xl lg:text-4xl font-bold text-primary mb-2 group-hover:text-primary/80 transition-colors duration-300 ">
+ <div key={index} className="text-center ">
+ <div className="mb-2 text-2xl font-medium tabular-nums text-primary ">
  {stat.number}
  </div>
- <div className="text-muted-foreground font-medium group-hover:text-foreground transition-colors duration-300 ">
+ <div className="text-sm text-muted-foreground ">
  {stat.label}
  </div>
  </div>
@@ -189,32 +177,32 @@ const AIConsulting = () => {
  </section>
 
  {/* How We Help Section */}
- <section className="py-20 lg:py-32 ">
+ <section className="py-24 ">
  <div className="container mx-auto px-4 ">
- <div className={`max-w-3xl mx-auto text-center mb-16 transition-all duration-300 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-2'}`} style={{transitionDelay: '200ms'}}>
- <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-6 transition duration-300 ">
+ <div className="mx-auto mb-12 max-w-2xl text-center ">
+ <h2 className="mb-4 text-foreground ">
  How We Help
  </h2>
- <p className="text-xl text-muted-foreground hover:text-foreground/80 transition-colors duration-300 ">
+ <p className="text-lg text-muted-foreground ">
  With 23+ years of experience in artificial intelligence and 150+ IT professionals on board,
  ImpTrax provides comprehensive assistance across AI implementation to help businesses design,
  develop, and seamlessly maintain cutting-edge AI solutions.
  </p>
  </div>
 
- <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3 ">
+ <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 ">
  {services.map((service, index) => {
  const IconComponent = service.icon;
  return (
- <div key={index} className={`group transition-all duration-300 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-2'}`} style={{transitionDelay: `${400 + index * 150}ms`}}>
- <div className="bg-card border border-border rounded-lg p-8 h-full hover:shadow-lg transition-all duration-300 hover:border-primary/50 ">
- <div className="bg-primary/10 w-12 h-12 rounded-lg flex items-center justify-center mb-6 group-hover:bg-primary/20 transition-all duration-300 ">
- <IconComponent className="w-6 h-6 text-primary transition duration-300 " />
+ <div key={index}>
+ <div className="h-full rounded-xl border border-border bg-card p-6 ">
+ <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 ">
+ <IconComponent className="h-5 w-5 text-primary " />
  </div>
- <h3 className="text-xl font-semibold text-foreground mb-4 group-hover:text-primary transition-colors duration-300 ">
+ <h3 className="mb-2 text-lg font-medium text-foreground ">
  {service.title}
  </h3>
- <p className="text-muted-foreground leading-relaxed group-hover:text-foreground/80 transition-colors duration-300 ">
+ <p className="text-sm leading-relaxed text-muted-foreground ">
  {service.description}
  </p>
  </div>
@@ -226,20 +214,17 @@ const AIConsulting = () => {
  </section>
 
  {/* AI Capabilities Section */}
- <section className="py-20 lg:py-32 relative overflow-hidden " style={{backgroundColor: '#D6EFFF'}}>
- {/* Floating Background Elements */}
- <div className="hidden ">
- </div>
+ <section className="py-24 bg-muted/40 ">
 
- <div className="container mx-auto px-4 relative z-10 ">
- <div className={`max-w-3xl mx-auto text-center mb-16 transition-all duration-300 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-2'}`} style={{transitionDelay: '300ms'}}>
- <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-6 transition duration-300 ">
+ <div className="container mx-auto px-4 ">
+ <div className="mx-auto mb-12 max-w-2xl text-center ">
+ <h2 className="mb-4 text-foreground ">
  AI Software and Capabilities We{""}
  <span className="text-primary ">
  Specialize In
  </span>
  </h2>
- <p className="text-xl text-muted-foreground hover:text-foreground/80 transition-colors duration-300 ">
+ <p className="text-lg text-muted-foreground ">
  With practical experience across multiple industries, ImpTrax tailors AI solutions
  to the specific needs of each domain, delivering cutting-edge capabilities.
  </p>
@@ -249,15 +234,15 @@ const AIConsulting = () => {
  {capabilities.map((capability, index) => {
  const IconComponent = capability.icon;
  return (
- <div key={index} className={`group transition-all duration-300 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-2'}`} style={{transitionDelay: `${500 + index * 100}ms`}}>
- <div className="bg-white/70 backdrop-blur-sm border border-primary/20 rounded-xl p-6 h-full hover:shadow-lg transition-all duration-300 hover:border-white/50/60 hover:bg-white/90 ">
- <div className="w-12 h-12 rounded-lg flex items-center justify-center mb-4 transition-all duration-300 bg-primary/10 group-hover:bg-primary/10 ">
- <IconComponent className="w-6 h-6 text-primary group-hover:text-primary transition-all duration-300 " />
+ <div key={index}>
+ <div className="h-full rounded-xl border border-border bg-card p-6 ">
+ <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 ">
+ <IconComponent className="h-5 w-5 text-primary " />
  </div>
- <h3 className="text-lg font-semibold text-slate-800 mb-3 group-hover:text-primary transition-colors duration-300 ">
+ <h3 className="mb-2 text-lg font-medium text-foreground ">
  {capability.title}
  </h3>
- <p className="text-slate-600 text-sm leading-relaxed group-hover:text-slate-700 transition-colors duration-300 ">
+ <p className="text-sm leading-relaxed text-muted-foreground ">
  {capability.description}
  </p>
  </div>
@@ -269,30 +254,30 @@ const AIConsulting = () => {
  </section>
 
  {/* Industries Section */}
- <section className="py-20 lg:py-32 ">
+ <section className="py-24 ">
  <div className="container mx-auto px-4 ">
- <div className={`max-w-3xl mx-auto text-center mb-16 transition-all duration-300 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-2'}`} style={{transitionDelay: '400ms'}}>
- <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-6 transition duration-300 ">
+ <div className="mx-auto mb-12 max-w-2xl text-center ">
+ <h2 className="mb-4 text-foreground ">
  Industries We{""}
  <span className="text-primary ">
  Transform
  </span>
  </h2>
- <p className="text-xl text-muted-foreground hover:text-foreground/80 transition-colors duration-300 ">
+ <p className="text-lg text-muted-foreground ">
  ImpTrax delivers specialized AI solutions across key industries,
  understanding unique challenges and regulatory requirements.
  </p>
  </div>
 
- <div className="grid gap-8 md:grid-cols-3 ">
+ <div className="grid gap-6 md:grid-cols-3 ">
  {industries.map((industry, index) => {
  const IconComponent = industry.icon;
  return (
- <div key={index} className={`text-center group transition-all duration-300 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-2'}`} style={{transitionDelay: `${600 + index * 200}ms`}}>
- <div className="bg-primary/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-primary/20 transition-all duration-300 hover:shadow-lg ">
- <IconComponent className="w-8 h-8 text-primary transition duration-300 " />
+ <div key={index} className="text-center ">
+ <div className="mx-auto mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 ">
+ <IconComponent className="h-5 w-5 text-primary " />
  </div>
- <h3 className="text-xl font-semibold text-foreground group-hover:text-primary transition-all duration-300 ">
+ <h3 className="text-sm font-medium text-foreground ">
  {industry.name}
  </h3>
  </div>
@@ -303,26 +288,22 @@ const AIConsulting = () => {
  </section>
 
  {/* CTA Section */}
- <section className="py-20 lg:py-32 bg-primary relative overflow-hidden ">
- {/* Animated Background Elements */}
- <div className="hidden ">
- </div>
-
- <div className="container mx-auto px-4 relative z-10 ">
- <div className={`max-w-3xl mx-auto text-center transition-all duration-300 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-2'}`} style={{transitionDelay: '500ms'}}>
- <h2 className="text-3xl lg:text-4xl font-bold text-primary-foreground mb-6 transition duration-300 ">
+ <section className="py-24 bg-primary ">
+ <div className="container mx-auto px-4 ">
+ <div className="mx-auto max-w-3xl text-center ">
+ <h2 className="mb-4 text-primary-foreground ">
  Ready to Transform Your Business with AI?
  </h2>
- <p className="text-xl text-primary-foreground/90 mb-8 hover:text-primary-foreground transition-colors duration-300 ">
- Get expert AI consulting from ImpTrax and unlock the full potential of artificial intelligence
+ <p className="mx-auto mb-8 max-w-2xl text-lg text-primary-foreground/85 ">
+ Get expert AI consulting from ImpTrax and put artificial intelligence to work
  for your organization. Let's discuss your AI strategy today.
  </p>
  <div className="flex flex-col sm:flex-row gap-4 justify-center ">
- <Button variant="secondary" size="lg" className="bg-background text-foreground hover:bg-background/90 hover:shadow-lg transition-all duration-300 " onClick={handleScheduleConsultationClick}>
+ <Button size="lg" className="bg-white text-primary hover:bg-white/90 " onClick={handleScheduleConsultationClick}>
  Schedule Consultation
- <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition duration-300 " />
+ <ArrowRight className="ml-2 h-4 w-4 " />
  </Button>
- <Button variant="outline" size="lg" className="bg-transparent border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary transition-all duration-300 " onClick={handleDownloadAIGuideClick}>
+ <Button variant="outline" size="lg" className="border-primary-foreground/40 bg-transparent text-primary-foreground hover:bg-white hover:text-primary " onClick={handleDownloadAIGuideClick}>
  Download AI Guide
  </Button>
  </div>

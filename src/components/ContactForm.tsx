@@ -144,7 +144,7 @@ export const ContactForm = () => {
  </p>
  </div>
 
- <Card className="backdrop-blur-sm bg-white/90 border-white/20 shadow-2xl ">
+ <Card className="bg-white border-white/20 shadow-corporate ">
  <CardHeader>
  <CardTitle className="text-2xl font-bold text-foreground ">Consultation Request</CardTitle>
  <CardDescription>

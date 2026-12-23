@@ -147,32 +147,25 @@ const PredictiveAnalytics = () => {
  <Header />
 
  {/* Hero Section */}
- <section className="relative py-20 lg:py-32 overflow-hidden " style={{backgroundColor: '#E0F3FF'}}>
- {/* Floating Background Elements */}
- <div className="hidden ">
- </div>
+ <section className="relative py-24 overflow-hidden bg-muted/40 ">
 
  <div className="container mx-auto px-4 relative z-10 ">
  <div className="max-w-4xl mx-auto text-center ">
- <div className="inline-flex items-center bg-primary/10 text-primary px-4 py-2 rounded-full text-sm font-medium mb-6 animate-fade-in-up ">
- <BarChart3 className="w-4 h-4 mr-2 " />
- Predictive Analytics Solutions
- </div>
- <h1 className="text-4xl lg:text-6xl font-bold text-foreground mb-6 animate-fade-in-up " style={{animationDelay: '0.2s'}}>
+ <h1 className="mb-6 text-foreground ">
  Transform Your Data Into{""}
  <span className="text-primary ">
  Predictive Insights
  </span>
  </h1>
- <p className="text-xl text-muted-foreground mb-8 leading-relaxed animate-fade-in-up " style={{animationDelay: '0.4s'}}>
- Unlock the power of your data with our custom predictive analytics solutions.
+ <p className="mx-auto mb-8 max-w-2xl text-lg leading-relaxed text-muted-foreground ">
+ Put your data to work with custom predictive analytics solutions.
  ImpTrax develops sophisticated forecasting models and business intelligence systems
- that raw data into actionable insights for strategic decision-making.
+ that turn raw data into actionable insights for strategic decision-making.
  </p>
- <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up " style={{animationDelay: '0.6s'}}>
- <Button size="lg" className="bg-primary hover:bg-primary/90 transition-all duration-300 " onClick={handleGetAnalyticsConsultationClick}>
+ <div className="flex flex-col sm:flex-row gap-4 justify-center ">
+ <Button size="lg" onClick={handleGetAnalyticsConsultationClick}>
  Tell Us About Your Project
- <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-" />
+ <ArrowRight className="ml-2 h-4 w-4 " />
  </Button>
  </div>
  </div>
@@ -180,15 +173,15 @@ const PredictiveAnalytics = () => {
  </section>
 
  {/* Stats Section */}
- <section className="py-16 bg-muted/30 ">
+ <section className="py-12 bg-background ">
  <div className="container mx-auto px-4 ">
  <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 ">
  {stats.map((stat, index) => (
- <div key={index} className="text-center group animate-fade-in-up " style={{animationDelay: `${index * 0.1}s`}}>
- <div className="text-3xl lg:text-4xl font-bold text-primary mb-2 transition duration-300 ">
+ <div key={index} className="text-center ">
+ <div className="mb-2 text-2xl font-medium tabular-nums text-primary ">
  {stat.number}
  </div>
- <div className="text-muted-foreground font-medium ">
+ <div className="text-sm text-muted-foreground ">
  {stat.label}
  </div>
  </div>
@@ -198,16 +191,16 @@ const PredictiveAnalytics = () => {
  </section>
 
  {/* Our Expertise Section */}
- <section className="py-20 lg:py-32 ">
+ <section className="py-24 ">
  <div className="container mx-auto px-4 ">
- <div className="max-w-3xl mx-auto text-center mb-16 ">
- <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-6 ">
+ <div className="mx-auto mb-12 max-w-2xl text-center ">
+ <h2 className="mb-4 text-foreground ">
  Our Expertise in Developing{""}
  <span className="text-primary ">
  Predictive Analytics Software
  </span>
  </h2>
- <p className="text-xl text-muted-foreground ">
+ <p className="text-lg text-muted-foreground ">
  With 23+ years of experience in data science and analytics, ImpTrax delivers
  cutting-edge predictive solutions that drive business growth and operational efficiency.
  </p>
@@ -217,15 +210,15 @@ const PredictiveAnalytics = () => {
  {services.map((service, index) => {
  const IconComponent = service.icon;
  return (
- <div key={index} className="group animate-fade-in-up " style={{animationDelay: `${index * 0.1}s`}}>
- <div className="bg-card border border-border rounded-lg p-8 h-full hover:shadow-lg hover:shadow-primary/10 transition-all duration-300 hover:border-primary/50 ">
- <div className="bg-primary/10 w-12 h-12 rounded-lg flex items-center justify-center mb-6 group-hover:bg-primary/20 transition-all duration-300 ">
- <IconComponent className="w-6 h-6 text-primary transition-" />
+ <div key={index}>
+ <div className="h-full rounded-xl border border-border bg-card p-6 ">
+ <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 ">
+ <IconComponent className="h-5 w-5 text-primary " />
  </div>
- <h3 className="text-xl font-semibold text-foreground mb-4 ">
+ <h3 className="mb-2 text-lg font-medium text-foreground ">
  {service.title}
  </h3>
- <p className="text-muted-foreground leading-relaxed ">
+ <p className="text-sm leading-relaxed text-muted-foreground ">
  {service.description}
  </p>
  </div>
@@ -237,16 +230,16 @@ const PredictiveAnalytics = () => {
  </section>
 
  {/* Technical Capabilities Section */}
- <section className="py-20 lg:py-32 " style={{backgroundColor: '#D6EFFF'}}>
+ <section className="py-24 bg-muted/40 ">
  <div className="container mx-auto px-4 ">
- <div className="max-w-3xl mx-auto text-center mb-16 ">
- <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-6 ">
+ <div className="mx-auto mb-12 max-w-2xl text-center ">
+ <h2 className="mb-4 text-foreground ">
  Advanced Analytics{""}
  <span className="text-primary ">
  Capabilities
  </span>
  </h2>
- <p className="text-xl text-muted-foreground ">
+ <p className="text-lg text-muted-foreground ">
  Our comprehensive suite of predictive analytics technologies and methodologies
  ensures accurate, scalable, and actionable insights for your business.
  </p>
@@ -256,15 +249,15 @@ const PredictiveAnalytics = () => {
  {capabilities.map((capability, index) => {
  const IconComponent = capability.icon;
  return (
- <div key={index} className="group animate-fade-in-up " style={{animationDelay: `${index * 0.1}s`}}>
- <div className="bg-white/70 backdrop-blur-sm border border-primary/20 rounded-xl p-6 h-full hover:shadow-lg hover:shadow-primary/10 transition-all duration-300 hover:border-primary/20 hover:bg-white/80 ">
- <div className="w-12 h-12 rounded-lg flex items-center justify-center mb-4 transition-all duration-300 bg-primary/10 group-hover:bg-primary/10 ">
- <IconComponent className="w-6 h-6 text-primary transition-" />
+ <div key={index}>
+ <div className="h-full rounded-xl border border-border bg-card p-6 ">
+ <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 ">
+ <IconComponent className="h-5 w-5 text-primary " />
  </div>
- <h3 className="text-lg font-semibold text-slate-800 mb-3 ">
+ <h3 className="mb-2 text-lg font-medium text-foreground ">
  {capability.title}
  </h3>
- <p className="text-slate-600 text-sm leading-relaxed ">
+ <p className="text-sm leading-relaxed text-muted-foreground ">
  {capability.description}
  </p>
  </div>
@@ -276,16 +269,16 @@ const PredictiveAnalytics = () => {
  </section>
 
  {/* Industries Section */}
- <section className="py-20 lg:py-32 ">
+ <section className="py-24 ">
  <div className="container mx-auto px-4 ">
- <div className="max-w-3xl mx-auto text-center mb-16 ">
- <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-6 ">
+ <div className="mx-auto mb-12 max-w-2xl text-center ">
+ <h2 className="mb-4 text-foreground ">
  Industries We{""}
  <span className="text-primary ">
  Transform
  </span>
  </h2>
- <p className="text-xl text-muted-foreground ">
+ <p className="text-lg text-muted-foreground ">
  Our predictive analytics solutions are tailored to meet the unique challenges
  and requirements of diverse industries worldwide.
  </p>
@@ -293,11 +286,11 @@ const PredictiveAnalytics = () => {
 
  <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 ">
  {industries.map((industry, index) => (
- <div key={index} className="bg-card border border-border rounded-lg p-6 hover:shadow-md hover:shadow-primary/5 transition-all duration-300 animate-fade-in-up " style={{animationDelay: `${index * 0.1}s`}}>
- <h3 className="text-lg font-semibold text-foreground mb-3 ">
+ <div key={index} className="rounded-xl border border-border bg-card p-6 ">
+ <h3 className="mb-2 text-lg font-medium text-foreground ">
  {industry.name}
  </h3>
- <p className="text-muted-foreground text-sm leading-relaxed ">
+ <p className="text-sm leading-relaxed text-muted-foreground ">
  {industry.description}
  </p>
  </div>
@@ -307,118 +300,114 @@ const PredictiveAnalytics = () => {
  </section>
 
  {/* Custom Predictive Analytics Benefits Section */}
- <section className="py-20 lg:py-32 relative overflow-hidden " style={{backgroundColor: '#E0F3FF'}}>
- {/* Floating Background Elements */}
- <div className="hidden ">
- </div>
+ <section className="py-24 bg-muted/40 ">
 
  <div className="container mx-auto px-4 relative z-10 ">
- <div className="max-w-4xl mx-auto text-center mb-16 ">
- <h2 className="text-3xl lg:text-4xl font-bold text-slate-800 mb-6 animate-fade-in-up ">
+ <div className="mx-auto mb-12 max-w-2xl text-center ">
+ <h2 className="mb-4 text-foreground ">
  Custom Predictive Analytics Software Can{""}
- <span className="text-slate-700 ">
+ <span>
  Support Your Business in Many Ways
  </span>
  </h2>
- <p className="text-xl text-slate-700 leading-relaxed animate-fade-in-up " style={{animationDelay: '0.2s'}}>
- Unlock the transformative power of data-driven insights with our tailored predictive analytics solutions.
- Discover how custom software can revolutionize your business operations and drive unprecedented growth.
+ <p className="text-lg text-muted-foreground ">
+ Data-driven insights with tailored predictive analytics.
+ Discover how custom software can improve your operations and growth.
  </p>
  </div>
 
  <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3 ">
- <div className="bg-white/80 backdrop-blur-sm border border-primary/20 rounded-xl p-6 hover:shadow-lg hover:shadow-primary/10 transition-all duration-300 hover:border-primary/20 hover:bg-white/90 animate-fade-in-up " style={{animationDelay: '0.1s'}}>
- <div className="w-12 h-12 rounded-lg flex items-center justify-center mb-4 transition duration-300 bg-primary/10 ">
- <Target className="w-6 h-6 text-primary " />
+ <div className="rounded-xl border border-border bg-card p-6 " style={{animationDelay: '0.1s'}}>
+ <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 ">
+ <Target className="h-5 w-5 text-primary " />
  </div>
- <h3 className="text-lg font-semibold text-slate-800 mb-3 ">
+ <h3 className="mb-2 text-lg font-medium text-foreground ">
  Enhanced Customer Targeting
  </h3>
- <p className="text-slate-600 text-sm leading-relaxed ">
+ <p className="text-sm leading-relaxed text-muted-foreground ">
  Analyze customer data to identify and target ideal customers more effectively, increasing conversion rates and marketing ROI through precise audience segmentation.
  </p>
  </div>
 
- <div className="bg-white/80 backdrop-blur-sm border border-primary/20 rounded-xl p-6 hover:shadow-lg hover:shadow-primary/10 transition-all duration-300 hover:border-primary/20 hover:bg-white/90 animate-fade-in-up " style={{animationDelay: '0.2s'}}>
- <div className="w-12 h-12 rounded-lg flex items-center justify-center mb-4 transition duration-300 bg-primary/10 ">
- <Users className="w-6 h-6 text-primary " />
+ <div className="rounded-xl border border-border bg-card p-6 " style={{animationDelay: '0.2s'}}>
+ <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 ">
+ <Users className="h-5 w-5 text-primary " />
  </div>
- <h3 className="text-lg font-semibold text-slate-800 mb-3 ">
+ <h3 className="mb-2 text-lg font-medium text-foreground ">
  Increased Customer Retention
  </h3>
- <p className="text-slate-600 text-sm leading-relaxed ">
+ <p className="text-sm leading-relaxed text-muted-foreground ">
  Identify customers at risk of churning and implement proactive retention strategies, reducing customer acquisition costs and maximizing lifetime value.
  </p>
  </div>
 
- <div className="bg-white/80 backdrop-blur-sm border border-primary/20 rounded-xl p-6 hover:shadow-lg hover:shadow-primary/10 transition-all duration-300 hover:border-primary/20 hover:bg-white/90 animate-fade-in-up " style={{animationDelay: '0.3s'}}>
- <div className="w-12 h-12 rounded-lg flex items-center justify-center mb-4 transition duration-300 bg-primary/10 ">
- <Shield className="w-6 h-6 text-primary " />
+ <div className="rounded-xl border border-border bg-card p-6 " style={{animationDelay: '0.3s'}}>
+ <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 ">
+ <Shield className="h-5 w-5 text-primary " />
  </div>
- <h3 className="text-lg font-semibold text-slate-800 mb-3 ">
+ <h3 className="mb-2 text-lg font-medium text-foreground ">
  Advanced Fraud Detection
  </h3>
- <p className="text-slate-600 text-sm leading-relaxed ">
+ <p className="text-sm leading-relaxed text-muted-foreground ">
  Detect and prevent fraudulent activities in real-time using machine learning algorithms that identify suspicious patterns and anomalies before they impact your business.
  </p>
  </div>
 
- <div className="bg-white/80 backdrop-blur-sm border border-primary/20 rounded-xl p-6 hover:shadow-lg hover:shadow-primary/10 transition-all duration-300 hover:border-primary/20 hover:bg-white/90 animate-fade-in-up " style={{animationDelay: '0.4s'}}>
- <div className="w-12 h-12 rounded-lg flex items-center justify-center mb-4 transition duration-300 bg-primary/10 ">
- <Settings className="w-6 h-6 text-primary " />
+ <div className="rounded-xl border border-border bg-card p-6 " style={{animationDelay: '0.4s'}}>
+ <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 ">
+ <Settings className="h-5 w-5 text-primary " />
  </div>
- <h3 className="text-lg font-semibold text-slate-800 mb-3 ">
+ <h3 className="mb-2 text-lg font-medium text-foreground ">
  Optimized Operations
  </h3>
- <p className="text-slate-600 text-sm leading-relaxed ">
+ <p className="text-sm leading-relaxed text-muted-foreground ">
  Streamline supply chain management, inventory optimization, and resource allocation through predictive insights that reduce waste and improve efficiency.
  </p>
  </div>
 
- <div className="bg-white/80 backdrop-blur-sm border border-primary/20 rounded-xl p-6 hover:shadow-lg hover:shadow-primary/10 transition-all duration-300 hover:border-primary/20 hover:bg-white/90 animate-fade-in-up " style={{animationDelay: '0.5s'}}>
- <div className="w-12 h-12 rounded-lg flex items-center justify-center mb-4 transition duration-300 bg-primary/10 ">
- <TrendingUp className="w-6 h-6 text-primary " />
+ <div className="rounded-xl border border-border bg-card p-6 " style={{animationDelay: '0.5s'}}>
+ <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 ">
+ <TrendingUp className="h-5 w-5 text-primary " />
  </div>
- <h3 className="text-lg font-semibold text-slate-800 mb-3 ">
+ <h3 className="mb-2 text-lg font-medium text-foreground ">
  Revenue Growth Opportunities
  </h3>
- <p className="text-slate-600 text-sm leading-relaxed ">
+ <p className="text-sm leading-relaxed text-muted-foreground ">
  Identify new revenue streams through cross-selling and up-selling opportunities, market trend analysis, and demand forecasting for strategic business expansion.
  </p>
  </div>
 
- <div className="bg-white/80 backdrop-blur-sm border border-primary/20 rounded-xl p-6 hover:shadow-lg hover:shadow-primary/10 transition-all duration-300 hover:border-primary/20 hover:bg-white/90 animate-fade-in-up " style={{animationDelay: '0.6s'}}>
- <div className="w-12 h-12 rounded-lg flex items-center justify-center mb-4 transition duration-300 bg-primary/10 ">
- <Zap className="w-6 h-6 text-primary " />
+ <div className="rounded-xl border border-border bg-card p-6 " style={{animationDelay: '0.6s'}}>
+ <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 ">
+ <Zap className="h-5 w-5 text-primary " />
  </div>
- <h3 className="text-lg font-semibold text-slate-800 mb-3 ">
+ <h3 className="mb-2 text-lg font-medium text-foreground ">
  Competitive Advantage
  </h3>
- <p className="text-slate-600 text-sm leading-relaxed ">
+ <p className="text-sm leading-relaxed text-muted-foreground ">
  Gain strategic insights that competitors lack through advanced analytics, enabling data-driven decision making that positions your business ahead of the market.
  </p>
  </div>
  </div>
 
- <div className="mt-16 text-center ">
- <div className="bg-white/60 backdrop-blur-sm border border-primary/20 rounded-2xl p-8 max-w-3xl mx-auto animate-fade-in-up " style={{animationDelay: '0.8s'}}>
- <h3 className="text-2xl font-bold text-slate-800 mb-4 ">
+ <div className="mt-12 text-center ">
+ <div className="mx-auto max-w-3xl rounded-xl border border-border bg-card p-8 ">
+ <h3 className="mb-4 text-xl font-medium text-foreground ">
  Transform Your Business with Predictive Intelligence
  </h3>
- <p className="text-slate-700 mb-6 leading-relaxed ">
+ <p className="mb-6 leading-relaxed text-muted-foreground ">
  Our custom predictive analytics software doesn't just analyze data—it transforms it into actionable insights that drive measurable business outcomes. From reducing operational costs by up to 30% to increasing revenue through better customer targeting, our solutions deliver ROI that speaks for itself.
  </p>
  <div className="flex flex-col sm:flex-row gap-4 justify-center ">
  <Button
- className="bg-slate-800 hover:bg-slate-700 text-white transition-all duration-300 group"
+ className="group"
  onClick={handleExploreCustomSolutionsClick}
  >
  Explore Custom Solutions
- <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-" />
+ <ArrowRight className="ml-2 h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 " />
  </Button>
  <Button
  variant="outline"
- className="border-slate-600 text-slate-700 hover:bg-slate-50 transition-all duration-300"
  onClick={handleViewSuccessStoriesClick}
  >
  View Success Stories
@@ -430,30 +419,29 @@ const PredictiveAnalytics = () => {
  </section>
 
  {/* CTA Section */}
- <section className="py-20 lg:py-32 bg-primary ">
+ <section className="py-24 bg-primary ">
  <div className="container mx-auto px-4 ">
  <div className="max-w-3xl mx-auto text-center ">
- <h2 className="text-3xl lg:text-4xl font-bold text-primary-foreground mb-6 ">
- Ready to Unlock Your Data's Potential?
+ <h2 className="mb-4 text-primary-foreground ">
+ Ready to Put Your Data to Work?
  </h2>
- <p className="text-xl text-primary-foreground/90 mb-8 ">
+ <p className="mx-auto mb-8 max-w-2xl text-lg text-primary-foreground/85 ">
  Transform your business with powerful predictive analytics solutions.
  Let ImpTrax help you turn data into competitive advantage and drive growth.
  </p>
  <div className="flex flex-col sm:flex-row gap-4 justify-center ">
  <Button
- variant="secondary"
  size="lg"
- className="bg-background text-foreground hover:bg-background/90"
+ className="bg-white text-primary hover:bg-white/90"
  onClick={handleStartProjectClick}
  >
  Start Your Project
- <ArrowRight className="w-5 h-5 ml-2 " />
+ <ArrowRight className="ml-2 h-4 w-4 " />
  </Button>
  <Button
  variant="outline"
  size="lg"
- className="border-gray-800 text-gray-800 hover:bg-gray-800 hover:text-white"
+ className="border-primary-foreground/40 text-primary-foreground hover:bg-white hover:text-primary"
  onClick={handleViewCaseStudiesClick}
  >
  Review Case Studies

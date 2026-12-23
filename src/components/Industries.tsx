@@ -67,15 +67,15 @@ const Industries = () => {
   ];
 
   return (
-    <section className="py-20 bg-background ">
+    <section className="py-24 bg-background ">
       <div className="container mx-auto px-4 ">
-        <div className="text-center mb-16 ">
-          <h2 className="text-4xl lg:text-5xl font-bold text-foreground mb-6 ">
+        <div className="mb-12 text-center ">
+          <h2 className="mb-4 text-foreground ">
             Industry-Specific Solutions
           </h2>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto ">
-            Deep domain expertise across key industries, delivering tailored AI and automation solutions 
-            that address unique challenges and drive measurable results.
+          <p className="mx-auto max-w-2xl text-lg text-muted-foreground ">
+            Domain expertise across key industries, with AI and automation solutions
+            that address the challenges each one actually has.
           </p>
         </div>
 
@@ -83,13 +83,13 @@ const Industries = () => {
           {industries.map((industry, index) => {
             const IconComponent = industry.icon;
             return (
-              <Card key={index} className="group hover:shadow-elegant transition-all duration-300 bg-card border-border hover:border-primary/30 ">
-                <CardHeader className="text-center space-y-6 pb-8 ">
-                  <div className="w-20 h-20 rounded-2xl flex items-center justify-center mx-auto group-hover:scale-105 transition-transform bg-primary ">
-                    <IconComponent className="w-10 h-10 text-primary-foreground " />
+              <Card key={index} className="border-border bg-card ">
+                <CardHeader className="space-y-4 p-6 pb-0 text-center ">
+                  <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10 ">
+                    <IconComponent className="h-6 w-6 text-primary " />
                   </div>
                   <div>
-                    <CardTitle className="text-2xl font-bold text-foreground mb-3 ">
+                    <CardTitle className="mb-3 text-lg font-medium text-foreground ">
                       {industry.title}
                     </CardTitle>
                     <p className="text-muted-foreground leading-relaxed ">
@@ -98,14 +98,14 @@ const Industries = () => {
                   </div>
                   
                   {/* Stats */}
-                  <div className="grid grid-cols-2 gap-4 pt-4 border-t border-border ">
+                  <div className="grid grid-cols-2 gap-4 border-t border-border pt-4 ">
                     <div className="text-center ">
-                      <div className="text-2xl font-bold text-primary ">{industry.stats.projects}</div>
-                      <div className="text-sm text-muted-foreground ">Projects</div>
+                      <div className="text-xl font-medium tabular-nums text-foreground ">{industry.stats.projects}</div>
+                      <div className="text-xs text-muted-foreground ">Projects</div>
                     </div>
                     <div className="text-center ">
-                      <div className="text-2xl font-bold text-accent ">+{industry.stats.efficiency}</div>
-                      <div className="text-sm text-muted-foreground ">Efficiency</div>
+                      <div className="text-xl font-medium tabular-nums text-foreground ">+{industry.stats.efficiency}</div>
+                      <div className="text-xs text-muted-foreground ">Efficiency</div>
                     </div>
                   </div>
                 </CardHeader>
@@ -116,7 +116,7 @@ const Industries = () => {
                     <div className="grid grid-cols-2 gap-2 ">
                       {industry.solutions.map((solution, solutionIndex) => (
                         <div key={solutionIndex} className="flex items-center text-sm text-muted-foreground ">
-                          <div className="w-2 h-2 bg-accent rounded-full mr-2 flex-shrink-0 "></div>
+                          <div className="mr-2 h-1 w-1 flex-shrink-0 rounded-full bg-muted-foreground "></div>
                           <span className="leading-tight ">{solution}</span>
                         </div>
                       ))}
@@ -125,7 +125,7 @@ const Industries = () => {
                   
                   <Button 
                     variant="outline" 
-                    className="w-full group-hover:bg-primary group-hover:text-primary-foreground"
+                    className="w-full"
                     onClick={() => handleExploreMoreClick(industry.title)}
                   >
                     Explore More
@@ -136,8 +136,8 @@ const Industries = () => {
           })}
         </div>
 
-        <div className="text-center mt-16 ">
-          <p className="text-lg text-muted-foreground mb-8 ">
+        <div className="mt-12 text-center ">
+          <p className="mb-6 text-muted-foreground ">
             Ready to transform your industry with cutting-edge technology?
           </p>
           <Button 

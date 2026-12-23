@@ -386,7 +386,7 @@ const Team = () => {
  <h3 className="text-2xl font-bold text-gray-900 mb-6 ">Professional Experience</h3>
  <div className="grid md:grid-cols-2 gap-4 ">
  {currentMember.experiences.map((exp, index) => (
- <Card key={index} className="group hover:shadow-lg transition-all duration-300 border border-gray-200 hover:border-white/50 ">
+ <Card key={index} className="group hover:shadow-lg transition-all duration-200 border border-gray-200 hover:border-white/50 ">
  <CardContent className="p-6 ">
  <div className="flex items-start gap-3 mb-4 ">
  <Building className="w-6 h-6 text-primary mt-1 flex-shrink-0 " />
@@ -410,7 +410,7 @@ const Team = () => {
  <h3 className="text-2xl font-bold text-gray-900 mb-6 ">Education</h3>
  <div className="grid md:grid-cols-2 gap-4 ">
  {currentMember.education.map((school, index) => (
- <Card key={index} className="group hover:shadow-lg transition-all duration-300 border border-gray-200 hover:border-white/50 ">
+ <Card key={index} className="group hover:shadow-lg transition-all duration-200 border border-gray-200 hover:border-white/50 ">
  <CardContent className="p-6 text-center ">
  <GraduationCap className="w-10 h-10 text-primary mx-auto mb-3 " />
  <h4 className="font-bold text-gray-900 ">{school}</h4>

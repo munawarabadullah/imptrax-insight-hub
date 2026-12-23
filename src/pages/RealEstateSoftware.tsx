@@ -278,7 +278,7 @@ const RealEstateSoftware = () => {
  <Button
  variant="accent"
  size="xl"
- className="group relative overflow-hidden bg-accent hover:bg-accent/90 transition-all duration-300 shadow-2xl"
+ className="group relative overflow-hidden bg-accent hover:bg-accent/90 transition-all duration-200 shadow-corporate"
  onClick={handleStartProjectClick}
  >
  <span className="relative z-10 flex items-center ">
@@ -289,7 +289,7 @@ const RealEstateSoftware = () => {
  <Button
  variant="outline"
  size="xl"
- className="group bg-transparent border-2 border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10 hover:border-primary-foreground/50 backdrop-blur-sm transition-all duration-300"
+ className="group bg-transparent border border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10 hover:border-primary-foreground/50 backdrop-blur-sm transition-all duration-200"
  onClick={handleConsultExpertsClick}
  >
  <span className="flex items-center ">
@@ -349,16 +349,16 @@ const RealEstateSoftware = () => {
  return (
  <div
  key={index}
- className="group bg-card/80 backdrop-blur-sm rounded-3xl p-8 shadow-elegant hover:shadow-lg transition-all duration-300 border border-border/50 hover:border-primary/30 relative overflow-hidden"
+ className="group bg-card/80 backdrop-blur-sm rounded-3xl p-8 shadow-elegant hover:shadow-lg transition-all duration-200 border border-border/50 hover:border-primary/30 relative overflow-hidden"
  style={{
  animationDelay: `${index * 100}ms`
  }}
  >
- {/* Card Background Gradient */}
+ {/* Card Background Background */}
 
  {/* Enhanced Icon */}
  <div className="relative z-10 ">
- <div className="w-18 h-18 bg-primary rounded-3xl flex items-center justify-center mb-6 transition-all duration-300 shadow-lg ">
+ <div className="w-18 h-18 bg-primary rounded-3xl flex items-center justify-center mb-6 transition-all duration-200 shadow-lg ">
  <IconComponent className="w-9 h-9 text-primary-foreground " />
  </div>
 
@@ -367,7 +367,7 @@ const RealEstateSoftware = () => {
  <p className="text-muted-foreground leading-relaxed group-hover:text-foreground/80 transition-colors duration-300 ">{service.description}</p>
 
  {/* Hover Arrow */}
- <div className="mt-6 opacity-0 group-hover:opacity-100 transition-all duration-300 translate-y-2 group-">
+ <div className="mt-6 opacity-0 group-hover:opacity-100 transition-all duration-200 translate-y-2 group-">
  <div className="flex items-center text-primary font-medium text-sm ">
  <span>Learn More</span>
  <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-" />
@@ -381,7 +381,7 @@ const RealEstateSoftware = () => {
 
  {/* Enhanced Bottom CTA */}
  <div className="text-center mt-16 ">
- <div className="inline-flex items-center px-6 py-3 bg-primary rounded-full text-primary-foreground font-medium shadow-lg hover:shadow-lg transition-all duration-300 cursor-pointer ">
+ <div className="inline-flex items-center px-6 py-3 bg-primary rounded-full text-primary-foreground font-medium shadow-lg hover:shadow-lg transition-all duration-200 cursor-pointer ">
  <Zap className="w-5 h-5 mr-2 " />
  <span>Explore All Solutions</span>
  <ArrowRight className="w-5 h-5 ml-2 " />
@@ -407,7 +407,7 @@ const RealEstateSoftware = () => {
  {features.map((feature, index) => {
  const IconComponent = feature.icon;
  return (
- <div key={index} className="group bg-card rounded-2xl p-8 shadow-elegant hover:shadow-lg transition-all duration-300 border border-border hover:border-primary/20 ">
+ <div key={index} className="group bg-card rounded-2xl p-8 shadow-elegant hover:shadow-lg transition-all duration-200 border border-border hover:border-primary/20 ">
  <div className="w-16 h-16 rounded-2xl flex items-center justify-center mb-6 transition bg-primary ">
  <IconComponent className="w-8 h-8 text-primary-foreground " />
  </div>
@@ -437,7 +437,7 @@ const RealEstateSoftware = () => {
  {benefits.map((benefit, index) => {
  const IconComponent = benefit.icon;
  return (
- <div key={index} className="group bg-card rounded-2xl p-8 shadow-elegant hover:shadow-lg transition-all duration-300 border border-border hover:border-primary/20 ">
+ <div key={index} className="group bg-card rounded-2xl p-8 shadow-elegant hover:shadow-lg transition-all duration-200 border border-border hover:border-primary/20 ">
  <div className="w-16 h-16 rounded-2xl flex items-center justify-center mb-6 transition bg-primary ">
  <IconComponent className="w-8 h-8 text-primary-foreground " />
  </div>
@@ -467,7 +467,7 @@ const RealEstateSoftware = () => {
  {industries.map((industry, index) => {
  const IconComponent = industry.icon;
  return (
- <div key={index} className="group bg-card rounded-2xl p-8 shadow-elegant hover:shadow-lg transition-all duration-300 border border-border hover:border-primary/20 text-center ">
+ <div key={index} className="group bg-card rounded-2xl p-8 shadow-elegant hover:shadow-lg transition-all duration-200 border border-border hover:border-primary/20 text-center ">
  <div className="w-20 h-20 rounded-2xl flex items-center justify-center mb-6 mx-auto transition bg-primary ">
  <IconComponent className="w-10 h-10 text-primary-foreground " />
  </div>
@@ -508,17 +508,17 @@ const RealEstateSoftware = () => {
  {faqs.map((faq, index) => (
  <div
  key={index}
- className="group bg-card/80 backdrop-blur-sm rounded-2xl border border-border/50 hover:border-primary/30 transition-all duration-300 shadow-elegant hover:shadow-lg overflow-hidden"
+ className="group bg-card/80 backdrop-blur-sm rounded-2xl border border-border/50 hover:border-primary/30 transition-all duration-200 shadow-elegant hover:shadow-lg overflow-hidden"
  style={{
  animationDelay: `${index * 50}ms`
  }}
  >
  <button
  onClick={() => toggleFAQ(index)}
- className="w-full px-8 py-6 text-left flex items-center justify-between hover:bg-primary/5 transition-all duration-300 group"
+ className="w-full px-8 py-6 text-left flex items-center justify-between hover:bg-primary/5 transition-all duration-200 group"
  >
  <div className="flex items-center gap-4 flex-1 ">
- <div className="w-12 h-12 rounded-2xl flex items-center justify-center transition-all duration-300 shadow-lg bg-primary ">
+ <div className="w-12 h-12 rounded-2xl flex items-center justify-center transition-all duration-200 shadow-lg bg-primary ">
  <HelpCircle className="w-6 h-6 text-primary-foreground " />
  </div>
  <h3 className="text-lg font-semibold text-card-foreground pr-4 group-hover:text-primary transition-colors duration-300 leading-relaxed ">
@@ -526,7 +526,7 @@ const RealEstateSoftware = () => {
  </h3>
  </div>
  <div className="flex-shrink-0 ml-4 ">
- <div className="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center group-hover:bg-primary/20 transition-all duration-300 ">
+ <div className="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center group-hover:bg-primary/20 transition-all duration-200 ">
  {openFAQ === index ? (
  <Minus className="w-5 h-5 text-primary transition duration-300 " />
  ) : (
@@ -561,7 +561,7 @@ const RealEstateSoftware = () => {
  <Button
  variant="accent"
  size="lg"
- className="group shadow-lg hover:shadow-lg transition-all duration-300"
+ className="group shadow-lg hover:shadow-lg transition-all duration-200"
  onClick={handleScheduleConsultationClick}
  >
  <HelpCircle className="w-5 h-5 mr-2 " />

@@ -236,11 +236,11 @@ const RealEstateMarketAnalysis = () => {
  </div>
 
  <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up ">
- <Button size="lg" className="bg-primary hover:bg-primary/90 text-white px-8 py-4 text-lg transition-all duration-300 " onClick={() => handleConsultationClick('Tell Us About Your Project')}>
+ <Button size="lg" className="bg-primary hover:bg-primary/90 text-white px-8 py-4 text-lg transition-all duration-200 " onClick={() => handleConsultationClick('Tell Us About Your Project')}>
  Tell Us About Your Project
  <ArrowRight className="ml-2 w-5 h-5 " />
  </Button>
- <Button size="lg" variant="outline" className="bg-transparent border-white text-white hover:bg-white hover:text-primary px-8 py-4 text-lg transition-all duration-300 " onClick={() => handleConsultationClick('Tell Us About Your Project')}>
+ <Button size="lg" variant="outline" className="bg-transparent border-white text-white hover:bg-white hover:text-primary px-8 py-4 text-lg transition-all duration-200 " onClick={() => handleConsultationClick('Tell Us About Your Project')}>
  Tell Us About Your Project
  </Button>
  </div>
@@ -288,7 +288,7 @@ const RealEstateMarketAnalysis = () => {
 
  <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 ">
  {coreServices.map((service, index) => (
- <Card key={index} className="group hover:shadow-lg transition-all duration-300 border-0 shadow-lg backdrop-blur-sm bg-white/80 ">
+ <Card key={index} className="group hover:shadow-lg transition-all duration-200 border-0 shadow-lg bg-white ">
  <CardHeader className="pb-4 ">
  <div className="mb-4 transition duration-300 ">
  {service.icon}
@@ -315,7 +315,7 @@ const RealEstateMarketAnalysis = () => {
 
  {/* Bottom CTA */}
  <div className="text-center mt-16 ">
- <Button className="text-white px-8 py-4 text-lg transition-all duration-300 bg-primary " onClick={() => navigate('/knowledge-base')}>
+ <Button className="text-white px-8 py-4 text-lg transition-all duration-200 bg-primary " onClick={() => navigate('/knowledge-base')}>
  Knowledge Base
  <ArrowRight className="ml-2 w-5 h-5 " />
  </Button>
@@ -669,7 +669,7 @@ const RealEstateMarketAnalysis = () => {
  <div className="max-w-4xl mx-auto ">
  <div className="space-y-4 ">
  {faqs.map((faq, index) => (
- <div key={index} className="bg-white/80 backdrop-blur-sm rounded-2xl shadow-lg border border-gray-100 overflow-hidden transition-all duration-300 hover:shadow-lg ">
+ <div key={index} className="bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden transition-all duration-200 hover:shadow-lg ">
  <button
  onClick={() => toggleFAQ(index)}
  aria-expanded={openFAQ === index}
@@ -687,7 +687,7 @@ const RealEstateMarketAnalysis = () => {
  </button>
  <div
  id={`faq-answer-${index}`}
- className={`transition-all duration-300 ease-in-out ${openFAQ === index ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'} overflow-hidden`}
+ className={`transition-all duration-200 ease-in-out ${openFAQ === index ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'} overflow-hidden`}
  >
  <div className="px-8 pb-6 ">
  <p className="text-gray-600 leading-relaxed ">{faq.answer}</p>
@@ -706,7 +706,7 @@ const RealEstateMarketAnalysis = () => {
  Our market intelligence experts are here to help you understand how our platform can your real estate business.
  </p>
  <Button
- className="bg-white text-primary hover:bg-gray-100 px-8 py-3 text-lg font-semibold transition-all duration-300"
+ className="bg-white text-primary hover:bg-gray-100 px-8 py-3 text-lg font-semibold transition-all duration-200"
  onClick={() => handleConsultationClick('Schedule Expert Consultation')}
  >
  Schedule Expert Consultation
@@ -731,7 +731,7 @@ const RealEstateMarketAnalysis = () => {
  <div className="flex flex-col sm:flex-row gap-4 justify-center ">
  <Button
  size="lg"
- className="bg-white text-primary hover:bg-gray-100 px-8 py-4 text-lg transition-all duration-300"
+ className="bg-white text-primary hover:bg-gray-100 px-8 py-4 text-lg transition-all duration-200"
  onClick={() => handleConsultationClick('Start Free Market Analysis')}
  >
  Start Free Market Analysis
@@ -740,7 +740,7 @@ const RealEstateMarketAnalysis = () => {
  <Button
  size="lg"
  variant="outline"
- className="bg-transparent border-white text-white hover:bg-white hover:text-primary px-8 py-4 text-lg transition-all duration-300"
+ className="bg-transparent border-white text-white hover:bg-white hover:text-primary px-8 py-4 text-lg transition-all duration-200"
  onClick={() => handleConsultationClick('Tell Us About Your Project')}
  >
  Tell Us About Your Project

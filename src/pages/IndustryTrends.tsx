@@ -48,9 +48,9 @@ const IndustryTrends = () => {
  },
  {
  icon: Shield,
- title: "AI Ethics & Security",
- description: "Responsible AI development and security considerations",
- color: "bg-primary text-primary"
+  title: "AI Ethics & Security",
+  description: "Responsible AI development and security considerations",
+  color: "bg-primary/10 text-primary"
  }
  ];
 
@@ -188,14 +188,14 @@ const IndustryTrends = () => {
  switch (trend) {
  case 'Rising': return 'bg-primary/10 text-primary border-primary/20';
  case 'Stable': return 'bg-primary/10 text-primary border-primary/20';
- case 'Declining': return 'bg-primary text-primary border-primary/20';
+  case 'Declining': return 'bg-primary text-primary-foreground border-primary';
  default: return 'bg-gray-500/10 text-gray-600 border-gray-200';
  }
  };
 
  const getImpactBadgeColor = (impact: string) => {
  switch (impact) {
- case 'High': return 'bg-primary text-primary border-primary/20';
+  case 'High': return 'bg-primary text-primary-foreground border-primary';
  case 'Medium': return 'bg-primary/10 text-primary border-primary/20';
  case 'Low': return 'bg-primary/10 text-primary border-primary/20';
  default: return 'bg-gray-500/10 text-gray-600 border-gray-200';
@@ -286,7 +286,7 @@ const IndustryTrends = () => {
  {trendCategories.map((category, index) => {
  const IconComponent = category.icon;
  return (
- <Card key={index} className="group hover:shadow-elegant transition-all duration-300 border-border/50">
+ <Card key={index} className="group hover:shadow-elegant transition-all duration-200 border-border/50">
  <CardHeader className="text-center">
  <div className={`inline-flex items-center justify-center w-16 h-16 rounded-full mb-4 ${category.color}`}>
  <IconComponent className="w-8 h-8" />
@@ -319,7 +319,7 @@ const IndustryTrends = () => {
 
  <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
  {featuredTrends.map((trend) => (
- <Card key={trend.id} className="group hover:shadow-elegant transition-all duration-300 border-border/50">
+ <Card key={trend.id} className="group hover:shadow-elegant transition-all duration-200 border-border/50">
  <CardHeader>
  <div className="flex items-start justify-between mb-4">
  <Badge variant="secondary" className="mb-2">

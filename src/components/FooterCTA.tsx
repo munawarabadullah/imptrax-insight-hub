@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { ArrowRight, CheckCircle2, Headphones, Zap, TrendingUp } from "lucide-react";
+import { ArrowRight, Headphones, Zap, TrendingUp } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 
 const FooterCTA = () => {
@@ -21,35 +21,30 @@ const FooterCTA = () => {
   return (
     <section className="relative overflow-hidden bg-primary text-primary-foreground ">
       <div className="container mx-auto px-4 relative z-10 ">
-        <div className="py-16 sm:py-20 ">
-          <div className="text-center space-y-8 max-w-4xl mx-auto ">
-            <div className="inline-flex items-center px-4 py-2 bg-primary-foreground/10 rounded-full border border-primary-foreground/20 ">
-              <CheckCircle2 className="w-4 h-4 mr-2 text-accent " />
-              <span className="text-sm font-medium ">Transform Your Business Today</span>
-            </div>
-
-            <h2 className="font-bold leading-tight text-primary-foreground ">
+        <div className="py-20 ">
+          <div className="mx-auto max-w-4xl text-center space-y-6 ">
+            <h2 className="leading-tight text-primary-foreground ">
               Ready to Transform Your Business?
             </h2>
 
-            <p className="text-lg sm:text-xl text-primary-foreground/85 max-w-3xl mx-auto leading-relaxed ">
+            <p className="mx-auto max-w-2xl text-lg text-primary-foreground/85 ">
               Let&apos;s discuss how our AI and automation solutions can drive innovation
               and growth for your organization.
             </p>
 
-            <div className="grid md:grid-cols-3 gap-4 mt-10 mb-10 ">
-              <div className="flex items-center justify-center space-x-3 p-4 bg-primary-foreground/5 rounded-lg border border-primary-foreground/10 ">
-                <Zap className="w-5 h-5 text-accent " />
-                <span className="text-primary-foreground/90 font-medium ">Fast Implementation</span>
-              </div>
-              <div className="flex items-center justify-center space-x-3 p-4 bg-primary-foreground/5 rounded-lg border border-primary-foreground/10 ">
-                <TrendingUp className="w-5 h-5 text-accent " />
-                <span className="text-primary-foreground/90 font-medium ">Proven ROI</span>
-              </div>
-              <div className="flex items-center justify-center space-x-3 p-4 bg-primary-foreground/5 rounded-lg border border-primary-foreground/10 ">
-                <Headphones className="w-5 h-5 text-secondary " />
-                <span className="text-primary-foreground/90 font-medium ">Expert Support</span>
-              </div>
+            <div className="flex flex-col items-center justify-center gap-6 text-sm text-primary-foreground/80 sm:flex-row ">
+              <span className="flex items-center gap-2 ">
+                <Zap className="h-4 w-4 " />
+                Fast implementation
+              </span>
+              <span className="flex items-center gap-2 ">
+                <TrendingUp className="h-4 w-4 " />
+                Proven ROI
+              </span>
+              <span className="flex items-center gap-2 ">
+                <Headphones className="h-4 w-4 " />
+                Expert support
+              </span>
             </div>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center ">
@@ -67,7 +62,7 @@ const FooterCTA = () => {
               <Button
                 variant="outline"
                 size="xl"
-                className="bg-transparent border-2 border-primary-foreground/50 text-primary-foreground hover:bg-primary-foreground hover:text-primary"
+                className="bg-transparent border border-primary-foreground/50 text-primary-foreground hover:bg-primary-foreground hover:text-primary"
                 onClick={handleCaseStudiesClick}
               >
                 <span className="flex items-center font-semibold ">Review Case Studies</span>

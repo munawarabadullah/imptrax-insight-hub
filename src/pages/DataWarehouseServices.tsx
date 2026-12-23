@@ -236,7 +236,7 @@ const DataWarehouseServices = () => {
 
  <div className="container mx-auto px-4 relative z-10 ">
  <div className="max-w-5xl mx-auto text-center ">
- <div className="inline-flex items-center bg-white/80 backdrop-blur-sm text-primary px-6 py-3 rounded-full text-sm font-semibold mb-8 shadow-lg border border-primary/20 hover:bg-white/90 transition-all duration-300 ">
+ <div className="inline-flex items-center bg-white text-primary px-6 py-3 rounded-full text-sm font-semibold mb-8 shadow-lg border border-primary/20 hover:bg-white transition-all duration-200 ">
  <Database className="w-5 h-5 mr-3 text-primary " />
  Enterprise Data Warehousing Solutions
  <div className="ml-3 w-2 h-2 bg-primary rounded-full "></div>
@@ -259,7 +259,7 @@ const DataWarehouseServices = () => {
  <div className="flex flex-col sm:flex-row gap-6 justify-center items-center ">
  <Button
  size="lg"
- className="text-white px-8 py-4 text-lg font-semibold shadow-xl hover:shadow-corporate transition-all duration-300 border-0 bg-primary"
+ className="text-white px-8 py-4 text-lg font-semibold shadow-xl hover:shadow-corporate transition-all duration-200 border-0 bg-primary"
  onClick={handleGetConsultationClick}
  >
  Get Data Warehouse Consultation
@@ -268,7 +268,7 @@ const DataWarehouseServices = () => {
  <Button
  size="lg"
  variant="outline"
- className="border-2 border-primary text-primary hover:bg-primary/5 px-8 py-4 text-lg font-semibold shadow-lg hover:shadow-lg transition-all duration-300 bg-white/80 backdrop-blur-sm"
+ className="border border-primary text-primary hover:bg-primary/5 px-8 py-4 text-lg font-semibold shadow-lg hover:shadow-lg transition-all duration-200 bg-white "
  onClick={handleDownloadGuideClick}
  >
  <HardDrive className="w-5 h-5 mr-3 " />
@@ -326,7 +326,7 @@ const DataWarehouseServices = () => {
  <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12 ">
  {stats.map((stat, index) => (
  <div key={index} className="group">
- <div className="bg-white/80 backdrop-blur-sm border border-primary/20 rounded-2xl p-8 text-center hover:shadow-lg transition-all duration-300 hover:bg-white/90 relative overflow-hidden ">
+ <div className="bg-white border border-primary/20 rounded-2xl p-8 text-center hover:shadow-lg transition-all duration-200 hover:bg-white relative overflow-hidden ">
  {/* Shimmer Effect */}
  <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 ">
  </div>
@@ -334,7 +334,7 @@ const DataWarehouseServices = () => {
  {/* Icon Background */}
 
  <div className="relative z-10 ">
- <div className="text-4xl lg:text-5xl font-bold mb-3 group- group- transition-all duration-300 text-primary ">
+ <div className="text-4xl lg:text-5xl font-bold mb-3 group- group- transition-all duration-200 text-primary ">
  {stat.number}
  </div>
  <div className="text-slate-600 font-semibold text-sm lg:text-base leading-tight ">
@@ -412,7 +412,7 @@ const DataWarehouseServices = () => {
  const IconComponent = service.icon;
  return (
  <div key={index} className="group">
- <div className="bg-white/90 backdrop-blur-sm border border-primary/20 rounded-2xl p-8 h-full hover:shadow-corporate transition-all duration-300 hover:border-primary/20 hover:bg-white relative overflow-hidden ">
+ <div className="bg-white border border-primary/20 rounded-2xl p-8 h-full hover:shadow-corporate transition-all duration-200 hover:border-primary/20 hover:bg-white relative overflow-hidden ">
  {/* Shimmer Effect */}
  <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 ">
  </div>
@@ -423,7 +423,7 @@ const DataWarehouseServices = () => {
  </div>
 
  <div className="relative z-10 ">
- <div className="w-16 h-16 rounded-2xl flex items-center justify-center mb-8 transition-all duration-300 bg-primary/10 group-hover:bg-primary/10 ">
+ <div className="w-16 h-16 rounded-2xl flex items-center justify-center mb-8 transition-all duration-200 bg-primary/10 group-hover:bg-primary/10 ">
  <IconComponent className="w-8 h-8 text-primary group-hover:text-primary transition-colors duration-300 " />
  </div>
 
@@ -436,7 +436,7 @@ const DataWarehouseServices = () => {
  </p>
 
  {/* Hover Arrow */}
- <div className="mt-6 opacity-0 group-hover:opacity-100 transition-all duration-300 translate-y-2 group-">
+ <div className="mt-6 opacity-0 group-hover:opacity-100 transition-all duration-200 translate-y-2 group-">
  <div className="inline-flex items-center text-primary font-medium text-sm ">
  <span>Learn More</span>
  <svg className="w-4 h-4 ml-2 group-hover:translate-x-1 transition duration-300 " fill="none" stroke="currentColor" viewBox="0 0 24 24 ">
@@ -457,7 +457,7 @@ const DataWarehouseServices = () => {
 
  {/* Bottom CTA */}
  <div className="text-center mt-16 ">
- <div className="inline-flex items-center gap-3 border border-primary/20 rounded-full px-8 py-4 hover:shadow-lg transition-all duration-300 cursor-pointer group bg-primary/5 ">
+ <div className="inline-flex items-center gap-3 border border-primary/20 rounded-full px-8 py-4 hover:shadow-lg transition-all duration-200 cursor-pointer group bg-primary/5 ">
  <div className="w-3 h-3 rounded-full transition duration-300 bg-primary "></div>
  <span className="text-slate-700 font-medium ">Need a custom solution? Let's discuss your requirements</span>
  <svg className="w-5 h-5 text-primary group-hover:translate-x-1 transition duration-300 " fill="none" stroke="currentColor" viewBox="0 0 24 24 ">
@@ -480,7 +480,7 @@ const DataWarehouseServices = () => {
 
  <div className="container mx-auto px-4 relative z-10 ">
  <div className="max-w-4xl mx-auto text-center mb-20 ">
- <div className="inline-flex items-center gap-2 bg-white/80 backdrop-blur-sm border border-primary/20 rounded-full px-6 py-3 mb-8 shadow-lg shadow-primary/10 bg-primary/5 ">
+ <div className="inline-flex items-center gap-2 bg-white border border-primary/20 rounded-full px-6 py-3 mb-8 shadow-lg shadow-primary/10 bg-primary/5 ">
  <div className="w-2 h-2 rounded-full bg-primary "></div>
  <span className="text-sm font-semibold text-primary ">Flexible Infrastructure</span>
  </div>
@@ -516,7 +516,7 @@ const DataWarehouseServices = () => {
  const IconComponent = option.icon;
  return (
  <div key={index} className="group">
- <div className="bg-white/90 backdrop-blur-sm border border-primary/20 rounded-3xl p-10 h-full hover:shadow-corporate transition-all duration-300 hover:border-white/50/80 hover:bg-white relative overflow-hidden ">
+ <div className="bg-white border border-primary/20 rounded-3xl p-10 h-full hover:shadow-corporate transition-all duration-200 hover:border-white/50/80 hover:bg-white relative overflow-hidden ">
  {/* Enhanced Shimmer Effect */}
  <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 ">
  </div>
@@ -529,7 +529,7 @@ const DataWarehouseServices = () => {
  {/* Floating Ring */}
 
  <div className="relative z-10 ">
- <div className="w-20 h-20 rounded-3xl flex items-center justify-center mb-8 transition-all duration-300 shadow-lg shadow-primary/10 bg-primary/10 group-hover:bg-primary/10 ">
+ <div className="w-20 h-20 rounded-3xl flex items-center justify-center mb-8 transition-all duration-200 shadow-lg shadow-primary/10 bg-primary/10 group-hover:bg-primary/10 ">
  <IconComponent className="w-10 h-10 text-primary group-hover:text-primary transition-colors duration-300 " />
  </div>
 
@@ -553,7 +553,7 @@ const DataWarehouseServices = () => {
  </ul>
 
  {/* Enhanced Hover CTA */}
- <div className="mt-8 opacity-0 group-hover:opacity-100 transition-all duration-300 translate-y-2 group-">
+ <div className="mt-8 opacity-0 group-hover:opacity-100 transition-all duration-200 translate-y-2 group-">
  <div className="inline-flex items-center text-primary font-semibold text-sm bg-primary/5 rounded-full px-4 py-2 hover:bg-primary/10 transition-colors duration-200 ">
  <span>Explore {option.title}</span>
  <svg className="w-4 h-4 ml-2 group-hover:translate-x-1 transition duration-300 " fill="none" stroke="currentColor" viewBox="0 0 24 24 ">
@@ -574,7 +574,7 @@ const DataWarehouseServices = () => {
 
  {/* Enhanced Bottom Section */}
  <div className="text-center mt-20 ">
- <div className="inline-flex items-center gap-4 bg-white/90 backdrop-blur-sm border border-primary/20 rounded-full px-10 py-5 hover:shadow-lg transition-all duration-300 cursor-pointer group ">
+ <div className="inline-flex items-center gap-4 bg-white border border-primary/20 rounded-full px-10 py-5 hover:shadow-lg transition-all duration-200 cursor-pointer group ">
  <div className="w-4 h-4 rounded-full transition duration-300 shadow-lg bg-primary "></div>
  <span className="text-slate-800 font-semibold text-lg ">Not sure which option fits? Get personalized recommendations</span>
  <svg className="w-6 h-6 text-primary group-hover:translate-x-2 transition duration-300 " fill="none" stroke="currentColor" viewBox="0 0 24 24 ">
@@ -639,7 +639,7 @@ const DataWarehouseServices = () => {
  <div className="hidden lg:block absolute top-20 left-full w-8 h-px translate-x-0 z-0 opacity-40 group-hover:opacity-60 transition-opacity duration-300 bg-primary/20 "></div>
  )}
 
- <div className="bg-white/90 backdrop-blur-sm border border-primary/20 rounded-2xl p-8 h-full hover:shadow-corporate transition-all duration-300 hover:border-primary/20 hover:bg-white relative overflow-hidden ">
+ <div className="bg-white border border-primary/20 rounded-2xl p-8 h-full hover:shadow-corporate transition-all duration-200 hover:border-primary/20 hover:bg-white relative overflow-hidden ">
  {/* Shimmer Effect */}
  <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 ">
  </div>
@@ -650,7 +650,7 @@ const DataWarehouseServices = () => {
  </div>
 
  <div className="relative z-10 ">
- <div className="w-20 h-20 rounded-3xl flex items-center justify-center mx-auto mb-8 transition-all duration-300 shadow-lg shadow-primary/10 bg-primary/10 group-hover:bg-primary/10 ">
+ <div className="w-20 h-20 rounded-3xl flex items-center justify-center mx-auto mb-8 transition-all duration-200 shadow-lg shadow-primary/10 bg-primary/10 group-hover:bg-primary/10 ">
  <IconComponent className="w-10 h-10 text-primary group-hover:text-primary transition-colors duration-300 " />
  </div>
 
@@ -676,7 +676,7 @@ const DataWarehouseServices = () => {
  </div>
 
  {/* Hover Details */}
- <div className="mt-4 opacity-0 group-hover:opacity-100 transition-all duration-300 translate-y-2 group-">
+ <div className="mt-4 opacity-0 group-hover:opacity-100 transition-all duration-200 translate-y-2 group-">
  <div className="text-xs text-primary font-medium bg-primary/5 rounded-lg px-3 py-2 ">
  Duration: {index === 0 ? '1-2 weeks' : index === 1 ? '2-4 weeks' : index === 2 ? '4-8 weeks' : '1-2 weeks'}
  </div>
@@ -694,7 +694,7 @@ const DataWarehouseServices = () => {
 
  {/* Process Summary */}
  <div className="text-center mt-20 ">
- <div className="inline-flex items-center gap-4 border border-primary/20 rounded-full px-10 py-5 hover:shadow-lg transition-all duration-300 cursor-pointer group bg-primary/5 ">
+ <div className="inline-flex items-center gap-4 border border-primary/20 rounded-full px-10 py-5 hover:shadow-lg transition-all duration-200 cursor-pointer group bg-primary/5 ">
  <div className="w-4 h-4 rounded-full transition duration-300 shadow-lg bg-primary "></div>
  <span className="text-slate-800 font-semibold text-lg ">Typical implementation: 8-16 weeks from start to production</span>
  <svg className="w-6 h-6 text-primary group-hover:translate-x-2 transition duration-300 " fill="none" stroke="currentColor" viewBox="0 0 24 24 ">
@@ -724,7 +724,7 @@ const DataWarehouseServices = () => {
 
  <div className="container mx-auto px-4 relative z-10 ">
  <div className="max-w-4xl mx-auto text-center mb-20 ">
- <div className="inline-flex items-center gap-2 bg-white/80 backdrop-blur-sm border border-primary/20 rounded-full px-6 py-3 mb-8 shadow-lg shadow-primary/10 bg-primary/5 ">
+ <div className="inline-flex items-center gap-2 bg-white border border-primary/20 rounded-full px-6 py-3 mb-8 shadow-lg shadow-primary/10 bg-primary/5 ">
  <div className="w-2 h-2 rounded-full bg-primary "></div>
  <span className="text-sm font-semibold text-primary ">Cross-Industry Expertise</span>
  </div>
@@ -767,7 +767,7 @@ const DataWarehouseServices = () => {
  const IconComponent = industry.icon;
  return (
  <div key={index} className="group">
- <div className="bg-white/90 backdrop-blur-sm border border-primary/20 rounded-2xl p-8 text-center h-full hover:shadow-corporate transition-all duration-300 hover:border-primary/20 hover:bg-white relative overflow-hidden ">
+ <div className="bg-white border border-primary/20 rounded-2xl p-8 text-center h-full hover:shadow-corporate transition-all duration-200 hover:border-primary/20 hover:bg-white relative overflow-hidden ">
  {/* Shimmer Effect */}
  <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 ">
  </div>
@@ -780,7 +780,7 @@ const DataWarehouseServices = () => {
  {/* Background Pattern */}
 
  <div className="relative z-10 ">
- <div className="w-20 h-20 rounded-3xl flex items-center justify-center mx-auto mb-6 transition-all duration-300 shadow-lg shadow-primary/10 bg-primary/10 group-hover:bg-primary/10 ">
+ <div className="w-20 h-20 rounded-3xl flex items-center justify-center mx-auto mb-6 transition-all duration-200 shadow-lg shadow-primary/10 bg-primary/10 group-hover:bg-primary/10 ">
  <IconComponent className="w-10 h-10 text-primary group-hover:text-primary transition-colors duration-300 " />
  </div>
 
@@ -793,7 +793,7 @@ const DataWarehouseServices = () => {
  </p>
 
  {/* Expertise Indicator */}
- <div className="mt-6 opacity-0 group-hover:opacity-100 transition-all duration-300 translate-y-2 group-">
+ <div className="mt-6 opacity-0 group-hover:opacity-100 transition-all duration-200 translate-y-2 group-">
  <div className="inline-flex items-center gap-2 bg-primary/5 rounded-full px-4 py-2 text-xs font-medium text-primary ">
  <div className="w-2 h-2 bg-primary rounded-full "></div>
  <span>Specialized Solutions</span>
@@ -820,7 +820,7 @@ const DataWarehouseServices = () => {
 
  {/* Industry Expertise CTA */}
  <div className="text-center mt-20 ">
- <div className="inline-flex items-center gap-4 bg-white/90 backdrop-blur-sm border border-primary/20 rounded-full px-10 py-5 hover:shadow-lg transition-all duration-300 cursor-pointer group ">
+ <div className="inline-flex items-center gap-4 bg-white border border-primary/20 rounded-full px-10 py-5 hover:shadow-lg transition-all duration-200 cursor-pointer group ">
  <div className="w-4 h-4 rounded-full transition duration-300 shadow-lg bg-primary "></div>
  <span className="text-slate-800 font-semibold text-lg ">Don't see your industry? We adapt to any sector's requirements</span>
  <svg className="w-6 h-6 text-primary group-hover:translate-x-2 transition duration-300 " fill="none" stroke="currentColor" viewBox="0 0 24 24 ">
@@ -851,7 +851,7 @@ const DataWarehouseServices = () => {
 
  <div className="container mx-auto px-4 relative z-10 ">
  <div className="max-w-4xl mx-auto text-center mb-20 ">
- <div className="inline-flex items-center gap-2 bg-white/90 backdrop-blur-sm border border-primary/20 rounded-full px-6 py-3 mb-8 shadow-lg shadow-primary/10 bg-primary/5 ">
+ <div className="inline-flex items-center gap-2 bg-white border border-primary/20 rounded-full px-6 py-3 mb-8 shadow-lg shadow-primary/10 bg-primary/5 ">
  <div className="w-2 h-2 rounded-full bg-primary "></div>
  <span className="text-sm font-semibold text-primary ">Measurable Business Impact</span>
  </div>
@@ -894,7 +894,7 @@ const DataWarehouseServices = () => {
  const IconComponent = benefit.icon;
  return (
  <div key={index} className="group text-center ">
- <div className="bg-white/95 backdrop-blur-sm border border-primary/20 rounded-2xl p-8 h-full hover:shadow-corporate transition-all duration-300 hover:border-primary/20 hover:bg-white relative overflow-hidden ">
+ <div className="bg-white border border-primary/20 rounded-2xl p-8 h-full hover:shadow-corporate transition-all duration-200 hover:border-primary/20 hover:bg-white relative overflow-hidden ">
  {/* Shimmer Effect */}
  <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 ">
  </div>
@@ -907,7 +907,7 @@ const DataWarehouseServices = () => {
  {/* Background Glow */}
 
  <div className="relative z-10 ">
- <div className="w-20 h-20 rounded-3xl flex items-center justify-center mx-auto mb-6 transition-all duration-300 shadow-lg shadow-primary/10 bg-primary/10 group-hover:bg-primary/10 ">
+ <div className="w-20 h-20 rounded-3xl flex items-center justify-center mx-auto mb-6 transition-all duration-200 shadow-lg shadow-primary/10 bg-primary/10 group-hover:bg-primary/10 ">
  <IconComponent className="w-10 h-10 text-primary group-hover:text-primary transition-colors duration-300 " />
  </div>
 
@@ -920,7 +920,7 @@ const DataWarehouseServices = () => {
  </p>
 
  {/* Value Indicator */}
- <div className="mt-6 opacity-0 group-hover:opacity-100 transition-all duration-300 translate-y-2 group-">
+ <div className="mt-6 opacity-0 group-hover:opacity-100 transition-all duration-200 translate-y-2 group-">
  <div className="inline-flex items-center gap-2 bg-primary/5 rounded-full px-4 py-2 text-xs font-medium text-primary ">
  <svg className="w-3 h-3 " fill="currentColor" viewBox="0 0 20 20 ">
  <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z " clipRule="evenodd" />
@@ -968,11 +968,11 @@ const DataWarehouseServices = () => {
  Join hundreds of companies that have transformed their operations with data warehousing solutions.
  </p>
  <div className="flex flex-col sm:flex-row gap-4 justify-center ">
- <a href="/schedule-consultation" className="text-white px-8 py-4 rounded-xl font-semibold transition-all duration-300 shadow-lg hover:shadow-lg bg-primary inline-block text-center ">
+ <a href="/schedule-consultation" className="text-white px-8 py-4 rounded-xl font-semibold transition-all duration-200 shadow-lg hover:shadow-lg bg-primary inline-block text-center ">
  Start Your Transformation
  </a>
  <button
- className="bg-white text-slate-800 px-8 py-4 rounded-xl font-semibold border border-primary/20 hover:bg-primary/5 transition-all duration-300 shadow-lg hover:shadow-lg"
+ className="bg-white text-slate-800 px-8 py-4 rounded-xl font-semibold border border-primary/20 hover:bg-primary/5 transition-all duration-200 shadow-lg hover:shadow-lg"
  onClick={() => navigate('/case-studies')}
  >
  Review Case Studies
@@ -1027,9 +1027,9 @@ const DataWarehouseServices = () => {
  <div className="w-3 h-3 bg-primary rounded-full shadow-lg "></div>
  <span className="text-white font-semibold text-lg ">Trusted by 500+ Companies Worldwide</span>
  <div className="flex -space-x-2 ">
- <div className="w-8 h-8 bg-white/30 rounded-full border-2 border-white/50 "></div>
- <div className="w-8 h-8 bg-primary/20 rounded-full border-2 border-white/50 "></div>
- <div className="w-8 h-8 bg-primary/20 rounded-full border-2 border-white/50 "></div>
+ <div className="w-8 h-8 bg-white/30 rounded-full border border-white/50 "></div>
+ <div className="w-8 h-8 bg-primary/20 rounded-full border border-white/50 "></div>
+ <div className="w-8 h-8 bg-primary/20 rounded-full border border-white/50 "></div>
  </div>
  </div>
 
@@ -1082,7 +1082,7 @@ const DataWarehouseServices = () => {
  <div className="flex flex-col sm:flex-row gap-6 justify-center items-center ">
  <Button
  size="lg"
- className="bg-white text-primary hover:bg-primary/5 px-10 py-6 text-lg font-semibold rounded-2xl shadow-corporate transition-all duration-300 border-0"
+ className="bg-white text-primary hover:bg-primary/5 px-10 py-6 text-lg font-semibold rounded-2xl shadow-corporate transition-all duration-200 border-0"
  onClick={handleScheduleConsultationClick}
  >
  <svg className="w-6 h-6 mr-3 " fill="none" stroke="currentColor" viewBox="0 0 24 24 ">
@@ -1095,7 +1095,7 @@ const DataWarehouseServices = () => {
  <Button
  size="lg"
  variant="outline"
- className="bg-transparent text-white border-2 border-white/50 hover:bg-white/10 px-10 py-6 text-lg font-semibold rounded-2xl backdrop-blur-sm transition-all duration-300"
+ className="bg-transparent text-white border border-white/50 hover:bg-white/10 px-10 py-6 text-lg font-semibold rounded-2xl backdrop-blur-sm transition-all duration-200"
  onClick={handleDownloadGuideClick}
  >
  <svg className="w-6 h-6 mr-3 " fill="none" stroke="currentColor" viewBox="0 0 24 24 ">
@@ -1109,7 +1109,7 @@ const DataWarehouseServices = () => {
  <div className="mt-12 pt-8 border-t border-white/20 ">
  <p className="text-white/70 text-lg mb-4 ">Need immediate assistance?</p>
  <div className="flex flex-col sm:flex-row gap-6 justify-center items-center ">
- <a href="tel:+1-555-0123" className="flex items-center gap-3 text-white hover:text-white/80 transition-colors duration-300 ">
+ <a href="tel:+1-212-233-0300" className="flex items-center gap-3 text-white hover:text-white/80 transition-colors duration-300 ">
  <div className="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center ">
  <svg className="w-5 h-5 " fill="none" stroke="currentColor" viewBox="0 0 24 24 ">
  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z " />
@@ -1151,7 +1151,7 @@ const DataWarehouseServices = () => {
  <div className="container mx-auto px-4 relative z-10 ">
  <div className="max-w-4xl mx-auto ">
  <div className="text-center mb-20 ">
- <div className="inline-flex items-center gap-2 bg-white/80 backdrop-blur-sm border border-primary/20 rounded-full px-6 py-3 mb-8 shadow-lg shadow-primary/10 bg-primary/5 ">
+ <div className="inline-flex items-center gap-2 bg-white border border-primary/20 rounded-full px-6 py-3 mb-8 shadow-lg shadow-primary/10 bg-primary/5 ">
  <div className="w-2 h-2 rounded-full bg-primary "></div>
  <span className="text-sm font-semibold text-primary ">Expert Answers</span>
  </div>
@@ -1170,13 +1170,13 @@ const DataWarehouseServices = () => {
 
  <div className="space-y-6">
  {faqs.map((faq, index) => (
- <div key={index} className="bg-white/90 backdrop-blur-sm border border-primary/20 rounded-2xl overflow-hidden shadow-lg hover:shadow-lg transition-all duration-300 group ">
+ <div key={index} className="bg-white border border-primary/20 rounded-2xl overflow-hidden shadow-lg hover:shadow-lg transition-all duration-200 group ">
  <button
  onClick={() => toggleFAQ(index)}
- className="w-full px-8 py-6 text-left flex items-center justify-between hover:bg-primary/5 transition-all duration-300 group-hover:bg-primary/5"
+ className="w-full px-8 py-6 text-left flex items-center justify-between hover:bg-primary/5 transition-all duration-200 group-hover:bg-primary/5"
  >
  <div className="flex items-center gap-4 ">
- <div className="w-10 h-10 rounded-xl flex items-center justify-center transition-all duration-300 bg-primary/10 group-hover:bg-primary/10 ">
+ <div className="w-10 h-10 rounded-xl flex items-center justify-center transition-all duration-200 bg-primary/10 group-hover:bg-primary/10 ">
  <svg className="w-5 h-5 text-primary " fill="none" stroke="currentColor" viewBox="0 0 24 24 ">
  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z " />
  </svg>
@@ -1186,7 +1186,7 @@ const DataWarehouseServices = () => {
  </h3>
  </div>
  <div className="flex-shrink-0">
- <div className="w-8 h-8 bg-primary/10 rounded-full flex items-center justify-center group-hover:bg-primary/10 transition-all duration-300 ">
+ <div className="w-8 h-8 bg-primary/10 rounded-full flex items-center justify-center group-hover:bg-primary/10 transition-all duration-200 ">
  {openFAQ === index ? (
  <Minus className="w-4 h-4 text-primary transition duration-300 " />
  ) : (
@@ -1240,7 +1240,7 @@ const DataWarehouseServices = () => {
  <div className="flex justify-center ">
  <Button
  onClick={handleScheduleConsultationClick}
- className="text-white px-8 py-4 rounded-xl font-semibold transition-all duration-300 shadow-lg hover:shadow-lg bg-primary"
+ className="text-white px-8 py-4 rounded-xl font-semibold transition-all duration-200 shadow-lg hover:shadow-lg bg-primary"
  >
  <svg className="w-5 h-5 mr-2 " fill="none" stroke="currentColor" viewBox="0 0 24 24 ">
  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z " />
@@ -1254,7 +1254,7 @@ const DataWarehouseServices = () => {
  <div className="mt-8 pt-6 border-t border-primary/20 ">
  <p className="text-sm text-slate-600 mb-3 ">Or reach out directly:</p>
  <div className="flex flex-col sm:flex-row gap-4 justify-center items-center text-sm ">
- <a href="tel:+1-555-0123" className="flex items-center gap-2 text-primary hover:text-primary transition-colors ">
+ <a href="tel:+1-212-233-0300" className="flex items-center gap-2 text-primary hover:text-primary transition-colors ">
  <svg className="w-4 h-4 " fill="none" stroke="currentColor" viewBox="0 0 24 24 ">
  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z " />
  </svg>

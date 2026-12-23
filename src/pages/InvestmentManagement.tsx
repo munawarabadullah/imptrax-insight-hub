@@ -150,7 +150,7 @@ const InvestmentManagement = () => {
 
  <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 ">
  {solutions.map((solution) => (
- <Card key={solution.id} className="group hover:shadow-lg transition-all duration-300 border-0 shadow-md ">
+ <Card key={solution.id} className="group hover:shadow-lg transition-all duration-200 border-0 shadow-md ">
  <CardHeader className="text-center ">
  <div className="mx-auto mb-4 p-3 bg-primary/10 rounded-full text-primary group-hover:bg-primary/90 group-hover:text-white transition-colors ">
  {solution.icon}

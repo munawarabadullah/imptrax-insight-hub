@@ -202,16 +202,16 @@ const DataAnalytics = () => {
  {/* Enhanced Floating Data Visualization Elements */}
  <div className="hidden ">
  <div className="absolute top-20 left-10 group cursor-pointer ">
- <BarChart3 className="w-8 h-8 text-primary/30 hover:text-primary/50 transition-all duration-300 " />
+ <BarChart3 className="w-8 h-8 text-primary/30 hover:text-primary/50 transition-all duration-200 " />
  </div>
  <div className="absolute top-40 right-20 group cursor-pointer ">
- <TrendingUp className="w-6 h-6 text-accent/30 hover:text-accent/50 transition-all duration-300 " />
+ <TrendingUp className="w-6 h-6 text-accent/30 hover:text-accent/50 transition-all duration-200 " />
  </div>
  <div className="absolute bottom-40 left-20 group cursor-pointer ">
- <Database className="w-7 h-7 text-primary/20 hover:text-primary/40 transition-all duration-300 " />
+ <Database className="w-7 h-7 text-primary/20 hover:text-primary/40 transition-all duration-200 " />
  </div>
  <div className="absolute bottom-20 right-10 group cursor-pointer ">
- <Brain className="w-8 h-8 text-accent/25 hover:text-accent/45 transition-all duration-300 " />
+ <Brain className="w-8 h-8 text-accent/25 hover:text-accent/45 transition-all duration-200 " />
  </div>
  </div>
 
@@ -219,13 +219,13 @@ const DataAnalytics = () => {
  <div className="max-w-5xl mx-auto text-center ">
  {/* Enhanced Badge with Subtle Glow */}
  <div className="inline-flex items-center justify-center mb-8 ">
- <Badge variant="outline" className="mb-0 px-6 py-3 text-sm font-medium bg-background/80 backdrop-blur-sm border-primary/20 hover:border-primary/40 hover:shadow-lg transition-all duration-300 animate-fade-in ">
+ <Badge variant="outline" className="mb-0 px-6 py-3 text-sm font-medium bg-background border-primary/20 hover:border-primary/40 hover:shadow-lg transition-all duration-200 animate-fade-in ">
  <BarChart3 className="w-4 h-4 mr-2 text-primary " />
  Data Analytics Solutions
  </Badge>
  </div>
 
- {/* Enhanced Heading with Gradient Text and Subtle Effects */}
+ {/* Enhanced Heading with Background Text and Subtle Effects */}
  <h1 className="text-4xl lg:text-7xl font-bold text-foreground mb-8 animate-fade-in-up tracking-wide leading-tight ">
  Data Analytics Services<br/>
  <span className="mt-2 block text-xl md:text-2xl font-medium text-muted-foreground ">
@@ -262,7 +262,7 @@ const DataAnalytics = () => {
  <Button
  variant="corporate"
  size="xl"
- className="group relative overflow-hidden bg-primary hover: hover: transition-all duration-300 shadow-lg hover:shadow-lg active:scale-95"
+ className="group relative overflow-hidden bg-primary hover: hover: transition-all duration-200 shadow-lg hover:shadow-lg active:scale-95"
  onClick={() => handleConsultationClick('hero-get-started')}
  >
  <span className="relative z-10 flex items-center ">
@@ -274,7 +274,7 @@ const DataAnalytics = () => {
  <Button
  variant="outline"
  size="xl"
- className="group border-2 border-primary/20 hover:border-primary/40 hover:bg-primary/5 hover:shadow-lg transition-all duration-300 active:scale-95"
+ className="group border border-primary/20 hover:border-primary/40 hover:bg-primary/5 hover:shadow-lg transition-all duration-200 active:scale-95"
  onClick={() => handleConsultationClick('hero-learn-more')}
  >
  <span className="flex items-center ">
@@ -289,13 +289,13 @@ const DataAnalytics = () => {
  <div className="mt-16 animate-fade-in-up ">
  <p className="text-sm text-muted-foreground mb-4 ">Trusted by industry leaders</p>
  <div className="flex justify-center items-center space-x-8 opacity-60 ">
- <div className="w-20 h-8 bg-muted rounded flex items-center justify-center hover:bg-muted/80 hover:opacity-100 transition-all duration-300 cursor-default ">
+ <div className="w-20 h-8 bg-muted rounded flex items-center justify-center hover:bg-muted/80 hover:opacity-100 transition-all duration-200 cursor-default ">
  <span className="text-xs font-medium ">Enterprise</span>
  </div>
- <div className="w-20 h-8 bg-muted rounded flex items-center justify-center hover:bg-muted/80 hover:opacity-100 transition-all duration-300 cursor-default ">
+ <div className="w-20 h-8 bg-muted rounded flex items-center justify-center hover:bg-muted/80 hover:opacity-100 transition-all duration-200 cursor-default ">
  <span className="text-xs font-medium ">Fortune 500</span>
  </div>
- <div className="w-20 h-8 bg-muted rounded flex items-center justify-center hover:bg-muted/80 hover:opacity-100 transition-all duration-300 cursor-default ">
+ <div className="w-20 h-8 bg-muted rounded flex items-center justify-center hover:bg-muted/80 hover:opacity-100 transition-all duration-200 cursor-default ">
  <span className="text-xs font-medium ">Startups</span>
  </div>
  </div>
@@ -314,7 +314,7 @@ const DataAnalytics = () => {
  <div className="text-center mb-20 ">
  {/* Section Badge */}
  <div className="inline-flex items-center justify-center mb-6 ">
- <Badge variant="outline" className="px-4 py-2 bg-background/80 backdrop-blur-sm border-primary/20 animate-fade-in ">
+ <Badge variant="outline" className="px-4 py-2 bg-background border-primary/20 animate-fade-in ">
  <Target className="w-4 h-4 mr-2 text-primary " />
  Business Challenges
  </Badge>
@@ -344,10 +344,10 @@ const DataAnalytics = () => {
  return (
  <Card
  key={index}
- className={`group relative overflow-hidden bg-background/80 backdrop-blur-sm border-0 shadow-lg hover:shadow-corporate transition-all duration-300 animate-fade-in-up`}
+ className={`group relative overflow-hidden bg-background border-0 shadow-lg hover:shadow-corporate transition-all duration-200 animate-fade-in-up`}
  style={{ animationDelay: `${(index + 1) * 120}ms` }}
  >
- {/* Card Gradient Border */}
+ {/* Card Background Border */}
 
  {/* Floating Icon Background */}
 
@@ -368,7 +368,7 @@ const DataAnalytics = () => {
  </CardDescription>
 
  {/* Bottom Accent Line */}
- <div className="mt-6 mx-auto w-0 h-0.5 bg-primary group-hover:w-16 transition-all duration-300 "></div>
+ <div className="mt-6 mx-auto w-0 h-0.5 bg-primary group-hover:w-16 transition-all duration-200 "></div>
  </CardHeader>
 
  {/* Hover Shimmer Effect */}
@@ -385,7 +385,7 @@ const DataAnalytics = () => {
  <Button
  variant="outline"
  size="lg"
- className="group border-primary/30 hover:border-primary hover:bg-primary/5 transition-all duration-300"
+ className="group border-primary/30 hover:border-primary hover:bg-primary/5 transition-all duration-200"
  onClick={() => handleConsultationClick('challenges-cta')}
  >
  Discover Our Solutions
@@ -405,7 +405,7 @@ const DataAnalytics = () => {
  <div className="text-center mb-20 ">
  {/* Section Badge */}
  <div className="inline-flex items-center justify-center mb-6 ">
- <Badge variant="outline" className="px-4 py-2 bg-background/80 backdrop-blur-sm border-primary/20 animate-fade-in ">
+ <Badge variant="outline" className="px-4 py-2 bg-background border-primary/20 animate-fade-in ">
  <Settings className="w-4 h-4 mr-2 text-primary " />
  Our Services
  </Badge>
@@ -435,10 +435,10 @@ const DataAnalytics = () => {
  return (
  <Card
  key={index}
- className={`group relative overflow-hidden bg-background/80 backdrop-blur-sm border-0 shadow-lg hover:shadow-corporate transition-all duration-300 animate-fade-in-up`}
+ className={`group relative overflow-hidden bg-background border-0 shadow-lg hover:shadow-corporate transition-all duration-200 animate-fade-in-up`}
  style={{ animationDelay: `${(index + 1) * 150}ms` }}
  >
- {/* Card Gradient Border */}
+ {/* Card Background Border */}
 
  {/* Floating Background Element */}
 
@@ -471,7 +471,7 @@ const DataAnalytics = () => {
  {service.features.map((feature, featureIndex) => (
  <div
  key={featureIndex}
- className={`flex items-center text-sm text-muted-foreground group-hover:text-foreground/90 transition-all duration-300 animate-fade-in-up`}
+ className={`flex items-center text-sm text-muted-foreground group-hover:text-foreground/90 transition-all duration-200 animate-fade-in-up`}
  style={{ animationDelay: `${(index + 1) * 150 + (featureIndex + 1) * 100}ms` }}
  >
  <div className="relative mr-3 flex-shrink-0 ">
@@ -484,7 +484,7 @@ const DataAnalytics = () => {
  </div>
 
  {/* Bottom Accent Line */}
- <div className="mt-6 w-0 h-0.5 bg-primary group-hover:w-full transition-all duration-300 "></div>
+ <div className="mt-6 w-0 h-0.5 bg-primary group-hover:w-full transition-all duration-200 "></div>
  </CardContent>
 
  {/* Hover Shimmer Effect */}
@@ -501,7 +501,7 @@ const DataAnalytics = () => {
  <Button
  variant="outline"
  size="lg"
- className="group border-primary/30 hover:border-primary hover:bg-primary/5 transition-all duration-300"
+ className="group border-primary/30 hover:border-primary hover:bg-primary/5 transition-all duration-200"
  onClick={() => handleConsultationClick('services-cta')}
  >
  Discuss Your Requirements
@@ -521,7 +521,7 @@ const DataAnalytics = () => {
  <div className="text-center mb-20 ">
  {/* Section Badge */}
  <div className="inline-flex items-center justify-center mb-6 ">
- <Badge variant="outline" className="px-4 py-2 bg-background/80 backdrop-blur-sm border-primary/20 animate-fade-in ">
+ <Badge variant="outline" className="px-4 py-2 bg-background border-primary/20 animate-fade-in ">
  <Lightbulb className="w-4 h-4 mr-2 text-primary " />
  Solutions Portfolio
  </Badge>
@@ -549,10 +549,10 @@ const DataAnalytics = () => {
  {solutions.map((solution, index) => (
  <Card
  key={index}
- className={`group relative overflow-hidden bg-background/80 backdrop-blur-sm border-0 shadow-lg hover:shadow-corporate transition-all duration-300 animate-fade-in-up`}
+ className={`group relative overflow-hidden bg-background border-0 shadow-lg hover:shadow-corporate transition-all duration-200 animate-fade-in-up`}
  style={{ animationDelay: `${(index + 1) * 80}ms` }}
  >
- {/* Card Gradient Border */}
+ {/* Card Background Border */}
 
  {/* Floating Background Element */}
 
@@ -577,7 +577,7 @@ const DataAnalytics = () => {
  </CardDescription>
 
  {/* Bottom Accent Line */}
- <div className="mt-6 w-0 h-0.5 bg-primary group-hover:w-full transition-all duration-300 "></div>
+ <div className="mt-6 w-0 h-0.5 bg-primary group-hover:w-full transition-all duration-200 "></div>
  </CardHeader>
 
  {/* Hover Shimmer Effect */}
@@ -593,7 +593,7 @@ const DataAnalytics = () => {
  <Button
  variant="outline"
  size="lg"
- className="group border-primary/30 hover:border-primary hover:bg-primary/5 transition-all duration-300"
+ className="group border-primary/30 hover:border-primary hover:bg-primary/5 transition-all duration-200"
  onClick={() => handleConsultationClick('solutions-cta')}
  >
  Explore Custom Solutions
@@ -609,7 +609,7 @@ const DataAnalytics = () => {
  <div className="absolute inset-0 opacity-30 ">
  </div>
 
- {/* Gradient Background */}
+ {/* Background Background */}
 
  <div className="container mx-auto px-4 relative z-10 ">
  <div className="text-center mb-16 ">
@@ -640,7 +640,7 @@ const DataAnalytics = () => {
  return (
  <Card
  key={index}
- className={`group relative overflow-hidden bg-background/80 backdrop-blur-sm border border-border/50 hover:border-primary/30 hover:shadow-corporate transition-all duration-300 text-center animate-fade-in-up`}
+ className={`group relative overflow-hidden bg-background border border-border/50 hover:border-primary/30 hover:shadow-corporate transition-all duration-200 text-center animate-fade-in-up`}
  style={{animationDelay: `${(index + 1) * 80}ms`}}
  >
  {/* Background Effects */}
@@ -648,7 +648,7 @@ const DataAnalytics = () => {
  <CardHeader className="relative z-10 p-8 ">
  {/* Enhanced Icon Container */}
  <div className="relative mx-auto w-20 h-20 mb-6 transition duration-300 ">
- {/* Icon Background with Gradient */}
+ {/* Icon Background with Background */}
  <div className="relative w-full h-full bg-background rounded-2xl flex items-center justify-center shadow-lg group-hover:shadow-lg transition-shadow duration-300 ">
  <IconComponent className="w-10 h-10 text-primary group-hover:text-accent transition-colors duration-300 " />
  </div>
@@ -663,7 +663,7 @@ const DataAnalytics = () => {
  </CardDescription>
 
  {/* Bottom Accent Line */}
- <div className="mt-6 w-0 h-0.5 bg-primary group-hover:w-full transition-all duration-300 mx-auto "></div>
+ <div className="mt-6 w-0 h-0.5 bg-primary group-hover:w-full transition-all duration-200 mx-auto "></div>
  </CardHeader>
 
  {/* Hover Shimmer Effect */}
@@ -680,7 +680,7 @@ const DataAnalytics = () => {
  <Button
  variant="outline"
  size="lg"
- className="group border-primary/30 hover:border-primary hover:bg-primary/5 transition-all duration-300"
+ className="group border-primary/30 hover:border-primary hover:bg-primary/5 transition-all duration-200"
  onClick={() => handleConsultationClick('industries-cta')}
  >
  Discuss Your Industry Needs
@@ -696,7 +696,7 @@ const DataAnalytics = () => {
  <div className="absolute inset-0 opacity-20 ">
  </div>
 
- {/* Gradient Overlay */}
+ {/* Background Overlay */}
 
  <div className="container mx-auto px-4 relative z-10 ">
  <div className="text-center mb-16 ">
@@ -727,7 +727,7 @@ const DataAnalytics = () => {
  return (
  <Card
  key={index}
- className={`group relative overflow-hidden bg-background/90 backdrop-blur-sm border border-border/50 hover:border-primary/30 hover:shadow-corporate transition-all duration-300 text-center animate-fade-in-up`}
+ className={`group relative overflow-hidden bg-background border border-border/50 hover:border-primary/30 hover:shadow-corporate transition-all duration-200 text-center animate-fade-in-up`}
  style={{animationDelay: `${(index + 1) * 120}ms`}}
  >
  {/* Background Effects */}
@@ -735,7 +735,7 @@ const DataAnalytics = () => {
  <CardHeader className="relative z-10 p-6 ">
  {/* Enhanced Icon Container */}
  <div className="relative mx-auto w-18 h-18 mb-6 transition duration-300 ">
- {/* Icon Background with Gradient */}
+ {/* Icon Background with Background */}
  <div className="relative w-full h-full bg-background rounded-2xl flex items-center justify-center shadow-lg group-hover:shadow-lg transition-shadow duration-300 ">
  <IconComponent className="w-9 h-9 text-primary group-hover:text-primary transition-colors duration-300 " />
  </div>
@@ -750,7 +750,7 @@ const DataAnalytics = () => {
  </CardDescription>
 
  {/* Bottom Accent Line */}
- <div className="mt-6 w-0 h-0.5 bg-accent group-hover:w-full transition-all duration-300 mx-auto "></div>
+ <div className="mt-6 w-0 h-0.5 bg-accent group-hover:w-full transition-all duration-200 mx-auto "></div>
  </CardHeader>
 
  {/* Hover Shimmer Effect */}
@@ -767,7 +767,7 @@ const DataAnalytics = () => {
  <Button
  variant="outline"
  size="lg"
- className="group border-primary/30 hover:border-primary hover:bg-primary/90 transition-all duration-300"
+ className="group border-primary/30 hover:border-primary hover:bg-primary/90 transition-all duration-200"
  onClick={() => handleConsultationClick('benefits-cta')}
  >
  Discover Your ROI Potential
@@ -783,7 +783,7 @@ const DataAnalytics = () => {
  <div className="absolute inset-0 opacity-20 ">
  </div>
 
- {/* Gradient Overlay */}
+ {/* Background Overlay */}
 
  <div className="container mx-auto px-4 relative z-10 ">
  <div className="max-w-4xl mx-auto text-center ">
@@ -808,7 +808,7 @@ const DataAnalytics = () => {
  </div>
 
  <div className="grid md:grid-cols-2 gap-8 mb-12 ">
- <Card className="group relative overflow-hidden bg-background/90 backdrop-blur-sm border border-border/50 hover:border-primary/30 hover:shadow-corporate transition-all duration-300 text-left animate-fade-in-up ">
+ <Card className="group relative overflow-hidden bg-background border border-border/50 hover:border-primary/30 hover:shadow-corporate transition-all duration-200 text-left ">
  {/* Background Effects */}
 
  <CardHeader className="relative z-10 p-8 ">
@@ -845,7 +845,7 @@ const DataAnalytics = () => {
  </div>
 
  {/* Bottom Accent Line */}
- <div className="mt-8 w-0 h-0.5 bg-secondary group-hover:w-full transition-all duration-300 "></div>
+ <div className="mt-8 w-0 h-0.5 bg-secondary group-hover:w-full transition-all duration-200 "></div>
  </CardHeader>
 
  {/* Hover Shimmer Effect */}
@@ -853,7 +853,7 @@ const DataAnalytics = () => {
  </div>
  </Card>
 
- <Card className="group relative overflow-hidden bg-background/90 backdrop-blur-sm border border-border/50 hover:border-accent/30 hover:shadow-corporate transition-all duration-300 text-left animate-fade-in-up ">
+ <Card className="group relative overflow-hidden bg-background border border-border/50 hover:border-accent/30 hover:shadow-corporate transition-all duration-200 text-left ">
  {/* Background Effects */}
 
  <CardHeader className="relative z-10 p-8 ">
@@ -890,7 +890,7 @@ const DataAnalytics = () => {
  </div>
 
  {/* Bottom Accent Line */}
- <div className="mt-8 w-0 h-0.5 bg-secondary group-hover:w-full transition-all duration-300 "></div>
+ <div className="mt-8 w-0 h-0.5 bg-secondary group-hover:w-full transition-all duration-200 "></div>
  </CardHeader>
 
  {/* Hover Shimmer Effect */}
@@ -903,7 +903,7 @@ const DataAnalytics = () => {
  <Button
  variant="corporate"
  size="xl"
- className="group text-white border-0 shadow-lg hover:shadow-lg transition-all duration-300 bg-primary"
+ className="group text-white border-0 shadow-lg hover:shadow-lg transition-all duration-200 bg-primary"
  onClick={() => handleConsultationClick('why-choose-cta')}
  >
  Start Your Analytics Journey

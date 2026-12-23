@@ -322,7 +322,7 @@ const Dashboard = () => {
  return (
  <div className="flex h-screen bg-gray-50 ">
  {/* Sidebar */}
- <div className={`${sidebarCollapsed ? 'w-16' : 'w-64'} bg-white shadow-lg transition-all duration-300 flex flex-col`}>
+ <div className={`${sidebarCollapsed ? 'w-16' : 'w-64'} bg-white shadow-lg transition-all duration-200 flex flex-col`}>
  {/* Logo */}
  <div className="p-4 border-b ">
  <div className="flex items-center space-x-3 ">

@@ -112,7 +112,7 @@ const Leadership = () => {
  {/* Right Column - Profile Image */}
  <div className="relative">
  <div className="w-full max-w-md mx-auto">
- <div className="relative rounded-2xl p-8 shadow-2xl bg-primary/10">
+ <div className="relative rounded-2xl p-8 shadow-corporate bg-primary/10">
  <div className="w-full h-96 rounded-xl overflow-hidden">
  <img
  loading="lazy"
@@ -144,7 +144,7 @@ const Leadership = () => {
 
  <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
  {experiences.map((exp, index) => (
- <Card key={index} className="group hover:shadow-lg transition-all duration-300 border border-gray-200 hover:border-white/50">
+ <Card key={index} className="group hover:shadow-lg transition-all duration-200 border border-gray-200 hover:border-white/50">
  <CardContent className="p-6">
  <div className="flex items-start gap-3 mb-4">
  <Building className="w-6 h-6 text-primary mt-1 flex-shrink-0" />
@@ -178,7 +178,7 @@ const Leadership = () => {
 
  <div className="grid md:grid-cols-2 gap-6">
  {education.map((school, index) => (
- <Card key={index} className="group hover:shadow-lg transition-all duration-300 border border-gray-200 hover:border-white/50">
+ <Card key={index} className="group hover:shadow-lg transition-all duration-200 border border-gray-200 hover:border-white/50">
  <CardContent className="p-6 text-center">
  <GraduationCap className="w-12 h-12 text-primary mx-auto mb-4" />
  <h3 className="font-bold text-gray-900 text-lg">{school}</h3>
@@ -248,7 +248,7 @@ const Leadership = () => {
 
  <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
  {specialties.map((specialty, index) => (
- <div key={index} className="bg-white/10 backdrop-blur-sm rounded-lg p-6 hover:bg-white/20 transition-all duration-300">
+ <div key={index} className="bg-white/10 backdrop-blur-sm rounded-lg p-6 hover:bg-white/20 transition-all duration-200">
  <div className="flex items-center gap-3">
  <div className="w-2 h-2 bg-primary/20 rounded-full"></div>
  <h3 className="font-semibold text-lg">{specialty}</h3>

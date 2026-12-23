@@ -231,14 +231,14 @@ const MachineLearningDevelopment: React.FC = () => {
  <div className="animate-fade-in-up flex flex-col sm:flex-row gap-6 justify-center " style={{animationDelay: '0.4s'}}>
  <button
  onClick={handleStartMLProjectClick}
- className="group bg-primary hover:bg-primary/90 text-white px-10 py-5 rounded-xl font-semibold transition-all duration-300 flex items-center justify-center shadow-lg hover:shadow-lg"
+ className="group bg-primary hover:bg-primary/90 text-white px-10 py-5 rounded-xl font-semibold transition-all duration-200 flex items-center justify-center shadow-lg hover:shadow-lg"
  >
  Start Your ML Project
  <ArrowRight className="ml-3 w-5 h-5 group-hover:translate-x-1 transition duration-200 " />
  </button>
  <button
  onClick={handleExploreAIConsultingClick}
- className="group border-2 border-white/50 text-white/80 hover:bg-white hover:text-primary px-10 py-5 rounded-xl font-semibold transition-all duration-300 backdrop-blur-sm hover:backdrop-blur-none"
+ className="group border border-white/50 text-white/80 hover:bg-white hover:text-primary px-10 py-5 rounded-xl font-semibold transition-all duration-200 hover:backdrop-blur-none"
  >
  Explore AI Consulting
  </button>
@@ -316,7 +316,7 @@ const MachineLearningDevelopment: React.FC = () => {
  <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 ">
  {developmentProcess.map((step, index) => (
  <div key={index} className="text-center ">
- <div className="border-2 border-primary/20 w-20 h-20 rounded-xl flex items-center justify-center mx-auto mb-6 hover:shadow-lg transition-all duration-300 bg-primary/5 ">
+ <div className="border border-primary/20 w-20 h-20 rounded-xl flex items-center justify-center mx-auto mb-6 hover:shadow-lg transition-all duration-200 bg-primary/5 ">
  <div className="scale-125 ">{step.icon}</div>
  </div>
  <h3 className="text-lg font-semibold text-gray-900 mb-3 ">{step.title}</h3>
@@ -446,7 +446,7 @@ const MachineLearningDevelopment: React.FC = () => {
  </button>
  <button
  onClick={handleLearnMoreClick}
- className="border-2 border-white text-white hover:bg-white hover:text-primary px-8 py-4 rounded-lg font-semibold transition-colors duration-200"
+ className="border border-white text-white hover:bg-white hover:text-primary px-8 py-4 rounded-lg font-semibold transition-colors duration-200"
  >
  Learn More
  </button>

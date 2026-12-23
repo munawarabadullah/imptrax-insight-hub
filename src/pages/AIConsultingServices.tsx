@@ -149,7 +149,7 @@ const KnowledgeBase: React.FC = () => {
  {/* Hero Section */}
  <section className="py-20 px-4 relative ">
  <div className="container mx-auto text-center ">
- <div className={`transition-all duration-300 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-2'}`}>
+ <div className={`transition-all duration-200 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-2'}`}>
  <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-6 transition duration-300 leading-tight px-4 text-primary ">
  AI Consulting Excellence
  </h1>
@@ -161,7 +161,7 @@ const KnowledgeBase: React.FC = () => {
  <Button
  onClick={handleScheduleConsultation}
  size="lg"
- className="group transition-all duration-300 hover:shadow-lg"
+ className="group transition-all duration-200 hover:shadow-lg"
  >
  Schedule Consultation
  <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-" />
@@ -170,7 +170,7 @@ const KnowledgeBase: React.FC = () => {
  onClick={handleViewOurWork}
  variant="outline"
  size="lg"
- className="transition-all duration-300 hover:bg-primary hover:text-primary-foreground"
+ className="transition-all duration-200 hover:bg-primary hover:text-primary-foreground"
  >
  Review Success Stories
  </Button>
@@ -186,7 +186,7 @@ const KnowledgeBase: React.FC = () => {
  {stats.map((stat, index) => (
  <div
  key={index}
- className={`text-center group transition-all duration-300 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-2'}`}
+ className={`text-center group transition-all duration-200 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-2'}`}
  style={{ transitionDelay: `${index * 200}ms` }}
  >
  <div className="flex justify-center mb-4 text-primary group-hover:text-primary transition-colors duration-300 ">
@@ -214,7 +214,7 @@ const KnowledgeBase: React.FC = () => {
 
  {/* AI Consulting Featured Tile */}
  <div className="mb-16 ">
- <Card className={`group hover:shadow-elegant transition-all duration-300 border-border/50 hover:border-primary/20 bg-secondary ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-2'}`}>
+ <Card className={`group hover:shadow-elegant transition-all duration-200 border-border/50 hover:border-primary/20 bg-secondary ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-2'}`}>
  <CardHeader>
  <div className="flex items-start justify-between ">
  <div className="flex items-center gap-4 mb-4 ">
@@ -319,7 +319,7 @@ const KnowledgeBase: React.FC = () => {
  </div>
  <div className="grid grid-cols-1 md:grid-cols-2 gap-8 ">
  {services.map((service, index) => (
- <Card key={index} className={`group hover:shadow-elegant transition-all duration-300 border-border/50 hover:border-primary/20 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-2'}`} style={{ transitionDelay: `${index * 200}ms` }}>
+ <Card key={index} className={`group hover:shadow-elegant transition-all duration-200 border-border/50 hover:border-primary/20 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-2'}`} style={{ transitionDelay: `${index * 200}ms` }}>
  <CardHeader>
  <div className="flex items-center gap-4 mb-4 ">
  <div className="text-primary group-hover:text-primary transition-colors duration-300 ">
@@ -370,7 +370,7 @@ const KnowledgeBase: React.FC = () => {
  {capabilities.map((capability, index) => (
  <div
  key={index}
- className={`bg-card border border-border rounded-lg p-6 hover:shadow-lg transition-all duration-300 hover:border-primary/50 group ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-2'}`}
+ className={`bg-card border border-border rounded-lg p-6 hover:shadow-lg transition-all duration-200 hover:border-primary/50 group ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-2'}`}
  style={{ transitionDelay: `${index * 100}ms` }}
  >
  <div className="flex items-center gap-3 mb-4 ">
@@ -403,7 +403,7 @@ const KnowledgeBase: React.FC = () => {
  </div>
  <div className="grid grid-cols-1 md:grid-cols-3 gap-8 ">
  {industries.map((industry, index) => (
- <Card key={index} className={`group hover:shadow-elegant transition-all duration-300 border-border/50 hover:border-primary/20 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-2'}`} style={{ transitionDelay: `${index * 200}ms` }}>
+ <Card key={index} className={`group hover:shadow-elegant transition-all duration-200 border-border/50 hover:border-primary/20 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-2'}`} style={{ transitionDelay: `${index * 200}ms` }}>
  <CardHeader>
  <div className="flex items-center gap-4 mb-4 ">
  <div className="text-primary group-hover:text-primary transition-colors duration-300 ">
@@ -453,7 +453,7 @@ const KnowledgeBase: React.FC = () => {
  <Button
  onClick={handleGetStarted}
  size="lg"
- className="group transition-all duration-300 hover:shadow-lg hover:bg-primary/90"
+ className="group transition-all duration-200 hover:shadow-lg hover:bg-primary/90"
  >
  Tell Us About Your Project
  <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-" />
@@ -462,7 +462,7 @@ const KnowledgeBase: React.FC = () => {
  variant="outline"
  size="lg"
  onClick={() => navigate('/case-studies')}
- className="transition-all duration-300 hover:bg-primary hover:text-primary-foreground hover:border-primary"
+ className="transition-all duration-200 hover:bg-primary hover:text-primary-foreground hover:border-primary"
  >
  Review Case Studies
  </Button>

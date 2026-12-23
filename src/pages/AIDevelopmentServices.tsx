@@ -173,134 +173,104 @@ const AIDevelopmentServices = () => {
  <div className="min-h-screen bg-background ">
  <Header />
  {/* Hero Section */}
- <section className="relative bg-primary text-white py-24 lg:py-40 overflow-hidden ">
-
- {/* Floating Particles */}
- <div className="hidden">
- </div>
+ <section className="relative bg-primary text-white py-24 overflow-hidden ">
 
  <div className="container mx-auto px-4 relative z-10 ">
- <div className="max-w-5xl mx-auto text-center space-y-10 ">
- {/* Badge */}
- <div className="inline-flex items-center bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-6 py-3 text-sm font-medium animate-fade-in-up ">
- <span className="w-2 h-2 bg-primary rounded-full mr-3 "></span>
- Leading AI & Automation Solutions Provider
- </div>
+ <div className="mx-auto max-w-3xl animate-fade-in-up text-center space-y-6 ">
 
  {/* Main Heading */}
- <h1 className="text-5xl lg:text-7xl xl:text-8xl font-bold leading-tight animate-fade-in-up ">
- <span className="block mb-2 ">Artificial Intelligence</span>
- <span className="text-white/80">
+ <h1 className="leading-tight ">
+ <span className="block ">Artificial Intelligence</span>
+ <span>
  Development Services
  </span>
  </h1>
 
  {/* Subtitle */}
- <p className="text-xl lg:text-2xl text-white/90 leading-relaxed max-w-4xl mx-auto animate-fade-in-up ">
- Transform your business with cutting-edge AI automation solutions. We help enterprises {''}
- <span className="text-white/80 font-semibold ">reduce costs</span>, {''}
- <span className="text-white/80 font-semibold ">boost revenue</span>, and {''}
- <span className="text-white/70 font-semibold ">gain competitive advantage</span> {''}
- through intelligent process automation.
+ <p className="mx-auto max-w-2xl text-lg leading-relaxed text-white/85 ">
+ Enterprise AI and automation services: we help organizations reduce costs,
+ grow revenue and keep a competitive edge through intelligent process automation.
  </p>
 
  {/* Stats Row */}
- <div className="flex flex-wrap justify-center gap-8 lg:gap-12 py-8 animate-fade-in-up ">
+ <div className="flex flex-wrap justify-center gap-10 border-t border-white/15 pt-8 ">
  <div className="text-center">
- <div className="text-3xl lg:text-4xl font-bold text-white/80 ">500+</div>
+ <div className="text-2xl font-medium tabular-nums text-white ">500+</div>
  <div className="text-sm text-white/70 ">Projects Delivered</div>
  </div>
  <div className="text-center">
- <div className="text-3xl lg:text-4xl font-bold text-white/80 ">98%</div>
+ <div className="text-2xl font-medium tabular-nums text-white ">98%</div>
  <div className="text-sm text-white/70 ">Client Satisfaction</div>
  </div>
  <div className="text-center">
- <div className="text-3xl lg:text-4xl font-bold text-white/80 ">24/7</div>
+ <div className="text-2xl font-medium tabular-nums text-white ">24/7</div>
  <div className="text-sm text-white/70 ">Expert Support</div>
  </div>
  </div>
 
  {/* CTA Buttons */}
- <div className="flex flex-col sm:flex-row gap-6 justify-center animate-fade-in-up ">
+ <div className="flex flex-col justify-center gap-3 sm:flex-row ">
  <Button
- variant="accent"
  size="xl"
- className="group bg-primary hover: hover: text-white border-0 shadow-corporate transition-all duration-300"
+ className="group bg-white text-primary hover:bg-white/90"
  onClick={handleStartAIJourneyClick}
  >
  <span className="flex items-center ">
- Start Your AI Journey
- <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-" />
+ Start your AI journey
+ <ArrowRight className="ml-2 h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 " />
  </span>
  </Button>
  <Button
  variant="outline"
  size="xl"
- className="bg-white/10 backdrop-blur-sm border-white/40 text-white hover:bg-white hover:text-slate-900 transition-all duration-300 shadow-lg"
+ className="border-white/40 bg-transparent text-white hover:bg-white hover:text-primary"
  onClick={handleConsultExpertsClick}
  >
  <span className="flex items-center ">
- Consult Our Experts
- <svg className="w-5 h-5 ml-2 " fill="none" stroke="currentColor" viewBox="0 0 24 24 ">
- <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z " />
- </svg>
+ Consult our experts
+ <MessageSquare className="ml-2 h-4 w-4 " />
  </span>
  </Button>
  </div>
 
  {/* Trust Indicators */}
- <div className="pt-12 animate-fade-in-up ">
- <p className="text-sm text-white/60 mb-6 ">Trusted by industry leaders worldwide</p>
- <div className="flex flex-wrap justify-center items-center gap-8 opacity-60 ">
- <div className="bg-white/10 backdrop-blur-sm rounded-lg px-6 py-3 text-sm font-medium ">Financial Service</div>
- <div className="bg-white/10 backdrop-blur-sm rounded-lg px-6 py-3 text-sm font-medium ">Banking</div>
- <div className="bg-white/10 backdrop-blur-sm rounded-lg px-6 py-3 text-sm font-medium ">Healthcare</div>
- <div className="bg-white/10 backdrop-blur-sm rounded-lg px-6 py-3 text-sm font-medium ">Real Estate</div>
+ <div className="pt-8 ">
+ <p className="mb-4 text-sm text-white/60 ">Industries we serve</p>
+ <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-sm text-white/80 ">
+ <span>Financial services</span>
+ <span>Banking</span>
+ <span>Healthcare</span>
+ <span>Real estate</span>
  </div>
  </div>
- </div>
- </div>
-
- {/* Scroll Indicator */}
- <div className="absolute bottom-8 left-1/2 -translate-x-1/2 ">
- <div className="w-6 h-10 border-2 border-white/30 rounded-full flex justify-center ">
- <div className="w-1 h-3 bg-white/60 rounded-full mt-2 "></div>
  </div>
  </div>
  </section>
 
  {/* Services Section */}
- <section className="py-20 lg:py-32 bg-slate-50/50 ">
+ <section className="py-24 bg-muted/40 ">
  <div className="container mx-auto px-4 ">
  {/* Section Header */}
- <div className="text-center space-y-6 mb-20 ">
- <div className="inline-flex items-center px-4 py-2 bg-primary/5 border border-primary/20 rounded-full text-primary text-sm font-medium mb-4 ">
- Our Expertise
- </div>
- <h2 className="text-4xl lg:text-6xl font-bold text-slate-900 ">
- AI & Automation{""}
- <span className="text-primary">Services</span>
+ <div className="mb-12 space-y-4 text-center ">
+ <h2 className="text-foreground ">
+ AI &amp; automation services
  </h2>
- <p className="text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed ">
- Transform your business operations with our comprehensive AI and automation solutions designed to drive unprecedented growth and efficiency.
+ <p className="mx-auto max-w-2xl text-lg text-muted-foreground ">
+ AI and automation solutions for enterprise operations, built to improve efficiency and growth.
  </p>
  </div>
 
  {/* Services Grid */}
- <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 ">
+ <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 ">
  {services.map((service, index) => {
  const IconComponent = service.icon;
  return (
- <div key={index} className="group relative bg-white rounded-xl p-8 shadow-sm hover:shadow-lg transition-all duration-300 border border-slate-200/60 hover:border-primary/20 ">
- {/* Subtle watercolor accent */}
-
- <div className="relative z-10 ">
- <div className="w-14 h-14 rounded-lg flex items-center justify-center mb-6 transition shadow-sm bg-primary ">
- <IconComponent className="w-7 h-7 text-white " />
+ <div key={index} className="bg-card rounded-xl border border-border p-6 ">
+ <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 ">
+ <IconComponent className="h-5 w-5 text-primary " />
  </div>
- <h3 className="text-xl font-semibold text-slate-900 mb-3 ">{service.title}</h3>
- <p className="text-slate-600 leading-relaxed text-sm ">{service.description}</p>
- </div>
+ <h3 className="mb-2 text-lg font-medium text-foreground ">{service.title}</h3>
+ <p className="text-sm leading-relaxed text-muted-foreground ">{service.description}</p>
  </div>
  );
  })}
@@ -309,15 +279,14 @@ const AIDevelopmentServices = () => {
  </section>
 
  {/* ImpTrax Differentiators Section */}
- <section className="py-20 lg:py-32 bg-secondary/30 ">
+ <section className="py-24 bg-background ">
  <div className="container mx-auto px-4 ">
- <div className="text-center space-y-4 mb-16 ">
- <h2 className="text-3xl lg:text-5xl font-bold text-foreground ">
- ImpTrax{""}
- <span className="text-primary">Differentiators</span>
+ <div className="mb-12 space-y-4 text-center ">
+ <h2 className="text-foreground ">
+ ImpTrax differentiators
  </h2>
- <p className="text-xl text-muted-foreground max-w-3xl mx-auto ">
- What sets ImpTrax apart in delivering exceptional AI and automation solutions that drive real business value.
+ <p className="mx-auto max-w-2xl text-lg text-muted-foreground ">
+ What sets ImpTrax apart in delivering AI and automation solutions that drive real business value.
  </p>
  </div>
 
@@ -325,12 +294,12 @@ const AIDevelopmentServices = () => {
  {differentiators.map((differentiator, index) => {
  const IconComponent = differentiator.icon;
  return (
- <div key={index} className="group bg-card rounded-2xl p-8 shadow-elegant hover:shadow-corporate transition-all duration-300 border border-border hover:border-primary/20 ">
- <div className="w-16 h-16 rounded-2xl flex items-center justify-center mb-6 transition bg-primary ">
- <IconComponent className="w-8 h-8 text-primary-foreground " />
+ <div key={index} className="rounded-xl border border-border bg-card p-6 ">
+ <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 ">
+ <IconComponent className="h-5 w-5 text-primary " />
  </div>
- <h3 className="text-2xl font-bold text-card-foreground mb-4 ">{differentiator.title}</h3>
- <p className="text-muted-foreground leading-relaxed ">{differentiator.description}</p>
+ <h3 className="mb-2 text-lg font-medium text-foreground ">{differentiator.title}</h3>
+ <p className="text-sm leading-relaxed text-muted-foreground ">{differentiator.description}</p>
  </div>
  );
  })}
@@ -339,15 +308,14 @@ const AIDevelopmentServices = () => {
  </section>
 
  {/* Benefits of AI Automation Section */}
- <section className="py-20 lg:py-32 ">
+ <section className="py-24 bg-muted/40 ">
  <div className="container mx-auto px-4 ">
- <div className="text-center space-y-4 mb-16 ">
- <h2 className="text-3xl lg:text-5xl font-bold text-foreground ">
- Benefits of{""}
- <span className="text-primary">AI Automation</span>
+ <div className="mb-12 space-y-4 text-center ">
+ <h2 className="text-foreground ">
+ Benefits of AI automation
  </h2>
- <p className="text-xl text-muted-foreground max-w-3xl mx-auto ">
- AI-enabled machine learning, coupled with process automation, has taken center stage and is fueling incomparable growth. Discover the key benefits of AI automation for your business.
+ <p className="mx-auto max-w-2xl text-lg text-muted-foreground ">
+ AI-enabled machine learning, coupled with process automation, is fueling growth. The key benefits for your business.
  </p>
  </div>
 
@@ -355,12 +323,12 @@ const AIDevelopmentServices = () => {
  {benefits.map((benefit, index) => {
  const IconComponent = benefit.icon;
  return (
- <div key={index} className="group bg-card rounded-2xl p-8 shadow-elegant hover:shadow-corporate transition-all duration-300 border border-border hover:border-primary/20 ">
- <div className="w-16 h-16 rounded-2xl flex items-center justify-center mb-6 transition bg-primary ">
- <IconComponent className="w-8 h-8 text-primary-foreground " />
+ <div key={index} className="rounded-xl border border-border bg-card p-6 ">
+ <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 ">
+ <IconComponent className="h-5 w-5 text-primary " />
  </div>
- <h3 className="text-2xl font-bold text-card-foreground mb-4 ">{benefit.title}</h3>
- <p className="text-muted-foreground leading-relaxed ">{benefit.description}</p>
+ <h3 className="mb-2 text-lg font-medium text-foreground ">{benefit.title}</h3>
+ <p className="text-sm leading-relaxed text-muted-foreground ">{benefit.description}</p>
  </div>
  );
  })}
@@ -369,15 +337,14 @@ const AIDevelopmentServices = () => {
  </section>
 
  {/* Industries Section */}
- <section className="py-20 lg:py-32 ">
+ <section className="py-24 ">
  <div className="container mx-auto px-4 ">
- <div className="text-center space-y-4 mb-16 ">
- <h2 className="text-3xl lg:text-5xl font-bold text-foreground ">
- Industries We{""}
- <span className="text-primary">Transform</span>
+ <div className="mb-12 space-y-4 text-center ">
+ <h2 className="text-foreground ">
+ Industries we transform
  </h2>
- <p className="text-xl text-muted-foreground max-w-3xl mx-auto ">
- ImpTrax is transforming industries with AI Innovation. Let's take your industry to the next level with our cutting-edge AI Solutions.
+ <p className="mx-auto max-w-2xl text-lg text-muted-foreground ">
+ ImpTrax is transforming industries with AI. Take your industry to the next level with our AI solutions.
  </p>
  </div>
 
@@ -385,11 +352,11 @@ const AIDevelopmentServices = () => {
  {industries.map((industry, index) => {
  const IconComponent = industry.icon;
  return (
- <div key={index} className="bg-card rounded-xl p-6 text-center shadow-elegant hover:shadow-corporate transition-all duration-300 border border-border hover:border-primary/20 group ">
- <div className="w-12 h-12 rounded-xl mx-auto mb-4 flex items-center justify-center transition bg-primary ">
- <IconComponent className="w-6 h-6 text-primary-foreground " />
+ <div key={index} className="rounded-xl border border-border bg-card p-6 text-center ">
+ <div className="mx-auto mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 ">
+ <IconComponent className="h-5 w-5 text-primary " />
  </div>
- <h3 className="font-semibold text-card-foreground ">{industry.name}</h3>
+ <h3 className="text-sm font-medium text-foreground ">{industry.name}</h3>
  </div>
  );
  })}
@@ -398,21 +365,22 @@ const AIDevelopmentServices = () => {
  </section>
 
  {/* CTA Section */}
- <section className="py-20 lg:py-32 ">
+ <section className="py-24 ">
  <div className="container mx-auto px-4 ">
- <div className="bg-primary rounded-3xl p-12 lg:p-20 text-center text-primary-foreground ">
- <h2 className="text-3xl lg:text-5xl font-bold mb-6 ">
- Ready to Transform Your Business with AI & Automation?
+ <div className="rounded-xl bg-primary px-6 py-16 text-center text-primary-foreground ">
+ <h2 className="mb-4 ">
+ Ready to Transform Your Business with AI &amp; Automation?
  </h2>
- <p className="text-xl mb-8 max-w-2xl mx-auto opacity-90 ">
- Partner with ImpTrax to unlock the full potential of artificial intelligence and automation for your organization. Our expert team has developed a technological knack for delivering quicker business outcomes and adding strategic value to your business.
+ <p className="mx-auto mb-8 max-w-2xl text-lg text-primary-foreground/85 ">
+ Partner with ImpTrax to put artificial intelligence and automation to work for your
+ organization. Our team delivers business outcomes quickly and adds strategic value.
  </p>
  <div className="flex flex-col sm:flex-row gap-4 justify-center ">
- <Button variant="accent" size="xl" className="group" onClick={handleGetStartedTodayClick}>
+ <Button size="xl" className="group bg-white text-primary hover:bg-white/90" onClick={handleGetStartedTodayClick}>
  Tell Us About Your Project
- <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-" />
+ <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 " />
  </Button>
- <Button variant="outline" size="xl" className="bg-transparent border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary " onClick={handleScheduleConsultationClick}>
+ <Button variant="outline" size="xl" className="border-primary-foreground/40 bg-transparent text-primary-foreground hover:bg-white hover:text-primary " onClick={handleScheduleConsultationClick}>
  Schedule Consultation
  </Button>
  </div>

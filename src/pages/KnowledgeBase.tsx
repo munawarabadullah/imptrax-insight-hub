@@ -96,9 +96,9 @@ const KnowledgeBase = () => {
  },
  {
  icon: Heart,
- title: "Healthcare",
- description: "Healthcare technology and compliance solutions",
- color: "bg-primary text-primary",
+  title: "Healthcare",
+  description: "Healthcare technology and compliance solutions",
+  color: "bg-primary/10 text-primary",
  items: [
  { name: "HIPAA Compliant Solutions", url:"/hipaa-compliant", description: "HIPAA-compliant solutions and healthcare technology" },
  { name: "Healthcare Automation", url:"/healthcare-automation", description: "Automated healthcare workflows and processes" },
@@ -208,7 +208,7 @@ const KnowledgeBase = () => {
  to={item.url}
  className="group"
  >
- <Card className="h-full hover:shadow-lg transition-all duration-300 border border-gray-200 hover:border-white/50 bg-white hover:bg-primary/5">
+ <Card className="h-full hover:shadow-lg transition-all duration-200 border border-gray-200 hover:border-white/50 bg-white hover:bg-primary/5">
  <CardContent className="p-6">
  <div className="flex items-start justify-between mb-3">
  <h3 className="font-semibold text-lg text-gray-900 group-hover:text-primary transition-colors">
