@@ -7,6 +7,9 @@ interface RouteSEOEntry {
   title?: string;
   description?: string;
   noindex?: boolean;
+  ogType?: "website" | "article";
+  ogImage?: string;
+  ogImageAlt?: string;
 }
 
 const ROUTE_SEO: Record<string, RouteSEOEntry> = {
@@ -245,7 +248,67 @@ const ROUTE_SEO: Record<string, RouteSEOEntry> = {
     description: "Internal ImpTrax administration area.",
     noindex: true,
   },
+  "/urdu-dictator": {
+    title: "Urdu Voice Typing for Windows – Free Urdu Speech to Text | ImpTrax",
+    description:
+      "Free Urdu voice typing for Windows 10/11. ImpTrax Urdu Dictator turns spoken Urdu, mixed Urdu-English and English into text in any app. Works offline and keeps your voice private.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/urdu-dictator/assets/og-urdu-dictator.png",
+    ogImageAlt: "ImpTrax Urdu Dictator: Urdu voice typing for Windows, free and offline",
+  },
+  "/urdu-dictator/urdu-voice-typing-windows": {
+    title: "Urdu Voice Typing for PC: How to Type Urdu by Voice on Windows",
+    description:
+      "Step-by-step guide to Urdu voice typing on a Windows PC. Install the free ImpTrax Urdu Dictator, download the Urdu model, then hold Ctrl+Pause and speak Urdu in Word or any app.",
+    ogType: "article",
+    ogImage: "https://www.imptrax.com/urdu-dictator/assets/og-urdu-dictator.png",
+    ogImageAlt: "ImpTrax Urdu Dictator: Urdu voice typing for Windows, free and offline",
+  },
+  "/urdu-dictator/urdu-speech-to-text-offline": {
+    title: "Offline Urdu Speech to Text for Windows – Private Voice Typing",
+    description:
+      "Offline Urdu speech to text on your own PC. ImpTrax Urdu Dictator runs Whisper locally, works without internet after a one-time model download, and keeps recordings private.",
+    ogType: "article",
+    ogImage: "https://www.imptrax.com/urdu-dictator/assets/og-urdu-dictator.png",
+    ogImageAlt: "ImpTrax Urdu Dictator: Urdu voice typing for Windows, free and offline",
+  },
+  "/urdu-dictator/urdu-english-mixed-dictation": {
+    title: "Mixed Urdu-English Dictation on Windows | ImpTrax Urdu Dictator",
+    description:
+      "Dictate Urdu, English or mixed Urdu-English speech on Windows. ImpTrax Urdu Dictator handles code-switching with the Whisper Urdu Turbo model. Free and offline.",
+    ogType: "article",
+    ogImage: "https://www.imptrax.com/urdu-dictator/assets/og-urdu-dictator.png",
+    ogImageAlt: "ImpTrax Urdu Dictator: Urdu voice typing for Windows, free and offline",
+  },
+  "/urdu-dictator/best-urdu-voice-typing-apps-pc": {
+    title: "Best Urdu Voice Typing for PC: Options Compared (2026)",
+    description:
+      "Compare Urdu voice typing options for PC: Google Docs voice typing, Windows voice typing, Word Dictate, Gboard and the free ImpTrax Urdu Dictator. Facts linked to official sources.",
+    ogType: "article",
+    ogImage: "https://www.imptrax.com/urdu-dictator/assets/og-urdu-dictator.png",
+    ogImageAlt: "ImpTrax Urdu Dictator: Urdu voice typing for Windows, free and offline",
+  },
+  "/urdu-dictator/faq": {
+    title: "ImpTrax Urdu Dictator FAQ: Free Urdu Voice Typing for Windows",
+    description:
+      "Answers about ImpTrax Urdu Dictator: is it free, does it work offline, privacy, Ctrl+Pause shortcut, mixed Urdu-English, system requirements and the SmartScreen warning.",
+    ogType: "article",
+    ogImage: "https://www.imptrax.com/urdu-dictator/assets/og-urdu-dictator.png",
+    ogImageAlt: "ImpTrax Urdu Dictator: Urdu voice typing for Windows, free and offline",
+  },
+  "/urdu-dictator/urdu-voice-typing-for-diaspora-and-students": {
+    title: "Urdu Voice Typing for Diaspora Families and Students | ImpTrax",
+    description:
+      "Bol kar Urdu likhein: speak Urdu and get Urdu text on Windows. A free voice typing app for diaspora families, students and anyone who finds the Urdu keyboard slow.",
+    ogType: "article",
+    ogImage: "https://www.imptrax.com/urdu-dictator/assets/og-urdu-dictator.png",
+    ogImageAlt: "ImpTrax Urdu Dictator: Urdu voice typing for Windows, free and offline",
+  },
 };
+
+const DEFAULT_OG_IMAGE = "https://www.imptrax.com/imptrax-emblem.png";
+const DEFAULT_OG_IMAGE_ALT =
+  "ImpTrax - AI Development, Data Analytics, and Business Intelligence Solutions";
 
 const NOT_FOUND_SEO: RouteSEOEntry = {
   title: "Page Not Found | ImpTrax",
@@ -297,13 +360,23 @@ const RouteSEO = () => {
         document.head.querySelector<HTMLMetaElement>('meta[name="description"]')?.content ??
         "";
 
-      const canonical = `${SITE_URL}${path ==="/" ?"/" : pathname}`;
+      const canonical = `${SITE_URL}${path ==="/" ?"/" : path}`;
+      const ogImage = entry.ogImage ?? DEFAULT_OG_IMAGE;
+      const ogImageAlt = entry.ogImageAlt ?? DEFAULT_OG_IMAGE_ALT;
       setCanonical(canonical);
       setMeta("property", "og:url", canonical);
       setMeta("property", "og:title", title);
       setMeta("property", "og:description", description);
+      setMeta("property", "og:type", entry.ogType ?? "website");
+      setMeta("property", "og:site_name", "ImpTrax");
+      setMeta("property", "og:image", ogImage);
+      setMeta("property", "og:image:alt", ogImageAlt);
+      setMeta("name", "twitter:card", "summary_large_image");
+      setMeta("name", "twitter:site", "@ImpTrax");
       setMeta("name", "twitter:title", title);
       setMeta("name", "twitter:description", description);
+      setMeta("name", "twitter:image", ogImage);
+      setMeta("name", "twitter:image:alt", ogImageAlt);
       setMeta("name", "robots", entry.noindex ? "noindex, nofollow" : "index, follow");
     }, 0);
 

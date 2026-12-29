@@ -1,0 +1,868 @@
+/* Urdu Dictator product cluster — scoped under .ud-page.
+   Uses the ImpTrax design tokens (brand blue, hairline borders, restrained motion).
+   Only additive: nothing here touches styles outside .ud-page. */
+
+@font-face {
+  font-family: "Noto Nastaliq Urdu";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/urdu-dictator/assets/noto-nastaliq-urdu-subset.woff") format("woff");
+}
+
+.ud-page {
+  --ud-primary: hsl(var(--primary));
+  --ud-primary-dark: hsl(213 97% 24%);
+  --ud-primary-deep: hsl(213 97% 18%);
+  --ud-foreground: hsl(var(--foreground));
+  --ud-muted-foreground: hsl(var(--muted-foreground));
+  --ud-secondary: hsl(var(--secondary));
+  --ud-muted: hsl(var(--muted));
+  --ud-border: hsl(var(--border));
+  --ud-accent: hsl(var(--accent));
+  --ud-hero: var(--gradient-hero);
+  --ud-radius: var(--radius);
+  --ud-shadow-card: var(--shadow-card);
+  --ud-shadow-elegant: var(--shadow-elegant);
+  --ud-shadow-md: 0 20px 44px -30px hsl(var(--primary) / 0.32), 0 2px 6px hsl(213 60% 15% / 0.05);
+
+  color: var(--ud-foreground);
+  background: hsl(var(--background));
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.ud-page *,
+.ud-page *::before,
+.ud-page *::after {
+  box-sizing: border-box;
+}
+
+.ud-page img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.ud-page a {
+  color: var(--ud-primary);
+  text-decoration: none;
+}
+
+.ud-page a:hover {
+  text-decoration: underline;
+}
+
+.ud-page .container {
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 1rem;
+  max-width: 1400px;
+}
+
+@media (min-width: 640px) {
+  .ud-page .container {
+    padding: 0 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .ud-page .container {
+    padding: 0 2rem;
+  }
+}
+
+.ud-page .wrap {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.ud-page svg.i {
+  width: 1em;
+  height: 1em;
+  flex: none;
+  vertical-align: -0.125em;
+}
+
+/* Breadcrumb */
+.ud-page .crumbs {
+  background: hsl(var(--secondary) / 0.55);
+  border-bottom: 1px solid var(--ud-border);
+  font-size: 14px;
+}
+
+.ud-page .crumbs ol {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0;
+  padding: 10px 0;
+  color: var(--ud-muted-foreground);
+}
+
+.ud-page .crumbs li + li::before {
+  content: "/";
+  margin-right: 6px;
+  color: hsl(var(--muted-foreground) / 0.55);
+}
+
+.ud-page .crumbs a {
+  color: inherit;
+}
+
+.ud-page .crumbs a:hover {
+  color: var(--ud-primary);
+}
+
+.ud-page .crumbs [aria-current] {
+  color: var(--ud-foreground);
+  font-weight: 500;
+}
+
+/* Buttons — matches the site's 8px radius, 160ms press feedback */
+.ud-page .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  white-space: nowrap;
+  font-weight: 500;
+  font-size: 15px;
+  border-radius: var(--ud-radius);
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, transform 160ms cubic-bezier(0.23, 1, 0.32, 1);
+  border: 2px solid transparent;
+  cursor: pointer;
+  text-decoration: none !important;
+  line-height: 1.2;
+}
+
+.ud-page .btn:active {
+  transform: scale(0.98);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ud-page .btn {
+    transition: none;
+  }
+  .ud-page .btn:active {
+    transform: none;
+  }
+}
+
+.ud-page .btn-primary {
+  background: var(--ud-primary);
+  color: #fff;
+  height: 44px;
+  padding: 0 32px;
+  font-size: 14px;
+}
+
+.ud-page .btn-primary:hover {
+  background: var(--ud-primary-dark);
+}
+
+.ud-page .btn-lg {
+  height: 52px;
+  padding: 0 28px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.ud-page .btn-white {
+  background: #fff;
+  color: var(--ud-primary);
+}
+
+.ud-page .btn-white:hover {
+  background: hsl(var(--secondary));
+  color: var(--ud-primary-dark);
+}
+
+.ud-page .btn-outline-light {
+  background: transparent;
+  border-color: rgba(255, 255, 255, 0.9);
+  color: #fff;
+}
+
+.ud-page .btn-outline-light:hover {
+  background: #fff;
+  color: var(--ud-primary);
+}
+
+.ud-page .btn-outline {
+  background: #fff;
+  border-color: var(--ud-primary);
+  color: var(--ud-primary);
+}
+
+.ud-page .btn-outline:hover {
+  background: var(--ud-primary);
+  color: #fff;
+}
+
+.ud-page .btn-green {
+  background: var(--ud-accent);
+  color: #fff;
+}
+
+.ud-page .btn-green:hover {
+  background: #0d6e30;
+}
+
+/* Hero (single site gradient, no decorative overlays) */
+.ud-page .hero,
+.ud-page .page-hero {
+  background: var(--ud-hero);
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+}
+
+.ud-page .hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 40px;
+  align-items: center;
+  padding: 56px 0 64px;
+}
+
+.ud-page .hero-grid > *,
+.ud-page .split > *,
+.ud-page .grid > * {
+  min-width: 0;
+}
+
+@media (min-width: 1024px) {
+  .ud-page .hero-grid {
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    gap: 56px;
+    padding: 80px 0 88px;
+  }
+}
+
+.ud-page .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 14px 6px 8px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.1);
+  font-size: 14px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.ud-page .eyebrow img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+.ud-page .hero h1,
+.ud-page .page-hero h1 {
+  color: #fff;
+  margin: 20px 0 16px;
+}
+
+.ud-page .page-hero .container {
+  padding-top: 44px;
+  padding-bottom: 48px;
+}
+
+.ud-page .page-hero h1 {
+  max-width: 22ch;
+  margin: 14px 0;
+}
+
+.ud-page .hero h1 .hl {
+  display: inline;
+  font-size: inherit;
+  line-height: inherit;
+  font-weight: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+  margin-top: 0;
+}
+
+.ud-page .hero .lead,
+.ud-page .page-hero .lead {
+  font-size: clamp(1.05rem, 1.5vw, 1.2rem);
+  color: rgba(255, 255, 255, 0.88);
+  max-width: 46rem;
+  margin: 0 0 22px;
+}
+
+.ud-page .hero .lead {
+  max-width: 38rem;
+  margin-bottom: 10px;
+}
+
+.ud-page .hero .urdu {
+  font-size: 1.5rem;
+  color: rgba(255, 255, 255, 0.92);
+  margin: 6px 0 22px;
+  text-align: left;
+}
+
+.ud-page .urdu {
+  font-family: "Noto Nastaliq Urdu", "Noto Naskh Arabic", serif;
+  direction: rtl;
+  unicode-bidi: isolate;
+  line-height: 2.1;
+  font-weight: 400;
+}
+
+.ud-page .hero-cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 8px 0 18px;
+}
+
+.ud-page .hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.82);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ud-page .hero-meta li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ud-page .hero-meta svg {
+  color: #bad7fb;
+}
+
+.ud-page .shot {
+  position: relative;
+}
+
+.ud-page .shot figure {
+  margin: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 30px 70px -20px rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: #fff;
+}
+
+.ud-page .shot .float {
+  position: absolute;
+  right: -6px;
+  bottom: -26px;
+  width: 46%;
+  max-width: 300px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px -12px rgba(0, 0, 0, 0.45);
+  border: 3px solid #fff;
+}
+
+@media (max-width: 640px) {
+  .ud-page .shot .float {
+    display: none;
+  }
+}
+
+.ud-page .kicker {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ud-primary);
+}
+
+.ud-page .hero .kicker,
+.ud-page .page-hero .kicker {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* Sections */
+.ud-page section.block {
+  padding: 64px 0;
+}
+
+.ud-page section.alt {
+  background: hsl(var(--muted));
+}
+
+@media (max-width: 640px) {
+  .ud-page section.block {
+    padding: 44px 0;
+  }
+}
+
+.ud-page .sec-head {
+  max-width: 760px;
+  margin: 0 auto 40px;
+  text-align: center;
+}
+
+.ud-page .sec-head.left {
+  margin-left: 0;
+  text-align: left;
+}
+
+.ud-page h2 {
+  margin: 8px 0 12px;
+  color: var(--ud-foreground);
+}
+
+.ud-page h3 {
+  font-size: 1.15rem;
+  line-height: 1.35;
+  font-weight: 600;
+  margin: 0 0 8px;
+  color: var(--ud-foreground);
+}
+
+.ud-page .sec-head p {
+  color: var(--ud-muted-foreground);
+  font-size: 1.075rem;
+  margin: 0;
+}
+
+.ud-page .grid {
+  display: grid;
+  gap: 20px;
+}
+
+@media (min-width: 640px) {
+  .ud-page .g2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .ud-page .g3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .ud-page .g4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (min-width: 640px) and (max-width: 1023px) {
+  .ud-page .g4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.ud-page .card {
+  background: hsl(var(--card));
+  border: 1px solid var(--ud-border);
+  border-radius: calc(var(--ud-radius) + 2px);
+  padding: 24px;
+  box-shadow: var(--ud-shadow-card);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ud-page .card:hover {
+  border-color: hsl(var(--primary) / 0.3);
+  box-shadow: var(--ud-shadow-elegant);
+}
+
+.ud-page .card p {
+  margin: 0;
+  color: var(--ud-muted-foreground);
+}
+
+.ud-page .icon-box {
+  width: 46px;
+  height: 46px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--ud-secondary);
+  color: var(--ud-primary);
+  margin-bottom: 16px;
+}
+
+.ud-page .icon-box svg {
+  width: 24px;
+  height: 24px;
+}
+
+.ud-page .icon-box.green {
+  background: #e6f6e8;
+  color: var(--ud-accent);
+}
+
+.ud-page .steps {
+  counter-reset: step;
+}
+
+.ud-page .step {
+  position: relative;
+  padding-top: 8px;
+}
+
+.ud-page .step .num {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--ud-primary);
+  color: #fff;
+  font-weight: 700;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+  box-shadow: 0 6px 16px -6px hsl(var(--primary) / 0.55);
+}
+
+.ud-page kbd,
+.ud-page .key {
+  display: inline-block;
+  font-family: inherit;
+  font-size: 0.9em;
+  font-weight: 600;
+  padding: 2px 9px;
+  border: 1px solid #cbd5e1;
+  border-bottom-width: 3px;
+  border-radius: 6px;
+  background: #fff;
+  color: var(--ud-foreground);
+  white-space: nowrap;
+}
+
+.ud-page .split {
+  display: grid;
+  gap: 36px;
+  align-items: center;
+}
+
+@media (min-width: 900px) {
+  .ud-page .split {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 56px;
+  }
+  .ud-page .split.rev .split-media {
+    order: -1;
+  }
+}
+
+.ud-page .split-media figure {
+  margin: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--ud-border);
+  box-shadow: var(--ud-shadow-md);
+  background: #fff;
+}
+
+.ud-page .split-media figcaption {
+  font-size: 13px;
+  color: var(--ud-muted-foreground);
+  padding: 10px 14px;
+  background: #fff;
+  border-top: 1px solid var(--ud-border);
+}
+
+.ud-page .checklist {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0;
+}
+
+.ud-page .checklist li {
+  position: relative;
+  padding-left: 32px;
+  margin: 0 0 12px;
+  color: var(--ud-muted-foreground);
+}
+
+.ud-page .checklist li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 4px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #e6f6e8 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2307944A' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/12px no-repeat;
+}
+
+.ud-page .prose {
+  max-width: 780px;
+}
+
+.ud-page .prose p,
+.ud-page .prose li {
+  color: var(--ud-muted-foreground);
+  font-size: 1.05rem;
+}
+
+.ud-page .prose h2 {
+  margin-top: 40px;
+}
+
+.ud-page .prose h3 {
+  margin-top: 26px;
+}
+
+.ud-page .prose ul,
+.ud-page .prose ol {
+  padding-left: 22px;
+}
+
+.ud-page .prose li {
+  margin-bottom: 8px;
+}
+
+.ud-page .note {
+  border-left: 4px solid var(--ud-primary);
+  background: hsl(var(--secondary) / 0.7);
+  padding: 14px 18px;
+  border-radius: 0 10px 10px 0;
+  margin: 20px 0;
+  color: var(--ud-foreground);
+}
+
+.ud-page .note.warn {
+  border-color: #b45309;
+  background: #fff7ed;
+  color: #7c2d12;
+}
+
+.ud-page .table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--ud-border);
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: var(--ud-shadow-card);
+}
+
+.ud-page table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+  min-width: 640px;
+}
+
+.ud-page th,
+.ud-page td {
+  padding: 14px 16px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--ud-border);
+}
+
+.ud-page thead th {
+  background: hsl(var(--secondary) / 0.75);
+  color: var(--ud-foreground);
+  font-weight: 600;
+}
+
+.ud-page tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.ud-page tbody tr.ours td {
+  background: #f1faf2;
+}
+
+.ud-page .yes {
+  color: var(--ud-accent);
+  font-weight: 600;
+}
+
+.ud-page .no {
+  color: #b91c1c;
+  font-weight: 600;
+}
+
+.ud-page .sources {
+  font-size: 14px;
+  color: var(--ud-muted-foreground);
+}
+
+.ud-page .sources li {
+  margin-bottom: 4px;
+}
+
+/* FAQ */
+.ud-page .faq details {
+  background: #fff;
+  border: 1px solid var(--ud-border);
+  border-radius: 10px;
+  margin-bottom: 12px;
+  box-shadow: var(--ud-shadow-card);
+}
+
+.ud-page .faq summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 18px 52px 18px 20px;
+  font-weight: 600;
+  color: var(--ud-foreground);
+  position: relative;
+  font-size: 1.05rem;
+}
+
+.ud-page .faq summary::-webkit-details-marker {
+  display: none;
+}
+
+.ud-page .faq summary::after {
+  content: "+";
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--ud-secondary);
+  color: var(--ud-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+}
+
+.ud-page .faq details[open] summary::after {
+  content: "\2212";
+}
+
+.ud-page .faq .a {
+  padding: 0 20px 18px;
+  color: var(--ud-muted-foreground);
+}
+
+.ud-page .faq .a p {
+  margin: 0 0 10px;
+}
+
+.ud-page .faq .a p:last-child {
+  margin: 0;
+}
+
+/* Architect */
+.ud-page .architect {
+  display: grid;
+  gap: 28px;
+  align-items: center;
+  background: #fff;
+  border: 1px solid var(--ud-border);
+  border-radius: 14px;
+  padding: 28px;
+  box-shadow: var(--ud-shadow-md);
+}
+
+@media (min-width: 768px) {
+  .ud-page .architect {
+    grid-template-columns: 220px 1fr;
+    padding: 36px;
+  }
+}
+
+.ud-page .architect img {
+  border-radius: 12px;
+  width: 100%;
+  max-width: 220px;
+  margin: 0 auto;
+}
+
+.ud-page .architect p {
+  color: var(--ud-muted-foreground);
+  margin: 0 0 10px;
+}
+
+.ud-page .role {
+  color: var(--ud-primary);
+  font-weight: 600;
+  margin: 0 0 12px !important;
+}
+
+/* Related cards */
+.ud-page .related .card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: inherit;
+  text-decoration: none !important;
+}
+
+.ud-page .related .card h3 {
+  color: var(--ud-primary);
+}
+
+.ud-page .related .card .more {
+  margin-top: auto;
+  padding-top: 10px;
+  font-weight: 600;
+  color: var(--ud-primary);
+  font-size: 14px;
+}
+
+/* Solid CTA band (no gradient on CTA) */
+.ud-page .cta-band {
+  background: var(--ud-primary);
+  color: #fff;
+  border-radius: 16px;
+  padding: 44px 28px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.ud-page .cta-band h2 {
+  color: #fff;
+}
+
+.ud-page .cta-band p {
+  color: rgba(255, 255, 255, 0.88);
+  max-width: 620px;
+  margin: 0 auto 24px;
+  font-size: 1.075rem;
+}
+
+.ud-page .cta-band .hero-cta {
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.ud-page .cta-band small {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.ud-page .cta-band a:not(.btn) {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.ud-page .mt0 {
+  margin-top: 0;
+}
+
+.ud-page .prose h2.mt0 {
+  margin-top: 0;
+}
+
+.ud-page .prose a:not(.btn),
+.ud-page .faq a,
+.ud-page .sources a,
+.ud-page .note a,
+.ud-page main p a:not(.btn),
+.ud-page main li a:not(.btn),
+.ud-page main td a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.ud-page main a:not(.btn):hover {
+  color: var(--ud-primary-dark);
+}

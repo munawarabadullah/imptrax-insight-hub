@@ -26,7 +26,8 @@ const Footer = () => {
     { name: "Industry Trends", url:"/industry-trends" },
     { name: "AI Consulting", url:"/ai-consulting" },
     { name: "Schedule Consultation", url:"/schedule-consultation" },
-    { name: "Contact", url:"/schedule-consultation" }
+    { name: "Contact", url:"/schedule-consultation" },
+    { name: "Urdu Dictator (Free App)", url:"/urdu-dictator" }
   ];
 
   return (

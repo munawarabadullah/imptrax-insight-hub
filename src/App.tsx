@@ -59,6 +59,7 @@ import IntelligenceHub from "./pages/IntelligenceHub";
 import XytFramework from "./pages/xyt/XytFramework";
 import XytResearchThesis from "./pages/xyt/XytResearchThesis";
 import XytTechnicalArchitecture from "./pages/xyt/XytTechnicalArchitecture";
+import UrduDictatorPage from "./pages/urdu-dictator/UrduDictatorPage";
 import RouteSEO from "./components/RouteSEO";
 
 import NotFound from "./pages/NotFound";
@@ -141,6 +142,14 @@ const App = () => (
           <Route path="/imptrax-health" element={<ImpTraxHealth />} />
           <Route path="/imptrax-technology" element={<ImpTraxTechnology />} />
           <Route path="/plan" element={<Plan />} />
+
+          <Route path="/urdu-dictator" element={<UrduDictatorPage slug="" />} />
+          <Route path="/urdu-dictator/urdu-voice-typing-windows" element={<UrduDictatorPage slug="urdu-voice-typing-windows" />} />
+          <Route path="/urdu-dictator/urdu-speech-to-text-offline" element={<UrduDictatorPage slug="urdu-speech-to-text-offline" />} />
+          <Route path="/urdu-dictator/urdu-english-mixed-dictation" element={<UrduDictatorPage slug="urdu-english-mixed-dictation" />} />
+          <Route path="/urdu-dictator/best-urdu-voice-typing-apps-pc" element={<UrduDictatorPage slug="best-urdu-voice-typing-apps-pc" />} />
+          <Route path="/urdu-dictator/faq" element={<UrduDictatorPage slug="faq" />} />
+          <Route path="/urdu-dictator/urdu-voice-typing-for-diaspora-and-students" element={<UrduDictatorPage slug="urdu-voice-typing-for-diaspora-and-students" />} />
 
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />

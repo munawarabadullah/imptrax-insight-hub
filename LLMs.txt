@@ -2110,3 +2110,33 @@ Four key industries:
 
 *Last Updated: Created as part of ImpTrax website development*
 *Page Status: Active and accessible at /real-time-analytics*
+
+---
+
+# ImpTrax Urdu Dictator (Free Windows App)
+
+## Overview
+- Free Windows 10/11 (x64) app by ImpTrax that turns spoken Urdu, mixed Urdu-English and English into text in any app.
+- Built by ImpTrax (New York). Architect: Mubasher Abadullah, CTO and Executive President.
+- Runs Whisper speech recognition locally with the Whisper Urdu Turbo model (834 MiB); works offline after a one-time model download and keeps recordings on the PC.
+- Shortcut: hold Ctrl+Pause to dictate, release to finish; double-tap for hands-free; Esc discards; up to 5 minutes per recording; shortcut changeable.
+- Absolutely free: no ads, no paid tier, no upsell. Version 0.1.3.0.
+
+## Pages (7)
+- `/urdu-dictator` — Urdu voice typing for Windows (product home)
+- `/urdu-dictator/urdu-voice-typing-windows` — how to type Urdu by voice on a Windows PC (setup guide)
+- `/urdu-dictator/urdu-speech-to-text-offline` — offline Urdu speech to text and privacy
+- `/urdu-dictator/urdu-english-mixed-dictation` — mixed Urdu-English dictation
+- `/urdu-dictator/best-urdu-voice-typing-apps-pc` — comparison of Urdu voice typing options
+- `/urdu-dictator/faq` — full FAQ
+- `/urdu-dictator/urdu-voice-typing-for-diaspora-and-students` — for diaspora families and students
+
+## SEO and Implementation
+- Routes registered in `src/App.tsx`; page shell `src/pages/urdu-dictator/UrduDictatorShell.tsx`; data `urduDictatorData.ts`; scoped styles `urduDictator.css`.
+- Content fragments in `src/pages/urdu-dictator/content/*.html`; assets in `public/urdu-dictator/assets/`.
+- Per-page title, description, canonical, Open Graph and Twitter tags via `src/components/RouteSEO.tsx`; OG image `https://www.imptrax.com/urdu-dictator/assets/og-urdu-dictator.png` (1200x630).
+- Per-page JSON-LD: Organization, BreadcrumbList, SoftwareApplication, plus WebPage / HowTo / Article / FAQPage as appropriate.
+- URLs use the site convention without trailing slashes; all 7 URLs are in `public/sitemap.xml`.
+- Navigation: Header top-level "Urdu Dictator" link (active on cluster pages), Resources > Free Apps column, mobile menu link, header search entry, Footer Company column "Urdu Dictator (Free App)".
+
+*Last Updated: 2026-12-29 — added Urdu Dictator product cluster*
