@@ -32,7 +32,7 @@
 
 ### Modified files
 - `src/App.tsx`: imports `UrduDictatorPage`; registers 7 routes before the catch-all.
-- `src/components/Header.tsx`: top-level "Urdu Dictator" link (active on `/urdu-dictator*`), Resources mega-menu "Free Apps" column (4-column grid, Resources width 840px), mobile menu link, search index entry.
+- `src/components/Header.tsx`: top-level **Products** mega-menu (3rd item: Home · Consulting · Industries · Products · Resources · Contact) with `ImpTrax Products` → `Urdu Dictator` (`/urdu-dictator`), active state on `/urdu-dictator*`; mobile Products accordion; search index entry. Resources menu restored to its 3-column layout.
 - `src/components/Footer.tsx`: "Urdu Dictator (Free App)" appended to Company column.
 - `src/components/RouteSEO.tsx`: 7 route entries; optional `ogType`/`ogImage`/`ogImageAlt`; defaults keep other routes unchanged; canonical now uses the normalised no-trailing-slash path; sets og:type/site_name/image/alt and twitter:card/site/image/alt.
 - `public/sitemap.xml`: 7 URLs added (75 total), lastmod 2026-12-29, priority 0.9 root / 0.7 children.
@@ -50,7 +50,7 @@
 ## Verification
 - `npm run build` passed (1931 modules, built in 17.5s; existing >1000 kB chunk warning only).
 - All 7 routes + `/urdu-dictator/` render in the Vite dev app: unique titles, correct canonical, og:type website/article, OG/Twitter image, robots index/follow, one H1, no images missing alt, JSON-LD valid.
-- Header active state, Resources 4-column Free Apps link, mobile link, footer link and SPA internal navigation verified in browser.
+- Header active state, Products dropdown → Urdu Dictator, mobile Products accordion, footer link and SPA internal navigation verified in browser.
 - Mobile 390 px: `document.documentElement.scrollWidth` 375 ≤ 390 on all 7 pages (no horizontal overflow).
 - Staging checker passed for all fragments; staged sitemap validated (75 URLs, no duplicates).
 

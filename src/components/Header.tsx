@@ -41,7 +41,7 @@ const Header = () => {
         { name: 'Our Team', url:'/team', category: 'About', description: 'Meet our experts' },
         { name: 'Leadership', url:'/leadership', category: 'About', description: 'Our company leadership' },
         { name: 'Our History', url:'/our-history', category: 'About', description: 'Learn about our journey' },
-        { name: 'Urdu Dictator', url:'/urdu-dictator', category: 'Free Apps', description: 'Free Urdu voice typing for Windows' },
+        { name: 'Urdu Dictator', url:'/urdu-dictator', category: 'Products', description: 'Free Urdu voice typing for Windows' },
         ...menuItems.flatMap(item => 
           item.items.flatMap(category => 
             category.services.map(service => ({
@@ -161,6 +161,17 @@ const Header = () => {
       ]
     },
     {
+      title: "Products",
+      items: [
+        {
+          category: "ImpTrax Products",
+          services: [
+            { name: "Urdu Dictator", url:"/urdu-dictator" }
+          ]
+        }
+      ]
+    },
+    {
       title: "Resources",
       items: [
         {
@@ -183,12 +194,6 @@ const Header = () => {
           services: [
             { name: "Industry Trends", url:"/industry-trends" },
             { name: "Insight", url:"/insight" }
-          ]
-        },
-        {
-          category: "Free Apps",
-          services: [
-            { name: "Urdu Dictator", url:"/urdu-dictator" }
           ]
         }
       ]
@@ -314,7 +319,12 @@ const Header = () => {
               >
                 <button
                   onClick={() => setActiveDropdown(activeDropdown === item.title ? null : item.title)}
-                  className="flex items-center space-x-1 text-foreground hover:text-primary transition-colors"
+                  aria-current={item.title === "Products" && isUrduDictatorActive ? "page" : undefined}
+                  className={`flex items-center space-x-1 transition-colors ${
+                    item.title === "Products" && isUrduDictatorActive
+                      ? "relative text-primary font-semibold after:absolute after:left-0 after:right-0 after:-bottom-2 after:h-0.5 after:rounded-full after:bg-primary"
+                      : "text-foreground hover:text-primary"
+                  }`}
                 >
                   <span>{item.title}</span>
                   <ChevronDown className="w-4 h-4 " />
@@ -322,19 +332,20 @@ const Header = () => {
 
                 {/* Mega Menu Dropdown */}
                 {activeDropdown === item.title && (
-                  <div className={`absolute top-full left-0 mt-2 bg-white/95 backdrop-blur-sm border border-gray-200/50 rounded-xl shadow-2xl overflow-hidden ${item.title === 'Resources' ? 'w-[840px]' : 'w-[800px]'}`}>
+                  <div className={`absolute top-full left-0 mt-2 bg-white/95 backdrop-blur-sm border border-gray-200/50 rounded-xl shadow-2xl overflow-hidden ${item.title === 'Products' ? 'w-[320px]' : item.title === 'Resources' ? 'w-[630px]' : 'w-[800px]'}`}>
                     {/* Solid Header */}
                     <div className="px-6 py-4 border-b border-gray-100 bg-primary/5 ">
                       <h2 className="text-lg font-semibold text-gray-800 ">{item.title}</h2>
                       <p className="text-sm text-gray-600 mt-1 ">
-                        {item.title === 'Resources' ? 'Explore our knowledge center and insights' : 
+                        {item.title === 'Products' ? 'ImpTrax products for everyday work' :
+                         item.title === 'Resources' ? 'Explore our knowledge center and insights' : 
                          item.title === 'Consulting' ? 'Comprehensive AI and automation solutions' :
                          'Industry-specific expertise and solutions'}
                       </p>
                     </div>
                     
                     <div className="p-6 ">
-                      <div className={`grid ${item.title === 'Resources' ? 'grid-cols-4 gap-6' : item.title === 'Industries' ? 'grid-cols-[1fr_1fr_1fr] gap-6' : 'grid-cols-3 gap-8'}`}>
+                      <div className={`grid ${item.title === 'Products' ? 'grid-cols-1' : item.title === 'Resources' ? 'grid-cols-3 gap-6' : item.title === 'Industries' ? 'grid-cols-[1fr_1fr_1fr] gap-6' : 'grid-cols-3 gap-8'}`}>
                         {item.items.map((category, categoryIndex) => (
                           <div key={category.category} className={`relative ${item.title === 'Resources' && categoryIndex > 0 ? 'border-l border-gray-200 pl-6' : ''} ${item.title === 'Industries' ? '' : item.title !== 'Resources' && categoryIndex > 0 ? 'border-l border-gray-200 pl-8' : ''}`}>
                             <div className="rounded-lg p-4 mb-4 border border-primary/20 bg-primary/5 ">
@@ -376,17 +387,6 @@ const Header = () => {
                 )}
               </div>
             ))}
-            <a
-              href="/urdu-dictator"
-              aria-current={isUrduDictatorActive ? "page" : undefined}
-              className={
-                isUrduDictatorActive
-                  ? "relative text-primary font-semibold after:absolute after:left-0 after:right-0 after:-bottom-2 after:h-0.5 after:rounded-full after:bg-primary transition-colors"
-                  : "text-foreground hover:text-primary transition-colors"
-              }
-            >
-              Urdu Dictator
-            </a>
             <a href="/schedule-consultation" className="text-foreground hover:text-primary transition-colors ">
               Contact
             </a>
@@ -459,16 +459,6 @@ const Header = () => {
                   )}
                 </div>
               ))}
-              
-              <a
-                href="/urdu-dictator"
-                aria-current={isUrduDictatorActive ? "page" : undefined}
-                className={`block px-4 py-2 hover:text-primary font-medium ${
-                  isUrduDictatorActive ? "text-primary font-semibold" : ""
-                }`}
-              >
-                Urdu Dictator
-              </a>
               
               <div className="border-t border-gray-200 pt-4 ">
                 <a href="/schedule-consultation" className="block px-4 py-2 hover:text-primary font-medium">Contact</a>
