@@ -9,7 +9,13 @@ const Header = () => {
   const [searchQuery, setSearchQuery] = useState('');
   const timeoutRef = useRef<NodeJS.Timeout | null>(null);
   const { pathname } = useLocation();
-  const isUrduDictatorActive = pathname === "/urdu-dictator" || pathname.startsWith("/urdu-dictator/");
+  const isProductActive =
+    pathname === "/urdu-dictator" ||
+    pathname.startsWith("/urdu-dictator/") ||
+    pathname === "/sql-toolbelt" ||
+    pathname.startsWith("/sql-toolbelt/") ||
+    pathname === "/tinyasr-dotnet" ||
+    pathname.startsWith("/tinyasr-dotnet/");
 
   const handleMouseEnter = (title: string) => {
     if (timeoutRef.current) {
@@ -42,6 +48,15 @@ const Header = () => {
         { name: 'Leadership', url:'/leadership', category: 'About', description: 'Our company leadership' },
         { name: 'Our History', url:'/our-history', category: 'About', description: 'Learn about our journey' },
         { name: 'Urdu Dictator', url:'/urdu-dictator', category: 'Products', description: 'Free Urdu voice typing for Windows' },
+        { name: 'SQL Toolbelt', url:'/sql-toolbelt', category: 'Products', description: 'Free Windows utility for SQL Server scripts, batch deployment and exports' },
+        { name: 'TinyASR .NET', url:'/tinyasr-dotnet', category: 'Products', description: 'Open source .NET speech recognition with 38 language packs' },
+        { name: 'TinyASR .NET Languages', url:'/tinyasr-dotnet/languages', category: 'Products', description: 'All 38 TinyASR language packs and 94 language and script codes' },
+        { name: 'French Language Guide', url:'/tinyasr-dotnet/languages/french', category: 'Products', description: 'French speech recognition for .NET with the fr-de pack' },
+        { name: 'Italian Language Guide', url:'/tinyasr-dotnet/languages/italian', category: 'Products', description: 'Italian speech recognition for .NET with the en-es-it-pt pack' },
+        { name: 'Russian Language Guide', url:'/tinyasr-dotnet/languages/russian', category: 'Products', description: 'Russian speech recognition for .NET with the en-ru-uk pack' },
+        { name: 'English Language Guide', url:'/tinyasr-dotnet/languages/english', category: 'Products', description: 'English speech recognition for .NET across five language packs' },
+        { name: 'British English Language Guide', url:'/tinyasr-dotnet/languages/british-english', category: 'Products', description: 'British English speech recognition for .NET using code en' },
+        { name: 'Arabic Language Guide', url:'/tinyasr-dotnet/languages/arabic', category: 'Products', description: 'Arabic speech recognition for .NET with 11 regional variants' },
         ...menuItems.flatMap(item => 
           item.items.flatMap(category => 
             category.services.map(service => ({
@@ -166,7 +181,21 @@ const Header = () => {
         {
           category: "ImpTrax Products",
           services: [
-            { name: "Urdu Dictator", url:"/urdu-dictator" }
+            { name: "Urdu Dictator", url:"/urdu-dictator" },
+            { name: "SQL Toolbelt", url:"/sql-toolbelt" },
+            { name: "TinyASR .NET", url:"/tinyasr-dotnet" }
+          ]
+        },
+        {
+          category: "TinyASR .NET Languages",
+          services: [
+            { name: "All 38 Language Packs", url:"/tinyasr-dotnet/languages" },
+            { name: "English", url:"/tinyasr-dotnet/languages/english" },
+            { name: "British English", url:"/tinyasr-dotnet/languages/british-english" },
+            { name: "French", url:"/tinyasr-dotnet/languages/french" },
+            { name: "Italian", url:"/tinyasr-dotnet/languages/italian" },
+            { name: "Russian", url:"/tinyasr-dotnet/languages/russian" },
+            { name: "Arabic", url:"/tinyasr-dotnet/languages/arabic" }
           ]
         }
       ]
@@ -319,9 +348,9 @@ const Header = () => {
               >
                 <button
                   onClick={() => setActiveDropdown(activeDropdown === item.title ? null : item.title)}
-                  aria-current={item.title === "Products" && isUrduDictatorActive ? "page" : undefined}
+                  aria-current={item.title === "Products" && isProductActive ? "page" : undefined}
                   className={`flex items-center space-x-1 transition-colors ${
-                    item.title === "Products" && isUrduDictatorActive
+                    item.title === "Products" && isProductActive
                       ? "relative text-primary font-semibold after:absolute after:left-0 after:right-0 after:-bottom-2 after:h-0.5 after:rounded-full after:bg-primary"
                       : "text-foreground hover:text-primary"
                   }`}
@@ -332,12 +361,12 @@ const Header = () => {
 
                 {/* Mega Menu Dropdown */}
                 {activeDropdown === item.title && (
-                  <div className={`absolute top-full left-0 mt-2 bg-white/95 backdrop-blur-sm border border-gray-200/50 rounded-xl shadow-2xl overflow-hidden ${item.title === 'Products' ? 'w-[320px]' : item.title === 'Resources' ? 'w-[630px]' : 'w-[800px]'}`}>
+                  <div className={`absolute top-full left-0 mt-2 bg-white/95 backdrop-blur-sm border border-gray-200/50 rounded-xl shadow-2xl overflow-hidden ${item.title === 'Products' ? 'w-[520px]' : item.title === 'Resources' ? 'w-[630px]' : 'w-[800px]'}`}>
                     {/* Solid Header */}
                     <div className="px-6 py-4 border-b border-gray-100 bg-primary/5 ">
                       <h2 className="text-lg font-semibold text-gray-800 ">{item.title}</h2>
                       <p className="text-sm text-gray-600 mt-1 ">
-                        {item.title === 'Products' ? 'ImpTrax products for everyday work' :
+                        {item.title === 'Products' ? 'Free tools by ImpTrax, a New York-based American software company' :
                          item.title === 'Resources' ? 'Explore our knowledge center and insights' : 
                          item.title === 'Consulting' ? 'Comprehensive AI and automation solutions' :
                          'Industry-specific expertise and solutions'}
@@ -345,7 +374,7 @@ const Header = () => {
                     </div>
                     
                     <div className="p-6 ">
-                      <div className={`grid ${item.title === 'Products' ? 'grid-cols-1' : item.title === 'Resources' ? 'grid-cols-3 gap-6' : item.title === 'Industries' ? 'grid-cols-[1fr_1fr_1fr] gap-6' : 'grid-cols-3 gap-8'}`}>
+                      <div className={`grid ${item.title === 'Products' ? 'grid-cols-2 gap-6' : item.title === 'Resources' ? 'grid-cols-3 gap-6' : item.title === 'Industries' ? 'grid-cols-[1fr_1fr_1fr] gap-6' : 'grid-cols-3 gap-8'}`}>
                         {item.items.map((category, categoryIndex) => (
                           <div key={category.category} className={`relative ${item.title === 'Resources' && categoryIndex > 0 ? 'border-l border-gray-200 pl-6' : ''} ${item.title === 'Industries' ? '' : item.title !== 'Resources' && categoryIndex > 0 ? 'border-l border-gray-200 pl-8' : ''}`}>
                             <div className="rounded-lg p-4 mb-4 border border-primary/20 bg-primary/5 ">

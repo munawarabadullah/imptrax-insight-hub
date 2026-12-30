@@ -2140,3 +2140,52 @@ Four key industries:
 - Navigation: Header top-level "Urdu Dictator" link (active on cluster pages), Resources > Free Apps column, mobile menu link, header search entry, Footer Company column "Urdu Dictator (Free App)".
 
 *Last Updated: 2026-12-29 — added Urdu Dictator product cluster*
+---
+
+# ImpTrax SQL Toolbelt (Free Windows App)
+
+## Overview
+- **Product**: ImpTrax SQL Toolbelt
+- **Route**: `/sql-toolbelt` (5 pages)
+- **Purpose**: Free-to-use proprietary Windows x64 desktop utility for Microsoft SQL Server: saved connections, batch SQL script deployment, object script generation (procedures, functions, tables, views, synonyms, triggers, indexes) and DACPAC/BACPAC export. Current release v0.1.3.0.
+- **License facts**: Free for personal, professional, commercial, ordinary business and enterprise use; closed source; no license, subscription or usage fee required; optional separate services contract only.
+- **Company**: Built by ImpTrax, a New York-based American software company.
+
+## Pages
+- `/sql-toolbelt` - product overview, screenshots, safety notes, license, requirements
+- `/sql-toolbelt/sql-script-deployment-windows` - batch SQL script deployment guide
+- `/sql-toolbelt/generate-sql-scripts` - object script generation guide
+- `/sql-toolbelt/dacpac-bacpac-export` - DACPAC and BACPAC export guide
+- `/sql-toolbelt/faq` - FAQ (14 questions)
+
+## SEO and Implementation
+- Routes in `src/App.tsx`; page shell `src/pages/sql-toolbelt/SqlToolbeltShell.tsx`; data `sqlToolbeltData.ts`; scoped styles `sqlToolbelt.css`; content fragments in `src/pages/sql-toolbelt/content/`; assets in `public/sql-toolbelt/assets/`.
+- Header Products menu entry, Footer Company links, per-page RouteSEO entries, JSON-LD (SoftwareApplication, WebPage, HowTo, FAQPage), sitemap entries.
+
+---
+
+# ImpTrax TinyASR .NET (Open Source .NET Speech Recognition)
+
+## Overview
+- **Product**: ImpTrax TinyASR .NET
+- **Packages**: `ImpTrax.TinyAsr.Net` 0.1.0 and `ImpTrax.TinyAsr.Net.Runtime` 0.1.0 (NuGet); Apache License 2.0.
+- **Routes**: `/tinyasr-dotnet` (18 pages: 5 core + languages hub + 12 language guides)
+- **Purpose**: Local multilingual speech recognition for .NET: file transcription, live streaming, TinyLid language detection. Catalog has 38 model packs covering 94 language and script codes (73 base languages), including English (American and British), French, Italian, Russian, Arabic, Spanish, German, Portuguese, Chinese, Hindi, Urdu and regional languages.
+- **Company**: Independent binding by ImpTrax, a New York-based American software company; not affiliated with Telegram. Upstream engine dkaraush/tinyasr; models TelegramMessenger/TinyASR collection.
+
+## Core pages
+- `/tinyasr-dotnet` - product landing (multilingual positioning, 38 language packs)
+- `/tinyasr-dotnet/install` - NuGet install, requirements, model cache, troubleshooting
+- `/tinyasr-dotnet/quickstart` - C# file transcription (French example), live streaming, TinyLid, lifetimes
+- `/tinyasr-dotnet/vs-telegram-tinyasr-net` - source-dated NuGet metadata comparison
+- `/tinyasr-dotnet/faq` - FAQ (15 questions)
+
+## Language pages
+- `/tinyasr-dotnet/languages` - hub with all 38 packs, codes and compressed sizes
+- `/tinyasr-dotnet/languages/english`, `/british-english`, `/french`, `/italian`, `/russian`, `/arabic`, `/spanish`, `/german`, `/portuguese`, `/chinese`, `/hindi`, `/urdu-and-regional-languages`
+
+## SEO and Implementation
+- Routes in `src/App.tsx`; shell `src/pages/tinyasr-dotnet/TinyAsrDotnetShell.tsx`; data `tinyAsrDotnetData.ts`; scoped styles `tinyAsrDotnet.css`; content in `src/pages/tinyasr-dotnet/content/` (language pages in `content/languages/`); OG image `public/tinyasr-dotnet/assets/og-tinyasr-dotnet.png`.
+- Header Products menu entries (product + languages), home page Products section, Footer Company links, 18 RouteSEO entries, JSON-LD (SoftwareApplication, HowTo, FAQPage, WebPage, BreadcrumbList), sitemap entries.
+
+*Last Updated: 2026-12-30 - added SQL Toolbelt (5 pages) and TinyASR .NET (18 pages)*

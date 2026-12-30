@@ -1,0 +1,270 @@
+<section class="hero text-white">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow"><img src="/imptrax-emblem.png" alt="" width="24" height="24">Open source .NET package by ImpTrax</span>
+        <h1>ImpTrax TinyASR .NET: Local Speech Recognition for .NET</h1>
+        <p class="lead">A .NET binding to the tinyASR engine with 38 language packs and 94 language and script codes — including English, British English, French, Italian, Russian, Arabic, Spanish, German, Portuguese, Chinese, Hindi and Urdu. Built by ImpTrax, a New York-based American software company. After the model download, recognition runs on your machine with no cloud speech API in the loop.</p>
+        <div class="hero-cta">
+          <a class="btn btn-lg btn-white" href="/tinyasr-dotnet/install">Install from NuGet</a>
+          <a class="btn btn-lg btn-outline-light" href="/tinyasr-dotnet/languages">Explore 38 language packs</a>
+        </div>
+        <ul class="hero-meta">
+          <li><svg class="i" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Apache-2.0 license</li>
+          <li><svg class="i" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> .NET 8 and .NET 10</li>
+          <li><svg class="i" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Version 0.1.0</li>
+          <li><svg class="i" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> 38 language packs</li>
+        </ul>
+      </div>
+      <div>
+        <div class="code-card">
+          <h3>Install both packages</h3>
+          <p>Managed core + native runtime, same version.</p>
+<pre><code>dotnet add package ImpTrax.TinyAsr.Net --version 0.1.0
+dotnet add package ImpTrax.TinyAsr.Net.Runtime --version 0.1.0</code></pre>
+          <p>Then download a model pack for your language and transcribe your first WAV file.</p>
+          <div class="code-meta"><span>NuGet version 0.1.0</span><span>Published 2026-12-30</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="packages-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Package family</span>
+        <h2 id="packages-h">Two packages, one install</h2>
+        <p>Install both packages at the same version. Installing only the core package will not run: the native engine lives in the runtime companion.</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">Package</th><th scope="col">What it contains</th><th scope="col">NuGet</th></tr></thead>
+          <tbody>
+            <tr><td><code>ImpTrax.TinyAsr.Net</code></td><td>Managed assemblies for file transcription, live streaming sessions and TinyLid language detection.</td><td><a href="https://www.nuget.org/packages/ImpTrax.TinyAsr.Net/" rel="noopener">nuget.org/packages/ImpTrax.TinyAsr.Net</a></td></tr>
+            <tr><td><code>ImpTrax.TinyAsr.Net.Runtime</code></td><td>Native tinyASR and TinyLid libraries for the binding, shipped per platform and architecture.</td><td><a href="https://www.nuget.org/packages/ImpTrax.TinyAsr.Net.Runtime/" rel="noopener">nuget.org/packages/ImpTrax.TinyAsr.Net.Runtime</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="note" style="margin-top:24px">Both packages are published under the <strong>Apache License 2.0</strong> (NuGet license metadata and repository). The upstream engine is <a href="https://github.com/dkaraush/tinyasr" rel="noopener">dkaraush/tinyasr</a> and the model collection is hosted in the <a href="https://huggingface.co/TelegramMessenger/TinyASR" rel="noopener">TelegramMessenger/TinyASR</a> collection. ImpTrax.TinyAsr.Net is an independent binding by ImpTrax Corporation, New York, and is not affiliated with Telegram.</div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" aria-labelledby="features-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">What you can build</span>
+        <h2 id="features-h">Multilingual speech recognition that fits a .NET application</h2>
+      </div>
+      <div class="grid g3">
+        <div class="card">
+          <div class="icon-box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg></div>
+          <h3>File transcription</h3>
+          <p>Transcribe 16 kHz WAV files and receive segments with timed words. The API processes 16 kHz PCM16 or float32 WAV, mono or stereo (stereo is averaged).</p>
+        </div>
+        <div class="card">
+          <div class="icon-box green"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h4l3-9 6 18 3-9h4"/></svg></div>
+          <h3>Live streaming session</h3>
+          <p>Push audio blocks and receive partial transcripts plus committed words. End-of-turn events report pause time and probability when the model has an end-of-turn head.</p>
+        </div>
+        <div class="card">
+          <div class="icon-box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10Z"/></svg></div>
+          <h3>TinyLid language detection</h3>
+          <p>TinyLid identifies the spoken language from the first 30 seconds. Pass your candidate languages; the recognizer itself always requires an explicit language code.</p>
+        </div>
+        <div class="card">
+          <div class="icon-box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.3 7 12 12 20.7 7"/><line x1="12" x2="12" y1="22" y2="12"/></svg></div>
+          <h3>38 language packs</h3>
+          <p>Compressed packs of roughly 30 to 40 MB cover 94 language and script codes — from English, French, Italian, Russian and Arabic to Spanish, German, Portuguese, Chinese, Hindi, Urdu and regional languages.</p>
+        </div>
+        <div class="card">
+          <div class="icon-box green"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <h3>Verified model downloads</h3>
+          <p>Model downloads check size and SHA-256 before atomic replacement in the cache. Models are downloaded separately on first use and cached under local application data in <code>ImpTrax/TinyAsr</code>.</p>
+        </div>
+        <div class="card">
+          <div class="icon-box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg></div>
+          <h3>Native runtime assets</h3>
+          <p>The runtime package ships native libraries for Windows, Linux and macOS on x64 and arm64. Managed assemblies target .NET 8 and .NET 10.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="snippet-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="kicker" style="color:var(--ta-primary)">French, Arabic, English and more</span>
+          <h2 id="snippet-h">Transcribe a WAV file in C#</h2>
+          <p style="color:var(--ta-muted-foreground);font-size:1.05rem">Pick the pack for your language: <code>fr-de</code> for French and German, <code>ar</code> for Arabic, <code>en-ru-uk</code> for English, Russian and Ukrainian, <code>hi-mr-ur</code> for Hindi, Marathi and Urdu, and many more. This French example downloads a model, builds a processor and streams segments from a 16 kHz WAV file.</p>
+          <ul class="checklist">
+            <li>French uses <code>fr-de</code> with code <code>fr</code>; Arabic uses <code>ar</code> with code <code>ar</code>; English uses <code>en-es-it-pt</code> with code <code>en</code>.</li>
+            <li>Choose one language code from <code>factory.Languages</code>.</li>
+            <li>Each segment is one decoded piece with timed words in <code>segment.Words</code>; times measure elapsed audio from the start.</li>
+            <li>The native engine supplies no word confidence scores.</li>
+          </ul>
+          <p><a href="/tinyasr-dotnet/quickstart">See the full quickstart</a> or <a href="/tinyasr-dotnet/languages">explore all 38 language packs</a>.</p>
+        </div>
+        <div class="split-media">
+          <figure class="code-figure">
+<pre><code>using ImpTrax.TinyAsr.Net;
+
+var pack = await ModelDownloader.DownloadAsync("fr-de");
+var vad = await ModelDownloader.DownloadAsync("silero_vad");
+
+using var factory = TinyAsrFactory.FromPath(pack, vad);
+
+await using var processor = factory.CreateBuilder()
+    .WithLanguage("fr")
+    .WithThreads(4)
+    .WithBeamSize(4)
+    .Build();
+
+using var wav = File.OpenRead("fr.wav");
+
+await foreach (var segment in processor.ProcessAsync(wav))
+    Console.WriteLine($"{segment.Start} {segment.Text}");</code></pre>
+            <figcaption>French example using the fr-de pack. The same code works for every pack and language code.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" aria-labelledby="packs-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Language coverage</span>
+        <h2 id="packs-h">38 language packs, 94 language and script codes</h2>
+        <p>Each pack covers one language or a related group. Popular examples below; the <a href="/tinyasr-dotnet/languages">languages hub</a> lists all 38 packs.</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">Pack</th><th scope="col">Languages and script codes</th><th scope="col">Compressed size</th></tr></thead>
+          <tbody>
+            <tr><td><code>fr-de</code></td><td>fr, de — <a href="/tinyasr-dotnet/languages/french">French guide</a>, <a href="/tinyasr-dotnet/languages/german">German guide</a></td><td>32.3 MB</td></tr>
+            <tr><td><code>ar</code></td><td>ar and 11 regional variants — <a href="/tinyasr-dotnet/languages/arabic">Arabic guide</a></td><td>31.3 MB</td></tr>
+            <tr><td><code>en-ru-uk</code></td><td>en, ru, uk — <a href="/tinyasr-dotnet/languages/russian">Russian guide</a></td><td>33.4 MB</td></tr>
+            <tr><td><code>en-es-it-pt</code></td><td>en, es, it, pt — <a href="/tinyasr-dotnet/languages/english">English guide</a>, <a href="/tinyasr-dotnet/languages/spanish">Spanish</a>, <a href="/tinyasr-dotnet/languages/italian">Italian</a>, <a href="/tinyasr-dotnet/languages/portuguese">Portuguese</a></td><td>32.2 MB</td></tr>
+            <tr><td><code>zh</code></td><td>zh-Hans, zh-Hant — <a href="/tinyasr-dotnet/languages/chinese">Chinese guide</a></td><td>37.2 MB</td></tr>
+            <tr><td><code>hi-mr-ur</code></td><td>hi, hi-Deva, mr, mr-Deva, ur — <a href="/tinyasr-dotnet/languages/hindi">Hindi guide</a>, <a href="/tinyasr-dotnet/languages/urdu-and-regional-languages">Urdu and regional languages</a></td><td>31.8 MB</td></tr>
+            <tr><td><code>ja</code></td><td>ja, ja-Hira, ja-Kana</td><td>38.8 MB</td></tr>
+            <tr><td><code>ko</code></td><td>ko</td><td>37.8 MB</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="text-align:center;margin:24px 0 0"><a class="btn btn-outline" href="/tinyasr-dotnet/languages">See all 38 language packs</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="lang-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Language guides</span>
+        <h2 id="lang-h">Start with a major language</h2>
+        <p>Dedicated guides for English, British English, French, Arabic, Russian, Spanish, German, Italian, Portuguese, Chinese, Hindi, and Urdu with regional languages.</p>
+      </div>
+      <div class="grid g4 related">
+        <a class="card" href="/tinyasr-dotnet/languages/english"><h3>English</h3><p>Code <code>en</code> in five packs including en-es-it-pt.</p><span class="more">Read the guide</span></a>
+        <a class="card" href="/tinyasr-dotnet/languages/british-english"><h3>British English</h3><p>Use code <code>en</code>; no separate en-GB code.</p><span class="more">Read the guide</span></a>
+        <a class="card" href="/tinyasr-dotnet/languages/french"><h3>French</h3><p>Code <code>fr</code> with the fr-de pack (French and German).</p><span class="more">Read the guide</span></a>
+        <a class="card" href="/tinyasr-dotnet/languages/arabic"><h3>Arabic</h3><p>Code <code>ar</code> plus 11 regional variants in the ar pack.</p><span class="more">Read the guide</span></a>
+        <a class="card" href="/tinyasr-dotnet/languages/italian"><h3>Italian</h3><p>Code <code>it</code> in the en-es-it-pt pack.</p><span class="more">Read the guide</span></a>
+        <a class="card" href="/tinyasr-dotnet/languages/russian"><h3>Russian</h3><p>Code <code>ru</code> with English and Ukrainian in en-ru-uk.</p><span class="more">Read the guide</span></a>
+        <a class="card" href="/tinyasr-dotnet/languages/spanish"><h3>Spanish</h3><p>Code <code>es</code> in the four-language en-es-it-pt pack.</p><span class="more">Read the guide</span></a>
+        <a class="card" href="/tinyasr-dotnet/languages/german"><h3>German</h3><p>Code <code>de</code> with French in the fr-de pack.</p><span class="more">Read the guide</span></a>
+        <a class="card" href="/tinyasr-dotnet/languages/portuguese"><h3>Portuguese</h3><p>Code <code>pt</code> in the en-es-it-pt pack.</p><span class="more">Read the guide</span></a>
+        <a class="card" href="/tinyasr-dotnet/languages/chinese"><h3>Chinese</h3><p>Simplified (zh-Hans) and Traditional (zh-Hant) in the zh pack.</p><span class="more">Read the guide</span></a>
+        <a class="card" href="/tinyasr-dotnet/languages/hindi"><h3>Hindi</h3><p>Code <code>hi</code> with Marathi and Urdu in hi-mr-ur.</p><span class="more">Read the guide</span></a>
+        <a class="card" href="/tinyasr-dotnet/languages/urdu-and-regional-languages"><h3>Urdu and regional languages</h3><p>Urdu plus Kurdish, Turkmen, Tajik, Uzbek, Kazakh, Kyrgyz and more.</p><span class="more">Read the guide</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" aria-labelledby="faq-h">
+  <div class="container">
+    <div class="wrap" style="max-width:860px">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-h">Common questions</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>Is ImpTrax TinyASR .NET an official Telegram package?</summary>
+          <div class="a"><p>No. ImpTrax.TinyAsr.Net is an independent binding by ImpTrax Corporation, New York. It is not affiliated with Telegram. The upstream engine is dkaraush/tinyasr and the model collection is hosted in the TelegramMessenger/TinyASR collection.</p></div>
+        </details>
+        <details>
+          <summary>Which packages do I need to install?</summary>
+          <div class="a"><p>Install both <code>ImpTrax.TinyAsr.Net</code> and <code>ImpTrax.TinyAsr.Net.Runtime</code> at the same version. The core package contains the managed assemblies and the runtime package contains the native engine; installing only the core package will not run.</p></div>
+        </details>
+        <details>
+          <summary>Is ImpTrax TinyASR .NET multilingual?</summary>
+          <div class="a"><p>Yes. The catalog has 38 language packs covering 94 language and script codes. English, British English, French, Italian, Russian, Arabic, Spanish, German, Portuguese, Chinese, Hindi, Urdu and regional languages are all included, alongside other languages and script variants.</p></div>
+        </details>
+        <details>
+          <summary>Does it need an internet connection at runtime?</summary>
+          <div class="a"><p>Models are downloaded separately on first use. After the model download, recognition runs on your machine with no cloud speech API in the loop, as described in the package README. Model downloads check size and SHA-256 before replacing the cached file.</p></div>
+        </details>
+      </div>
+      <p style="text-align:center;margin-top:20px"><a href="/tinyasr-dotnet/faq">See all frequently asked questions</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="block related" aria-labelledby="related-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Go deeper</span>
+        <h2 id="related-h">TinyASR .NET guides</h2>
+      </div>
+      <div class="grid g3">
+        <a class="card" href="/tinyasr-dotnet/languages"><h3>All 38 language packs</h3><p>Every pack, language and script code, compressed size and language guide.</p><span class="more">Open the languages hub</span></a>
+        <a class="card" href="/tinyasr-dotnet/install"><h3>Install and first run</h3><p>NuGet install, requirements, model cache and troubleshooting.</p><span class="more">Read the guide</span></a>
+        <a class="card" href="/tinyasr-dotnet/quickstart"><h3>Quickstart in C#</h3><p>Transcribe a WAV file, stream live audio and detect language.</p><span class="more">Read the guide</span></a>
+        <a class="card" href="/tinyasr-dotnet/vs-telegram-tinyasr-net"><h3>vs Telegram.TinyASR.Net</h3><p>A source-dated comparison of what is published and verified.</p><span class="more">Read the comparison</span></a>
+        <a class="card" href="/tinyasr-dotnet/languages/french"><h3>French speech recognition</h3><p>Use the fr-de pack with code fr in a .NET application.</p><span class="more">Read the French guide</span></a>
+        <a class="card" href="/tinyasr-dotnet/faq"><h3>TinyASR .NET FAQ</h3><p>License, platforms, languages, audio format, TinyLid and support.</p><span class="more">Read the FAQ</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="inclusive-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="card" style="padding:32px">
+        <span class="kicker" style="color:var(--ta-primary)">Built in New York, made for every language</span>
+        <h2 id="inclusive-h">An American software company with an inclusive language catalog</h2>
+        <p style="color:var(--ta-muted-foreground);font-size:1.05rem">ImpTrax is a New York-based American software company. ImpTrax TinyASR .NET is built for multilingual applications from day one: 38 language packs cover English (American and British), French, Italian, Russian, Arabic, Spanish, German, Portuguese, Chinese, Hindi, Urdu and regional languages — not a single-language tool.</p>
+        <p><a href="/tinyasr-dotnet/languages/french">French</a> &middot; <a href="/tinyasr-dotnet/languages/italian">Italian</a> &middot; <a href="/tinyasr-dotnet/languages/russian">Russian</a> &middot; <a href="/tinyasr-dotnet/languages/english">English</a> &middot; <a href="/tinyasr-dotnet/languages/british-english">British English</a> &middot; <a href="/tinyasr-dotnet/languages/arabic">Arabic</a> &middot; <a href="/tinyasr-dotnet/languages">all 38 language packs</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" aria-labelledby="cta-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="cta-h">Install ImpTrax TinyASR .NET from NuGet</h2>
+        <p>Open source under Apache License 2.0. Version 0.1.0 for .NET 8 and .NET 10. 38 language packs and 94 language and script codes.</p>
+        <div class="hero-cta">
+          <a class="btn btn-lg btn-white" href="https://www.nuget.org/packages/ImpTrax.TinyAsr.Net/" rel="noopener">View on NuGet</a>
+          <a class="btn btn-lg btn-outline-light" href="https://github.com/ImpTrax/TinyAsrDotNet" rel="noopener">View on GitHub</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,155 @@
+<section class="page-hero text-white">
+  <div class="container">
+    <span class="eyebrow"><img src="/imptrax-emblem.png" alt="" width="24" height="24"> ImpTrax TinyASR .NET language guide</span>
+    <h1>Urdu and Regional Languages Speech Recognition for .NET</h1>
+    <p class="lead">Urdu (<code>ur</code>) is one of many languages in ImpTrax TinyASR .NET, not the only one. The <code>hi-mr-ur</code> pack covers Hindi, Marathi and Urdu. The other 37 packs include regional and less-served languages such as Kurdish (Kurmanji and Sorani), Turkmen, Tajik, Uzbek (Latin, mixed and Cyrillic), Kazakh, Kyrgyz, Tatar, Bashkir, Mongolian, Amharic, Burmese, Khmer, Lao, Georgian, Armenian and Belarusian.</p>
+    <div class="hero-cta">
+      <a class="btn btn-lg btn-white" href="/tinyasr-dotnet/install">Install from NuGet</a>
+      <a class="btn btn-lg btn-outline-light" href="/tinyasr-dotnet/languages">All 38 language packs</a>
+    </div>
+    <ul class="pill-row">
+      <li class="pill">38 language packs</li>
+      <li class="pill">94 language and script codes</li>
+      <li class="pill">Code: <code>ur</code></li>
+      <li class="pill">Pack: <code>hi-mr-ur</code></li>
+      <li class="pill">Apache-2.0</li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="use-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="kicker" style="color:var(--ta-primary)">How it works</span>
+          <h2 id="use-h">Use Urdu and Regional Languages in a .NET application</h2>
+          <ul class="checklist">
+            <li>Urdu uses hi-mr-ur with <code>WithLanguage("ur")</code>; the pack also covers hi, hi-Deva, mr and mr-Deva.</li>
+            <li>Regional packs include ku, tk, tg, uz, kk, ky, tt, ba, mn, am, my, km, lo, ka, hy and be.</li>
+            <li>Explore all 38 packs and 94 language and script codes on the languages hub.</li>
+          </ul>
+          <p><a href="/tinyasr-dotnet/quickstart">See the full C# quickstart</a> or <a href="/tinyasr-dotnet/install">install the two NuGet packages first</a>.</p>
+        </div>
+        <div class="split-media">
+          <figure class="code-figure">
+            <div class="code-caption">Program.cs &middot; Urdu and Regional Languages file transcription</div>
+<pre><code>using ImpTrax.TinyAsr.Net;
+
+var pack = await ModelDownloader.DownloadAsync("hi-mr-ur");
+var vad = await ModelDownloader.DownloadAsync("silero_vad");
+
+using var factory = TinyAsrFactory.FromPath(pack, vad);
+
+await using var processor = factory.CreateBuilder()
+    .WithLanguage("ur")
+    .WithThreads(4)
+    .WithBeamSize(4)
+    .Build();
+
+using var wav = File.OpenRead("input.wav");
+
+await foreach (var segment in processor.ProcessAsync(wav))
+    Console.WriteLine($"{segment.Start} {segment.Text}");</code></pre>
+            <figcaption>Same API for every pack: change the pack name and the language code.</figcaption>
+          </figure>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<section class="block alt" aria-labelledby="pack-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Model pack</span>
+        <h2 id="pack-h">Urdu and Regional Languages model pack and language codes</h2>
+        <p>Language codes come from each model's TZF header. Counts are from the package catalog at Hugging Face revision <code>0b8ad96c026b90e3d47e20fa2b3d7b0c87a68239</code>.</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">Pack</th><th scope="col">Language and script codes</th><th scope="col">Compressed size</th></tr></thead>
+          <tbody>
+<tr class="ours"><td><code>hi-mr-ur</code></td><td><a href="/tinyasr-dotnet/languages/hindi">hi</a>, <a href="/tinyasr-dotnet/languages/hindi">hi-Deva</a>, <a href="/tinyasr-dotnet/languages/urdu-and-regional-languages">mr</a>, <a href="/tinyasr-dotnet/languages/urdu-and-regional-languages">mr-Deva</a>, <a href="/tinyasr-dotnet/languages/urdu-and-regional-languages">ur</a></td><td>31.8 MB</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="note" style="margin-top:24px">Urdu and Regional Languages is listed in <strong>1</strong> of the <strong>38</strong> packs in ImpTrax TinyASR .NET. The primary pack for this guide is <code>hi-mr-ur</code> with code <code>ur</code> (31.8 MB compressed). Language codes come from each pack's TZF header; test with your own recordings and target platform before shipping.</div>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="install-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="kicker" style="color:var(--ta-primary)">Install</span>
+          <h2 id="install-h">Install ImpTrax TinyASR .NET</h2>
+          <p style="color:var(--ta-muted-foreground);font-size:1.05rem">Install both packages at the same version. Models are downloaded separately on first use and cached under local application data in <code>ImpTrax/TinyAsr</code>.</p>
+          <ul class="checklist">
+            <li>.NET 8 or .NET 10; managed assemblies target both.</li>
+            <li>Version <strong>0.1.0</strong>, published under Apache License 2.0.</li>
+            <li>After the model download, recognition runs on your machine with no cloud speech API in the loop.</li>
+          </ul>
+        </div>
+        <div class="split-media">
+          <figure class="code-figure">
+            <div class="code-caption">Install both NuGet packages</div>
+<pre><code>dotnet add package ImpTrax.TinyAsr.Net --version 0.1.0
+dotnet add package ImpTrax.TinyAsr.Net.Runtime --version 0.1.0</code></pre>
+            <figcaption>Then run <code>ModelDownloader.DownloadAsync("hi-mr-ur")</code>.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt related" aria-labelledby="related-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Keep exploring</span>
+        <h2 id="related-h">Other ImpTrax TinyASR .NET language guides</h2>
+      </div>
+      <div class="grid g4">
+        <a class="card" href="/tinyasr-dotnet/languages/hindi"><h3>Hindi</h3><p>Language code <code>hi</code> with the <code>hi-mr-ur</code> pack.</p><span class="more">Read the Hindi guide</span></a>
+<a class="card" href="/tinyasr-dotnet/languages/arabic"><h3>Arabic</h3><p>Language code <code>ar</code> with the <code>ar</code> pack.</p><span class="more">Read the Arabic guide</span></a>
+<a class="card" href="/tinyasr-dotnet/languages/russian"><h3>Russian</h3><p>Language code <code>ru</code> with the <code>en-ru-uk</code> pack.</p><span class="more">Read the Russian guide</span></a>
+<a class="card" href="/tinyasr-dotnet/languages/english"><h3>English</h3><p>Language code <code>en</code> with the <code>en-es-it-pt</code> pack.</p><span class="more">Read the English guide</span></a>
+        <a class="card" href="/tinyasr-dotnet/languages"><h3>All 38 language packs</h3><p>See every pack, language code and compressed size in one table.</p><span class="more">Open the languages hub</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="inclusive-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="card" style="padding:32px">
+        <span class="kicker" style="color:var(--ta-primary)">Built in New York, made for every language</span>
+        <h2 id="inclusive-h">An American software company with an inclusive language catalog</h2>
+        <p style="color:var(--ta-muted-foreground);font-size:1.05rem">ImpTrax is a New York-based American software company. ImpTrax TinyASR .NET is built for multilingual applications from day one: 38 language packs cover English (American and British), French, Italian, Russian, Arabic, Spanish, German, Portuguese, Chinese, Hindi, Urdu and regional languages — not a single-language tool.</p>
+        <p><a href="/tinyasr-dotnet/languages/french">French</a> &middot; <a href="/tinyasr-dotnet/languages/italian">Italian</a> &middot; <a href="/tinyasr-dotnet/languages/russian">Russian</a> &middot; <a href="/tinyasr-dotnet/languages/english">English</a> &middot; <a href="/tinyasr-dotnet/languages/british-english">British English</a> &middot; <a href="/tinyasr-dotnet/languages/arabic">Arabic</a> &middot; <a href="/tinyasr-dotnet/languages">all 38 language packs</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="cta-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="cta-h">Try Urdu and Regional Languages with ImpTrax TinyASR .NET</h2>
+        <p>Two NuGet packages, version 0.1.0, Apache License 2.0. 38 language packs and 94 language and script codes in one binding.</p>
+        <div class="hero-cta">
+          <a class="btn btn-lg btn-white" href="https://www.nuget.org/packages/ImpTrax.TinyAsr.Net/" rel="noopener">View on NuGet</a>
+          <a class="btn btn-lg btn-outline-light" href="https://github.com/ImpTrax/TinyAsrDotNet" rel="noopener">View on GitHub</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

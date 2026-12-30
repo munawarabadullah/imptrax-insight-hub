@@ -1,0 +1,129 @@
+<section class="page-hero text-white">
+  <div class="container">
+    <span class="eyebrow"><img src="/imptrax-emblem.png" alt="" width="24" height="24">ImpTrax SQL Toolbelt guide</span>
+    <h1>Deploy SQL Scripts in a Batch on Windows</h1>
+    <p class="lead">Run many <code>.sql</code> files against one SQL Server database from a Windows desktop utility, with visible script order, per-file status icons and timestamps.</p>
+    <div class="hero-cta">
+      <a class="btn btn-lg btn-white" href="https://github.com/ImpTrax/SqlToolbelt-Releases/releases/latest/download/ImpTraxSqlToolbelt-x64.exe">Download free for Windows x64</a>
+      <a class="btn btn-lg btn-outline-light" href="/sql-toolbelt">Back to SQL Toolbelt</a>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="steps-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="kicker" style="color:var(--st-primary)">Step by step</span>
+          <h2 id="steps-h">How batch deployment works</h2>
+          <p style="color:var(--st-muted-foreground);font-size:1.05rem">Deploy SQL Scripts is one of the three tools in ImpTrax SQL Toolbelt. It uses the same saved connection profiles as script generation and database export. Add a connection under <strong>Database Connections</strong> first.</p>
+          <div class="note"><strong>Scripts run in the order shown on screen.</strong> If your filenames start with numbers such as <code>01_Tables.sql</code>, <code>02_Data.sql</code> and <code>03_Procedures.sql</code>, click the <strong>File Name</strong> column heading to sort them, then check the order before deploying.</div>
+        </div>
+        <div class="split-media">
+          <figure>
+            <img src="/sql-toolbelt/assets/deploy-progress.png" alt="Deploy SQL Scripts mid-run with green success icons, a spinner on the current file, and Deployed 5 of 15 scripts" width="2243" height="1314" loading="lazy">
+            <figcaption>Deploying a batch: green success icons, a spinner on the current file and a live deployed count.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" aria-labelledby="howto-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">The workflow</span>
+        <h2 id="howto-h">Deploy a batch in five steps</h2>
+      </div>
+      <div class="grid g2 steps">
+        <div class="card step"><div class="num">1</div><h3>Choose a connection</h3><p>Select a profile from the <strong>Database Connections</strong> dropdown. Deploy uses that saved connection for the whole batch.</p></div>
+        <div class="card step"><div class="num">2</div><h3>Add files or a folder</h3><p>Use <strong>Add Files</strong> for individual scripts or <strong>Add Folder</strong> for one folder. Add subfolders separately. The app remembers your file list between sessions.</p></div>
+        <div class="card step"><div class="num">3</div><h3>Check the order and select files</h3><p>Scripts execute in the displayed order. Tick files in the <strong>Select</strong> column to run a subset, or use <strong>Deploy All</strong> for every file in the list.</p></div>
+        <div class="card step"><div class="num">4</div><h3>Deploy and watch the status</h3><p>Choose <strong>Deploy Selected</strong> or <strong>Deploy All</strong>. Status icons and <strong>Deployed On</strong> timestamps show what happened. Use <strong>Cancel</strong> to stop a running batch.</p></div>
+        <div class="card step"><div class="num">5</div><h3>Fix and retry only what failed</h3><p>Hover a status icon to read the result. Fix the script or connection, then select only the files that need another run. <strong>Clear</strong> removes files from the list and leaves them on disk.</p></div>
+        <div class="card step"><div class="num">6</div><h3>Adjust pacing if needed</h3><p>Settings include a <strong>Delay between SQL scripts</strong> from 0 to 3000 milliseconds and the list of file extensions recognized as SQL files.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="status-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Status reference</span>
+        <h2 id="status-h">What each deployment status means</h2>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">Status</th><th scope="col">Meaning</th></tr></thead>
+          <tbody>
+            <tr><td>Pending (dotted icon)</td><td>Waiting in the queue.</td></tr>
+            <tr><td>In progress (spinner)</td><td>Currently executing on the server.</td></tr>
+            <tr><td>Success (checkmark)</td><td>Finished; <strong>Deployed On</strong> shows the time.</td></tr>
+            <tr><td>Failure</td><td>Shown in the row; fix the script or connection and deploy again.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="note warn" style="margin-top:24px"><strong>A failed script does not stop the batch.</strong> Later scripts can still run, which can create partial or inconsistent deployments. Check which files succeeded before retrying, and review each script before deploying it against a real database.</div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" aria-labelledby="shot2-h">
+  <div class="container">
+    <div class="wrap">
+      <figure style="margin:0;border-radius:12px;overflow:hidden;border:1px solid var(--st-border);box-shadow:var(--st-shadow-md);background:#fff">
+        <img src="/sql-toolbelt/assets/deploy-almost-done.png" alt="Deploy SQL Scripts near completion with Deployed 14 of 15 scripts and the last file still running" width="2243" height="1314" loading="lazy">
+        <figcaption style="font-size:13px;color:var(--st-muted-foreground);padding:10px 14px;background:#fff;border-top:1px solid var(--st-border)">Near the end of a 15-script batch: Deployed 14 of 15 with the last script still running.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="related-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Next</span>
+        <h2 id="related-h">Related SQL Toolbelt guides</h2>
+      </div>
+      <div class="grid g3 related">
+        <a class="card" href="/sql-toolbelt/generate-sql-scripts"><h3>Generate SQL scripts</h3><p>Create object scripts for procedures, functions, tables, views, synonyms, triggers and indexes.</p><span class="more">Read the guide</span></a>
+        <a class="card" href="/sql-toolbelt/dacpac-bacpac-export"><h3>Export DACPAC and BACPAC</h3><p>Package a schema-only DACPAC or a schema-and-data BACPAC from a saved connection.</p><span class="more">Read the guide</span></a>
+        <a class="card" href="/sql-toolbelt/faq"><h3>SQL Toolbelt FAQ</h3><p>Free-use license, cloud account, encryption, updates and data handling questions.</p><span class="more">Read the FAQ</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="company-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="card" style="padding:32px">
+        <span class="kicker" style="color:var(--st-primary)">Built in New York</span>
+        <h2 id="company-h">An American software company with inclusive language tools</h2>
+        <p style="color:var(--st-muted-foreground);font-size:1.05rem">ImpTrax is a New York-based American software company. Alongside SQL Toolbelt, ImpTrax builds free developer and speech tools including ImpTrax TinyASR .NET, with 38 language packs covering English, French, Italian, Russian, Arabic, Spanish, German, Chinese, Hindi, Urdu and regional languages.</p>
+        <p><a href="/tinyasr-dotnet/languages">Explore ImpTrax TinyASR .NET language packs</a> &middot; <a href="/tinyasr-dotnet/languages/french">French</a> &middot; <a href="/tinyasr-dotnet/languages/italian">Italian</a> &middot; <a href="/tinyasr-dotnet/languages/russian">Russian</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" aria-labelledby="cta-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="cta-h">Try batch deployment with ImpTrax SQL Toolbelt</h2>
+        <p>Free Windows x64 utility. No cloud account required. Version 0.1.3.0.</p>
+        <div class="hero-cta">
+          <a class="btn btn-lg btn-white" href="https://github.com/ImpTrax/SqlToolbelt-Releases/releases/latest/download/ImpTraxSqlToolbelt-x64.exe">Download for Windows x64</a>
+          <a class="btn btn-lg btn-outline-light" href="https://github.com/ImpTrax/SqlToolbelt-Releases" rel="noopener">View on GitHub</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

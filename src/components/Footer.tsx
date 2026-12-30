@@ -27,7 +27,10 @@ const Footer = () => {
     { name: "AI Consulting", url:"/ai-consulting" },
     { name: "Schedule Consultation", url:"/schedule-consultation" },
     { name: "Contact", url:"/schedule-consultation" },
-    { name: "Urdu Dictator (Free App)", url:"/urdu-dictator" }
+    { name: "Urdu Dictator (Free App)", url:"/urdu-dictator" },
+    { name: "SQL Toolbelt (Free App)", url:"/sql-toolbelt" },
+    { name: "TinyASR .NET (Open Source)", url:"/tinyasr-dotnet" },
+    { name: "TinyASR .NET Languages (38 Packs)", url:"/tinyasr-dotnet/languages" }
   ];
 
   return (
@@ -56,7 +59,7 @@ const Footer = () => {
                   </span>
                 </a>
                 <p className="text-primary-foreground/80 text-sm leading-relaxed max-w-sm ">
-                  Leading provider of AI, automation, and data analytics solutions for enterprise clients across America.
+                  New York-based American software company building AI, automation and data solutions, plus free developer and speech tools for every language.
                 </p>
               </div>
               

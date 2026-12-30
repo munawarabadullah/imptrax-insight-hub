@@ -1,0 +1,128 @@
+<section class="page-hero text-white">
+  <div class="container">
+    <span class="eyebrow"><img src="/imptrax-emblem.png" alt="" width="24" height="24">ImpTrax SQL Toolbelt guide</span>
+    <h1>Generate SQL Scripts from a Live SQL Server Database</h1>
+    <p class="lead">Write <code>.sql</code> files for stored procedures, functions, tables, views, synonyms, triggers and indexes from a connected database on your Windows PC.</p>
+    <div class="hero-cta">
+      <a class="btn btn-lg btn-white" href="https://github.com/ImpTrax/SqlToolbelt-Releases/releases/latest/download/ImpTraxSqlToolbelt-x64.exe">Download free for Windows x64</a>
+      <a class="btn btn-lg btn-outline-light" href="/sql-toolbelt">Back to SQL Toolbelt</a>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="steps-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="kicker" style="color:var(--st-primary)">Object scripting</span>
+          <h2 id="steps-h">How Generate SQL Scripts works</h2>
+          <p style="color:var(--st-muted-foreground);font-size:1.05rem">Generate SQL Scripts writes object definitions from the connected database to <code>.sql</code> files on disk. Generating scripts only writes files: it does not deploy them. Review the SQL before you run it anywhere.</p>
+          <div class="note"><strong>Object types you can script:</strong> stored procedures, functions, tables, views, synonyms, triggers and indexes. Scripting options vary by object type.</div>
+        </div>
+        <div class="split-media">
+          <figure>
+            <img src="/sql-toolbelt/assets/generate-progress.png" alt="Generate SQL Scripts with Create or Alter for stored procedures, Drop if Exists + Create for tables, and 4 of 25 objects scripted" width="2243" height="1314" loading="lazy">
+            <figcaption>Progress view with per-type scripting modes, object count and the latest file path.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" aria-labelledby="modes-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Scripting modes</span>
+        <h2 id="modes-h">Choose the right script for each object type</h2>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">Mode</th><th scope="col">What the generated script does</th><th scope="col">When to use it</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Create</strong></td><td>Writes a script to create a new object.</td><td>For tables that do not yet exist in the target database.</td></tr>
+            <tr><td><strong>Create or Alter</strong></td><td>Creates the object if missing or updates its definition if it already exists.</td><td>For supported objects such as stored procedures.</td></tr>
+            <tr><td><strong>Drop if Exists + Create</strong></td><td>Drops the existing object before recreating it.</td><td>Only when you intend to replace the object. Running this script for a table deletes its data, and dependencies can prevent the drop.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="note warn" style="margin-top:24px"><strong>Existing scripts with the same filenames are overwritten.</strong> To keep an earlier set, turn on <strong>Ask for output folder</strong> or choose a new output folder before generating.</div>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="howto-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Step by step</span>
+        <h2 id="howto-h">Generate scripts in five steps</h2>
+      </div>
+      <div class="grid g2 steps">
+        <div class="card step"><div class="num">1</div><h3>Pick a connection profile</h3><p>Select a saved profile from <strong>Database Connections</strong>. A connection is required before generating scripts.</p></div>
+        <div class="card step"><div class="num">2</div><h3>Check object types</h3><p>Select the types you need: stored procedures, functions, tables, views, synonyms, triggers and indexes.</p></div>
+        <div class="card step"><div class="num">3</div><h3>Choose a scripting mode per type</h3><p>Pick <strong>Create</strong>, <strong>Create or Alter</strong> or <strong>Drop if Exists + Create</strong> where available for that object type.</p></div>
+        <div class="card step"><div class="num">4</div><h3>Choose where files go</h3><p>Turn on <strong>Ask for output folder</strong> to pick a folder each time. Otherwise the app uses the default folder from <strong>Settings</strong> and creates a subfolder named for the connection and date.</p></div>
+        <div class="card step"><div class="num">5</div><h3>Generate and watch progress</h3><p>Select <strong>Generate Scripts</strong> and watch the progress bar, object count, <strong>Latest file</strong> path and output folder.</p></div>
+        <div class="card step"><div class="num">6</div><h3>Review the output</h3><p>Open the generated <code>.sql</code> files, check the SQL, and decide how to deploy them. Deployment is a separate step under <strong>Deploy SQL Scripts</strong>.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" aria-labelledby="shot2-h">
+  <div class="container">
+    <div class="wrap">
+      <figure style="margin:0;border-radius:12px;overflow:hidden;border:1px solid var(--st-border);box-shadow:var(--st-shadow-md);background:#fff">
+        <img src="/sql-toolbelt/assets/generate-complete.png" alt="Generate SQL Scripts finished with Scripted 25 of 25 objects and Generated 25 script files" width="2243" height="1314" loading="lazy">
+        <figcaption style="font-size:13px;color:var(--st-muted-foreground);padding:10px 14px;background:#fff;border-top:1px solid var(--st-border)">Completed run: 25 of 25 objects scripted and 25 <code>.sql</code> files generated.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="related-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Next</span>
+        <h2 id="related-h">Related SQL Toolbelt guides</h2>
+      </div>
+      <div class="grid g3 related">
+        <a class="card" href="/sql-toolbelt/sql-script-deployment-windows"><h3>Deploy SQL scripts in a batch</h3><p>Run the generated files in a controlled order with visible statuses.</p><span class="more">Read the guide</span></a>
+        <a class="card" href="/sql-toolbelt/dacpac-bacpac-export"><h3>Export DACPAC and BACPAC</h3><p>Create a portable schema-only or schema-and-data package.</p><span class="more">Read the guide</span></a>
+        <a class="card" href="/sql-toolbelt/faq"><h3>SQL Toolbelt FAQ</h3><p>Answers about free use, privacy, updates, resetting app data and more.</p><span class="more">Read the FAQ</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="company-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="card" style="padding:32px">
+        <span class="kicker" style="color:var(--st-primary)">Built in New York</span>
+        <h2 id="company-h">An American software company with inclusive language tools</h2>
+        <p style="color:var(--st-muted-foreground);font-size:1.05rem">ImpTrax is a New York-based American software company. Alongside SQL Toolbelt, ImpTrax builds free developer and speech tools including ImpTrax TinyASR .NET, with 38 language packs covering English, French, Italian, Russian, Arabic, Spanish, German, Chinese, Hindi, Urdu and regional languages.</p>
+        <p><a href="/tinyasr-dotnet/languages">Explore ImpTrax TinyASR .NET language packs</a> &middot; <a href="/tinyasr-dotnet/languages/french">French</a> &middot; <a href="/tinyasr-dotnet/languages/italian">Italian</a> &middot; <a href="/tinyasr-dotnet/languages/russian">Russian</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" aria-labelledby="cta-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="cta-h">Generate SQL scripts with ImpTrax SQL Toolbelt</h2>
+        <p>Free Windows x64 utility. No cloud account required. Version 0.1.3.0.</p>
+        <div class="hero-cta">
+          <a class="btn btn-lg btn-white" href="https://github.com/ImpTrax/SqlToolbelt-Releases/releases/latest/download/ImpTraxSqlToolbelt-x64.exe">Download for Windows x64</a>
+          <a class="btn btn-lg btn-outline-light" href="https://github.com/ImpTrax/SqlToolbelt-Releases" rel="noopener">View on GitHub</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

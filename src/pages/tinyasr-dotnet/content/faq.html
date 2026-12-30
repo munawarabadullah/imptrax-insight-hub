@@ -1,0 +1,128 @@
+<section class="page-hero text-white">
+  <div class="container">
+    <span class="eyebrow"><img src="/imptrax-emblem.png" alt="" width="24" height="24">ImpTrax TinyASR .NET FAQ</span>
+    <h1>ImpTrax TinyASR .NET: Frequently Asked Questions</h1>
+    <p class="lead">Answers about the packages, license, .NET versions, runtime assets, language coverage, models, audio formats, TinyLid and getting help.</p>
+    <div class="hero-cta">
+      <a class="btn btn-lg btn-white" href="/tinyasr-dotnet/install">Install from NuGet</a>
+      <a class="btn btn-lg btn-outline-light" href="/tinyasr-dotnet/languages">All 38 language packs</a>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="faq-h">
+  <div class="container">
+    <div class="wrap" style="max-width:860px">
+      <div class="sec-head">
+        <span class="kicker">Questions and answers</span>
+        <h2 id="faq-h">TinyASR .NET explained</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>What is ImpTrax TinyASR .NET?</summary>
+          <div class="a"><p>It is a .NET binding to the tinyASR speech recognition engine, with file transcription, live streaming and TinyLid language detection. The package family has two NuGet packages: the managed core <code>ImpTrax.TinyAsr.Net</code> and the native runtime companion <code>ImpTrax.TinyAsr.Net.Runtime</code>.</p></div>
+        </details>
+        <details>
+          <summary>Is ImpTrax TinyASR .NET an official Telegram package?</summary>
+          <div class="a"><p>No. ImpTrax.TinyAsr.Net is an independent binding by ImpTrax Corporation, New York. It is not affiliated with Telegram. The upstream engine is dkaraush/tinyasr and the model collection is hosted in the TelegramMessenger/TinyASR collection. Upstream work is attributed separately from the ImpTrax .NET binding.</p></div>
+        </details>
+        <details>
+          <summary>Is ImpTrax TinyASR .NET multilingual?</summary>
+          <div class="a"><p>Yes. The catalog has 38 language packs covering 94 language and script codes. English, British English, French, Italian, Russian, Arabic, Spanish, German, Portuguese, Chinese, Hindi, Urdu and regional languages are all included, alongside other languages and script variants. See the languages hub for the full table.</p></div>
+        </details>
+        <details>
+          <summary>Which languages are covered?</summary>
+          <div class="a"><p>38 model packs cover 94 language and script codes, from 73 base language codes. Dedicated guides exist for English (en), British English (en), French (fr), Italian (it), Russian (ru), Arabic (ar), Spanish (es), German (de), Portuguese (pt), Chinese (zh-Hans, zh-Hant), Hindi (hi, hi-Deva) and Urdu (ur) with regional languages. Other packs include Japanese, Korean, Vietnamese, Thai, Persian, Turkish, Polish, Dutch, Swedish and more. A pack lists the codes from its TZF header; test with your own recordings before shipping.</p></div>
+        </details>
+        <details>
+          <summary>Which packages do I install?</summary>
+          <div class="a"><p>Install both <code>ImpTrax.TinyAsr.Net</code> and <code>ImpTrax.TinyAsr.Net.Runtime</code> at the same version in the same project. Use <code>dotnet add package ImpTrax.TinyAsr.Net --version 0.1.0</code> and <code>dotnet add package ImpTrax.TinyAsr.Net.Runtime --version 0.1.0</code>. Installing only the core package will not run.</p></div>
+        </details>
+        <details>
+          <summary>Which .NET versions are supported?</summary>
+          <div class="a"><p>Managed assemblies target .NET 8 and .NET 10. Use .NET 8 or .NET 10 for your project.</p></div>
+        </details>
+        <details>
+          <summary>Which operating systems and architectures are in the runtime package?</summary>
+          <div class="a"><p>The package README lists Windows, Linux and macOS, each with x64 and arm64, for the native runtime package. Test on your target platform and runtime identifier before shipping.</p></div>
+        </details>
+        <details>
+          <summary>Is ImpTrax TinyASR .NET open source?</summary>
+          <div class="a"><p>Yes. The NuGet license metadata and repository report the Apache License 2.0 for the binding and pinned engine. The package README states that the binding and pinned engine use Apache 2.0 with NOTICE attribution preserved.</p></div>
+        </details>
+        <details>
+          <summary>Does it run without an internet connection?</summary>
+          <div class="a"><p>Models are downloaded separately on first use. After the model download, recognition runs on your machine with no cloud speech API in the loop, as described in the package README. Model downloads check size and SHA-256 before atomic replacement in the cache.</p></div>
+        </details>
+        <details>
+          <summary>Does it support Urdu?</summary>
+          <div class="a"><p>Yes. The <code>hi-mr-ur</code> pack covers Hindi, Marathi and Urdu, with language codes including <code>hi</code>, <code>hi-Deva</code>, <code>mr</code>, <code>mr-Deva</code> and <code>ur</code>. Urdu is one of many covered languages; see the <a href="/tinyasr-dotnet/languages/urdu-and-regional-languages">Urdu and regional languages guide</a>.</p></div>
+        </details>
+        <details>
+          <summary>How are models stored and cached?</summary>
+          <div class="a"><p>Models are downloaded separately on first use and cached under the local application data directory in <code>ImpTrax/TinyAsr</code>. Pass a directory to the downloader or a cache directory to the path loaders to override the default cache. <code>FromPath</code> accepts compressed or plain files and <code>FromBytes</code> accepts the same formats in memory. Gzip expansion uses a separate content-addressed file and atomic rename.</p></div>
+        </details>
+        <details>
+          <summary>What audio format does the file API accept?</summary>
+          <div class="a"><p>Use 16 kHz PCM16 or float32 WAV, mono or stereo. Stereo is averaged. For raw audio, pass mono float samples in [-1, 1] as a float array, read-only memory or an async sequence of memory blocks. Resample other rates before calling the library. Processing checks cancellation between blocks of at most 8,000 samples.</p></div>
+        </details>
+        <details>
+          <summary>What is TinyLid?</summary>
+          <div class="a"><p>TinyLid is the language detector included with the package. It uses the first 30 seconds of audio and returns null when it finds no speech or recognizes none of the candidate languages you pass. The recognizer itself always requires an explicit language code.</p></div>
+        </details>
+        <details>
+          <summary>Why is my transcript empty or in the wrong language?</summary>
+          <div class="a"><p>Confirm the audio is 16 kHz WAV, that the language code matches the pack, and that the pack actually contains that language. Try the included sample with a known WAV file first. The recognizer requires an explicit language; use TinyLid detection first when the language is unknown, then pass the detected code.</p></div>
+        </details>
+        <details>
+          <summary>Which version is current and how do I report an issue?</summary>
+          <div class="a"><p>Version 0.1.0 is the current release on NuGet, published December 30, 2026. Pin the exact version in your projects. For issues, use the ImpTrax TinyAsrDotNet issue tracker and include your operating system, architecture, .NET version, package version, model pack, language code and a short audio description. Do not attach private audio.</p></div>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" aria-labelledby="related-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Next</span>
+        <h2 id="related-h">TinyASR .NET guides</h2>
+      </div>
+      <div class="grid g3 related">
+        <a class="card" href="/tinyasr-dotnet/languages"><h3>All 38 language packs</h3><p>Every pack, language and script code, compressed size and dedicated guide.</p><span class="more">Open the languages hub</span></a>
+        <a class="card" href="/tinyasr-dotnet/install"><h3>Install and first run</h3><p>Packages, requirements, model cache and troubleshooting.</p><span class="more">Read the guide</span></a>
+        <a class="card" href="/tinyasr-dotnet/quickstart"><h3>Quickstart in C#</h3><p>Transcribe a WAV file, stream live audio and detect language.</p><span class="more">Read the guide</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="inclusive-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="card" style="padding:32px">
+        <span class="kicker" style="color:var(--ta-primary)">Built in New York, made for every language</span>
+        <h2 id="inclusive-h">An American software company with an inclusive language catalog</h2>
+        <p style="color:var(--ta-muted-foreground);font-size:1.05rem">ImpTrax is a New York-based American software company. ImpTrax TinyASR .NET is built for multilingual applications from day one: 38 language packs cover English (American and British), French, Italian, Russian, Arabic, Spanish, German, Portuguese, Chinese, Hindi, Urdu and regional languages — not a single-language tool.</p>
+        <p><a href="/tinyasr-dotnet/languages/french">French</a> &middot; <a href="/tinyasr-dotnet/languages/italian">Italian</a> &middot; <a href="/tinyasr-dotnet/languages/russian">Russian</a> &middot; <a href="/tinyasr-dotnet/languages/english">English</a> &middot; <a href="/tinyasr-dotnet/languages/british-english">British English</a> &middot; <a href="/tinyasr-dotnet/languages/arabic">Arabic</a> &middot; <a href="/tinyasr-dotnet/languages">all 38 language packs</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="cta-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="cta-h">Install ImpTrax TinyASR .NET</h2>
+        <p>Two NuGet packages, version 0.1.0, Apache License 2.0.</p>
+        <div class="hero-cta">
+          <a class="btn btn-lg btn-white" href="https://www.nuget.org/packages/ImpTrax.TinyAsr.Net/" rel="noopener">View on NuGet</a>
+          <a class="btn btn-lg btn-outline-light" href="https://github.com/ImpTrax/TinyAsrDotNet" rel="noopener">View on GitHub</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

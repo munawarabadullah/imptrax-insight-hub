@@ -1,0 +1,166 @@
+<section class="page-hero text-white">
+  <div class="container">
+    <span class="eyebrow"><img src="/imptrax-emblem.png" alt="" width="24" height="24">ImpTrax TinyASR .NET quickstart</span>
+    <h1>Quickstart: Transcribe Audio in C#</h1>
+    <p class="lead">Working examples for file transcription, live streaming, TinyLid language detection and model caching using <code>ImpTrax.TinyAsr.Net</code> 0.1.0. The same API works for every pack: French, Arabic, Russian, English, Spanish, Urdu and all 38 model packs.</p>
+    <div class="hero-cta">
+      <a class="btn btn-lg btn-white" href="/tinyasr-dotnet/install">Install packages first</a>
+      <a class="btn btn-lg btn-outline-light" href="https://github.com/ImpTrax/TinyAsrDotNet" rel="noopener">View on GitHub</a>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="wav-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="sec-head left">
+        <span class="kicker" style="color:var(--ta-primary)">Example 1</span>
+        <h2 id="wav-h">Transcribe a WAV file in C#</h2>
+        <p>This example uses the French pack <code>fr-de</code> and language code <code>fr</code>. Swap the pack and code for your language: <code>ar</code> for Arabic, <code>ru</code> with <code>en-ru-uk</code> for Russian, <code>ur</code> with <code>hi-mr-ur</code> for Urdu, and so on. Install both packages first.</p>
+      </div>
+      <div class="code-caption">Program.cs &middot; French file transcription</div>
+<pre><code>using ImpTrax.TinyAsr.Net;
+
+var pack = await ModelDownloader.DownloadAsync("fr-de");
+var vad = await ModelDownloader.DownloadAsync("silero_vad");
+
+using var factory = TinyAsrFactory.FromPath(pack, vad);
+
+await using var processor = factory.CreateBuilder()
+    .WithLanguage("fr")
+    .WithThreads(4)
+    .WithBeamSize(4)
+    .Build();
+
+using var wav = File.OpenRead("fr.wav");
+
+await foreach (var segment in processor.ProcessAsync(wav))
+    Console.WriteLine($"{segment.Start} {segment.Text}");</code></pre>
+      <p class="lead-sm" style="margin-top:16px">For another language, change the pack name and the language code. <a href="/tinyasr-dotnet/languages">See all 38 language packs</a> for every pack and code.</p>
+      <div class="grid g2" style="margin-top:24px">
+        <div class="card">
+          <h3>Segments and words</h3>
+          <p>Choose one code from <code>factory.Languages</code> — for example <code>fr</code> or <code>de</code> in the <code>fr-de</code> pack, or <code>en</code> in the <code>en-es-it-pt</code> pack. A segment is one decoded piece, with timed words in <code>segment.Words</code>. Times measure elapsed audio from the start. The native engine supplies no word confidence scores.</p>
+        </div>
+        <div class="card">
+          <h3>Audio input</h3>
+          <p>Use 16 kHz PCM16 or float32 WAV, mono or stereo. Stereo is averaged. For raw audio, pass mono float samples in [-1, 1] as a float array, read-only memory or an async sequence of memory blocks. Resample other rates before calling the library. Processing checks cancellation between blocks of at most 8,000 samples.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" aria-labelledby="stream-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="sec-head left">
+        <span class="kicker" style="color:var(--ta-primary)">Example 2</span>
+        <h2 id="stream-h">Stream live audio</h2>
+        <p>Push audio blocks and receive partial transcripts and committed words as they arrive.</p>
+      </div>
+      <div class="code-caption">Program.cs &middot; streaming session</div>
+<pre><code>using ImpTrax.TinyAsr.Net;
+
+using var factory = TinyAsrFactory.FromPath("hi-mr-ur.tzf.gz", "silero_vad.onnx.gz");
+
+await using var session = factory.CreateStreamingSession("ur");
+
+using var wav = File.OpenRead("ur.wav");
+
+await foreach (var chunk in WavReader.ReadAsync(wav))
+    await foreach (var item in session.PushAsync(chunk))
+        if (item is PartialTranscript partial)
+            Console.WriteLine($"{partial.Open} {partial.Tail}");
+        else if (item is CommittedWords commit)
+            Console.WriteLine(commit.Text);
+
+await foreach (var item in session.FinishAsync())
+    if (item is CommittedWords final)
+        Console.WriteLine(final.Text);</code></pre>
+      <ul class="checklist" style="margin-top:22px">
+        <li>For a microphone, feed each captured block to <code>PushAsync</code> and consume the events before sending the next block.</li>
+        <li>Replace the previous partial with the new open and tail text. Append committed words once.</li>
+        <li><code>EndOfTurn</code> gives the pause time and probability when the model has an end-of-turn head.</li>
+        <li>Call <code>FinishAsync</code> once to flush the session.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="lid-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="sec-head left">
+        <span class="kicker" style="color:var(--ta-primary)">Example 3</span>
+        <h2 id="lid-h">Language detection and caching</h2>
+        <p>TinyLid uses the first 30 seconds and returns null when it finds no speech or recognizes none of the candidates.</p>
+      </div>
+      <div class="code-caption">Program.cs &middot; TinyLid language detection</div>
+<pre><code>using var detector = LanguageDetector.FromPath(await ModelDownloader.DownloadAsync("tinylid"));
+
+var result = await detector.DetectAsync(samples, ["en", "ur"]);
+
+if (result is not null)
+    Console.WriteLine($"{result.Language} {result.Probability:P0}");</code></pre>
+      <div class="grid g2" style="margin-top:24px">
+        <div class="card">
+          <h3>Model file handling</h3>
+          <p><code>FromPath</code> accepts compressed or plain files. <code>FromBytes</code> accepts the same formats in memory. Downloads verify size and SHA-256 before atomic replacement. Gzip expansion uses a separate content-addressed file and atomic rename. Pass a directory to the downloader or a cache directory to the path loaders to override the default cache. The downloader accepts an <code>IProgress&lt;DownloadProgress&gt;</code> and a cancellation token.</p>
+        </div>
+        <div class="card">
+          <h3>Lifetimes and options</h3>
+          <p>One factory can create many processors, and separate processors and sessions may run concurrently. The model is read-only during recognition. Each processor and session serializes its own operations. The default beam is four; a beam of one uses greedy decoding. Live partials are always greedy. <code>WithLowCpu()</code> uses a session for file transcription and emits committed words; live low-CPU mode spaces out refreshes and reduces pause checks.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" aria-labelledby="sample-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="sec-head left">
+        <span class="kicker" style="color:var(--ta-primary)">Sample project</span>
+        <h2 id="sample-h">Run the included sample</h2>
+      </div>
+      <div class="code-caption">Repository root</div>
+<pre><code>dotnet run --project samples -- hi-mr-ur ur ur.wav --stream
+dotnet run --project samples -- en-ru-uk en en.wav</code></pre>
+      <div class="note">The recognizer always requires an explicit language code. Use TinyLid detection first when the language is unknown, then pass the detected code. The sample commands use the packs <code>hi-mr-ur</code> (Urdu) and <code>en-ru-uk</code> (English) — change the pack and code for your language.</div>
+      <div class="grid g3 related" style="margin-top:24px">
+        <a class="card" href="/tinyasr-dotnet/languages"><h3>All 38 language packs</h3><p>Every pack, language and script code, size and dedicated language guide.</p><span class="more">Open the languages hub</span></a>
+        <a class="card" href="/tinyasr-dotnet/install"><h3>Install guide</h3><p>Requirements, runtime assets and model cache.</p><span class="more">Read the guide</span></a>
+        <a class="card" href="/tinyasr-dotnet/faq"><h3>TinyASR .NET FAQ</h3><p>License, platforms, languages, audio format and troubleshooting.</p><span class="more">Read the FAQ</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="inclusive-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="card" style="padding:32px">
+        <span class="kicker" style="color:var(--ta-primary)">Built in New York, made for every language</span>
+        <h2 id="inclusive-h">An American software company with an inclusive language catalog</h2>
+        <p style="color:var(--ta-muted-foreground);font-size:1.05rem">ImpTrax is a New York-based American software company. ImpTrax TinyASR .NET is built for multilingual applications from day one: 38 language packs cover English (American and British), French, Italian, Russian, Arabic, Spanish, German, Portuguese, Chinese, Hindi, Urdu and regional languages — not a single-language tool.</p>
+        <p><a href="/tinyasr-dotnet/languages/french">French</a> &middot; <a href="/tinyasr-dotnet/languages/italian">Italian</a> &middot; <a href="/tinyasr-dotnet/languages/russian">Russian</a> &middot; <a href="/tinyasr-dotnet/languages/english">English</a> &middot; <a href="/tinyasr-dotnet/languages/british-english">British English</a> &middot; <a href="/tinyasr-dotnet/languages/arabic">Arabic</a> &middot; <a href="/tinyasr-dotnet/languages">all 38 language packs</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="cta-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="cta-h">Start transcribing with ImpTrax TinyASR .NET</h2>
+        <p>Two NuGet packages, version 0.1.0, Apache License 2.0.</p>
+        <div class="hero-cta">
+          <a class="btn btn-lg btn-white" href="https://www.nuget.org/packages/ImpTrax.TinyAsr.Net/" rel="noopener">View on NuGet</a>
+          <a class="btn btn-lg btn-outline-light" href="https://github.com/ImpTrax/TinyAsrDotNet" rel="noopener">View on GitHub</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

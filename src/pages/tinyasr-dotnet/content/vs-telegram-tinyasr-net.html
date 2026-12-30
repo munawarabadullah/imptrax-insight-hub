@@ -1,0 +1,164 @@
+<section class="page-hero text-white">
+  <div class="container">
+    <span class="eyebrow"><img src="/imptrax-emblem.png" alt="" width="24" height="24">ImpTrax TinyASR .NET comparison</span>
+    <h1>ImpTrax TinyASR .NET vs Telegram.TinyASR.Net</h1>
+    <p class="lead">A source-dated comparison of two .NET packages around the TinyASR engine. It uses published NuGet metadata and package documentation checked on December 30, 2026, and marks what has not been verified.</p>
+    <div class="hero-cta">
+      <a class="btn btn-lg btn-white" href="/tinyasr-dotnet/install">Install ImpTrax TinyASR .NET</a>
+      <a class="btn btn-lg btn-outline-light" href="#sources">Jump to sources</a>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="how-h">
+  <div class="container">
+    <div class="wrap" style="max-width:900px">
+      <div class="note"><strong>What this page is and is not.</strong> This is a comparison of published package facts and documentation, not a benchmark. It does not claim that either package is more accurate, faster or better, and it treats missing information as <strong>not verified</strong> rather than as a weakness. Package names alone do not prove affiliation with any organization.</div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" aria-labelledby="matrix-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Side by side</span>
+        <h2 id="matrix-h">Verified metadata and documented features</h2>
+        <p>NuGet metadata was queried on December 30, 2026. Rows marked not verified were not established by this review.</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th scope="col">Dimension</th><th scope="col">ImpTrax TinyASR .NET</th><th scope="col">Telegram.TinyASR.Net</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Package IDs and version</strong></td>
+              <td><code>ImpTrax.TinyAsr.Net</code> 0.1.0 and <code>ImpTrax.TinyAsr.Net.Runtime</code> 0.1.0 (NuGet API, 2026-12-30).</td>
+              <td><code>Telegram.TinyASR.Net</code> 1.3.1 (NuGet API, 2026-12-30).</td>
+            </tr>
+            <tr>
+              <td><strong>Publisher / author metadata</strong></td>
+              <td>NuGet authors metadata: Mubasher Abadullah. Project URL: <a href="https://github.com/ImpTrax/TinyAsrDotNet" rel="noopener">github.com/ImpTrax/TinyAsrDotNet</a>.</td>
+              <td>NuGet authors metadata: Telegram.TinyASR.Net. Project URL: <a href="https://github.com/mamadsaeed/Telegram.TinyASR.Net" rel="noopener">github.com/mamadsaeed/Telegram.TinyASR.Net</a>. This page does not establish any official relationship with Telegram Messenger.</td>
+            </tr>
+            <tr>
+              <td><strong>Package design</strong></td>
+              <td>Two packages: the managed core and a separate native runtime companion. Both are required at the same version.</td>
+              <td>NuGet description calls it a ".NET adapter for Telegram's TinyASR speech recognition engine." Its internal packaging and runtime dependencies were not verified in this review.</td>
+            </tr>
+            <tr>
+              <td><strong>License metadata</strong></td>
+              <td>Apache-2.0. NuGet license expression and repository license both report Apache License 2.0.</td>
+              <td>No license expression was listed in the NuGet metadata queried on 2026-12-30. Check the package and repository license directly before use.</td>
+            </tr>
+            <tr>
+              <td><strong>Documented capabilities</strong></td>
+              <td>File transcription, live streaming sessions with partials and committed words, and TinyLid language detection, per the package README.</td>
+              <td>Not verified in this review. The NuGet description names speech recognition; feature details were not assessed.</td>
+            </tr>
+            <tr>
+              <td><strong>Frameworks and native assets</strong></td>
+              <td>Managed assemblies target .NET 8 and .NET 10. The runtime package lists native assets for Windows, Linux and macOS on x64 and arm64, per the package README.</td>
+              <td>Not verified in this review.</td>
+            </tr>
+            <tr>
+              <td><strong>Model handling</strong></td>
+              <td>Models are downloaded separately on first use and cached under local application data in <code>ImpTrax/TinyAsr</code>. Downloads check size and SHA-256 before atomic replacement, per the package README.</td>
+              <td>Not verified in this review.</td>
+            </tr>
+            <tr>
+              <td><strong>Upstream attribution</strong></td>
+              <td>Independent binding by ImpTrax Corporation, not affiliated with Telegram. Upstream engine: <a href="https://github.com/dkaraush/tinyasr" rel="noopener">dkaraush/tinyasr</a>. Models: <a href="https://huggingface.co/TelegramMessenger/TinyASR" rel="noopener">TelegramMessenger/TinyASR</a> collection.</td>
+              <td>The package page links to its own GitHub project. Any upstream relationship or model lineage beyond that link was not verified in this review.</td>
+            </tr>
+            <tr>
+              <td><strong>Accuracy, speed, memory tests</strong></td>
+              <td>No matched public benchmark against another package is published on this page.</td>
+              <td>Not tested in this review. Missing test data is not evidence of poor performance.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="tested-h">
+  <div class="container">
+    <div class="wrap" style="max-width:900px">
+      <div class="split">
+        <div>
+          <span class="kicker" style="color:var(--ta-primary)">What ImpTrax has reported</span>
+          <h2 id="tested-h">Owner-reported first-run baseline</h2>
+          <p style="color:var(--ta-muted-foreground);font-size:1.05rem">The ImpTrax team reports that version 0.1.0 restored in a fresh project and that English and Urdu transcription succeeded. Those reports are labeled owner-reported until independently captured with environment details and test artifacts.</p>
+          <ul class="checklist">
+            <li>No matched benchmark against Telegram.TinyASR.Net or TinyAsr.NET has been published.</li>
+            <li>Search ranking on NuGet is not used here as evidence of quality or adoption.</li>
+            <li>Upstream model capabilities are attributed to the upstream projects, not claimed as ImpTrax wrapper features without verification.</li>
+          </ul>
+        </div>
+        <div>
+          <div class="card">
+            <h3>How we compare fairly</h3>
+            <ul class="checklist">
+              <li>Use the same audio files, hardware, model files, settings and warm-up policy.</li>
+              <li>Publish benchmark scripts and raw results.</li>
+              <li>Compare API quality separately from model accuracy.</li>
+              <li>Keep "Unknown" and "Not tested" distinct from poor performance.</li>
+              <li>Cite primary sources with access dates.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" aria-labelledby="sources-h" id="sources">
+  <div class="container">
+    <div class="wrap" style="max-width:900px">
+      <div class="sec-head left">
+        <span class="kicker" style="color:var(--ta-primary)">Sources</span>
+        <h2 id="sources-h">Primary sources checked on December 30, 2026</h2>
+      </div>
+      <ul class="sources">
+        <li><a href="https://www.nuget.org/packages/ImpTrax.TinyAsr.Net/" rel="noopener">ImpTrax.TinyAsr.Net on NuGet</a> &mdash; package metadata and README.</li>
+        <li><a href="https://www.nuget.org/packages/ImpTrax.TinyAsr.Net.Runtime/" rel="noopener">ImpTrax.TinyAsr.Net.Runtime on NuGet</a> &mdash; package metadata.</li>
+        <li><a href="https://www.nuget.org/packages/Telegram.TinyASR.Net/" rel="noopener">Telegram.TinyASR.Net on NuGet</a> &mdash; package metadata.</li>
+        <li><a href="https://github.com/ImpTrax/TinyAsrDotNet" rel="noopener">ImpTrax/TinyAsrDotNet on GitHub</a> &mdash; project and Apache-2.0 license metadata.</li>
+        <li><a href="https://github.com/mamadsaeed/Telegram.TinyASR.Net" rel="noopener">mamadsaeed/Telegram.TinyASR.Net on GitHub</a> &mdash; project link published in NuGet metadata.</li>
+        <li><a href="https://github.com/dkaraush/tinyasr" rel="noopener">dkaraush/tinyasr</a> &mdash; upstream engine repository.</li>
+        <li><a href="https://huggingface.co/TelegramMessenger/TinyASR" rel="noopener">TelegramMessenger/TinyASR on Hugging Face</a> &mdash; model collection.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="inclusive-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="card" style="padding:32px">
+        <span class="kicker" style="color:var(--ta-primary)">Built in New York, made for every language</span>
+        <h2 id="inclusive-h">An American software company with an inclusive language catalog</h2>
+        <p style="color:var(--ta-muted-foreground);font-size:1.05rem">ImpTrax is a New York-based American software company. ImpTrax TinyASR .NET is built for multilingual applications from day one: 38 language packs cover English (American and British), French, Italian, Russian, Arabic, Spanish, German, Portuguese, Chinese, Hindi, Urdu and regional languages — not a single-language tool.</p>
+        <p><a href="/tinyasr-dotnet/languages/french">French</a> &middot; <a href="/tinyasr-dotnet/languages/italian">Italian</a> &middot; <a href="/tinyasr-dotnet/languages/russian">Russian</a> &middot; <a href="/tinyasr-dotnet/languages/english">English</a> &middot; <a href="/tinyasr-dotnet/languages/british-english">British English</a> &middot; <a href="/tinyasr-dotnet/languages/arabic">Arabic</a> &middot; <a href="/tinyasr-dotnet/languages">all 38 language packs</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="cta-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="cta-h">Try ImpTrax TinyASR .NET</h2>
+        <p>Two NuGet packages, version 0.1.0, Apache License 2.0.</p>
+        <div class="hero-cta">
+          <a class="btn btn-lg btn-white" href="/tinyasr-dotnet/quickstart">Read the quickstart</a>
+          <a class="btn btn-lg btn-outline-light" href="https://www.nuget.org/packages/ImpTrax.TinyAsr.Net/" rel="noopener">View on NuGet</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

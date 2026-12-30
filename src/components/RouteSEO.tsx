@@ -304,6 +304,190 @@ const ROUTE_SEO: Record<string, RouteSEOEntry> = {
     ogImage: "https://www.imptrax.com/urdu-dictator/assets/og-urdu-dictator.png",
     ogImageAlt: "ImpTrax Urdu Dictator: Urdu voice typing for Windows, free and offline",
   },
+  "/sql-toolbelt": {
+    title: "ImpTrax SQL Toolbelt - Free SQL Server Script & Export Tool for Windows",
+    description:
+      "Free Windows utility for SQL Server: save connections, deploy batches of SQL files, generate object scripts and export DACPAC or BACPAC packages. No cloud account required.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/sql-toolbelt/assets/og-sql-toolbelt.png",
+    ogImageAlt: "ImpTrax SQL Toolbelt: SQL Server scripts and exports on your Windows PC",
+  },
+  "/sql-toolbelt/sql-script-deployment-windows": {
+    title: "Batch Deploy SQL Scripts on Windows | ImpTrax SQL Toolbelt",
+    description:
+      "How to deploy a batch of .sql files against one SQL Server database on Windows with ImpTrax SQL Toolbelt: add scripts, check order, deploy and track status.",
+    ogType: "article",
+    ogImage: "https://www.imptrax.com/sql-toolbelt/assets/og-sql-toolbelt.png",
+    ogImageAlt: "ImpTrax SQL Toolbelt: SQL Server scripts and exports on your Windows PC",
+  },
+  "/sql-toolbelt/generate-sql-scripts": {
+    title: "Generate SQL Server Object Scripts from a Database | ImpTrax",
+    description:
+      "Generate .sql scripts for stored procedures, functions, tables, views, synonyms, triggers and indexes from a live SQL Server database with ImpTrax SQL Toolbelt on Windows.",
+    ogType: "article",
+    ogImage: "https://www.imptrax.com/sql-toolbelt/assets/og-sql-toolbelt.png",
+    ogImageAlt: "ImpTrax SQL Toolbelt: SQL Server scripts and exports on your Windows PC",
+  },
+  "/sql-toolbelt/dacpac-bacpac-export": {
+    title: "Export DACPAC and BACPAC from SQL Server on Windows | ImpTrax",
+    description:
+      "Export a schema-only DACPAC or a schema-and-data BACPAC package from SQL Server on Windows with ImpTrax SQL Toolbelt. Free for everyone, no cloud account required.",
+    ogType: "article",
+    ogImage: "https://www.imptrax.com/sql-toolbelt/assets/og-sql-toolbelt.png",
+    ogImageAlt: "ImpTrax SQL Toolbelt: SQL Server scripts and exports on your Windows PC",
+  },
+  "/sql-toolbelt/faq": {
+    title: "ImpTrax SQL Toolbelt FAQ: Free SQL Server Utility for Windows",
+    description:
+      "Answers about ImpTrax SQL Toolbelt: free-use license, no cloud account, admin rights, batch deploy failures, DACPAC/BACPAC export, storage, updates and resetting app data.",
+    ogType: "article",
+    ogImage: "https://www.imptrax.com/sql-toolbelt/assets/og-sql-toolbelt.png",
+    ogImageAlt: "ImpTrax SQL Toolbelt: SQL Server scripts and exports on your Windows PC",
+  },
+  "/tinyasr-dotnet": {
+    title: "ImpTrax TinyASR .NET - Local Speech Recognition for .NET",
+    description:
+      "A .NET binding to tinyASR with 38 language packs and 94 language and script codes, including English, French, Italian, Russian, Arabic, Spanish, Chinese, Hindi and Urdu. Built by ImpTrax, a New York-based American software company. Apache-2.0.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/tinyasr-dotnet/assets/og-tinyasr-dotnet.png",
+    ogImageAlt: "ImpTrax TinyASR .NET: local multilingual speech recognition for .NET",
+  },
+  "/tinyasr-dotnet/install": {
+    title: "Install ImpTrax TinyASR .NET - NuGet Packages and First Run",
+    description:
+      "Install ImpTrax.TinyAsr.Net and ImpTrax.TinyAsr.Net.Runtime 0.1.0 with the .NET CLI. Requirements, model download, 38 language packs and troubleshooting for the .NET tinyASR binding.",
+    ogType: "article",
+    ogImage: "https://www.imptrax.com/tinyasr-dotnet/assets/og-tinyasr-dotnet.png",
+    ogImageAlt: "ImpTrax TinyASR .NET: local multilingual speech recognition for .NET",
+  },
+  "/tinyasr-dotnet/quickstart": {
+    title: "TinyASR .NET Quickstart - Transcribe Audio in C# for Any Language",
+    description:
+      "Working C# examples for ImpTrax TinyASR .NET: transcribe a French WAV file, stream live audio with partial and committed words, and detect spoken language with TinyLid. Works for all 38 language packs.",
+    ogType: "article",
+    ogImage: "https://www.imptrax.com/tinyasr-dotnet/assets/og-tinyasr-dotnet.png",
+    ogImageAlt: "ImpTrax TinyASR .NET: local multilingual speech recognition for .NET",
+  },
+  "/tinyasr-dotnet/vs-telegram-tinyasr-net": {
+    title: "ImpTrax TinyASR .NET vs Telegram.TinyASR.Net: NuGet Facts Compared",
+    description:
+      "A source-dated comparison of ImpTrax.TinyAsr.Net and Telegram.TinyASR.Net using NuGet metadata and package documentation from December 30, 2026. Verified facts, license metadata and unknowns.",
+    ogType: "article",
+    ogImage: "https://www.imptrax.com/tinyasr-dotnet/assets/og-tinyasr-dotnet.png",
+    ogImageAlt: "ImpTrax TinyASR .NET: local multilingual speech recognition for .NET",
+  },
+  "/tinyasr-dotnet/faq": {
+    title: "ImpTrax TinyASR .NET FAQ: Packages, License, Languages and Models",
+    description:
+      "Answers about ImpTrax TinyASR .NET: Telegram affiliation, 38 language packs, packages to install, .NET 8 and .NET 10, runtime assets, Apache-2.0 license, model caching, TinyLid and audio format.",
+    ogType: "article",
+    ogImage: "https://www.imptrax.com/tinyasr-dotnet/assets/og-tinyasr-dotnet.png",
+    ogImageAlt: "ImpTrax TinyASR .NET: local multilingual speech recognition for .NET",
+  },
+  "/tinyasr-dotnet/languages": {
+    title: "Languages Supported by ImpTrax TinyASR .NET | 38 Language Packs",
+    description:
+      "Explore all 38 language packs and 94 language and script codes in ImpTrax TinyASR .NET: English, British English, French, Arabic, Russian, Spanish, German, Italian, Portuguese, Chinese, Hindi, Urdu and regional languages.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/tinyasr-dotnet/assets/og-tinyasr-dotnet.png",
+    ogImageAlt: "ImpTrax TinyASR .NET: local multilingual speech recognition for .NET",
+  },
+  "/tinyasr-dotnet/languages/english": {
+    title: "English Speech Recognition for .NET | ImpTrax TinyASR .NET",
+    description:
+      "Add local English speech recognition to a .NET app with ImpTrax.TinyAsr.Net. English (en) is available in five model packs, including en-es-it-pt and en-ru-uk. Apache-2.0.",
+    ogType: "article",
+    ogImage: "https://www.imptrax.com/tinyasr-dotnet/assets/og-tinyasr-dotnet.png",
+    ogImageAlt: "ImpTrax TinyASR .NET: local multilingual speech recognition for .NET",
+  },
+  "/tinyasr-dotnet/languages/british-english": {
+    title: "British English Speech Recognition for .NET | ImpTrax TinyASR .NET",
+    description:
+      "Use ImpTrax TinyASR .NET for English speech with British English users. The catalog exposes one English code, en, across five packs; there is no separate en-GB code. Apache-2.0 .NET packages.",
+    ogType: "article",
+    ogImage: "https://www.imptrax.com/tinyasr-dotnet/assets/og-tinyasr-dotnet.png",
+    ogImageAlt: "ImpTrax TinyASR .NET: local multilingual speech recognition for .NET",
+  },
+  "/tinyasr-dotnet/languages/french": {
+    title: "French Speech Recognition for .NET | ImpTrax TinyASR .NET",
+    description:
+      "Add local French speech recognition to C# and .NET with ImpTrax TinyASR .NET. The fr-de model pack covers French (fr) and German (de) in about 32.3 MB compressed. Apache-2.0 .NET packages.",
+    ogType: "article",
+    ogImage: "https://www.imptrax.com/tinyasr-dotnet/assets/og-tinyasr-dotnet.png",
+    ogImageAlt: "ImpTrax TinyASR .NET: local multilingual speech recognition for .NET",
+  },
+  "/tinyasr-dotnet/languages/arabic": {
+    title: "Arabic Speech Recognition for .NET | ImpTrax TinyASR .NET",
+    description:
+      "Add local Arabic speech recognition to .NET with ImpTrax TinyASR .NET. The ar model pack lists ar and 11 regional Arabic variants (ar-EG, ar-Gulf, ar-Levantine, ar-MA and more). Apache-2.0.",
+    ogType: "article",
+    ogImage: "https://www.imptrax.com/tinyasr-dotnet/assets/og-tinyasr-dotnet.png",
+    ogImageAlt: "ImpTrax TinyASR .NET: local multilingual speech recognition for .NET",
+  },
+  "/tinyasr-dotnet/languages/russian": {
+    title: "Russian Speech Recognition for .NET | ImpTrax TinyASR .NET",
+    description:
+      "Add local Russian speech recognition to .NET with ImpTrax TinyASR .NET. The en-ru-uk model pack covers English (en), Russian (ru) and Ukrainian (uk) in about 33.4 MB compressed. Apache-2.0.",
+    ogType: "article",
+    ogImage: "https://www.imptrax.com/tinyasr-dotnet/assets/og-tinyasr-dotnet.png",
+    ogImageAlt: "ImpTrax TinyASR .NET: local multilingual speech recognition for .NET",
+  },
+  "/tinyasr-dotnet/languages/spanish": {
+    title: "Spanish Speech Recognition for .NET | ImpTrax TinyASR .NET",
+    description:
+      "Add local Spanish speech recognition to .NET with ImpTrax TinyASR .NET. The en-es-it-pt pack covers English (en), Spanish (es), Italian (it) and Portuguese (pt) in about 32.2 MB compressed. Apache-2.0.",
+    ogType: "article",
+    ogImage: "https://www.imptrax.com/tinyasr-dotnet/assets/og-tinyasr-dotnet.png",
+    ogImageAlt: "ImpTrax TinyASR .NET: local multilingual speech recognition for .NET",
+  },
+  "/tinyasr-dotnet/languages/german": {
+    title: "German Speech Recognition for .NET | ImpTrax TinyASR .NET",
+    description:
+      "Add local German speech recognition to .NET with ImpTrax TinyASR .NET. The fr-de model pack covers French (fr) and German (de) in about 32.3 MB compressed. Apache-2.0.",
+    ogType: "article",
+    ogImage: "https://www.imptrax.com/tinyasr-dotnet/assets/og-tinyasr-dotnet.png",
+    ogImageAlt: "ImpTrax TinyASR .NET: local multilingual speech recognition for .NET",
+  },
+  "/tinyasr-dotnet/languages/italian": {
+    title: "Italian Speech Recognition for .NET | ImpTrax TinyASR .NET",
+    description:
+      "Add local Italian speech recognition to .NET with ImpTrax TinyASR .NET. The en-es-it-pt pack covers English (en), Spanish (es), Italian (it) and Portuguese (pt) in about 32.2 MB compressed. Apache-2.0.",
+    ogType: "article",
+    ogImage: "https://www.imptrax.com/tinyasr-dotnet/assets/og-tinyasr-dotnet.png",
+    ogImageAlt: "ImpTrax TinyASR .NET: local multilingual speech recognition for .NET",
+  },
+  "/tinyasr-dotnet/languages/portuguese": {
+    title: "Portuguese Speech Recognition for .NET | ImpTrax TinyASR .NET",
+    description:
+      "Add local Portuguese speech recognition to .NET with ImpTrax TinyASR .NET. The en-es-it-pt pack covers English (en), Spanish (es), Italian (it) and Portuguese (pt) in about 32.2 MB compressed. Apache-2.0.",
+    ogType: "article",
+    ogImage: "https://www.imptrax.com/tinyasr-dotnet/assets/og-tinyasr-dotnet.png",
+    ogImageAlt: "ImpTrax TinyASR .NET: local multilingual speech recognition for .NET",
+  },
+  "/tinyasr-dotnet/languages/chinese": {
+    title: "Chinese Speech Recognition for .NET | ImpTrax TinyASR .NET",
+    description:
+      "Add local Chinese speech recognition to .NET with ImpTrax TinyASR .NET. The zh model pack covers Simplified (zh-Hans) and Traditional (zh-Hant) Chinese in about 37.2 MB compressed. Apache-2.0.",
+    ogType: "article",
+    ogImage: "https://www.imptrax.com/tinyasr-dotnet/assets/og-tinyasr-dotnet.png",
+    ogImageAlt: "ImpTrax TinyASR .NET: local multilingual speech recognition for .NET",
+  },
+  "/tinyasr-dotnet/languages/hindi": {
+    title: "Hindi Speech Recognition for .NET | ImpTrax TinyASR .NET",
+    description:
+      "Add local Hindi speech recognition to .NET with ImpTrax TinyASR .NET. The hi-mr-ur pack covers Hindi (hi, hi-Deva), Marathi (mr, mr-Deva) and Urdu (ur) in about 31.8 MB compressed. Apache-2.0.",
+    ogType: "article",
+    ogImage: "https://www.imptrax.com/tinyasr-dotnet/assets/og-tinyasr-dotnet.png",
+    ogImageAlt: "ImpTrax TinyASR .NET: local multilingual speech recognition for .NET",
+  },
+  "/tinyasr-dotnet/languages/urdu-and-regional-languages": {
+    title: "Urdu and Regional Language Speech Recognition for .NET | ImpTrax TinyASR .NET",
+    description:
+      "ImpTrax TinyASR .NET covers Urdu (ur) plus regional and less-served languages such as Kurdish, Turkmen, Tajik, Uzbek, Kazakh, Kyrgyz, Tatar, Bashkir and more across 38 model packs. Apache-2.0.",
+    ogType: "article",
+    ogImage: "https://www.imptrax.com/tinyasr-dotnet/assets/og-tinyasr-dotnet.png",
+    ogImageAlt: "ImpTrax TinyASR .NET: local multilingual speech recognition for .NET",
+  },
 };
 
 const DEFAULT_OG_IMAGE = "https://www.imptrax.com/imptrax-emblem.png";

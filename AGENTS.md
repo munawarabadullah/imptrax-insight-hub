@@ -1,3 +1,13 @@
 # Project rules
 
 - Storage security regression tests live in `supabase/tests` and run with `bun test`; use only public credentials and read-only requests so checks cannot modify live files.
+
+## Brand, language and inclusion rules (owner directive, 2026-12-30)
+
+- Always capitalize the brand as **ImpTrax** (capital I and T) and product names as **ImpTrax TinyASR .NET**, **ImpTrax SQL Toolbelt** and **Urdu Dictator**. Only exact published package IDs, repository names, URLs and code symbols keep their own casing (for example `ImpTrax.TinyAsr.Net`, `/imptrax-emblem.png`).
+- ImpTrax is a New York-based American software company. Never frame ImpTrax or its products as Pakistan-focused or Urdu-only.
+- Every product page, language page, marketing asset and instruction must be all-inclusive and multilingual: explicitly mention French, Italian, Russian, English (American and British) and all other supported languages, including regional languages. Urdu is one of 38 TinyASR language packs, never the only example.
+- Whenever creating or updating any instruction, brief, prompt or guideline, include this multilingual-inclusion requirement explicitly.
+- Internal product category labels ("Category 1", "Category 2") are for ImpTrax internal use only and must never appear in public-facing website copy, metadata or assets. Public copy states verified license facts only.
+- Use US English spelling in public copy (license, behavior, labeled, recognized, organized). Make only claims verified online from published artifacts; keep the "test with your own recordings and target platform" caveat for language support.
+- Include the ImpTrax emblem on product/page hero areas where a product icon is not already provided.

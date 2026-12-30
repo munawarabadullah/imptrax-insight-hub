@@ -60,6 +60,8 @@ import XytFramework from "./pages/xyt/XytFramework";
 import XytResearchThesis from "./pages/xyt/XytResearchThesis";
 import XytTechnicalArchitecture from "./pages/xyt/XytTechnicalArchitecture";
 import UrduDictatorPage from "./pages/urdu-dictator/UrduDictatorPage";
+import SqlToolbeltPage from "./pages/sql-toolbelt/SqlToolbeltPage";
+import TinyAsrDotnetPage from "./pages/tinyasr-dotnet/TinyAsrDotnetPage";
 import RouteSEO from "./components/RouteSEO";
 
 import NotFound from "./pages/NotFound";
@@ -150,6 +152,30 @@ const App = () => (
           <Route path="/urdu-dictator/best-urdu-voice-typing-apps-pc" element={<UrduDictatorPage slug="best-urdu-voice-typing-apps-pc" />} />
           <Route path="/urdu-dictator/faq" element={<UrduDictatorPage slug="faq" />} />
           <Route path="/urdu-dictator/urdu-voice-typing-for-diaspora-and-students" element={<UrduDictatorPage slug="urdu-voice-typing-for-diaspora-and-students" />} />
+
+          <Route path="/sql-toolbelt" element={<SqlToolbeltPage slug="" />} />
+          <Route path="/sql-toolbelt/sql-script-deployment-windows" element={<SqlToolbeltPage slug="sql-script-deployment-windows" />} />
+          <Route path="/sql-toolbelt/generate-sql-scripts" element={<SqlToolbeltPage slug="generate-sql-scripts" />} />
+          <Route path="/sql-toolbelt/dacpac-bacpac-export" element={<SqlToolbeltPage slug="dacpac-bacpac-export" />} />
+          <Route path="/sql-toolbelt/faq" element={<SqlToolbeltPage slug="faq" />} />
+          <Route path="/tinyasr-dotnet" element={<TinyAsrDotnetPage slug="" />} />
+          <Route path="/tinyasr-dotnet/install" element={<TinyAsrDotnetPage slug="install" />} />
+          <Route path="/tinyasr-dotnet/quickstart" element={<TinyAsrDotnetPage slug="quickstart" />} />
+          <Route path="/tinyasr-dotnet/vs-telegram-tinyasr-net" element={<TinyAsrDotnetPage slug="vs-telegram-tinyasr-net" />} />
+          <Route path="/tinyasr-dotnet/faq" element={<TinyAsrDotnetPage slug="faq" />} />
+          <Route path="/tinyasr-dotnet/languages" element={<TinyAsrDotnetPage slug="languages" />} />
+          <Route path="/tinyasr-dotnet/languages/english" element={<TinyAsrDotnetPage slug="languages/english" />} />
+          <Route path="/tinyasr-dotnet/languages/british-english" element={<TinyAsrDotnetPage slug="languages/british-english" />} />
+          <Route path="/tinyasr-dotnet/languages/french" element={<TinyAsrDotnetPage slug="languages/french" />} />
+          <Route path="/tinyasr-dotnet/languages/arabic" element={<TinyAsrDotnetPage slug="languages/arabic" />} />
+          <Route path="/tinyasr-dotnet/languages/russian" element={<TinyAsrDotnetPage slug="languages/russian" />} />
+          <Route path="/tinyasr-dotnet/languages/spanish" element={<TinyAsrDotnetPage slug="languages/spanish" />} />
+          <Route path="/tinyasr-dotnet/languages/german" element={<TinyAsrDotnetPage slug="languages/german" />} />
+          <Route path="/tinyasr-dotnet/languages/italian" element={<TinyAsrDotnetPage slug="languages/italian" />} />
+          <Route path="/tinyasr-dotnet/languages/portuguese" element={<TinyAsrDotnetPage slug="languages/portuguese" />} />
+          <Route path="/tinyasr-dotnet/languages/chinese" element={<TinyAsrDotnetPage slug="languages/chinese" />} />
+          <Route path="/tinyasr-dotnet/languages/hindi" element={<TinyAsrDotnetPage slug="languages/hindi" />} />
+          <Route path="/tinyasr-dotnet/languages/urdu-and-regional-languages" element={<TinyAsrDotnetPage slug="languages/urdu-and-regional-languages" />} />
 
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />

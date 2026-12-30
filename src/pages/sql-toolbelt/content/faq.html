@@ -1,0 +1,124 @@
+<section class="page-hero text-white">
+  <div class="container">
+    <span class="eyebrow"><img src="/imptrax-emblem.png" alt="" width="24" height="24">ImpTrax SQL Toolbelt FAQ</span>
+    <h1>ImpTrax SQL Toolbelt: Frequently Asked Questions</h1>
+    <p class="lead">Answers about the free-use license, cloud account, Windows requirements, batch deployment safety, script generation, DACPAC/BACPAC export, storage and updates.</p>
+    <div class="hero-cta">
+      <a class="btn btn-lg btn-white" href="https://github.com/ImpTrax/SqlToolbelt-Releases/releases/latest/download/ImpTraxSqlToolbelt-x64.exe">Download free for Windows x64</a>
+      <a class="btn btn-lg btn-outline-light" href="/sql-toolbelt">Back to SQL Toolbelt</a>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="faq-h">
+  <div class="container">
+    <div class="wrap" style="max-width:860px">
+      <div class="sec-head">
+        <span class="kicker">Questions and answers</span>
+        <h2 id="faq-h">Everything on this page comes from the official release documentation</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>Is ImpTrax SQL Toolbelt free?</summary>
+          <div class="a"><p>Yes. ImpTrax SQL Toolbelt is free-to-use proprietary software for personal, professional, commercial, ordinary business and enterprise use. No software license, paid license, subscription, usage fee or support contract is required. The source code is closed. Optional corporate maintenance, technical support or other professional services can be contracted separately and are not required to use the application.</p></div>
+        </details>
+        <details>
+          <summary>Do I need a cloud account?</summary>
+          <div class="a"><p>No. The release README states that no cloud account is required. You need a 64-bit Windows PC and network access to the SQL Server instances you work with.</p></div>
+        </details>
+        <details>
+          <summary>Does the installer need administrator rights?</summary>
+          <div class="a"><p>No. The release README states that the installer does not need administrator rights. It adds a Start menu entry and a desktop shortcut named ImpTrax SQL Toolbelt. The window is designed for at least 1280 x 720 pixels.</p></div>
+        </details>
+        <details>
+          <summary>What tasks does SQL Toolbelt cover?</summary>
+          <div class="a"><p>Four workflows: save database connections; deploy batches of <code>.sql</code> files; generate object scripts for stored procedures, functions, tables, views, synonyms, triggers and indexes; and export DACPAC (schema only) or BACPAC (schema and data) packages.</p></div>
+        </details>
+        <details>
+          <summary>What happens if a script fails during a batch deploy?</summary>
+          <div class="a"><p>A failed script does not stop the batch. Later scripts can still run. Check the status icons and timestamps, fix the problem, then select only the files that need another run.</p></div>
+        </details>
+        <details>
+          <summary>What does Drop if Exists + Create do?</summary>
+          <div class="a"><p>It writes a script that drops the existing object before recreating it. Running this script for a table deletes its data, and dependencies can also prevent the drop. Use it only when you intend to replace the object.</p></div>
+        </details>
+        <details>
+          <summary>Can I import a BACPAC or publish a DACPAC?</summary>
+          <div class="a"><p>The release documentation describes export only: DACPAC (schema only) and BACPAC (schema and data). No import workflow is documented.</p></div>
+        </details>
+        <details>
+          <summary>Which SQL Server versions are supported?</summary>
+          <div class="a"><p>The release README does not publish a SQL Server version matrix yet. The app needs network access to the SQL Server instances you work with. Test your target instance before relying on the tool for production work.</p></div>
+        </details>
+        <details>
+          <summary>Where are my connections and settings stored?</summary>
+          <div class="a"><p>User data lives on your PC under <code>%LocalAppData%\ImpTrax\ImpTraxSqlToolbelt\</code>. The README states that connection profiles, including passwords, are stored in an encrypted local database under your user data folder. Settings include SQL file extensions, a delay between scripts from 0 to 3000 milliseconds, the default script output folder and the application theme.</p></div>
+        </details>
+        <details>
+          <summary>What does Reset app data remove?</summary>
+          <div class="a"><p>Reset app data permanently removes saved connections and passwords, the SQL file list, application settings, and the app's encryption key in Windows Credential Manager. Your SQL files, exported packages and SQL Server databases stay intact. The app restarts with default settings and you must add your connections again.</p></div>
+        </details>
+        <details>
+          <summary>Does SQL Toolbelt send my SQL or database contents to ImpTrax?</summary>
+          <div class="a"><p>The release README states that ImpTrax SQL Toolbelt does not send your SQL, connection strings or database contents to ImpTrax. The README also states that the app connects to GitHub for the update manifest and installer, and connects to your SQL Server instances when you test a connection, deploy files, generate scripts or export a database.</p></div>
+        </details>
+        <details>
+          <summary>How do updates work?</summary>
+          <div class="a"><p>The app checks for updates shortly after startup and every 30 minutes. You can check manually from <strong>About</strong>. When a newer release is available, the app downloads and verifies the installer automatically. Finish any running SQL work before installing the update. Saved connections, settings and the SQL file list are preserved.</p></div>
+        </details>
+        <details>
+          <summary>What if Mandatory encryption fails on a local server?</summary>
+          <div class="a"><p>Local development servers often use a self-signed certificate or a certificate whose name does not match the host, so Mandatory encryption can fail. Trust server certificate keeps encryption with Mandatory but skips certificate validation; use it only if you trust the server and understand the risk. Optional allows unencrypted traffic when the server does not require encryption; use it only for isolated local testing with non-sensitive data.</p></div>
+        </details>
+        <details>
+          <summary>Where can I check the software license?</summary>
+          <div class="a"><p>Open <strong>About</strong> from the version line at the bottom of the app sidebar to see updates and the full software license included with the application.</p></div>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" aria-labelledby="related-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Guides</span>
+        <h2 id="related-h">Learn the workflows</h2>
+      </div>
+      <div class="grid g3 related">
+        <a class="card" href="/sql-toolbelt/sql-script-deployment-windows"><h3>Deploy SQL scripts in a batch</h3><p>Add files, check order, deploy and track statuses.</p><span class="more">Read the guide</span></a>
+        <a class="card" href="/sql-toolbelt/generate-sql-scripts"><h3>Generate SQL scripts</h3><p>Script procedures, functions, tables, views, synonyms, triggers and indexes.</p><span class="more">Read the guide</span></a>
+        <a class="card" href="/sql-toolbelt/dacpac-bacpac-export"><h3>Export DACPAC and BACPAC</h3><p>Schema-only or schema-and-data packages from a saved connection.</p><span class="more">Read the guide</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="company-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="card" style="padding:32px">
+        <span class="kicker" style="color:var(--st-primary)">Built in New York</span>
+        <h2 id="company-h">An American software company with inclusive language tools</h2>
+        <p style="color:var(--st-muted-foreground);font-size:1.05rem">ImpTrax is a New York-based American software company. Alongside SQL Toolbelt, ImpTrax builds free developer and speech tools including ImpTrax TinyASR .NET, with 38 language packs covering English, French, Italian, Russian, Arabic, Spanish, German, Chinese, Hindi, Urdu and regional languages.</p>
+        <p><a href="/tinyasr-dotnet/languages">Explore ImpTrax TinyASR .NET language packs</a> &middot; <a href="/tinyasr-dotnet/languages/french">French</a> &middot; <a href="/tinyasr-dotnet/languages/italian">Italian</a> &middot; <a href="/tinyasr-dotnet/languages/russian">Russian</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="cta-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="cta-h">Download ImpTrax SQL Toolbelt</h2>
+        <p>Free for everyone, including commercial and enterprise use. Windows x64 installer, version 0.1.3.0.</p>
+        <div class="hero-cta">
+          <a class="btn btn-lg btn-white" href="https://github.com/ImpTrax/SqlToolbelt-Releases/releases/latest/download/ImpTraxSqlToolbelt-x64.exe">Download for Windows x64</a>
+          <a class="btn btn-lg btn-outline-light" href="https://github.com/ImpTrax/SqlToolbelt-Releases" rel="noopener">View on GitHub</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
