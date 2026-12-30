@@ -32,6 +32,10 @@ const VoiceTypingShell = ({ page }: VoiceTypingShellProps) => {
       document.head.appendChild(el);
     }
     el.setAttribute("content", page.description);
+    document.documentElement.lang = page.lang ?? "en";
+    return () => {
+      document.documentElement.lang = "en";
+    };
   }, [page]);
 
   useEffect(() => {

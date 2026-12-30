@@ -256,6 +256,318 @@ const ROUTE_SEO: Record<string, RouteSEOEntry> = {
     ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
     ogImageAlt: "ImpTrax Voice Typing for Windows: voice typing with 38 language packs",
   },
+  "/voice-typing/languages": {
+    title: "Voice Typing Language Packs for Windows | ImpTrax Voice Typing",
+    description:
+      "38 downloadable ImpTrax Voice Typing language packs: English (American and British), French, Italian, Russian, Urdu, and languages worldwide. Each pack has its own page in its own language.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing language packs for Windows",
+  },
+  "/voice-typing/languages/hi-mr-ur": {
+    title: "اردو Voice Typing for Windows (Urdu) | ImpTrax Voice Typing",
+    description:
+      "Voice typing in Urdu with ImpTrax Voice Typing for Windows. Pack includes Hindi, Marathi, Urdu. Download the app, download the pack once, and dictate offline by design after setup.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing for Windows: Urdu voice typing",
+  },
+  "/voice-typing/languages/en-ru-uk": {
+    title: "Русский Voice Typing for Windows (Russian) | ImpTrax Voice Typing",
+    description:
+      "Voice typing in Russian with ImpTrax Voice Typing for Windows. Pack includes English, Russian, Ukrainian. Download the app, download the pack once, and dictate offline by design after setup.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing for Windows: Russian voice typing",
+  },
+  "/voice-typing/languages/am": {
+    title: "አማርኛ Voice Typing for Windows (Amharic) | ImpTrax Voice Typing",
+    description:
+      "Voice typing in Amharic with ImpTrax Voice Typing for Windows. Pack includes Amharic. Download the app, download the pack once, and dictate offline by design after setup.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing for Windows: Amharic voice typing",
+  },
+  "/voice-typing/languages/ar": {
+    title: "العربية Voice Typing for Windows (Arabic) | ImpTrax Voice Typing",
+    description:
+      "Voice typing in Arabic with ImpTrax Voice Typing for Windows. Pack includes Arabic. Download the app, download the pack once, and dictate offline by design after setup.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing for Windows: Arabic voice typing",
+  },
+  "/voice-typing/languages/bn": {
+    title: "বাংলা Voice Typing for Windows (Bangla) | ImpTrax Voice Typing",
+    description:
+      "Voice typing in Bangla with ImpTrax Voice Typing for Windows. Pack includes Bangla. Download the app, download the pack once, and dictate offline by design after setup.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing for Windows: Bangla voice typing",
+  },
+  "/voice-typing/languages/be": {
+    title: "Беларуская Voice Typing for Windows (Belarusian) | ImpTrax Voice Typing",
+    description:
+      "Voice typing in Belarusian with ImpTrax Voice Typing for Windows. Pack includes Belarusian. Download the app, download the pack once, and dictate offline by design after setup.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing for Windows: Belarusian voice typing",
+  },
+  "/voice-typing/languages/bg-sr-hr-bs-sl-mk": {
+    title: "Български Voice Typing for Windows (Bulgarian) | ImpTrax Voice Typing",
+    description:
+      "Voice typing in Bulgarian with ImpTrax Voice Typing for Windows. Pack includes Bulgarian, Serbian, Croatian, Bosnian, Slovenian, Macedonian. Download the app, download the pack once, and dictate offline by design after setup.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing for Windows: Bulgarian voice typing",
+  },
+  "/voice-typing/languages/my": {
+    title: "မြန်မာ Voice Typing for Windows (Burmese) | ImpTrax Voice Typing",
+    description:
+      "Voice typing in Burmese with ImpTrax Voice Typing for Windows. Pack includes Burmese. Download the app, download the pack once, and dictate offline by design after setup.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing for Windows: Burmese voice typing",
+  },
+  "/voice-typing/languages/yue": {
+    title: "廣東話 Voice Typing for Windows (Cantonese) | ImpTrax Voice Typing",
+    description:
+      "Voice typing in Cantonese with ImpTrax Voice Typing for Windows. Pack includes Cantonese. Download the app, download the pack once, and dictate offline by design after setup.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing for Windows: Cantonese voice typing",
+  },
+  "/voice-typing/languages/zh": {
+    title: "中文 Voice Typing for Windows (Chinese) | ImpTrax Voice Typing",
+    description:
+      "Voice typing in Chinese with ImpTrax Voice Typing for Windows. Pack includes Chinese. Download the app, download the pack once, and dictate offline by design after setup.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing for Windows: Chinese voice typing",
+  },
+  "/voice-typing/languages/nl-sv-no-da-is-af": {
+    title: "Nederlands Voice Typing for Windows (Dutch) | ImpTrax Voice Typing",
+    description:
+      "Voice typing in Dutch with ImpTrax Voice Typing for Windows. Pack includes Dutch, Swedish, Norwegian, Danish, Icelandic, Afrikaans. Download the app, download the pack once, and dictate offline by design after setup.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing for Windows: Dutch voice typing",
+  },
+  "/voice-typing/languages/en-km": {
+    title: "ខ្មែរ Voice Typing for Windows (Khmer) | ImpTrax Voice Typing",
+    description:
+      "Voice typing in Khmer with ImpTrax Voice Typing for Windows. Pack includes English, Khmer. Download the app, download the pack once, and dictate offline by design after setup.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing for Windows: Khmer voice typing",
+  },
+  "/voice-typing/languages/en-fa": {
+    title: "فارسی Voice Typing for Windows (Persian) | ImpTrax Voice Typing",
+    description:
+      "Voice typing in Persian with ImpTrax Voice Typing for Windows. Pack includes English, Persian. Download the app, download the pack once, and dictate offline by design after setup.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing for Windows: Persian voice typing",
+  },
+  "/voice-typing/languages/en-es-it-pt": {
+    title: "Español Voice Typing for Windows (Spanish) | ImpTrax Voice Typing",
+    description:
+      "Voice typing in Spanish with ImpTrax Voice Typing for Windows. Pack includes English, Spanish, Italian, Portuguese. Download the app, download the pack once, and dictate offline by design after setup.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing for Windows: Spanish voice typing",
+  },
+  "/voice-typing/languages/en-uz": {
+    title: "Oʻzbek Voice Typing for Windows (Uzbek) | ImpTrax Voice Typing",
+    description:
+      "Voice typing in Uzbek with ImpTrax Voice Typing for Windows. Pack includes English, Uzbek. Download the app, download the pack once, and dictate offline by design after setup.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing for Windows: Uzbek voice typing",
+  },
+  "/voice-typing/languages/fr-de": {
+    title: "Français Voice Typing for Windows (French) | ImpTrax Voice Typing",
+    description:
+      "Voice typing in French with ImpTrax Voice Typing for Windows. Pack includes French, German. Download the app, download the pack once, and dictate offline by design after setup.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing for Windows: French voice typing",
+  },
+  "/voice-typing/languages/ka-hy": {
+    title: "ქართული Voice Typing for Windows (Georgian) | ImpTrax Voice Typing",
+    description:
+      "Voice typing in Georgian with ImpTrax Voice Typing for Windows. Pack includes Georgian, Armenian. Download the app, download the pack once, and dictate offline by design after setup.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing for Windows: Georgian voice typing",
+  },
+  "/voice-typing/languages/el": {
+    title: "Ελληνικά Voice Typing for Windows (Greek) | ImpTrax Voice Typing",
+    description:
+      "Voice typing in Greek with ImpTrax Voice Typing for Windows. Pack includes Greek. Download the app, download the pack once, and dictate offline by design after setup.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing for Windows: Greek voice typing",
+  },
+  "/voice-typing/languages/gu-bn-pa-si-or-as": {
+    title: "ગુજરાતી Voice Typing for Windows (Gujarati) | ImpTrax Voice Typing",
+    description:
+      "Voice typing in Gujarati with ImpTrax Voice Typing for Windows. Pack includes Gujarati, Bangla, Punjabi, Sinhala, Odia, Assamese. Download the app, download the pack once, and dictate offline by design after setup.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing for Windows: Gujarati voice typing",
+  },
+  "/voice-typing/languages/he": {
+    title: "עברית Voice Typing for Windows (Hebrew) | ImpTrax Voice Typing",
+    description:
+      "Voice typing in Hebrew with ImpTrax Voice Typing for Windows. Pack includes Hebrew. Download the app, download the pack once, and dictate offline by design after setup.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing for Windows: Hebrew voice typing",
+  },
+  "/voice-typing/languages/hu-fi-et": {
+    title: "Magyar Voice Typing for Windows (Hungarian) | ImpTrax Voice Typing",
+    description:
+      "Voice typing in Hungarian with ImpTrax Voice Typing for Windows. Pack includes Hungarian, Finnish, Estonian. Download the app, download the pack once, and dictate offline by design after setup.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing for Windows: Hungarian voice typing",
+  },
+  "/voice-typing/languages/id-ms": {
+    title: "Bahasa Indonesia Voice Typing for Windows (Indonesian) | ImpTrax Voice Typing",
+    description:
+      "Voice typing in Indonesian with ImpTrax Voice Typing for Windows. Pack includes Indonesian, Malay. Download the app, download the pack once, and dictate offline by design after setup.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing for Windows: Indonesian voice typing",
+  },
+  "/voice-typing/languages/ja": {
+    title: "日本語 Voice Typing for Windows (Japanese) | ImpTrax Voice Typing",
+    description:
+      "Voice typing in Japanese with ImpTrax Voice Typing for Windows. Pack includes Japanese. Download the app, download the pack once, and dictate offline by design after setup.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing for Windows: Japanese voice typing",
+  },
+  "/voice-typing/languages/kk-ky": {
+    title: "Қазақша Voice Typing for Windows (Kazakh) | ImpTrax Voice Typing",
+    description:
+      "Voice typing in Kazakh with ImpTrax Voice Typing for Windows. Pack includes Kazakh, Kyrgyz. Download the app, download the pack once, and dictate offline by design after setup.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing for Windows: Kazakh voice typing",
+  },
+  "/voice-typing/languages/ko": {
+    title: "한국어 Voice Typing for Windows (Korean) | ImpTrax Voice Typing",
+    description:
+      "Voice typing in Korean with ImpTrax Voice Typing for Windows. Pack includes Korean. Download the app, download the pack once, and dictate offline by design after setup.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing for Windows: Korean voice typing",
+  },
+  "/voice-typing/languages/ku": {
+    title: "Kurdî Voice Typing for Windows (Kurdish) | ImpTrax Voice Typing",
+    description:
+      "Voice typing in Kurdish with ImpTrax Voice Typing for Windows. Pack includes Kurdish. Download the app, download the pack once, and dictate offline by design after setup.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing for Windows: Kurdish voice typing",
+  },
+  "/voice-typing/languages/lt-lv": {
+    title: "Lietuvių Voice Typing for Windows (Lithuanian) | ImpTrax Voice Typing",
+    description:
+      "Voice typing in Lithuanian with ImpTrax Voice Typing for Windows. Pack includes Lithuanian, Latvian. Download the app, download the pack once, and dictate offline by design after setup.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing for Windows: Lithuanian voice typing",
+  },
+  "/voice-typing/languages/mn": {
+    title: "Монгол Voice Typing for Windows (Mongolian) | ImpTrax Voice Typing",
+    description:
+      "Voice typing in Mongolian with ImpTrax Voice Typing for Windows. Pack includes Mongolian. Download the app, download the pack once, and dictate offline by design after setup.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing for Windows: Mongolian voice typing",
+  },
+  "/voice-typing/languages/fa": {
+    title: "فارسی Voice Typing for Windows (Persian) | ImpTrax Voice Typing",
+    description:
+      "Voice typing in Persian with ImpTrax Voice Typing for Windows. Pack includes Persian. Download the app, download the pack once, and dictate offline by design after setup.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing for Windows: Persian voice typing",
+  },
+  "/voice-typing/languages/pl-cs-sk": {
+    title: "Polski Voice Typing for Windows (Polish) | ImpTrax Voice Typing",
+    description:
+      "Voice typing in Polish with ImpTrax Voice Typing for Windows. Pack includes Polish, Czech, Slovak. Download the app, download the pack once, and dictate offline by design after setup.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing for Windows: Polish voice typing",
+  },
+  "/voice-typing/languages/ro-sq": {
+    title: "Română Voice Typing for Windows (Romanian) | ImpTrax Voice Typing",
+    description:
+      "Voice typing in Romanian with ImpTrax Voice Typing for Windows. Pack includes Romanian, Albanian. Download the app, download the pack once, and dictate offline by design after setup.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing for Windows: Romanian voice typing",
+  },
+  "/voice-typing/languages/tg": {
+    title: "Тоҷикӣ Voice Typing for Windows (Tajik) | ImpTrax Voice Typing",
+    description:
+      "Voice typing in Tajik with ImpTrax Voice Typing for Windows. Pack includes Tajik. Download the app, download the pack once, and dictate offline by design after setup.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing for Windows: Tajik voice typing",
+  },
+  "/voice-typing/languages/ta-te-kn-ml": {
+    title: "தமிழ் Voice Typing for Windows (Tamil) | ImpTrax Voice Typing",
+    description:
+      "Voice typing in Tamil with ImpTrax Voice Typing for Windows. Pack includes Tamil, Telugu, Kannada, Malayalam. Download the app, download the pack once, and dictate offline by design after setup.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing for Windows: Tamil voice typing",
+  },
+  "/voice-typing/languages/tt-ba": {
+    title: "Татарча Voice Typing for Windows (Tatar) | ImpTrax Voice Typing",
+    description:
+      "Voice typing in Tatar with ImpTrax Voice Typing for Windows. Pack includes Tatar, Bashkir. Download the app, download the pack once, and dictate offline by design after setup.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing for Windows: Tatar voice typing",
+  },
+  "/voice-typing/languages/th-lo": {
+    title: "ไทย Voice Typing for Windows (Thai) | ImpTrax Voice Typing",
+    description:
+      "Voice typing in Thai with ImpTrax Voice Typing for Windows. Pack includes Thai, Lao. Download the app, download the pack once, and dictate offline by design after setup.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing for Windows: Thai voice typing",
+  },
+  "/voice-typing/languages/tr-az": {
+    title: "Türkçe Voice Typing for Windows (Turkish) | ImpTrax Voice Typing",
+    description:
+      "Voice typing in Turkish with ImpTrax Voice Typing for Windows. Pack includes Turkish, Azerbaijani. Download the app, download the pack once, and dictate offline by design after setup.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing for Windows: Turkish voice typing",
+  },
+  "/voice-typing/languages/tk": {
+    title: "Türkmençe Voice Typing for Windows (Turkmen) | ImpTrax Voice Typing",
+    description:
+      "Voice typing in Turkmen with ImpTrax Voice Typing for Windows. Pack includes Turkmen. Download the app, download the pack once, and dictate offline by design after setup.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing for Windows: Turkmen voice typing",
+  },
+  "/voice-typing/languages/vi": {
+    title: "Tiếng Việt Voice Typing for Windows (Vietnamese) | ImpTrax Voice Typing",
+    description:
+      "Voice typing in Vietnamese with ImpTrax Voice Typing for Windows. Pack includes Vietnamese. Download the app, download the pack once, and dictate offline by design after setup.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing for Windows: Vietnamese voice typing",
+  },
   "/urdu-dictator": {
     title: "Urdu Voice Typing for Windows - Free Urdu Speech to Text | ImpTrax",
     description:

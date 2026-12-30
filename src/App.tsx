@@ -2,7 +2,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Routes, Route, Navigate, useLocation } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Navigate, useLocation, useParams } from "react-router-dom";
 import { AuthProvider } from "./contexts/AuthContext";
 import Index from "./pages/Index";
 import AIDevelopmentServices from "./pages/AIDevelopmentServices";
@@ -69,6 +69,11 @@ import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
 
+const VoiceTypingPackRoute = () => {
+  const { packSlug } = useParams<{ packSlug: string }>();
+  return <VoiceTypingPage slug={packSlug ?? ""} />;
+};
+
 const XytHtmlRedirect = ({ to }: { to: string }) => {
   const { hash } = useLocation();
   return <Navigate to={`${to}${hash}`} replace />;
@@ -134,6 +139,8 @@ const App = () => (
           <Route path="/dashboard" element={<Dashboard />} />
           <Route path="/insight" element={<Insight />} />
           <Route path="/voice-typing" element={<VoiceTypingPage slug="" />} />
+          <Route path="/voice-typing/languages" element={<VoiceTypingPage slug="languages" />} />
+          <Route path="/voice-typing/languages/:packSlug" element={<VoiceTypingPackRoute />} />
           <Route path="/intelligence-hub" element={<IntelligenceHub />} />
           <Route path="/intelligence-hub/xyt-framework" element={<XytFramework />} />
           <Route path="/intelligence-hub/xyt-research-thesis" element={<XytResearchThesis />} />

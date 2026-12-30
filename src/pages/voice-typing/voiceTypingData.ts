@@ -7,6 +7,7 @@ export interface VoiceTypingPageData {
   crumbLabel: string;
   html: string;
   jsonLd: object;
+  lang?: string;
 }
 
 const SITE_URL = "https://www.imptrax.com";
