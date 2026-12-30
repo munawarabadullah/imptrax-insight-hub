@@ -163,6 +163,7 @@ const App = () => (
           <Route path="/tinyasr-dotnet/quickstart" element={<TinyAsrDotnetPage slug="quickstart" />} />
           <Route path="/tinyasr-dotnet/vs-telegram-tinyasr-net" element={<TinyAsrDotnetPage slug="vs-telegram-tinyasr-net" />} />
           <Route path="/tinyasr-dotnet/faq" element={<TinyAsrDotnetPage slug="faq" />} />
+          <Route path="/tinyasr-dotnet/architecture" element={<TinyAsrDotnetPage slug="architecture" />} />
           <Route path="/tinyasr-dotnet/languages" element={<TinyAsrDotnetPage slug="languages" />} />
           <Route path="/tinyasr-dotnet/languages/english" element={<TinyAsrDotnetPage slug="languages/english" />} />
           <Route path="/tinyasr-dotnet/languages/british-english" element={<TinyAsrDotnetPage slug="languages/british-english" />} />

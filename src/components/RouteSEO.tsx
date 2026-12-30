@@ -488,6 +488,14 @@ const ROUTE_SEO: Record<string, RouteSEOEntry> = {
     ogImage: "https://www.imptrax.com/tinyasr-dotnet/assets/og-tinyasr-dotnet.png",
     ogImageAlt: "ImpTrax TinyASR .NET: local multilingual speech recognition for .NET",
   },
+  "/tinyasr-dotnet/architecture": {
+    title: "Open-Source Architecture of ImpTrax TinyASR .NET | Binding, ABI and Attribution",
+    description:
+      "How ImpTrax TinyASR .NET is built: Apache-2.0 .NET binding, pinned upstream tinyasr engine by dkaraush, native ABI 1 and engine version 10 checks, thread-safe factory and third-party model attribution.",
+    ogType: "article",
+    ogImage: "https://www.imptrax.com/tinyasr-dotnet/assets/og-tinyasr-dotnet.png",
+    ogImageAlt: "ImpTrax TinyASR .NET: local multilingual speech recognition for .NET",
+  },
 };
 
 const DEFAULT_OG_IMAGE = "https://www.imptrax.com/imptrax-emblem.png";

@@ -1,0 +1,213 @@
+<section class="hero text-white">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow"><img src="/imptrax-emblem.png" alt="" width="24" height="24">ImpTrax TinyASR .NET architecture</span>
+        <h1>Open-Source Architecture of ImpTrax TinyASR .NET</h1>
+        <p class="lead">A transparent Apache-2.0 .NET binding and packaging layer around the upstream tinyASR engine. See exactly what ImpTrax builds, which upstream components it uses, how native version checks work, and who owns the engine and models.</p>
+        <div class="hero-cta">
+          <a class="btn btn-lg btn-white" href="https://github.com/ImpTrax/TinyAsrDotNet" rel="noopener">View source on GitHub</a>
+          <a class="btn btn-lg btn-outline-light" href="/tinyasr-dotnet/install">Install packages</a>
+        </div>
+        <ul class="hero-meta">
+          <li>Apache License 2.0</li>
+          <li>Source repository public</li>
+          <li>Pinned upstream engine c2e03f2</li>
+          <li>ABI 1 / engine version 10</li>
+        </ul>
+      </div>
+      <div>
+        <div class="code-card">
+          <h3>What the repository contains</h3>
+          <p>Binding, build shim, runtime packaging, sample and tests.</p>
+<pre><code>src/        C# managed API
+runtime/    native NuGet package
+native/     build.ps1 + upstream.sha
+upstream/   dkaraush/tinyasr submodule
+samples/    console sample
+tests/      unit + integration tests</code></pre>
+          <div class="code-meta"><span>License: Apache-2.0</span><span>github.com/ImpTrax/TinyAsrDotNet</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="layout-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Repository layout</span>
+        <h2 id="layout-h">What ImpTrax actually provides</h2>
+        <p>ImpTrax publishes the .NET binding, the native build shim, the runtime package, the sample and the tests. The recognition engine source and the model weights come from their separate upstream owners.</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">Area</th><th scope="col">What it is</th><th scope="col">Owner / source</th></tr></thead>
+          <tbody>
+            <tr><td><code>src/</code></td><td>C# managed API: <code>TinyAsrFactory</code>, builders, processors, streaming sessions, <code>LanguageDetector</code>, <code>ModelCatalog</code>, <code>ModelDownloader</code>, <code>WavReader</code> and native interop.</td><td>ImpTrax binding, Apache License 2.0</td></tr>
+            <tr><td><code>runtime/</code></td><td>NuGet packaging project that places the built native libraries under <code>runtimes/&lt;rid&gt;/native/</code>.</td><td>ImpTrax packaging, Apache License 2.0</td></tr>
+            <tr><td><code>native/</code></td><td><code>build.ps1</code> plus <code>upstream.sha</code>. This is the ImpTrax build shim: it verifies the pinned upstream checkout, copies its Rust source to a temporary work folder, changes the crate type and adds two C exports.</td><td>ImpTrax build shim, Apache License 2.0</td></tr>
+            <tr><td><code>upstream/</code></td><td>Git submodule pointing at <code>https://github.com/dkaraush/tinyasr.git</code>, pinned to commit <code>c2e03f26442ab2e4b9e14c3919a85eede2f86d84</code>.</td><td>tinyasr by dkaraush, Apache License 2.0</td></tr>
+            <tr><td><code>samples/</code></td><td>Console sample showing file transcription and <code>--stream</code> mode.</td><td>ImpTrax binding, Apache License 2.0</td></tr>
+            <tr><td><code>tests/</code></td><td>Unit tests (WAV parsing, validation, catalog, cache, Unicode, options) and integration tests (English, Urdu, streaming, TinyLid, concurrency, cancellation).</td><td>ImpTrax binding, Apache License 2.0</td></tr>
+            <tr><td>Model packs</td><td>Separate downloads from the Hugging Face model collection; not stored in the NuGet packages or the source repository.</td><td>Distributed by Telegram Messenger, third-party models</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="note" style="margin-top:24px"><strong>Ownership clarity:</strong> the source repository and both NuGet packages are Apache License 2.0. The Rust recognition engine is upstream <code>tinyasr</code> by dkaraush; the model weights are third-party files distributed by Telegram Messenger. ImpTrax does not own, train or claim ownership of the engine or the models — ImpTrax provides the .NET binding and packaging layer. See the full attribution at the bottom of this page.</div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" aria-labelledby="abi-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="kicker" style="color:var(--ta-primary)">Validated from source</span>
+          <h2 id="abi-h">Version and ABI safety</h2>
+          <p style="color:var(--ta-muted-foreground);font-size:1.05rem">The build refuses to run against an unexpected upstream checkout, and the C# loader refuses to bind against an unexpected native ABI or engine version.</p>
+          <ul class="checklist">
+            <li><strong>Pinned upstream:</strong> <code>native/build.ps1</code> reads <code>native/upstream.sha</code> and stops unless the <code>upstream</code> submodule is clean at commit <code>c2e03f26442ab2e4b9e14c3919a85eede2f86d84</code>.</li>
+            <li><strong>What the shim changes:</strong> it copies the pinned Rust source into a temporary <code>native/obj/&lt;RID&gt;</code> folder, switches <code>crate-type</code> from <code>["rlib", "staticlib"]</code> to <code>["cdylib"]</code>, and appends two exports: <code>tasrnet_abi_version()</code> returning <code>1</code> and <code>tasrnet_upstream_commit()</code> returning the pinned commit string. It then runs <code>cargo build --release --features c-api</code> on a matching native runner.</li>
+            <li><strong>Load-time check:</strong> <code>src/Native.cs</code> sets <code>ExpectedAbi = 1</code> and <code>ExpectedVersion = 10</code>. On load it reads <code>tasrnet_abi_version</code> and the upstream <code>tinyasr_version</code> export; a mismatch throws <code>TinyAsrException</code> before use.</li>
+            <li><strong>Runtime selection:</strong> the resolver picks the packaged native library by operating system and architecture (<code>win</code>, <code>linux</code>, <code>osx</code> × x64, arm64). The C# <code>TinyAsrVersion</code> helper exposes <code>Abi</code>, <code>Engine</code> and <code>UpstreamCommit</code>.</li>
+          </ul>
+          <p style="color:var(--ta-muted-foreground);font-size:14px">Note: the export names are <code>tasrnet_abi_version</code> and <code>tasrnet_upstream_commit</code>; <code>TinyAsrVersion</code> is the C# class that reads the version information.</p>
+        </div>
+        <div class="split-media">
+          <figure class="code-figure">
+            <div class="code-caption">native/build.ps1 &middot; added exports (summary)</div>
+<pre><code>#[unsafe(no_mangle)]
+pub extern "C" fn tasrnet_abi_version() -> u32 { 1 }
+
+#[unsafe(no_mangle)]
+pub extern "C" fn tasrnet_upstream_commit()
+    -> *const core::ffi::c_char { /* pinned hash */ }</code></pre>
+            <figcaption>Added to a temporary copy of the pinned upstream Rust source; the original submodule stays clean.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="threads-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Validated from source</span>
+        <h2 id="threads-h">Memory, threading and download safety</h2>
+      </div>
+      <div class="grid g2">
+        <div class="card">
+          <h3>Read-only shared model</h3>
+          <p><code>TinyAsrFactory</code> owns a lock-protected dictionary of native model handles keyed by thread count. One factory can create many processors and streaming sessions; separate processors and sessions can run their own calls concurrently against the shared read-only model. Disposing the factory drains the handles; existing processors keep their model lease alive until disposed.</p>
+        </div>
+        <div class="card">
+          <h3>Each processor and session serializes its own calls</h3>
+          <p><code>TinyAsrProcessor</code> and <code>StreamingSession</code> each guard their native operations with a <code>SemaphoreSlim(1, 1)</code> gate (and the session additionally guards its handle with a lock). Concurrent calls on the same processor or session queue safely; concurrent use across different processors and sessions is supported.</p>
+        </div>
+        <div class="card">
+          <h3>Managed string copies</h3>
+          <p>Native UTF-8 strings returned by the engine are copied into managed memory through <code>Marshal.PtrToStringUTF8</code> (<code>Native.Text</code>) and <code>Encoding.UTF8.GetString</code> before any subsequent call on the same object, so managed results do not point at transient native buffers.</p>
+        </div>
+        <div class="card">
+          <h3>Verified downloads and atomic cache writes</h3>
+          <p><code>ModelDownloader</code> streams the file to a unique temporary path while hashing with SHA-256, rejects a size or hash mismatch, and only then moves the file into place (<code>File.Move(temporary, path, overwrite: true)</code>). Gzip expansion uses a separate content-addressed cache file and atomic move as well.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" aria-labelledby="build-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="kicker" style="color:var(--ta-primary)">Build it yourself</span>
+          <h2 id="build-h">Build and test from source</h2>
+          <p style="color:var(--ta-muted-foreground);font-size:1.05rem">The repository documents the full build and pack flow. For Rust builds you need .NET 8 and .NET 10 SDKs, PowerShell 7 and a stable Rust toolchain with the platform linker (MSVC on Windows). Run from the repository root.</p>
+          <ul class="checklist">
+            <li>Initialise the pinned upstream submodule and build the native library for your RID.</li>
+            <li>Run the test projects, then pack the managed and runtime NuGet packages.</li>
+            <li>CI uploads build artifacts only; packages are published through the release process.</li>
+          </ul>
+        </div>
+        <div class="split-media">
+          <figure class="code-figure">
+            <div class="code-caption">From the repository README</div>
+<pre><code>git submodule update --init
+pwsh ./native/build.ps1
+dotnet test tests
+dotnet pack src -c Release -o artifacts/packages
+dotnet pack runtime -c Release -o artifacts/packages</code></pre>
+            <figcaption>These are the documented source-build steps; the NuGet packages are the easiest way to consume the binding.</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="note" style="margin-top:24px"><strong>Testing scope:</strong> the repository includes unit tests and integration tests. The integration tests exercise sample languages such as English and Urdu when model fixtures are supplied; they are not a benchmark of every one of the 38 language packs. Test with your own recordings and target platform before shipping. See <a href="/tinyasr-dotnet/languages">all 38 language packs</a>.</div>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="sources-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Sources checked</span>
+        <h2 id="sources-h">Repository files validated on December 30, 2026</h2>
+      </div>
+      <ul class="sources" style="max-width:900px;margin:0 auto">
+        <li><a href="https://github.com/ImpTrax/TinyAsrDotNet/blob/main/src/Native.cs" rel="noopener">src/Native.cs</a> — native resolver, expected ABI 1 / engine version 10, UTF-8 string copy.</li>
+        <li><a href="https://github.com/ImpTrax/TinyAsrDotNet/blob/main/native/build.ps1" rel="noopener">native/build.ps1</a> — pinned submodule check, temporary build copy, crate type change, two added C exports.</li>
+        <li><a href="https://github.com/ImpTrax/TinyAsrDotNet/blob/main/native/upstream.sha" rel="noopener">native/upstream.sha</a> — pinned commit <code>c2e03f26442ab2e4b9e14c3919a85eede2f86d84</code>.</li>
+        <li><a href="https://github.com/ImpTrax/TinyAsrDotNet/blob/main/src/Factory.cs" rel="noopener">src/Factory.cs</a> and <a href="https://github.com/ImpTrax/TinyAsrDotNet/blob/main/src/Processor.cs" rel="noopener">src/Processor.cs</a> — factory sharing, per-processor/session gates.</li>
+        <li><a href="https://github.com/ImpTrax/TinyAsrDotNet/blob/main/src/Models.cs" rel="noopener">src/Models.cs</a> — SHA-256 verification, temporary file, atomic move.</li>
+        <li><a href="https://github.com/ImpTrax/TinyAsrDotNet/tree/main/samples" rel="noopener">samples/</a> and <a href="https://github.com/ImpTrax/TinyAsrDotNet/tree/main/tests" rel="noopener">tests/</a></li>
+        <li><a href="https://github.com/ImpTrax/TinyAsrDotNet/blob/main/NOTICE" rel="noopener">NOTICE</a> and <a href="https://github.com/ImpTrax/TinyAsrDotNet/blob/main/LICENSE" rel="noopener">LICENSE</a> — Apache License 2.0 and upstream attribution.</li>
+        <li><a href="https://github.com/dkaraush/tinyasr/tree/c2e03f26442ab2e4b9e14c3919a85eede2f86d84" rel="noopener">dkaraush/tinyasr at pinned commit</a> — upstream engine source.</li>
+        <li><a href="https://huggingface.co/TelegramMessenger/TinyASR" rel="noopener">TelegramMessenger/TinyASR</a> — third-party model collection.</li>
+      </ul>
+      <div class="grid g3 related" style="margin-top:32px">
+        <a class="card" href="/tinyasr-dotnet"><h3>TinyASR .NET overview</h3><p>Packages, features, 38 language packs and quick C# sample.</p><span class="more">Back to overview</span></a>
+        <a class="card" href="/tinyasr-dotnet/languages"><h3>All 38 language packs</h3><p>Every pack, language and script code, compressed size and language guide.</p><span class="more">Open the languages hub</span></a>
+        <a class="card" href="/tinyasr-dotnet/faq"><h3>TinyASR .NET FAQ</h3><p>Ownership, licensing, platforms, models and troubleshooting.</p><span class="more">Read the FAQ</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" aria-labelledby="cta-h">
+  <div class="container">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="cta-h">Review the source and install TinyASR .NET</h2>
+        <p>Apache License 2.0 binding by ImpTrax. Upstream engine by dkaraush; models distributed by Telegram Messenger.</p>
+        <div class="hero-cta">
+          <a class="btn btn-lg btn-white" href="https://github.com/ImpTrax/TinyAsrDotNet" rel="noopener">View on GitHub</a>
+          <a class="btn btn-lg btn-outline-light" href="https://www.nuget.org/packages/ImpTrax.TinyAsr.Net/" rel="noopener">View on NuGet</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="ta-disclaimer-section" aria-label="Model and engine attribution">
+  <div class="container">
+    <div class="wrap">
+      <div class="ta-disclaimer">
+        <h2 class="ta-disclaimer-title"><span class="ta-disclaimer-star" aria-hidden="true">*</span> Model and engine attribution and disclaimer</h2>
+        <p><strong>ImpTrax TinyASR .NET is an independent .NET binding and packaging layer by ImpTrax Corporation, New York.</strong> ImpTrax does not own, train, or claim ownership of the tinyASR recognition engine or the TinyASR model weights.</p>
+        <ul>
+          <li><strong>Engine:</strong> tinyasr by dkaraush (<a href="https://github.com/dkaraush/tinyasr" rel="noopener">github.com/dkaraush/tinyasr</a>), licensed under Apache License 2.0. The recognition code is upstream code.</li>
+          <li><strong>Models:</strong> distributed by Telegram Messenger in the <a href="https://huggingface.co/TelegramMessenger/TinyASR" rel="noopener">TelegramMessenger/TinyASR</a> collection on Hugging Face; the model card lists Apache License 2.0. Model packs are third-party downloads.</li>
+          <li><strong>Upstream credit:</strong> trained primarily on YODAS v3 (ESPnet, CC BY 3.0); voice activity detection uses Silero VAD (MIT); the Uzbek model was trained with kotib.ai.</li>
+        </ul>
+        <p>ImpTrax is not affiliated with, sponsored by, or endorsed by Telegram Messenger or dkaraush. Third-party names and marks belong to their respective owners. ImpTrax's binding is licensed under Apache License 2.0 and provided &ldquo;AS IS&rdquo;, without warranties of any kind; ImpTrax is not responsible for third-party models, their output, or their use. Test with your own recordings and target platform before shipping.</p>
+      </div>
+    </div>
+  </div>
+</section>

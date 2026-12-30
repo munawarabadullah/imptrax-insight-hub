@@ -1027,3 +1027,87 @@
   font-size: 1.05rem;
   color: var(--ta-muted-foreground);
 }
+
+/* Third-party attribution and disclaimer (light blue watercolour wash) */
+.ta-page .ta-disclaimer-section {
+  padding: 0 0 64px;
+}
+
+.ta-page .ta-disclaimer {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #d3e5fb;
+  border-radius: 16px;
+  padding: 24px 26px;
+  color: #15324f;
+  font-size: 14px;
+  line-height: 1.6;
+  background:
+    radial-gradient(120% 150% at 0% 0%, rgba(186, 215, 251, 0.62), transparent 55%),
+    radial-gradient(110% 130% at 100% 100%, rgba(214, 232, 255, 0.85), transparent 60%),
+    linear-gradient(180deg, #f8fbff 0%, #eef6ff 100%);
+}
+
+.ta-page .ta-disclaimer::before {
+  content: "";
+  position: absolute;
+  inset: -40% -20%;
+  background:
+    radial-gradient(35% 45% at 18% 30%, rgba(186, 215, 251, 0.38), transparent 70%),
+    radial-gradient(30% 40% at 78% 65%, rgba(186, 215, 251, 0.28), transparent 70%);
+  filter: blur(8px);
+  pointer-events: none;
+}
+
+.ta-page .ta-disclaimer > * {
+  position: relative;
+}
+
+.ta-page .ta-disclaimer-title {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin: 0 0 10px;
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: #0b3f7a;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.ta-page .ta-disclaimer-star {
+  color: #02459c;
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.ta-page .ta-disclaimer p {
+  margin: 0 0 8px;
+  color: #15324f;
+  font-size: 14px;
+}
+
+.ta-page .ta-disclaimer ul {
+  margin: 6px 0 10px;
+  padding-left: 20px;
+}
+
+.ta-page .ta-disclaimer li {
+  margin: 4px 0;
+  color: #15324f;
+  font-size: 14px;
+}
+
+.ta-page .ta-disclaimer a {
+  color: #02459c;
+  text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+  .ta-page .ta-disclaimer {
+    padding: 18px 16px;
+  }
+  .ta-page .ta-disclaimer-section {
+    padding: 0 0 44px;
+  }
+}

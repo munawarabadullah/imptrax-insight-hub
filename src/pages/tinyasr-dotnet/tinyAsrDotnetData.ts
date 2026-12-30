@@ -7,6 +7,7 @@ import installHtml from "./content/install.html?raw";
 import quickstartHtml from "./content/quickstart.html?raw";
 import vs_telegram_tinyasr_netHtml from "./content/vs-telegram-tinyasr-net.html?raw";
 import faqHtml from "./content/faq.html?raw";
+import architectureHtml from "./content/architecture.html?raw";
 import languages_indexHtml from "./content/languages/index.html?raw";
 import languages_englishHtml from "./content/languages/english.html?raw";
 import languages_british_englishHtml from "./content/languages/british-english.html?raw";
@@ -41,7 +42,7 @@ export const TINYASR_DOTNET_PAGES: TinyAsrDotnetPageData[] = [
     path: "/tinyasr-dotnet",
     crumbLabel: "TinyASR .NET",
     title: "ImpTrax TinyASR .NET - Local Speech Recognition for .NET",
-    description: "A .NET binding to tinyASR with 38 language packs and 94 language and script codes, including English, French, Italian, Russian, Arabic, Spanish, Chinese, Hindi and Urdu. Built by ImpTrax, a New York-based American software company. Apache-2.0.",
+    description: "ImpTrax TinyASR .NET is an independent Apache-2.0 .NET binding with 38 third-party model packs distributed by Telegram Messenger, covering 94 language and script codes including English, French, Italian, Russian, Arabic, Spanish, Chinese, Hindi and Urdu.",
     canonical: "https://www.imptrax.com/tinyasr-dotnet",
     ogTitle: "ImpTrax TinyASR .NET: Local Speech Recognition for .NET",
     ogType: "website",
@@ -112,7 +113,7 @@ export const TINYASR_DOTNET_PAGES: TinyAsrDotnetPageData[] = [
           "name": "ImpTrax TinyASR .NET",
           "alternateName": "ImpTrax.TinyAsr.Net",
           "url": "https://www.imptrax.com/tinyasr-dotnet",
-          "description": "A .NET binding to the tinyASR speech recognition engine with 38 language packs covering 94 language and script codes, including English, French, Italian, Russian, Arabic, Spanish, Chinese, Hindi and Urdu. Built by ImpTrax, a New York-based American software company.",
+          "description": "ImpTrax TinyASR .NET is an independent .NET binding to the tinyASR engine by dkaraush; the 38 model packs are third-party models distributed by Telegram Messenger, covering 94 language and script codes including English, French, Italian, Russian, Arabic, Spanish, Chinese, Hindi and Urdu.",
           "applicationCategory": "DeveloperApplication",
           "programmingLanguage": "C#",
           "softwareVersion": "0.1.0",
@@ -492,6 +493,14 @@ export const TINYASR_DOTNET_PAGES: TinyAsrDotnetPageData[] = [
             },
             {
               "@type": "Question",
+              "name": "Who owns the tinyASR engine and the language models?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "ImpTrax does not own them. The upstream engine is tinyasr by dkaraush (github.com/dkaraush/tinyasr), licensed under Apache License 2.0, and the recognition code is upstream code. The language models are third-party model files distributed by Telegram Messenger in the TelegramMessenger/TinyASR collection on Hugging Face; the model card lists Apache License 2.0. ImpTrax.TinyAsr.Net is an independent .NET binding and packaging layer by ImpTrax Corporation, New York, and is not affiliated with, sponsored by, or endorsed by Telegram Messenger or dkaraush."
+              }
+            },
+            {
+              "@type": "Question",
               "name": "Is ImpTrax TinyASR .NET an official Telegram package?",
               "acceptedAnswer": {
                 "@type": "Answer",
@@ -603,6 +612,85 @@ export const TINYASR_DOTNET_PAGES: TinyAsrDotnetPageData[] = [
               }
             }
           ]
+        }
+      ]
+    },
+  },
+  {
+    slug: "architecture",
+    path: "/tinyasr-dotnet/architecture",
+    crumbLabel: "Architecture",
+    title: "Open-Source Architecture of ImpTrax TinyASR .NET | Binding, ABI and Attribution",
+    description: "How ImpTrax TinyASR .NET is built: Apache-2.0 .NET binding, pinned upstream tinyasr engine by dkaraush, native ABI 1 and engine version 10 checks, thread-safe factory and third-party model attribution.",
+    canonical: "https://www.imptrax.com/tinyasr-dotnet/architecture",
+    ogTitle: "Open-Source Architecture of ImpTrax TinyASR .NET",
+    ogType: "article",
+    ogImage: "https://www.imptrax.com/tinyasr-dotnet/assets/og-tinyasr-dotnet.png",
+    html: architectureHtml,
+    jsonLd: {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://www.imptrax.com#organization",
+          "name": "ImpTrax",
+          "url": "https://www.imptrax.com",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.imptrax.com/imptrax-emblem.png"
+          },
+          "email": "info@ImpTrax.com",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1180 Avenue of the Americas, 8th Floor",
+            "addressLocality": "New York",
+            "addressRegion": "NY",
+            "postalCode": "10036",
+            "addressCountry": "US"
+          },
+          "sameAs": [
+            "https://www.linkedin.com/company/imptrax-corporation",
+            "https://x.com/ImpTrax",
+            "https://www.facebook.com/ImpTrax/"
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.imptrax.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "TinyASR .NET",
+              "item": "https://www.imptrax.com/tinyasr-dotnet"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Architecture",
+              "item": "https://www.imptrax.com/tinyasr-dotnet/architecture"
+            }
+          ]
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://www.imptrax.com/tinyasr-dotnet/architecture#webpage",
+          "url": "https://www.imptrax.com/tinyasr-dotnet/architecture",
+          "name": "Open-Source Architecture of ImpTrax TinyASR .NET",
+          "description": "How the Apache-2.0 .NET binding, pinned upstream tinyasr engine and third-party model collection fit together.",
+          "datePublished": "2026-12-30",
+          "dateModified": "2026-12-30",
+          "isPartOf": {
+            "@id": "https://www.imptrax.com#website"
+          },
+          "about": {
+            "@id": "https://www.imptrax.com/tinyasr-dotnet#package"
+          }
         }
       ]
     },

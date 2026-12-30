@@ -76,7 +76,7 @@ await foreach (var segment in processor.ProcessAsync(wav))
           </tbody>
         </table>
       </div>
-      <div class="note" style="margin-top:24px">Urdu and Regional Languages is listed in <strong>1</strong> of the <strong>38</strong> packs in ImpTrax TinyASR .NET. The primary pack for this guide is <code>hi-mr-ur</code> with code <code>ur</code> (31.8 MB compressed). Language codes come from each pack's TZF header; test with your own recordings and target platform before shipping.</div>
+      <div class="note" style="margin-top:24px">Urdu and Regional Languages is listed in <strong>1</strong> of the <strong>38</strong> packs in ImpTrax TinyASR .NET. The primary pack for this guide is <code>hi-mr-ur</code> with code <code>ur</code> (31.8 MB compressed). Model packs are third-party model files distributed by Telegram Messenger; ImpTrax does not own them. Language codes come from each pack's TZF header; test with your own recordings and target platform before shipping.</div>
     </div>
   </div>
 </section>
@@ -149,6 +149,23 @@ dotnet add package ImpTrax.TinyAsr.Net.Runtime --version 0.1.0</code></pre>
           <a class="btn btn-lg btn-white" href="https://www.nuget.org/packages/ImpTrax.TinyAsr.Net/" rel="noopener">View on NuGet</a>
           <a class="btn btn-lg btn-outline-light" href="https://github.com/ImpTrax/TinyAsrDotNet" rel="noopener">View on GitHub</a>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="ta-disclaimer-section" aria-label="Model and engine attribution">
+  <div class="container">
+    <div class="wrap">
+      <div class="ta-disclaimer">
+        <h2 class="ta-disclaimer-title"><span class="ta-disclaimer-star" aria-hidden="true">*</span> Model and engine attribution and disclaimer</h2>
+        <p><strong>ImpTrax TinyASR .NET is an independent .NET binding and packaging layer by ImpTrax Corporation, New York.</strong> ImpTrax does not own, train, or claim ownership of the tinyASR recognition engine or the TinyASR model weights.</p>
+        <ul>
+          <li><strong>Engine:</strong> tinyasr by dkaraush (<a href="https://github.com/dkaraush/tinyasr" rel="noopener">github.com/dkaraush/tinyasr</a>), licensed under Apache License 2.0. The recognition code is upstream code.</li>
+          <li><strong>Models:</strong> distributed by Telegram Messenger in the <a href="https://huggingface.co/TelegramMessenger/TinyASR" rel="noopener">TelegramMessenger/TinyASR</a> collection on Hugging Face; the model card lists Apache License 2.0. Model packs are third-party downloads.</li>
+          <li><strong>Upstream credit:</strong> trained primarily on YODAS v3 (ESPnet, CC BY 3.0); voice activity detection uses Silero VAD (MIT); the Uzbek model was trained with kotib.ai.</li>
+        </ul>
+        <p>ImpTrax is not affiliated with, sponsored by, or endorsed by Telegram Messenger or dkaraush. Third-party names and marks belong to their respective owners. ImpTrax's binding is licensed under Apache License 2.0 and provided &ldquo;AS IS&rdquo;, without warranties of any kind; ImpTrax is not responsible for third-party models, their output, or their use. Test with your own recordings and target platform before shipping.</p>
       </div>
     </div>
   </div>

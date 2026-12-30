@@ -47,7 +47,7 @@ dotnet add package ImpTrax.TinyAsr.Net.Runtime --version 0.1.0</code></pre>
           </tbody>
         </table>
       </div>
-      <div class="note" style="margin-top:24px">Both packages are published under the <strong>Apache License 2.0</strong> (NuGet license metadata and repository). The upstream engine is <a href="https://github.com/dkaraush/tinyasr" rel="noopener">dkaraush/tinyasr</a> and the model collection is hosted in the <a href="https://huggingface.co/TelegramMessenger/TinyASR" rel="noopener">TelegramMessenger/TinyASR</a> collection. ImpTrax.TinyAsr.Net is an independent binding by ImpTrax Corporation, New York, and is not affiliated with Telegram.</div>
+      <div class="note" style="margin-top:24px">ImpTrax's .NET binding packages are licensed under the <strong>Apache License 2.0</strong> (NuGet license metadata and repository). The upstream engine is <a href="https://github.com/dkaraush/tinyasr" rel="noopener">tinyasr by dkaraush</a>, licensed under Apache License 2.0; the recognition code is upstream code. The language models are third-party model files distributed by <strong>Telegram Messenger</strong> in the <a href="https://huggingface.co/TelegramMessenger/TinyASR" rel="noopener">TelegramMessenger/TinyASR</a> collection on Hugging Face, and the model card lists Apache License 2.0. <strong>ImpTrax does not own, train, or claim ownership of the engine or the models.</strong> ImpTrax.TinyAsr.Net is an independent community binding by ImpTrax Corporation, New York, and is not affiliated with, sponsored by, or endorsed by Telegram Messenger or dkaraush.</div>
     </div>
   </div>
 </section>
@@ -162,6 +162,7 @@ await foreach (var segment in processor.ProcessAsync(wav))
         </table>
       </div>
       <p style="text-align:center;margin:24px 0 0"><a class="btn btn-outline" href="/tinyasr-dotnet/languages">See all 38 language packs</a></p>
+      <p class="lead-sm" style="margin-top:14px;font-size:14px">* The 38 model packs are third-party model files distributed by Telegram Messenger in the TelegramMessenger/TinyASR collection. ImpTrax does not own these models; see the attribution below.</p>
     </div>
   </div>
 </section>
@@ -233,6 +234,7 @@ await foreach (var segment in processor.ProcessAsync(wav))
         <a class="card" href="/tinyasr-dotnet/languages"><h3>All 38 language packs</h3><p>Every pack, language and script code, compressed size and language guide.</p><span class="more">Open the languages hub</span></a>
         <a class="card" href="/tinyasr-dotnet/install"><h3>Install and first run</h3><p>NuGet install, requirements, model cache and troubleshooting.</p><span class="more">Read the guide</span></a>
         <a class="card" href="/tinyasr-dotnet/quickstart"><h3>Quickstart in C#</h3><p>Transcribe a WAV file, stream live audio and detect language.</p><span class="more">Read the guide</span></a>
+        <a class="card" href="/tinyasr-dotnet/architecture"><h3>Open-source architecture</h3><p>Binding layout, ABI and version safety, thread model, build steps and third-party attribution.</p><span class="more">Read the architecture</span></a>
         <a class="card" href="/tinyasr-dotnet/vs-telegram-tinyasr-net"><h3>vs Telegram.TinyASR.Net</h3><p>A source-dated comparison of what is published and verified.</p><span class="more">Read the comparison</span></a>
         <a class="card" href="/tinyasr-dotnet/languages/french"><h3>French speech recognition</h3><p>Use the fr-de pack with code fr in a .NET application.</p><span class="more">Read the French guide</span></a>
         <a class="card" href="/tinyasr-dotnet/faq"><h3>TinyASR .NET FAQ</h3><p>License, platforms, languages, audio format, TinyLid and support.</p><span class="more">Read the FAQ</span></a>
@@ -264,6 +266,23 @@ await foreach (var segment in processor.ProcessAsync(wav))
           <a class="btn btn-lg btn-white" href="https://www.nuget.org/packages/ImpTrax.TinyAsr.Net/" rel="noopener">View on NuGet</a>
           <a class="btn btn-lg btn-outline-light" href="https://github.com/ImpTrax/TinyAsrDotNet" rel="noopener">View on GitHub</a>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="ta-disclaimer-section" aria-label="Model and engine attribution">
+  <div class="container">
+    <div class="wrap">
+      <div class="ta-disclaimer">
+        <h2 class="ta-disclaimer-title"><span class="ta-disclaimer-star" aria-hidden="true">*</span> Model and engine attribution and disclaimer</h2>
+        <p><strong>ImpTrax TinyASR .NET is an independent .NET binding and packaging layer by ImpTrax Corporation, New York.</strong> ImpTrax does not own, train, or claim ownership of the tinyASR recognition engine or the TinyASR model weights.</p>
+        <ul>
+          <li><strong>Engine:</strong> tinyasr by dkaraush (<a href="https://github.com/dkaraush/tinyasr" rel="noopener">github.com/dkaraush/tinyasr</a>), licensed under Apache License 2.0. The recognition code is upstream code.</li>
+          <li><strong>Models:</strong> distributed by Telegram Messenger in the <a href="https://huggingface.co/TelegramMessenger/TinyASR" rel="noopener">TelegramMessenger/TinyASR</a> collection on Hugging Face; the model card lists Apache License 2.0. Model packs are third-party downloads.</li>
+          <li><strong>Upstream credit:</strong> trained primarily on YODAS v3 (ESPnet, CC BY 3.0); voice activity detection uses Silero VAD (MIT); the Uzbek model was trained with kotib.ai.</li>
+        </ul>
+        <p>ImpTrax is not affiliated with, sponsored by, or endorsed by Telegram Messenger or dkaraush. Third-party names and marks belong to their respective owners. ImpTrax's binding is licensed under Apache License 2.0 and provided &ldquo;AS IS&rdquo;, without warranties of any kind; ImpTrax is not responsible for third-party models, their output, or their use. Test with your own recordings and target platform before shipping.</p>
       </div>
     </div>
   </div>

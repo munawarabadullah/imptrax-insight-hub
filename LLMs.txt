@@ -2177,7 +2177,8 @@ Four key industries:
 - `/tinyasr-dotnet` - product landing (multilingual positioning, 38 language packs)
 - `/tinyasr-dotnet/install` - NuGet install, requirements, model cache, troubleshooting
 - `/tinyasr-dotnet/quickstart` - C# file transcription (French example), live streaming, TinyLid, lifetimes
-- `/tinyasr-dotnet/vs-telegram-tinyasr-net` - source-dated NuGet metadata comparison
+- /tinyasr-dotnet/vs-telegram-tinyasr-net - source-dated NuGet metadata comparison
+- /tinyasr-dotnet/architecture - open-source architecture, pinned upstream engine, ABI/version checks, thread model, build steps and attribution
 - `/tinyasr-dotnet/faq` - FAQ (15 questions)
 
 ## Language pages

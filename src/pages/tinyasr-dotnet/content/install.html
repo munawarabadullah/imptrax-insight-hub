@@ -49,7 +49,7 @@ dotnet add package ImpTrax.TinyAsr.Net.Runtime --version 0.1.0</code></pre>
         <div class="card step"><div class="num">1</div><h3>Install the core package</h3><p>Run <code>dotnet add package ImpTrax.TinyAsr.Net --version 0.1.0</code>. It contains the managed assemblies for transcription, streaming and language detection.</p></div>
         <div class="card step"><div class="num">2</div><h3>Install the runtime package</h3><p>Run <code>dotnet add package ImpTrax.TinyAsr.Net.Runtime --version 0.1.0</code>. It contains the native tinyASR and TinyLid libraries. Installing only the core package will not run.</p></div>
         <div class="card step"><div class="num">3</div><h3>Rebuild your project</h3><p>Rebuild after installing both packages so the native runtime assets are copied to your output. Make sure your runtime identifier is supported.</p></div>
-        <div class="card step"><div class="num">4</div><h3>Download a model pack on first use</h3><p>Models are downloaded separately. For French call <code>ModelDownloader.DownloadAsync("fr-de")</code>; for Arabic use <code>"ar"</code>; for English, Russian and Ukrainian use <code>"en-ru-uk"</code>; for Hindi, Marathi and Urdu use <code>"hi-mr-ur"</code>. Also download <code>"silero_vad"</code>. See <a href="/tinyasr-dotnet/languages">all 38 language packs</a>.</p></div>
+        <div class="card step"><div class="num">4</div><h3>Download a model pack on first use</h3><p>Models are third-party model files distributed by Telegram Messenger, downloaded separately from the TelegramMessenger/TinyASR collection. For French call <code>ModelDownloader.DownloadAsync("fr-de")</code>; for Arabic use <code>"ar"</code>; for English, Russian and Ukrainian use <code>"en-ru-uk"</code>; for Hindi, Marathi and Urdu use <code>"hi-mr-ur"</code>. Also download <code>"silero_vad"</code>. See <a href="/tinyasr-dotnet/languages">all 38 language packs</a>.</p></div>
         <div class="card step"><div class="num">5</div><h3>Run the sample code</h3><p>Use the <a href="/tinyasr-dotnet/quickstart">C# quickstart</a> to transcribe a WAV file, or run the included sample project if you are working from the repository.</p></div>
         <div class="card step"><div class="num">6</div><h3>Find your cache</h3><p>Models are cached under the local application data directory in <code>ImpTrax/TinyAsr</code>. You can override the cache location in the downloader or path loaders.</p></div>
       </div>
@@ -153,6 +153,23 @@ dotnet run --project samples -- en-ru-uk en en.wav</code></pre>
           <a class="btn btn-lg btn-white" href="https://www.nuget.org/packages/ImpTrax.TinyAsr.Net/" rel="noopener">View on NuGet</a>
           <a class="btn btn-lg btn-outline-light" href="https://github.com/ImpTrax/TinyAsrDotNet" rel="noopener">View on GitHub</a>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="ta-disclaimer-section" aria-label="Model and engine attribution">
+  <div class="container">
+    <div class="wrap">
+      <div class="ta-disclaimer">
+        <h2 class="ta-disclaimer-title"><span class="ta-disclaimer-star" aria-hidden="true">*</span> Model and engine attribution and disclaimer</h2>
+        <p><strong>ImpTrax TinyASR .NET is an independent .NET binding and packaging layer by ImpTrax Corporation, New York.</strong> ImpTrax does not own, train, or claim ownership of the tinyASR recognition engine or the TinyASR model weights.</p>
+        <ul>
+          <li><strong>Engine:</strong> tinyasr by dkaraush (<a href="https://github.com/dkaraush/tinyasr" rel="noopener">github.com/dkaraush/tinyasr</a>), licensed under Apache License 2.0. The recognition code is upstream code.</li>
+          <li><strong>Models:</strong> distributed by Telegram Messenger in the <a href="https://huggingface.co/TelegramMessenger/TinyASR" rel="noopener">TelegramMessenger/TinyASR</a> collection on Hugging Face; the model card lists Apache License 2.0. Model packs are third-party downloads.</li>
+          <li><strong>Upstream credit:</strong> trained primarily on YODAS v3 (ESPnet, CC BY 3.0); voice activity detection uses Silero VAD (MIT); the Uzbek model was trained with kotib.ai.</li>
+        </ul>
+        <p>ImpTrax is not affiliated with, sponsored by, or endorsed by Telegram Messenger or dkaraush. Third-party names and marks belong to their respective owners. ImpTrax's binding is licensed under Apache License 2.0 and provided &ldquo;AS IS&rdquo;, without warranties of any kind; ImpTrax is not responsible for third-party models, their output, or their use. Test with your own recordings and target platform before shipping.</p>
       </div>
     </div>
   </div>
