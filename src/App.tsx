@@ -140,6 +140,8 @@ const App = () => (
           <Route path="/insight" element={<Insight />} />
           <Route path="/voice-typing" element={<VoiceTypingPage slug="" />} />
           <Route path="/voice-typing/languages" element={<VoiceTypingPage slug="languages" />} />
+          <Route path="/voice-typing/how-to" element={<VoiceTypingPage slug="how-to" />} />
+          <Route path="/voice-typing/compare" element={<VoiceTypingPage slug="compare" />} />
           <Route path="/voice-typing/languages/:packSlug" element={<VoiceTypingPackRoute />} />
           <Route path="/intelligence-hub" element={<IntelligenceHub />} />
           <Route path="/intelligence-hub/xyt-framework" element={<XytFramework />} />

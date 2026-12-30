@@ -122,3 +122,4 @@
 @media(max-width:900px){.vt-pack-includes,.vt-hub-grid{grid-template-columns:1fr}}
 
 .vt-lang-link{margin:0 0 12px}.vt-lang-link a{color:#b9d8ff;font-weight:600}
+.vt-video video{width:100%;height:auto;border-radius:14px;border:1px solid hsl(var(--border));box-shadow:0 10px 34px -18px rgba(11,31,58,0.35);display:block}

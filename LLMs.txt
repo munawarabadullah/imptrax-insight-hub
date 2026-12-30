@@ -2191,7 +2191,7 @@ Four key industries:
 
 ## ImpTrax Voice Typing
 - **Product**: ImpTrax Voice Typing 0.1.0.0, Windows x64 desktop dictation app by Munawar Abadullah, ImpTrax Architecture.
-- **Routes**: `/voice-typing`, `/voice-typing/languages` (hub), and 38 pack pages `/voice-typing/languages/<pack-slug>` (en-ru-uk, bg-sr-hr-bs-sl-mk, hi-mr-ur, fr-de, ar, ja, ko, and 31 more), each page led in its pack's lead language.
+- **Routes**: `/voice-typing`, `/voice-typing/how-to`, `/voice-typing/compare`, `/voice-typing/languages` (hub), and 38 pack pages `/voice-typing/languages/<pack-slug>` (en-ru-uk, bg-sr-hr-bs-sl-mk, hi-mr-ur, fr-de, ar, ja, ko, and 31 more), plus standalone language pages `/voice-typing/languages/it`, `/de`, `/pt`. Each page is led in its own language.
 - **Purpose**: Speak naturally and type across Windows. Hold Ctrl+Pause to dictate, release to finish. 38 downloadable language packs covering English (American and British), French, Italian, Russian, Urdu, and languages worldwide (94 language and script codes across packs). Dictation is designed to work offline after the selected pack is downloaded.
 - **Installer**: stable GitHub Releases URL (latest/download/ImpTraxVoiceTyping-x64.exe), 20,446,518 bytes, SHA-256 65AA69D451B24D694F2972B2AB76F5E6771934A0E468099BA1CC0077EBC26158. Version 0.1.0 is currently unsigned; the page discloses this with hash-verification guidance.
 - **Attribution**: upstream tinyasr engine by dkaraush (Apache-2.0) and TelegramMessenger/TinyASR model collection; ImpTrax.TinyAsr.Net (Apache-2.0) integration; Silero VAD (MIT). Engine and models are not owned or trained by ImpTrax; pale-blue disclaimer on the page.

@@ -98,7 +98,7 @@ const buildPackHtml = (pack: Pack, t: PackStrings) => {
     <ul class="vt-pack-includes">${includes}</ul>
     <figure class="vt-shot">
       <img src="/voice-typing/assets/voice-typing-language-packs.png" alt="ImpTrax Voice Typing language pack chooser">
-      <figcaption>${esc(lead.native)} · ${esc(lead.name)} — ImpTrax Voice Typing language packs, real screenshot.</figcaption>
+      <figcaption>${esc(lead.native)} · ${esc(lead.name)} — ImpTrax Voice Typing language packs, interface recreation.</figcaption>
     </figure>
   </div>
 </section>

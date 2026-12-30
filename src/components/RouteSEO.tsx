@@ -568,6 +568,46 @@ const ROUTE_SEO: Record<string, RouteSEOEntry> = {
     ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
     ogImageAlt: "ImpTrax Voice Typing for Windows: Vietnamese voice typing",
   },
+  "/voice-typing/how-to": {
+    title: "How to Use ImpTrax Voice Typing on Windows | ImpTrax",
+    description:
+      "Step-by-step guide to ImpTrax Voice Typing: install, choose a language pack, hold Ctrl+Pause and speak, review the transcript, and troubleshoot common issues.",
+    ogType: "article",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing how-to guide for Windows",
+  },
+  "/voice-typing/compare": {
+    title: "ImpTrax Voice Typing vs Windows Voice Typing, Wispr Flow and More | ImpTrax",
+    description:
+      "Honest comparison of ImpTrax Voice Typing with Windows Voice Typing, Windows Voice Access, Wispr Flow, Voice In, and Dragon, based on public documentation. No superiority claims.",
+    ogType: "article",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing comparison with Windows dictation tools",
+  },
+  "/voice-typing/languages/it": {
+    title: "Italiano Voice Typing for Windows (Italian) | ImpTrax Voice Typing",
+    description:
+      "Dettatura vocale in italiano con ImpTrax Voice Typing per Windows. Il pacchetto include inglese, spagnolo, italiano e portoghese.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing in italiano per Windows",
+  },
+  "/voice-typing/languages/de": {
+    title: "Deutsch Voice Typing for Windows (German) | ImpTrax Voice Typing",
+    description:
+      "Sprachdiktat auf Deutsch mit ImpTrax Voice Typing für Windows. Das Paket enthält Französisch und Deutsch.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing auf Deutsch für Windows",
+  },
+  "/voice-typing/languages/pt": {
+    title: "Português Voice Typing for Windows (Portuguese) | ImpTrax Voice Typing",
+    description:
+      "Ditado por voz em português com ImpTrax Voice Typing para Windows. O pacote inclui inglês, espanhol, italiano e português.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing em português para Windows",
+  },
   "/urdu-dictator": {
     title: "Urdu Voice Typing for Windows - Free Urdu Speech to Text | ImpTrax",
     description:
