@@ -11,3 +11,4 @@
 - Internal product category labels ("Category 1", "Category 2") are for ImpTrax internal use only and must never appear in public-facing website copy, metadata or assets. Public copy states verified license facts only.
 - Use US English spelling in public copy (license, behavior, labeled, recognized, organized). Make only claims verified online from published artifacts; keep the "test with your own recordings and target platform" caveat for language support.
 - Include the ImpTrax emblem on product/page hero areas where a product icon is not already provided.
+- Whenever a page, post or campaign mentions a third-party engine, model, package or service (for example tinyASR by dkaraush or models distributed by Telegram Messenger), include a clear attribution and disclaimer: name the owner, state ImpTrax does not own or train it, link upstream source/license, and keep the pale-blue watercolour * disclaimer at the bottom of relevant pages.
