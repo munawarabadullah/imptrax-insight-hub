@@ -28,6 +28,7 @@ const Footer = () => {
     { name: "Schedule Consultation", url:"/schedule-consultation" },
     { name: "Contact", url:"/schedule-consultation" },
     { name: "Urdu Dictator (Free App)", url:"/urdu-dictator" },
+    { name: "Voice Typing", url:"/voice-typing" },
     { name: "SQL Toolbelt (Free App)", url:"/sql-toolbelt" },
     { name: "TinyASR .NET (Open Source)", url:"/tinyasr-dotnet" },
     { name: "TinyASR .NET Languages (38 Packs)", url:"/tinyasr-dotnet/languages" }

@@ -2189,4 +2189,12 @@ Four key industries:
 - Routes in `src/App.tsx`; shell `src/pages/tinyasr-dotnet/TinyAsrDotnetShell.tsx`; data `tinyAsrDotnetData.ts`; scoped styles `tinyAsrDotnet.css`; content in `src/pages/tinyasr-dotnet/content/` (language pages in `content/languages/`); OG image `public/tinyasr-dotnet/assets/og-tinyasr-dotnet.png`.
 - Header Products menu entries (product + languages), home page Products section, Footer Company links, 18 RouteSEO entries, JSON-LD (SoftwareApplication, HowTo, FAQPage, WebPage, BreadcrumbList), sitemap entries.
 
-*Last Updated: 2026-12-30 - added SQL Toolbelt (5 pages) and TinyASR .NET (18 pages)*
+## ImpTrax Voice Typing
+- **Product**: ImpTrax Voice Typing 0.1.0.0, Windows x64 desktop dictation app by Munawar Abadullah, ImpTrax Architecture.
+- **Routes**: `/voice-typing`
+- **Purpose**: Speak naturally and type across Windows. Hold Ctrl+Pause to dictate, release to finish. 38 downloadable language packs covering English (American and British), French, Italian, Russian, Urdu, and languages worldwide (94 language and script codes across packs). Dictation is designed to work offline after the selected pack is downloaded.
+- **Installer**: stable GitHub Releases URL (latest/download/ImpTraxVoiceTyping-x64.exe), 20,446,518 bytes, SHA-256 65AA69D451B24D694F2972B2AB76F5E6771934A0E468099BA1CC0077EBC26158. Version 0.1.0 is currently unsigned; the page discloses this with hash-verification guidance.
+- **Attribution**: upstream tinyasr engine by dkaraush (Apache-2.0) and TelegramMessenger/TinyASR model collection; ImpTrax.TinyAsr.Net (Apache-2.0) integration; Silero VAD (MIT). Engine and models are not owned or trained by ImpTrax; pale-blue disclaimer on the page.
+- **Implementation**: routes in `src/App.tsx`; shell `src/pages/voice-typing/VoiceTypingShell.tsx`; data `voiceTypingData.ts`; scoped styles `voiceTyping.css`; content `src/pages/voice-typing/content/voice-typing.html`; assets `public/voice-typing/assets/` (real app screenshots + emblem). Header/Footer/RouteSEO/sitemap entries included.
+
+*Last Updated: 2026-12-30 - added SQL Toolbelt (5 pages), TinyASR .NET (18 pages), and ImpTrax Voice Typing (1 page)*

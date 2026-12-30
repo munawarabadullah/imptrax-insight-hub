@@ -1,0 +1,96 @@
+import { useEffect, useRef } from "react";
+import { Link, useLocation, useNavigate } from "react-router-dom";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
+import type { VoiceTypingPageData } from "./voiceTypingData";
+import "./voiceTyping.css";
+
+interface VoiceTypingShellProps {
+  page: VoiceTypingPageData;
+}
+
+/**
+ * Shell for the ImpTrax Voice Typing product page: site Header/Footer around
+ * the staged page fragment, breadcrumb trail, JSON-LD and client-side
+ * routing for internal links.
+ */
+const VoiceTypingShell = ({ page }: VoiceTypingShellProps) => {
+  const ref = useRef<HTMLDivElement>(null);
+  const navigate = useNavigate();
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
+
+  useEffect(() => {
+    document.title = page.title;
+    let el = document.querySelector<HTMLMetaElement>('meta[name="description"]');
+    if (!el) {
+      el = document.createElement("meta");
+      el.setAttribute("name", "description");
+      document.head.appendChild(el);
+    }
+    el.setAttribute("content", page.description);
+  }, [page]);
+
+  useEffect(() => {
+    const root = ref.current;
+    if (!root) return;
+
+    const handleClick = (event: MouseEvent) => {
+      if (
+        event.defaultPrevented ||
+        event.button !== 0 ||
+        event.metaKey ||
+        event.ctrlKey ||
+        event.shiftKey ||
+        event.altKey
+      ) {
+        return;
+      }
+      const target = event.target as Element | null;
+      const anchor = target?.closest("a");
+      if (!anchor) return;
+      const href = anchor.getAttribute("href");
+      if (!href || !href.startsWith("/") || href.startsWith("//")) return;
+      if (anchor.target && anchor.target !== "_self") return;
+      if (anchor.hasAttribute("download")) return;
+      if (anchor.closest(".crumbs")) return;
+
+      event.preventDefault();
+      navigate(href);
+    };
+
+    root.addEventListener("click", handleClick);
+    return () => root.removeEventListener("click", handleClick);
+  }, [navigate]);
+
+  return (
+    <div className="min-h-screen bg-background">
+      <Header />
+      <div className="vt-page" ref={ref}>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(page.jsonLd) }}
+        />
+        <nav className="crumbs" aria-label="Breadcrumb">
+          <div className="container">
+            <ol>
+              <li>
+                <Link to="/">Home</Link>
+              </li>
+              <li>
+                <span aria-current="page">{page.crumbLabel}</span>
+              </li>
+            </ol>
+          </div>
+        </nav>
+        <main id="main" dangerouslySetInnerHTML={{ __html: page.html }} />
+      </div>
+      <Footer />
+    </div>
+  );
+};
+
+export default VoiceTypingShell;

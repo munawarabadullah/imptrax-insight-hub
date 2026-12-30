@@ -48,6 +48,7 @@ const Header = () => {
         { name: 'Leadership', url:'/leadership', category: 'About', description: 'Our company leadership' },
         { name: 'Our History', url:'/our-history', category: 'About', description: 'Learn about our journey' },
         { name: 'Urdu Dictator', url:'/urdu-dictator', category: 'Products', description: 'Free Urdu voice typing for Windows' },
+        { name: 'Voice Typing', url:'/voice-typing', category: 'Products', description: 'Windows voice typing with 38 language packs' },
         { name: 'SQL Toolbelt', url:'/sql-toolbelt', category: 'Products', description: 'Free Windows utility for SQL Server scripts, batch deployment and exports' },
         { name: 'TinyASR .NET', url:'/tinyasr-dotnet', category: 'Products', description: 'Open source .NET speech recognition with 38 language packs' },
         { name: 'TinyASR .NET Languages', url:'/tinyasr-dotnet/languages', category: 'Products', description: 'All 38 TinyASR language packs and 94 language and script codes' },
@@ -182,6 +183,7 @@ const Header = () => {
           category: "ImpTrax Products",
           services: [
             { name: "Urdu Dictator", url:"/urdu-dictator" },
+            { name: "Voice Typing", url:"/voice-typing" },
             { name: "SQL Toolbelt", url:"/sql-toolbelt" },
             { name: "TinyASR .NET", url:"/tinyasr-dotnet" }
           ]

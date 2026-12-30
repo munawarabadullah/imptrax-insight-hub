@@ -56,6 +56,7 @@ import ImpTraxHealth from "./pages/ImpTraxHealth";
 import ImpTraxTechnology from "./pages/ImpTraxTechnology";
 import Plan from "./pages/Plan";
 import IntelligenceHub from "./pages/IntelligenceHub";
+import VoiceTypingPage from "./pages/voice-typing/VoiceTypingPage";
 import XytFramework from "./pages/xyt/XytFramework";
 import XytResearchThesis from "./pages/xyt/XytResearchThesis";
 import XytTechnicalArchitecture from "./pages/xyt/XytTechnicalArchitecture";
@@ -132,6 +133,7 @@ const App = () => (
           <Route path="/admin" element={<Admin />} />
           <Route path="/dashboard" element={<Dashboard />} />
           <Route path="/insight" element={<Insight />} />
+          <Route path="/voice-typing" element={<VoiceTypingPage slug="" />} />
           <Route path="/intelligence-hub" element={<IntelligenceHub />} />
           <Route path="/intelligence-hub/xyt-framework" element={<XytFramework />} />
           <Route path="/intelligence-hub/xyt-research-thesis" element={<XytResearchThesis />} />

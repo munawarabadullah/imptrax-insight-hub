@@ -248,8 +248,16 @@ const ROUTE_SEO: Record<string, RouteSEOEntry> = {
     description: "Internal ImpTrax administration area.",
     noindex: true,
   },
+  "/voice-typing": {
+    title: "ImpTrax Voice Typing for Windows | ImpTrax",
+    description:
+      "Speak naturally and type across Windows. ImpTrax Voice Typing offers 38 downloadable language packs, a Ctrl+Pause dictation shortcut, and dictation designed to work offline after pack download.",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "ImpTrax Voice Typing for Windows: voice typing with 38 language packs",
+  },
   "/urdu-dictator": {
-    title: "Urdu Voice Typing for Windows – Free Urdu Speech to Text | ImpTrax",
+    title: "Urdu Voice Typing for Windows - Free Urdu Speech to Text | ImpTrax",
     description:
       "Free Urdu voice typing for Windows 10/11. ImpTrax Urdu Dictator turns spoken Urdu, mixed Urdu-English and English into text in any app. Works offline and keeps your voice private.",
     ogType: "website",
