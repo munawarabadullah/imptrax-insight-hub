@@ -13,6 +13,13 @@ const supabase = createClient(supabaseUrl, supabaseServiceKey, {
   }
 });
 
+// The password is never stored in this file: pass it in when running the script.
+const adminPassword = process.env.ADMIN_PASSWORD;
+if (!supabaseServiceKey || !adminPassword || adminPassword.length < 12) {
+  console.error('Set SUPABASE_SERVICE_ROLE_KEY and ADMIN_PASSWORD (12+ characters) before running this script.');
+  process.exit(1);
+}
+
 async function createAdminUser() {
   console.log('🔧 Creating admin@imptrax.com user...');
   
@@ -20,7 +27,7 @@ async function createAdminUser() {
     // Create the admin user
     const { data: userData, error: userError } = await supabase.auth.admin.createUser({
       email: 'admin@imptrax.com',
-      password: 'admin123!', // Default password - should be changed after first login
+      password: adminPassword,
       email_confirm: true, // Auto-confirm email
       user_metadata: {
         role: 'admin',
@@ -36,7 +43,6 @@ async function createAdminUser() {
     console.log('✅ Admin user created successfully!');
     console.log('📧 Email:', userData.user.email);
     console.log('🆔 User ID:', userData.user.id);
-    console.log('🔑 Default password: admin123! (please change after first login)');
 
     // Now assign the admin role in user_roles table
     console.log('\n🔧 Assigning admin role...');
@@ -93,8 +99,6 @@ async function createAdminUser() {
     console.log('\n🎉 Admin user setup completed successfully!');
     console.log('📝 You can now login with:');
     console.log('   Email: admin@imptrax.com');
-    console.log('   Password: admin123!');
-    console.log('⚠️  Please change the password after first login for security.');
     
   } catch (error) {
     console.error('💥 Unexpected error:', error.message);

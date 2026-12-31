@@ -13,6 +13,13 @@ const supabase = createClient(supabaseUrl, supabaseServiceKey, {
   }
 });
 
+// The new password is never stored in this file: pass it in when running the script.
+const newPassword = process.env.ADMIN_NEW_PASSWORD;
+if (!supabaseServiceKey || !newPassword || newPassword.length < 12) {
+  console.error('Set SUPABASE_SERVICE_ROLE_KEY and ADMIN_NEW_PASSWORD (12+ characters) before running this script.');
+  process.exit(1);
+}
+
 async function resetAdminPassword() {
   console.log('🔄 Resetting admin@imptrax.com password...');
   
@@ -21,7 +28,7 @@ async function resetAdminPassword() {
     const { data, error } = await supabase.auth.admin.updateUserById(
       'f555b812-8e4a-4268-87f4-8f4da1f7f25b', // Admin user ID from previous check
       {
-        password: 'AdminSecure2025!', // New secure password
+        password: newPassword,
         email_confirm: true // Ensure email is confirmed
       }
     );
@@ -33,8 +40,6 @@ async function resetAdminPassword() {
 
     console.log('✅ Password reset successfully!');
     console.log('📧 Email: admin@imptrax.com');
-    console.log('🔑 New Password: AdminSecure2025!');
-    console.log('⚠️  Please change this password after logging in');
     
     // Verify the user can be retrieved
     const { data: userData, error: userError } = await supabase.auth.admin.getUserById(

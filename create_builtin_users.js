@@ -19,40 +19,48 @@ const supabase = createClient(supabaseUrl, supabaseServiceKey, {
 const builtInUsers = [
   {
     email: 'admin@imptrax.com',
-    password: 'AdminPass1234!',
+    password: process.env.BUILTIN_PASSWORD_ADMIN,
     role: 'Admin',
     firstName: 'System',
     lastName: 'Administrator'
   },
   {
     email: 'executive@imptrax.com',
-    password: 'ExecPass1234!',
+    password: process.env.BUILTIN_PASSWORD_EXECUTIVE,
     role: 'Executive',
     firstName: 'Executive',
     lastName: 'User'
   },
   {
     email: 'director@imptrax.com',
-    password: 'DirectorPass1234!',
+    password: process.env.BUILTIN_PASSWORD_DIRECTOR,
     role: 'Director',
     firstName: 'Director',
     lastName: 'User'
   },
   {
     email: 'manager@imptrax.com',
-    password: 'ManagerPass1234!',
+    password: process.env.BUILTIN_PASSWORD_MANAGER,
     role: 'Manager',
     firstName: 'Manager',
     lastName: 'User'
   },
   {
     email: 'sales@imptrax.com',
-    password: 'SalesPass1234!',
+    password: process.env.BUILTIN_PASSWORD_SALES,
     role: 'Sales',
     firstName: 'Sales',
     lastName: 'User'
   }
 ];
+
+// Passwords are never stored in this file: set BUILTIN_PASSWORD_<ROLE> for each
+// account (ADMIN, EXECUTIVE, DIRECTOR, MANAGER, SALES) when running the script.
+const missing = builtInUsers.filter(u => !u.password || u.password.length < 12).map(u => `BUILTIN_PASSWORD_${u.role.toUpperCase()}`);
+if (!supabaseServiceKey || missing.length > 0) {
+  console.error('Set SUPABASE_SERVICE_ROLE_KEY and a 12+ character value for: ' + (missing.join(', ') || 'all passwords') + ' before running this script.');
+  process.exit(1);
+}
 
 async function createBuiltInUsers() {
   console.log('🚀 Starting built-in user creation process...');
@@ -152,14 +160,6 @@ async function createBuiltInUsers() {
   
   console.log('\n' + '=' .repeat(50));
   console.log('🎯 Built-in user creation process completed!');
-  console.log('\n📋 Summary of created users:');
-  console.log('   • admin@imptrax.com (Admin) - Password: AdminPass1234!');
-  console.log('   • executive@imptrax.com (Executive) - Password: ExecPass1234!');
-  console.log('   • director@imptrax.com (Director) - Password: DirectorPass1234!');
-  console.log('   • manager@imptrax.com (Manager) - Password: ManagerPass1234!');
-  console.log('   • sales@imptrax.com (Sales) - Password: SalesPass1234!');
-  console.log('\n🔐 All passwords follow the complex pattern: [Role]Pass1234!');
-  console.log('\n⚠️  IMPORTANT: Change these default passwords in production!');
 }
 
 // Verify user roles function

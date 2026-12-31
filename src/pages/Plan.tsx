@@ -9,6 +9,8 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Progress } from "@/components/ui/progress";
 import { toast } from "sonner";
 import { useAuth } from "@/contexts/AuthContext";
+import { useQuery } from "@tanstack/react-query";
+import { supabase } from "@/integrations/supabase/client";
 import {
   Menu,
   X,
@@ -31,40 +33,55 @@ import {
   AlertCircle
 } from "lucide-react";
 
-// Initial planning data based on the ImpTrax organization roadmap
-const initialOrganizations = [
-  {
-    id: 1,
-    name: "Sante Vitae",
-    owner: "Munawar",
-    type: "Health & Wellness",
-    status: "Active",
-    brands: [
-      { name: "Human Supplement Brand", tasks: ["Trademark Filing", "Amazon Brand Registry", "Exception for UPC"] },
-      { name: "PET Supplement Brand", tasks: ["Trademark Filing", "Amazon Brand Registry"] }
-    ]
-  },
-  {
-    id: 2,
-    name: "Vitelumi",
-    owner: "Munawar",
-    type: "Amazon Focus",
-    status: "In Progress",
-    brands: [
-      { name: "Vitelumi", tasks: ["Ownership", "Focus - AMAZON", "Trademark", "EIN - Filing", "Bank Account"] }
-    ]
-  },
-  {
-    id: 3,
-    name: "ImpTrax Global",
-    owner: "Munawar",
-    type: "IT Services",
-    status: "Active",
-    brands: [
-      { name: "ImpTrax Global", tasks: ["Ownership", "Focus - IT work", "EIN", "Personal Bank Account"] }
-    ]
-  }
-];
+// Planning data is private: it is loaded from the database only after sign-in,
+// where access rules limit it to team members. Never ship it in the page code.
+type PlanOrganization = {
+  id: number;
+  name: string;
+  owner: string;
+  type: string;
+  status: string;
+  brands: { name: string; tasks: string[] }[];
+};
+
+const fetchPlanOrganizations = async (): Promise<PlanOrganization[]> => {
+  const [companiesRes, brandsRes, tasksRes] = await Promise.all([
+    supabase.from("companies").select("id, name, focus_area, description, organizations(name)").order("created_at"),
+    supabase.from("brands").select("id, company_id, name").order("created_at"),
+    supabase.from("tasks").select("title, status, company_id, brand_id").order("created_at"),
+  ]);
+  const failed = companiesRes.error || brandsRes.error || tasksRes.error;
+  if (failed) throw failed;
+
+  const brands = brandsRes.data ?? [];
+  const tasks = tasksRes.data ?? [];
+
+  return (companiesRes.data ?? []).map((company: any, index: number) => {
+    const companyBrands = brands
+      .filter((brand: any) => brand.company_id === company.id)
+      .map((brand: any) => ({
+        name: brand.name as string,
+        tasks: tasks.filter((task: any) => task.brand_id === brand.id).map((task: any) => task.title as string),
+      }));
+    const companyTasks = tasks.filter((task: any) => task.company_id === company.id && !task.brand_id);
+    if (companyTasks.length > 0 || companyBrands.length === 0) {
+      companyBrands.push({ name: company.name, tasks: companyTasks.map((task: any) => task.title as string) });
+    }
+    const hasOpenTasks = tasks.some(
+      (task: any) =>
+        task.status !== "Completed" &&
+        (task.company_id === company.id || brands.some((brand: any) => brand.id === task.brand_id && brand.company_id === company.id))
+    );
+    return {
+      id: index + 1,
+      name: company.name,
+      owner: company.organizations?.name ?? "Unassigned",
+      type: company.focus_area || company.description || "Company",
+      status: hasOpenTasks ? "In Progress" : "Active",
+      brands: companyBrands,
+    };
+  });
+};
 
 const taskStatusColors: Record<string, string> = {
   "Active":"bg-primary/10 text-primary border-primary/20",
@@ -80,7 +97,11 @@ const Plan = () => {
   const [activeTab, setActiveTab] = useState("overview");
   const [loginForm, setLoginForm] = useState({ email: "", password: "" });
   const [isLoggingIn, setIsLoggingIn] = useState(false);
-  const [organizations] = useState(initialOrganizations);
+  const { data: organizations = [] } = useQuery({
+    queryKey: ["plan-organizations", user?.id],
+    queryFn: fetchPlanOrganizations,
+    enabled: !!user,
+  });
 
   // Update document title for SEO
   useEffect(() => {
