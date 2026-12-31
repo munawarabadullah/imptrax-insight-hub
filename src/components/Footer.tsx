@@ -49,15 +49,15 @@ const Footer = () => {
             </div>
             <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4 ">
               {products.map((product) => (
-                <div key={product.name} className="rounded-xl border border-primary-foreground/20 bg-primary-foreground/10 p-4 ">
-                  <a href={product.url} className="font-semibold text-primary-foreground hover:underline ">
+                <div key={product.name} className="group relative rounded-xl border border-primary-foreground/20 bg-primary-foreground/10 p-4 transition-colors hover:border-primary-foreground/45 hover:bg-primary-foreground/15 ">
+                  <a href={product.url} className="font-semibold text-primary-foreground group-hover:underline after:absolute after:inset-0 after:rounded-xl after:content-[''] focus-visible:outline-none focus-visible:after:ring-2 focus-visible:after:ring-primary-foreground ">
                     {product.name}
                   </a>
                   <p className="text-xs text-primary-foreground/80 leading-snug mt-1 ">{product.meta}</p>
                   <div className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs font-semibold ">
-                    <a href={product.url} className="text-primary-foreground hover:underline ">Open →</a>
+                    <span className="text-primary-foreground ">Open →</span>
                     {product.links?.map((link) => (
-                      <a key={link.url} href={link.url} className="font-medium text-primary-foreground/80 hover:text-primary-foreground hover:underline ">· {link.name}</a>
+                      <a key={link.url} href={link.url} className="relative z-10 font-medium text-primary-foreground/80 hover:text-primary-foreground hover:underline ">· {link.name}</a>
                     ))}
                   </div>
                 </div>

@@ -45,3 +45,9 @@
 - Commit `fffc45e` on `main` (2026-12-31) — one-click download navigation, `#download-pack` block, `packNavI18n.json`, universal footer Products band, home 4-card products grid, Header active fix, docs.
 - Staging mirror synced to `.PLAN-Files\Inbox\V7-voice-typing\staging\`.
 - Prior commits: `eef59dd` (73 custom pages + images), `dfadf12` (doc hash/skill cross-ref).
+
+## Footer product cards - whole card clickable (2026-12-31)
+
+- Replaced the duplicate `Open →` anchor with a visual label; the product name anchor now uses a stretched `after:absolute after:inset-0` overlay so the entire footer product card is clickable to the product page (`/urdu-dictator`, `/voice-typing`, `/sql-toolbelt`, `/tinyasr-dotnet`).
+- Added `group relative` + hover border/background and visible focus ring on the stretched link; secondary Languages links use `relative z-10` so they stay independently clickable (`/voice-typing/languages`, `/tinyasr-dotnet/languages`).
+- Live CDP real-mouse test on local preview: clicking card meta text, card empty background, and `Open →` label each go to the product page; clicking Languages links goes to the language page; all passed.
