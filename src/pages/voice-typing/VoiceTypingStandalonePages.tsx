@@ -1,6 +1,5 @@
 import VoiceTypingShell from "./VoiceTypingShell";
-import { packs } from "./VoiceTypingPackPage";
-import packI18n from "./packI18n.json";
+import { packs, packI18n, packUi, disclaimerHtml, type PackStrings, type PackUiStrings } from "./VoiceTypingPackPage";
 import type { VoiceTypingPageData } from "./voiceTypingData";
 
 const SITE_URL = "https://www.imptrax.com";
@@ -15,23 +14,26 @@ const DISCLAIMER = `<aside class="vt-disclaimer" aria-label="Third party technol
 
 /** Standalone per-language pages for languages that share a pack with another lead language. */
 export const LANG_TO_PACK: Record<string, string> = {
-  it: "en-es-it-pt",
-  de: "fr-de",
-  pt: "en-es-it-pt",
+  italian: "english-spanish-italian-portuguese",
+  german: "french-german",
+  portuguese: "english-spanish-italian-portuguese",
+};
+export const LANG_TO_CODE: Record<string, string> = {
+  italian: "it",
+  german: "de",
+  portuguese: "pt",
+};
+const SLUG_BY_CODE: Record<string, string> = {
+  it: "italian",
+  de: "german",
+  pt: "portuguese",
 };
 
-interface LangStrings {
-  dir: string; heroTitle: string; heroSub: string; downloadBtn: string;
-  howTitle: string; s1t: string; s1d: string; s2t: string; s2d: string; s3t: string; s3d: string;
-  packTitle: string; packIntro: string; includes: string;
-  faqTitle: string; q1: string; a1: string; q2: string; a2: string; q3: string; a3: string;
-  otherTitle: string; offlineNote: string;
-}
-
 export const VoiceTypingLanguagePage = ({ langCode }: { langCode: string }) => {
-  const t = (packI18n as Record<string, LangStrings>)[langCode];
-  const basePack = packs.find((p) => p.slug === LANG_TO_PACK[langCode]);
-  if (!t || !basePack) return null;
+  const t = (packI18n as Record<string, PackStrings>)[langCode];
+  const ui = (packUi as Record<string, PackUiStrings>)[langCode];
+  const basePack = packs.find((p) => p.slug === LANG_TO_PACK[SLUG_BY_CODE[langCode]]);
+  if (!t || !basePack || !ui) return null;
   const pack = { ...basePack, lead: langCode };
   const lead = pack.languages.find((l) => l.code === langCode) ?? pack.languages[0];
   const langNames = pack.languages.map((l) => l.native).join(", ");
@@ -52,7 +54,7 @@ export const VoiceTypingLanguagePage = ({ langCode }: { langCode: string }) => {
   <p class="vt-eyebrow">ImpTrax Voice Typing · ${esc(lead.native)} · ${esc(lead.name)}</p>
   <h1>${esc(t.heroTitle)}</h1>
   <p class="vt-hero-sub">${esc(t.heroSub)}</p>
-  <div class="vt-cta-row"><a class="vt-btn vt-btn-primary" href="${INSTALLER_URL}">${esc(t.downloadBtn)}</a><a class="vt-btn vt-btn-ghost" href="/voice-typing/languages">All 38 language packs</a></div>
+  <div class="vt-cta-row"><a class="vt-btn vt-btn-primary" href="${INSTALLER_URL}">${esc(t.downloadBtn)}</a><a class="vt-btn vt-btn-ghost" href="/voice-typing/languages">${esc(ui.allPacks)}</a></div>
   <p class="vt-meta">ImpTrax Voice Typing 0.1.0.0 · Windows x64 · ${esc(t.offlineNote)}</p>
 </div></section>
 <section class="vt-section" lang="${langCode}" dir="${t.dir}"><div class="vt-container">
@@ -75,13 +77,15 @@ export const VoiceTypingLanguagePage = ({ langCode }: { langCode: string }) => {
     <details><summary>${esc(t.q3)}</summary><p>${esc(t.a3)}</p></details>
   </div>
   <h2>${esc(t.otherTitle)}</h2>
-  <div class="vt-pack-chip-row">${others}<a class="vt-pack-chip" href="/voice-typing/languages">All 38</a></div>
+  <div class="vt-pack-chip-row">${others}<a class="vt-pack-chip" href="/voice-typing/languages">${esc(ui.allShort)}</a></div>
 </div></section>
-<div class="vt-container" dir="${t.dir}">${DISCLAIMER}
-  <p class="vt-author-line">By <strong>Munawar Abadullah</strong>, ImpTrax Architecture · 30 December 2026 · ImpTrax Voice Typing 0.1.0.0</p>
+<div class="vt-container" dir="${t.dir}">
+  <aside class="vt-disclaimer" aria-label="Third party technology attribution and disclaimer"><p>${disclaimerHtml(ui)}</p></aside>
+  <p class="vt-author-line">${esc(ui.byline)}</p>
 </div>`;
+  const pageSlug = `languages/${SLUG_BY_CODE[langCode]}`;
   const page: VoiceTypingPageData = {
-    slug: `languages/${langCode}`,
+    slug: pageSlug,
     title: `${lead.native} Voice Typing for Windows (${lead.name}) | ImpTrax Voice Typing`,
     description: `${t.heroSub} Download ImpTrax Voice Typing for Windows (x64), version 0.1.0.0.`,
     crumbLabel: lead.native,
@@ -96,7 +100,7 @@ export const VoiceTypingLanguagePage = ({ langCode }: { langCode: string }) => {
       softwareVersion: "0.1.0.0",
       author: { "@type": "Person", name: "Munawar Abadullah" },
       publisher: { "@type": "Organization", name: "ImpTrax", url: SITE_URL },
-      url: `${SITE_URL}/voice-typing/languages/${langCode}`,
+      url: `${SITE_URL}/voice-typing/${pageSlug}`,
       downloadUrl: INSTALLER_URL,
       inLanguage: pack.languages.map((l) => l.code),
       description: t.heroSub,
