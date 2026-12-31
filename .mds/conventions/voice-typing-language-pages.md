@@ -1,6 +1,6 @@
 # Voice Typing Language Pages — Convention & How-To
 
-Reusable rules for the 73 Voice Typing language pages under `/voice-typing/languages/...` and for any future page/asset update on imptrax.com. The agent-facing copy of this playbook is the skill `C:\Users\Munawar\.agents\skills\update-imptrax-website\SKILL.md` with working scripts in its `scripts\language-pages\` folder.
+Reusable rules for the 73 Voice Typing language pages under `/voice-typing/languages/...` and for any future page/asset update on imptrax.com. The agent-facing copy of this playbook is the skill `C:\Users\Munawar\.agents\skills\update-imptrax-website\SKILL.md` with working scripts in its `scripts\language-pages\` folder. That master skill also covers the full playbooks for **journal articles → Intelligence Hub** (`.mds/intelligence-hub/articles/<slug>.md` frontmatter + category/pillar/service contract), **product clusters** (adding a child page to an existing product; creating a new product; content fragment + data entry + route + RouteSEO + sitemap + nav), **service pages**, and the **design-system theme rules**.
 
 ## URL slug rule (final, owner-approved)
 

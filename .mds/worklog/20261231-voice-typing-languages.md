@@ -13,7 +13,9 @@ Every one of the 73 languages in `packs.json` (38 packs) now has its own full cu
 |---|---|---|
 | Flagship | Urdu (custom hand-written, Urdu-script reserved words `کلاؤڈ` etc., NCAI at NUST + National AI Policy 2025) | `d0061a0` |
 | Batch 1 (14) | ru, ja, hi, ar, fr, es, de, zh, ko, pt, it, tr, id, vi | `67fccb8` |
-| Batch 2 (58) | mr, en, uk, am, bn, be, bg, sr, hr, bs, sl, mk, my, yue, nl, sv, no, da, is, af, km, fa, uz, ka, hy, el, gu, pa, si, or, as, he, hu, fi, et, ms, kk, ky, ku, lt, lv, mn, pl, cs, sk, ro, sq, tg, ta, te, kn, ml, tt, ba, th, lo, az, tk | see git log (2026-12-31) |
+| Batch 2 (58) | mr, en, uk, am, bn, be, bg, sr, hr, bs, sl, mk, my, yue, nl, sv, no, da, is, af, km, fa, uz, ka, hy, el, gu, pa, si, or, as, he, hu, fi, et, ms, kk, ky, ku, lt, lv, mn, pl, cs, sk, ro, sq, tg, ta, te, kn, ml, tt, ba, th, lo, az, tk | `eef59dd` |
+
+All 73 language URLs are live in `public/sitemap.xml` (77 Voice Typing URLs total, lastmod 2026-12-31, valid XML, no duplicates).
 
 ## Page structure (all 73 custom pages)
 
@@ -50,7 +52,7 @@ Every one of the 73 languages in `packs.json` (38 packs) now has its own full cu
 
 - `d0061a0` — custom Urdu page + image naming.
 - `67fccb8` — batch 1 (15 custom pages incl. urdu rename) + 30 images.
-- Batch 2 commit — 58 custom pages + their 116 images; sitemap refresh; docs (convention + worklog); skill creation.
+- `eef59dd` — batch 2: 58 custom pages + their 116 images; sitemap refresh (77 Voice Typing URLs); docs (convention + worklog); skill `update-imptrax-website` created and expanded with full product-page (B1/B2/B3), journal (Intelligence Hub, Route A), service-page (Route C) and design-system/theme playbooks.
 
 ## Reusable knowledge captured
 
