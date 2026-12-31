@@ -1,7 +1,10 @@
 const RELEASES_URL = "https://github.com/ImpTrax/VoiceTyping-Releases/releases/latest";
 const INSTALLER_NAME = "ImpTraxVoiceTyping-x64.exe";
 
-export const INSTALLER_URL = `${RELEASES_URL}/download/${INSTALLER_NAME}`;
+/** Human-facing download CTA: the GitHub release page that lists the EXE asset. */
+export const INSTALLER_PAGE_URL = RELEASES_URL;
+/** Direct asset URL used for structured data / API consumers. */
+export const INSTALLER_DOWNLOAD_URL = `${RELEASES_URL}/download/${INSTALLER_NAME}`;
 
 export async function fetchInstallerRelease() {
   const response = await fetch("https://api.github.com/repos/ImpTrax/VoiceTyping-Releases/releases/latest", {

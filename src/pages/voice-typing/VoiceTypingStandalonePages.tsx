@@ -1,6 +1,6 @@
 import VoiceTypingShell from "./VoiceTypingShell";
 import type { VoiceTypingPageData } from "./voiceTypingData";
-import { INSTALLER_URL } from "./installerRelease";
+import { INSTALLER_PAGE_URL } from "./installerRelease";
 
 const SITE_URL = "https://www.imptrax.com";
 const esc = (s: string) =>
@@ -17,7 +17,7 @@ export const VoiceTypingHowToPage = () => {
   <p class="vt-eyebrow">ImpTrax Voice Typing · How-to guide</p>
   <h1>How to dictate with ImpTrax Voice Typing</h1>
   <p class="vt-hero-sub">From install to your first sentence: pick a language pack, hold Ctrl+Pause and speak, then review the transcript before you send it. Works in the Playground first, then in your everyday Windows apps.</p>
-  <div class="vt-cta-row"><a class="vt-btn vt-btn-primary" href="${INSTALLER_URL}">Download for Windows (x64)</a><a class="vt-btn vt-btn-ghost" href="/voice-typing/languages">Browse 38 language packs</a></div>
+  <div class="vt-cta-row"><a class="vt-btn vt-btn-primary" href="${INSTALLER_PAGE_URL}">Download for Windows (x64)</a><a class="vt-btn vt-btn-ghost" href="/voice-typing/languages">Browse 38 language packs</a></div>
 </div></section>
 <section class="vt-section"><div class="vt-container">
   <p class="vt-kicker">Step by step</p><h2>Install, choose a language, speak</h2>
@@ -90,7 +90,7 @@ export const VoiceTypingComparePage = () => {
   <p class="vt-eyebrow">ImpTrax Voice Typing · Comparison</p>
   <h1>ImpTrax Voice Typing vs. the alternatives</h1>
   <p class="vt-hero-sub">An honest, documentation-based comparison with Windows Voice Typing, Windows Voice Access, Wispr Flow, Voice In, and Dragon. No accuracy or speed superiority is claimed for any product, including ours.</p>
-  <div class="vt-cta-row"><a class="vt-btn vt-btn-primary" href="${INSTALLER_URL}">Download for Windows (x64)</a><a class="vt-btn vt-btn-ghost" href="/voice-typing/how-to">How dictation works</a></div>
+  <div class="vt-cta-row"><a class="vt-btn vt-btn-primary" href="${INSTALLER_PAGE_URL}">Download for Windows (x64)</a><a class="vt-btn vt-btn-ghost" href="/voice-typing/how-to">How dictation works</a></div>
 </div></section>
 <section class="vt-section"><div class="vt-container">
   <p class="vt-kicker">Comparison</p><h2>Side by side, from public documentation</h2>

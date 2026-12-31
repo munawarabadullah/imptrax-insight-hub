@@ -1,5 +1,5 @@
 import html from "./content/voice-typing.html?raw";
-import { INSTALLER_URL } from "./installerRelease";
+import { INSTALLER_DOWNLOAD_URL } from "./installerRelease";
 
 export interface VoiceTypingPageData {
   slug: string;
@@ -30,7 +30,7 @@ export const voiceTypingPages: VoiceTypingPageData[] = [
       author: { "@type": "Person", name: "Munawar Abadullah" },
       publisher: { "@type": "Organization", name: "ImpTrax", url: SITE_URL },
       url: `${SITE_URL}/voice-typing`,
-      downloadUrl: INSTALLER_URL,
+      downloadUrl: INSTALLER_DOWNLOAD_URL,
       description:
         "Windows desktop voice typing with 38 downloadable language packs and dictation designed to work offline after the selected pack is downloaded.",
       inLanguage: ["en", "fr", "it", "ru", "ur"],

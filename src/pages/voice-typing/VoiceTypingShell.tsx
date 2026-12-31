@@ -1,4 +1,4 @@
-import { useEffect, useRef } from "react";
+import { useEffect, useLayoutEffect, useRef } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import Header from "@/components/Header";
@@ -29,7 +29,9 @@ const VoiceTypingShell = ({ page }: VoiceTypingShellProps) => {
     retry: false,
   });
 
-  useEffect(() => {
+  // Populate installer version/size/hash before the scroll effect runs so late
+  // text changes cannot shift the #download-pack target after it is scrolled.
+  useLayoutEffect(() => {
     const root = ref.current;
     if (!root) return;
     const version = root.querySelector("[data-installer-version]");
@@ -42,18 +44,33 @@ const VoiceTypingShell = ({ page }: VoiceTypingShellProps) => {
     if (hash) hash.textContent = release?.sha256 ? `SHA-256: ${release.sha256}` : "";
   }, [page.html, release]);
 
-  useEffect(() => {
-    if (hash) {
-      const id = decodeURIComponent(hash.slice(1));
-      const timer = window.setTimeout(() => {
-        const target = document.getElementById(id);
-        if (target) target.scrollIntoView({ block: "start" });
-        else window.scrollTo(0, 0);
-      }, 0);
-      return () => window.clearTimeout(timer);
-    }
+  const scrollInstantlyToHash = () => {
+    if (!hash) return false;
+    const id = decodeURIComponent(hash.slice(1));
+    const target = document.getElementById(id);
+    if (!target) return false;
+    const html = document.documentElement;
+    const previous = html.style.scrollBehavior;
+    html.style.scrollBehavior = "auto";
+    target.scrollIntoView({ block: "start" });
+    html.style.scrollBehavior = previous;
+    return true;
+  };
+
+  // Route/hash changes: land directly on the hash target, or reset to top.
+  useLayoutEffect(() => {
+    if (scrollInstantlyToHash()) return;
+    const html = document.documentElement;
+    const previous = html.style.scrollBehavior;
+    html.style.scrollBehavior = "auto";
     window.scrollTo(0, 0);
-  }, [pathname, hash, key]);
+    html.style.scrollBehavior = previous;
+  }, [pathname, hash, key, page.html]);
+
+  // If GitHub release data arrives after the first paint, re-align the target.
+  useLayoutEffect(() => {
+    scrollInstantlyToHash();
+  }, [release]);
 
   useEffect(() => {
     document.title = page.title;
@@ -89,7 +106,10 @@ const VoiceTypingShell = ({ page }: VoiceTypingShellProps) => {
       const anchor = target?.closest("a");
       if (!anchor) return;
       const href = anchor.getAttribute("href");
-      if (!href || !href.startsWith("/") || href.startsWith("//")) return;
+      if (!href || href.startsWith("//")) return;
+      const isHashLink = href.startsWith("#");
+      if (!href.startsWith("/") && !isHashLink) return;
+      if (isHashLink && href.length < 2) return;
       if (anchor.target && anchor.target !== "_self") return;
       if (anchor.hasAttribute("download")) return;
       if (anchor.closest(".crumbs")) return;

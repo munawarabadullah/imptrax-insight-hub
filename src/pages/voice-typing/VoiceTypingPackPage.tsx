@@ -5,7 +5,7 @@ import uiData from "./packUiI18n.json";
 import navData from "./packNavI18n.json";
 import legacyData from "./legacySlugs.json";
 import type { VoiceTypingPageData } from "./voiceTypingData";
-import { INSTALLER_URL } from "./installerRelease";
+import { INSTALLER_DOWNLOAD_URL, INSTALLER_PAGE_URL } from "./installerRelease";
 
 const customLanguageHtml = import.meta.glob("./content/languages/*.html", {
   query: "?raw",
@@ -164,7 +164,7 @@ const buildLanguageHtml = (pack: Pack, t: PackStrings, ui: PackUiStrings, lang: 
     .slice(0, 10)
     .map(
       (l) =>
-        `<a class="vt-pack-chip" href="/voice-typing/languages/${l.slug}">${esc(l.native)} <span>(${esc(l.name)})</span></a>`,
+        `<a class="vt-pack-chip" href="/voice-typing/languages/${l.slug}#download-pack">${esc(l.native)} <span>(${esc(l.name)})</span></a>`,
     )
     .join("");
   return `
@@ -175,7 +175,7 @@ const buildLanguageHtml = (pack: Pack, t: PackStrings, ui: PackUiStrings, lang: 
     <h1>${esc(t.heroTitle)}</h1>
     <p class="vt-hero-sub">${esc(t.heroSub)}</p>
     <div class="vt-cta-row">
-      <a class="vt-btn vt-btn-primary" href="${INSTALLER_URL}">${esc(t.downloadBtn)}</a>
+      <a class="vt-btn vt-btn-primary" href="${INSTALLER_PAGE_URL}">${esc(t.downloadBtn)}</a>
       <a class="vt-btn vt-btn-ghost" href="/voice-typing/languages">${esc(ui.allPacks)}</a>
     </div>
     <p class="vt-meta">ImpTrax Voice Typing<span data-installer-version></span> · Windows x64 · ${esc(t.offlineNote)}</p>
@@ -252,7 +252,7 @@ const VoiceTypingPackPage = ({ slug }: { slug: string }) => {
       author: { "@type": "Person", name: "Munawar Abadullah" },
       publisher: { "@type": "Organization", name: "ImpTrax", url: SITE_URL },
       url: `${SITE_URL}/voice-typing/languages/${entry.slug}`,
-      downloadUrl: INSTALLER_URL,
+      downloadUrl: INSTALLER_DOWNLOAD_URL,
       inLanguage: entry.pack.languages.map((l) => l.code),
       description: t.heroSub,
     },

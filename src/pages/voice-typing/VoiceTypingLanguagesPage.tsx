@@ -1,7 +1,7 @@
 import VoiceTypingShell from "./VoiceTypingShell";
 import { LANGS, esc } from "./VoiceTypingPackPage";
 import type { VoiceTypingPageData } from "./voiceTypingData";
-import { INSTALLER_URL } from "./installerRelease";
+import { INSTALLER_PAGE_URL } from "./installerRelease";
 
 const SITE_URL = "https://www.imptrax.com";
 
@@ -23,7 +23,7 @@ const html = `
     <h1>Voice typing in your language</h1>
     <p class="vt-hero-sub">38 downloadable language packs covering 73 languages — English (American and British), French, Italian, Russian, Urdu, Hindi, Arabic, Japanese, and languages from every region of the world. Pick your language to open its own page, written in that language. After a pack is downloaded, dictation is designed to work offline.*</p>
     <div class="vt-cta-row">
-      <a class="vt-btn vt-btn-primary" href="${INSTALLER_URL}">Download for Windows (x64)</a>
+      <a class="vt-btn vt-btn-primary" href="${INSTALLER_PAGE_URL}">Download for Windows (x64)</a>
       <a class="vt-btn vt-btn-ghost" href="/voice-typing">About ImpTrax Voice Typing</a>
     </div>
   </div>
