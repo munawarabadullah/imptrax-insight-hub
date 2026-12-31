@@ -135,3 +135,9 @@
 .vt-lang-n{font-weight:700;font-size:.95rem;color:hsl(var(--foreground))}
 .vt-lang-e{font-size:.78rem;color:hsl(var(--muted-foreground))}
 @media(max-width:600px){.vt-lang-grid{grid-template-columns:1fr 1fr}}
+
+/* custom language-page extras (examples, quotes) */
+.vt-examples{display:grid;gap:12px;margin:18px 0 0}
+.vt-example{margin:0;background:hsl(var(--background));border:1px solid hsl(var(--border));border-inline-start:4px solid hsl(var(--primary));border-radius:12px;padding:16px 20px;font-size:1.08rem;line-height:1.75;color:hsl(var(--foreground))}
+.vt-sources{margin:14px 0 0;padding:16px 20px;border:1px solid hsl(var(--border));border-radius:12px;background:hsl(var(--secondary)/.4);font-size:.92rem}
+.vt-sources a{font-weight:600}

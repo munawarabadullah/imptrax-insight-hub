@@ -26,7 +26,7 @@ export const voiceTypingPages: VoiceTypingPageData[] = [
       name: "ImpTrax Voice Typing",
       applicationCategory: "MultimediaApplication",
       operatingSystem: "Windows x64",
-      softwareVersion: "0.1.0.0",
+      softwareVersion: "0.1.1.0",
       author: { "@type": "Person", name: "Munawar Abadullah" },
       publisher: { "@type": "Organization", name: "ImpTrax", url: SITE_URL },
       url: `${SITE_URL}/voice-typing`,
