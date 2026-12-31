@@ -1,9 +1,8 @@
 import VoiceTypingShell from "./VoiceTypingShell";
 import type { VoiceTypingPageData } from "./voiceTypingData";
+import { INSTALLER_URL } from "./installerRelease";
 
 const SITE_URL = "https://www.imptrax.com";
-const INSTALLER_URL =
-  "https://github.com/ImpTrax/VoiceTyping-Releases/releases/latest/download/ImpTraxVoiceTyping-x64.exe";
 const esc = (s: string) =>
   s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 

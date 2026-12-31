@@ -2190,10 +2190,10 @@ Four key industries:
 - Header Products menu entries (product + languages), home page Products section, Footer Company links, 18 RouteSEO entries, JSON-LD (SoftwareApplication, HowTo, FAQPage, WebPage, BreadcrumbList), sitemap entries.
 
 ## ImpTrax Voice Typing
-- **Product**: ImpTrax Voice Typing 0.1.1.0, Windows x64 desktop dictation app by Munawar Abadullah, ImpTrax Architecture.
+- **Product**: ImpTrax Voice Typing, Windows x64 desktop dictation app by Munawar Abadullah, ImpTrax Architecture.
 - **Routes**: `/voice-typing`, `/voice-typing/how-to`, `/voice-typing/compare`, `/voice-typing/languages` (hub), and 73 language pages `/voice-typing/languages/<language>-voice-typing-free-windows-app-local-ai` (urdu, hindi, english, russian, french, spanish, arabic, japanese, korean, … one page per language, written in that language). Old code slugs and pack slugs redirect permanently to the language pages.
 - **Purpose**: Speak naturally and type across Windows. Hold Ctrl+Pause to dictate, release to finish. 38 downloadable language packs covering English (American and British), French, Italian, Russian, Urdu, and languages worldwide (94 language and script codes across packs). Dictation is designed to work offline after the selected pack is downloaded.
-- **Installer**: stable GitHub Releases URL (latest/download/ImpTraxVoiceTyping-x64.exe), 20,436,648 bytes, SHA-256 25C06A8A75E86E3CE2C7BC36963A234D7E2B3CD94230CF80A795587C98C40B05. Version 0.1.1 is currently unsigned; the page discloses this with hash-verification guidance.
+- **Installer**: https://github.com/ImpTrax/VoiceTyping-Releases/releases/latest/download/ImpTraxVoiceTyping-x64.exe. The page reads the version, installer size and SHA-256 from https://api.github.com/repos/ImpTrax/VoiceTyping-Releases/releases/latest.
 - **Attribution**: upstream tinyasr engine by dkaraush (Apache-2.0) and TelegramMessenger/TinyASR model collection; ImpTrax.TinyAsr.Net (Apache-2.0) integration; Silero VAD (MIT). Engine and models are not owned or trained by ImpTrax; pale-blue disclaimer on the page.
 - **Implementation**: routes in `src/App.tsx`; shell `src/pages/voice-typing/VoiceTypingShell.tsx`; data `voiceTypingData.ts`; scoped styles `voiceTyping.css`; content `src/pages/voice-typing/content/voice-typing.html`; assets `public/voice-typing/assets/` (real app screenshots + emblem). Header/Footer/RouteSEO/sitemap entries included.
 

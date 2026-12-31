@@ -1,4 +1,5 @@
 import html from "./content/voice-typing.html?raw";
+import { INSTALLER_URL } from "./installerRelease";
 
 export interface VoiceTypingPageData {
   slug: string;
@@ -26,12 +27,10 @@ export const voiceTypingPages: VoiceTypingPageData[] = [
       name: "ImpTrax Voice Typing",
       applicationCategory: "MultimediaApplication",
       operatingSystem: "Windows x64",
-      softwareVersion: "0.1.1.0",
       author: { "@type": "Person", name: "Munawar Abadullah" },
       publisher: { "@type": "Organization", name: "ImpTrax", url: SITE_URL },
       url: `${SITE_URL}/voice-typing`,
-      downloadUrl:
-        "https://github.com/ImpTrax/VoiceTyping-Releases/releases/latest/download/ImpTraxVoiceTyping-x64.exe",
+      downloadUrl: INSTALLER_URL,
       description:
         "Windows desktop voice typing with 38 downloadable language packs and dictation designed to work offline after the selected pack is downloaded.",
       inLanguage: ["en", "fr", "it", "ru", "ur"],

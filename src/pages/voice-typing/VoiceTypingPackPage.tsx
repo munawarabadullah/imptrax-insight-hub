@@ -5,6 +5,7 @@ import uiData from "./packUiI18n.json";
 import navData from "./packNavI18n.json";
 import legacyData from "./legacySlugs.json";
 import type { VoiceTypingPageData } from "./voiceTypingData";
+import { INSTALLER_URL } from "./installerRelease";
 
 const customLanguageHtml = import.meta.glob("./content/languages/*.html", {
   query: "?raw",
@@ -13,8 +14,6 @@ const customLanguageHtml = import.meta.glob("./content/languages/*.html", {
 }) as Record<string, string>;
 
 const SITE_URL = "https://www.imptrax.com";
-const INSTALLER_URL =
-  "https://github.com/ImpTrax/VoiceTyping-Releases/releases/latest/download/ImpTraxVoiceTyping-x64.exe";
 
 export interface PackLang {
   code: string;
@@ -179,7 +178,7 @@ const buildLanguageHtml = (pack: Pack, t: PackStrings, ui: PackUiStrings, lang: 
       <a class="vt-btn vt-btn-primary" href="${INSTALLER_URL}">${esc(t.downloadBtn)}</a>
       <a class="vt-btn vt-btn-ghost" href="/voice-typing/languages">${esc(ui.allPacks)}</a>
     </div>
-    <p class="vt-meta">ImpTrax Voice Typing 0.1.1.0 · Windows x64 · ${esc(t.offlineNote)}</p>
+    <p class="vt-meta">ImpTrax Voice Typing<span data-installer-version></span> · Windows x64 · ${esc(t.offlineNote)}</p>
   </div>
 </section>
 <section class="vt-section" lang="${lang.code}" dir="${t.dir}">
@@ -233,7 +232,7 @@ const VoiceTypingPackPage = ({ slug }: { slug: string }) => {
   const page: VoiceTypingPageData = {
     slug: `languages/${entry.slug}`,
     title: `${entry.native} Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing`,
-    description: `${t.heroSub} Free download for Windows (x64), version 0.1.1.0.`,
+    description: `${t.heroSub} Free download for Windows (x64).`,
     crumbLabel: entry.native,
     lang: entry.code,
     html: (() => {
@@ -250,7 +249,6 @@ const VoiceTypingPackPage = ({ slug }: { slug: string }) => {
       name: `ImpTrax Voice Typing (${entry.name})`,
       applicationCategory: "MultimediaApplication",
       operatingSystem: "Windows x64",
-      softwareVersion: "0.1.1.0",
       author: { "@type": "Person", name: "Munawar Abadullah" },
       publisher: { "@type": "Organization", name: "ImpTrax", url: SITE_URL },
       url: `${SITE_URL}/voice-typing/languages/${entry.slug}`,

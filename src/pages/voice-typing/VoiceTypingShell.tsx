@@ -1,8 +1,10 @@
 import { useEffect, useRef } from "react";
+import { useQuery } from "@tanstack/react-query";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import type { VoiceTypingPageData } from "./voiceTypingData";
+import { fetchInstallerRelease } from "./installerRelease";
 import "./voiceTyping.css";
 
 interface VoiceTypingShellProps {
@@ -19,6 +21,26 @@ const VoiceTypingShell = ({ page }: VoiceTypingShellProps) => {
   const navigate = useNavigate();
   const location = useLocation();
   const { pathname, hash, key } = location;
+  const { data: release } = useQuery({
+    queryKey: ["voice-typing", "latest-installer"],
+    queryFn: fetchInstallerRelease,
+    enabled: "downloadUrl" in page.jsonLd,
+    staleTime: 5 * 60 * 1000,
+    retry: false,
+  });
+
+  useEffect(() => {
+    const root = ref.current;
+    if (!root) return;
+    const version = root.querySelector("[data-installer-version]");
+    const versionLabel = root.querySelector("[data-installer-version-label]");
+    const size = root.querySelector("[data-installer-size]");
+    const hash = root.querySelector("[data-installer-hash]");
+    if (version) version.textContent = release ? ` v${release.version}` : "";
+    if (versionLabel) versionLabel.textContent = release ? `Version ${release.version} · ` : "";
+    if (size) size.textContent = release?.size ? ` · ${release.size} installer` : "";
+    if (hash) hash.textContent = release?.sha256 ? `SHA-256: ${release.sha256}` : "";
+  }, [page.html, release]);
 
   useEffect(() => {
     if (hash) {
@@ -86,7 +108,11 @@ const VoiceTypingShell = ({ page }: VoiceTypingShellProps) => {
       <div className="vt-page" ref={ref}>
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(page.jsonLd) }}
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(release && "downloadUrl" in page.jsonLd
+              ? { ...page.jsonLd, softwareVersion: release.version }
+              : page.jsonLd),
+          }}
         />
         <nav className="crumbs" aria-label="Breadcrumb">
           <div className="container">
