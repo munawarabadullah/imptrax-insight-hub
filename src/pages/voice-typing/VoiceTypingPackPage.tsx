@@ -3,8 +3,13 @@ import packsData from "./packs.json";
 import i18nData from "./packI18n.json";
 import uiData from "./packUiI18n.json";
 import legacyData from "./legacySlugs.json";
-import urduHtml from "./content/urdu-language.html?raw";
 import type { VoiceTypingPageData } from "./voiceTypingData";
+
+const customLanguageHtml = import.meta.glob("./content/languages/*.html", {
+  query: "?raw",
+  import: "default",
+  eager: true,
+}) as Record<string, string>;
 
 const SITE_URL = "https://www.imptrax.com";
 const INSTALLER_URL =
@@ -213,10 +218,10 @@ const VoiceTypingPackPage = ({ slug }: { slug: string }) => {
     description: `${t.heroSub} Free download for Windows (x64), version 0.1.1.0.`,
     crumbLabel: entry.native,
     lang: entry.code,
-    html:
-      entry.code === "ur"
-        ? urduHtml + languageNavHtml("ur", ui.allPacks)
-        : buildLanguageHtml(entry.pack, t, ui, lang),
+    html: (() => {
+      const custom = customLanguageHtml[`./content/languages/${entry.code}.html`];
+      return custom ? custom + languageNavHtml(entry.code, ui.allPacks) : buildLanguageHtml(entry.pack, t, ui, lang);
+    })(),
     jsonLd: {
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
