@@ -1,5 +1,4 @@
 import VoiceTypingShell from "./VoiceTypingShell";
-import { packs, packI18n, packUi, disclaimerHtml, type PackStrings, type PackUiStrings } from "./VoiceTypingPackPage";
 import type { VoiceTypingPageData } from "./voiceTypingData";
 
 const SITE_URL = "https://www.imptrax.com";
@@ -11,103 +10,6 @@ const esc = (s: string) =>
 const DISCLAIMER = `<aside class="vt-disclaimer" aria-label="Third party technology attribution and disclaimer">
     <p>* Speech recognition in ImpTrax Voice Typing uses the upstream <a href="https://github.com/dkaraush/tinyasr">tinyasr engine by dkaraush</a> (Apache-2.0) and third-party speech-model assets from the <a href="https://huggingface.co/TelegramMessenger/TinyASR">TinyASR collection hosted on Hugging Face under TelegramMessenger</a>. The .NET integration, ImpTrax.TinyAsr.Net, is Apache-2.0 by ImpTrax. Voice activity detection uses Silero VAD (MIT). These engine and model assets are not owned or trained by ImpTrax, and ImpTrax is not affiliated with, sponsored by, or endorsed by dkaraush or Telegram Messenger. ImpTrax develops the Voice Typing application, its interface, integration, and packaging. Individual model files may carry their own license terms; review the license for the model you download. Recognition output can contain errors, and accuracy varies by language, accent, microphone, and environment. Always review and correct transcripts before relying on them, and do not use this tool as the sole method for safety-critical, legal, medical, or financial records. Third-party names belong to their respective owners.</p>
   </aside>`;
-
-/** Standalone per-language pages for languages that share a pack with another lead language. */
-export const LANG_TO_PACK: Record<string, string> = {
-  italian: "english-spanish-italian-portuguese",
-  german: "french-german",
-  portuguese: "english-spanish-italian-portuguese",
-};
-export const LANG_TO_CODE: Record<string, string> = {
-  italian: "it",
-  german: "de",
-  portuguese: "pt",
-};
-const SLUG_BY_CODE: Record<string, string> = {
-  it: "italian",
-  de: "german",
-  pt: "portuguese",
-};
-
-export const VoiceTypingLanguagePage = ({ langCode }: { langCode: string }) => {
-  const t = (packI18n as Record<string, PackStrings>)[langCode];
-  const ui = (packUi as Record<string, PackUiStrings>)[langCode];
-  const basePack = packs.find((p) => p.slug === LANG_TO_PACK[SLUG_BY_CODE[langCode]]);
-  if (!t || !basePack || !ui) return null;
-  const pack = { ...basePack, lead: langCode };
-  const lead = pack.languages.find((l) => l.code === langCode) ?? pack.languages[0];
-  const langNames = pack.languages.map((l) => l.native).join(", ");
-  const includes = pack.languages
-    .map((l) => `<li><strong>${esc(l.native)}</strong> <span>(${esc(l.name)})</span></li>`)
-    .join("");
-  const others = packs
-    .filter((p) => p.slug !== pack.slug)
-    .slice(0, 8)
-    .map((p) => {
-      const lp = p.languages.find((l) => l.code === p.lead) ?? p.languages[0];
-      return `<a class="vt-pack-chip" href="/voice-typing/languages/${p.slug}">${esc(lp.native)} <span>(${p.languages.length})</span></a>`;
-    })
-    .join("");
-  const html = `
-<section class="vt-hero" lang="${langCode}" dir="${t.dir}"><div class="vt-container">
-  <img class="vt-emblem" src="/voice-typing/assets/ImpTrax-Emblem.png" alt="ImpTrax emblem" width="72" height="72">
-  <p class="vt-eyebrow">ImpTrax Voice Typing · ${esc(lead.native)} · ${esc(lead.name)}</p>
-  <h1>${esc(t.heroTitle)}</h1>
-  <p class="vt-hero-sub">${esc(t.heroSub)}</p>
-  <div class="vt-cta-row"><a class="vt-btn vt-btn-primary" href="${INSTALLER_URL}">${esc(t.downloadBtn)}</a><a class="vt-btn vt-btn-ghost" href="/voice-typing/languages">${esc(ui.allPacks)}</a></div>
-  <p class="vt-meta">ImpTrax Voice Typing 0.1.0.0 · Windows x64 · ${esc(t.offlineNote)}</p>
-</div></section>
-<section class="vt-section" lang="${langCode}" dir="${t.dir}"><div class="vt-container">
-  <p class="vt-kicker">${esc(t.howTitle)}</p><h2>${esc(t.howTitle)}</h2>
-  <div class="vt-steps">
-    <div class="vt-step"><span class="vt-step-num">1</span><h3>${esc(t.s1t)}</h3><p>${esc(t.s1d)}</p></div>
-    <div class="vt-step"><span class="vt-step-num">2</span><h3>${esc(t.s2t)}</h3><p>${esc(t.s2d)}</p></div>
-    <div class="vt-step"><span class="vt-step-num">3</span><h3>${esc(t.s3t)}</h3><p>${esc(t.s3d)}</p></div>
-  </div>
-  <h2>${esc(t.packTitle)}</h2>
-  <p class="vt-lede">${esc(t.packIntro)} ${esc(langNames)}.</p>
-  <h3 class="vt-pack-subtitle">${esc(t.includes)}</h3>
-  <ul class="vt-pack-includes">${includes}</ul>
-</div></section>
-<section class="vt-section vt-band" lang="${langCode}" dir="${t.dir}"><div class="vt-container">
-  <p class="vt-kicker">${esc(t.faqTitle)}</p><h2>${esc(t.faqTitle)}</h2>
-  <div class="vt-faq">
-    <details><summary>${esc(t.q1)}</summary><p>${esc(t.a1)}</p></details>
-    <details><summary>${esc(t.q2)}</summary><p>${esc(t.a2)}</p></details>
-    <details><summary>${esc(t.q3)}</summary><p>${esc(t.a3)}</p></details>
-  </div>
-  <h2>${esc(t.otherTitle)}</h2>
-  <div class="vt-pack-chip-row">${others}<a class="vt-pack-chip" href="/voice-typing/languages">${esc(ui.allShort)}</a></div>
-</div></section>
-<div class="vt-container" dir="${t.dir}">
-  <aside class="vt-disclaimer" aria-label="Third party technology attribution and disclaimer"><p>${disclaimerHtml(ui)}</p></aside>
-  <p class="vt-author-line">${esc(ui.byline)}</p>
-</div>`;
-  const pageSlug = `languages/${SLUG_BY_CODE[langCode]}`;
-  const page: VoiceTypingPageData = {
-    slug: pageSlug,
-    title: `${lead.native} Voice Typing for Windows (${lead.name}) | ImpTrax Voice Typing`,
-    description: `${t.heroSub} Download ImpTrax Voice Typing for Windows (x64), version 0.1.0.0.`,
-    crumbLabel: lead.native,
-    lang: langCode,
-    html,
-    jsonLd: {
-      "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
-      name: `ImpTrax Voice Typing (${lead.name} pack)`,
-      applicationCategory: "MultimediaApplication",
-      operatingSystem: "Windows x64",
-      softwareVersion: "0.1.0.0",
-      author: { "@type": "Person", name: "Munawar Abadullah" },
-      publisher: { "@type": "Organization", name: "ImpTrax", url: SITE_URL },
-      url: `${SITE_URL}/voice-typing/${pageSlug}`,
-      downloadUrl: INSTALLER_URL,
-      inLanguage: pack.languages.map((l) => l.code),
-      description: t.heroSub,
-    },
-  };
-  return <VoiceTypingShell page={page} />;
-};
 
 export const VoiceTypingHowToPage = () => {
   const html = `

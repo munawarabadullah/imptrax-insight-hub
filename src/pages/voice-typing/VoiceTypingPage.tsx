@@ -1,14 +1,9 @@
 import { Navigate } from "react-router-dom";
 import NotFound from "../NotFound";
 import VoiceTypingShell from "./VoiceTypingShell";
-import VoiceTypingPackPage, { packs, LEGACY_SLUGS } from "./VoiceTypingPackPage";
+import VoiceTypingPackPage, { LANG_BY_SLUG, LEGACY_SLUGS, mainLanguageNavHtml } from "./VoiceTypingPackPage";
 import VoiceTypingLanguagesPage from "./VoiceTypingLanguagesPage";
-import {
-  VoiceTypingLanguagePage,
-  VoiceTypingHowToPage,
-  VoiceTypingComparePage,
-  LANG_TO_CODE,
-} from "./VoiceTypingStandalonePages";
+import { VoiceTypingHowToPage, VoiceTypingComparePage } from "./VoiceTypingStandalonePages";
 import { getVoiceTypingPage } from "./voiceTypingData";
 
 interface VoiceTypingPageProps {
@@ -22,10 +17,12 @@ const VoiceTypingPage = ({ slug }: VoiceTypingPageProps) => {
   if (slug === "languages") return <VoiceTypingLanguagesPage />;
   if (slug === "how-to") return <VoiceTypingHowToPage />;
   if (slug === "compare") return <VoiceTypingComparePage />;
-  if (slug in LANG_TO_CODE) return <VoiceTypingLanguagePage langCode={LANG_TO_CODE[slug]} />;
-  if (packs.some((p) => p.slug === slug)) return <VoiceTypingPackPage slug={slug} />;
+  if (slug in LANG_BY_SLUG) return <VoiceTypingPackPage slug={slug} />;
   const page = getVoiceTypingPage(slug);
   if (!page) return <NotFound />;
+  if (slug === "") {
+    return <VoiceTypingShell page={{ ...page, html: page.html + mainLanguageNavHtml() }} />;
+  }
   return <VoiceTypingShell page={page} />;
 };
 

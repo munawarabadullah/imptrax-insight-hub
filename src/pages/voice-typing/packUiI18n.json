@@ -318,5 +318,285 @@
   "fig": "Pacotes de idioma do ImpTrax Voice Typing — recriação da interface.",
   "byline": "Por Munawar Abadullah, ImpTrax Architecture · 30 de dezembro de 2026 · ImpTrax Voice Typing 0.1.0.0",
   "disclaimer": "* O reconhecimento de fala usa o mecanismo de código aberto tinyasr de dkaraush (Apache-2.0) e modelos TinyASR hospedados no Hugging Face sob TelegramMessenger; ImpTrax.TinyAsr.Net é Apache-2.0 da ImpTrax; Silero VAD (MIT). O mecanismo e os modelos não pertencem à ImpTrax nem foram treinados pela ImpTrax. A precisão varia conforme o idioma, o sotaque, o microfone e o ambiente. Revise sempre o texto antes de enviar. Nomes de terceiros pertencem aos seus donos."
+ },
+ "yue": {
+  "allPacks": "全部 38 個語言包",
+  "allShort": "全部 38",
+  "alt": "ImpTrax Voice Typing 語言包選擇視窗",
+  "fig": "ImpTrax Voice Typing 語言包 — 介面重現。",
+  "byline": "作者：Munawar Abadullah，ImpTrax Architecture · 2026 年 12 月 30 日 · ImpTrax Voice Typing 0.1.0.0",
+  "disclaimer": "* 語音辨識採用 dkaraush 的開源 tinyasr 引擎（Apache-2.0），以及託管於 Hugging Face、位於 TelegramMessenger 命名空間下的 TinyASR 模型；ImpTrax.TinyAsr.Net 為 ImpTrax 的 Apache-2.0 整合；Silero VAD（MIT）。引擎與模型並非 ImpTrax 所有，亦非由 ImpTrax 訓練。準確度會因語言、口音、麥克風與環境而異。傳送前請務必檢查文字。第三方名稱屬其各自擁有者。"
+ },
+ "zh": {
+  "allPacks": "全部 38 个语言包",
+  "allShort": "全部 38",
+  "alt": "ImpTrax Voice Typing 语言包选择窗口",
+  "fig": "ImpTrax Voice Typing 语言包 — 界面重现。",
+  "byline": "作者：Munawar Abadullah，ImpTrax Architecture · 2026 年 12 月 30 日 · ImpTrax Voice Typing 0.1.0.0",
+  "disclaimer": "* 语音识别采用 dkaraush 的开源 tinyasr 引擎（Apache-2.0），以及托管于 Hugging Face、位于 TelegramMessenger 命名空间下的 TinyASR 模型；ImpTrax.TinyAsr.Net 为 ImpTrax 的 Apache-2.0 集成；Silero VAD（MIT）。引擎与模型并非 ImpTrax 所有，也非由 ImpTrax 训练。准确度因语言、口音、麦克风和环境而异。发送前请务必检查文本。第三方名称归其各自所有者所有。"
+ },
+ "hi": {
+  "allPacks": "सभी 38 भाषा पैक",
+  "allShort": "सभी 38",
+  "alt": "ImpTrax वॉयस टाइपिंग भाषा पैक चयनकर्ता",
+  "fig": "ImpTrax वॉयस टाइपिंग भाषा पैक - इंटरफ़ेस मनोरंजन।",
+  "byline": "मुनव्वर अबादुल्लाह द्वारा, इम्पट्रैक्स आर्किटेक्चर · 30 दिसंबर 2026 · इम्पट्रैक्स वॉयस टाइपिंग 0.1.0.0",
+  "disclaimer": "* स्पीच रिकग्निशन dkaraush (Apache-2.0) द्वारा ओपन-सोर्स tinyasr इंजन और टेलीग्राम मैसेंजर के तहत हगिंग फेस पर होस्ट किए गए TinyASR मॉडल का उपयोग करता है; ImpTrax.TinyAsr.Net, ImpTrax द्वारा Apache-2.0 है; सिलेरो वीएडी (एमआईटी)। इंजन और मॉडल ImpTrax के स्वामित्व या प्रशिक्षित नहीं हैं। सटीकता भाषा, उच्चारण, माइक्रोफ़ोन और वातावरण के अनुसार भिन्न होती है। भेजने से पहले हमेशा प्रतिलेखों की समीक्षा करें। तृतीय-पक्ष नाम उनके स्वामियों के हैं।"
+ },
+ "mr": {
+  "allPacks": "सर्व 38 भाषा पॅक",
+  "allShort": "सर्व 38",
+  "alt": "ImpTrax व्हॉइस टायपिंग भाषा पॅक निवडकर्ता",
+  "fig": "ImpTrax व्हॉइस टायपिंग भाषा पॅक — इंटरफेस मनोरंजन.",
+  "byline": "मुनावर अबादुल्लाह, ImpTrax आर्किटेक्चर · 30 डिसेंबर 2026 · ImpTrax व्हॉइस टायपिंग 0.1.0.0",
+  "disclaimer": "* स्पीच रेकग्निशन dkaraush (Apache-2.0) द्वारे ओपन-सोर्स tinyasr इंजिन वापरते आणि TelegramMessenger अंतर्गत Hugging Face वर होस्ट केलेले TinyASR मॉडेल; ImpTrax.TinyAsr.Net ImpTrax द्वारे Apache-2.0 आहे; सिलेरो व्हीएडी (एमआयटी). इंजिन आणि मॉडेल्स ImpTrax च्या मालकीचे किंवा प्रशिक्षित नाहीत. भाषा, उच्चारण, मायक्रोफोन आणि वातावरणानुसार अचूकता बदलते. पाठवण्यापूर्वी नेहमी प्रतिलेखांचे पुनरावलोकन करा. तृतीय-पक्षाची नावे त्यांच्या मालकांची आहेत."
+ },
+ "en": {
+  "allPacks": "All 38 language packs",
+  "allShort": "All 38",
+  "alt": "ImpTrax Voice Typing language pack chooser",
+  "fig": "ImpTrax Voice Typing language packs — interface recreation.",
+  "byline": "By Munawar Abadullah, ImpTrax Architecture · 30 December 2026 · ImpTrax Voice Typing 0.1.0.0",
+  "disclaimer": "* Speech recognition uses the open-source tinyasr engine by dkaraush (Apache-2.0) and TinyASR models hosted on Hugging Face under TelegramMessenger; ImpTrax.TinyAsr.Net is Apache-2.0 by ImpTrax; Silero VAD (MIT). The engine and models are not owned or trained by ImpTrax. Accuracy varies by language, accent, microphone and environment. Always review transcripts before sending. Third-party names belong to their owners."
+ },
+ "uk": {
+  "allPacks": "Усі 38 мовних пакетів",
+  "allShort": "Усі 38",
+  "alt": "Засіб вибору мовного пакету ImpTrax Voice Typing",
+  "fig": "Мовні пакети ImpTrax Voice Typing — відтворення інтерфейсу.",
+  "byline": "Автор: Мунавар Абадулла, ImpTrax Architecture · 30 грудня 2026 р. · ImpTrax Voice Typing 0.1.0.0",
+  "disclaimer": "* Для розпізнавання мовлення використовується механізм tinyasr з відкритим кодом від dkaraush (Apache-2.0) і моделі TinyASR, розміщені на Hugging Face у TelegramMessenger; ImpTrax.TinyAsr.Net — це Apache-2.0 від ImpTrax; Silero VAD (MIT). Двигун і моделі не належать і не навчаються ImpTrax. Точність залежить від мови, акценту, мікрофона та середовища. Завжди переглядайте стенограми перед надсиланням. Імена третіх сторін належать їх власникам."
+ },
+ "sr": {
+  "allPacks": "Свих 38 језичких пакета",
+  "allShort": "Све 38",
+  "alt": "ИмпТрак бирач језичког пакета за гласовно куцање",
+  "fig": "ИмпТрак језички пакети за куцање гласом — рекреација интерфејса.",
+  "byline": "Аутор Мунавар Абадуллах, ИмпТрак Арцхитецтуре · 30. децембар 2026. · ИмпТрак Воице Типинг 0.1.0.0",
+  "disclaimer": "* Препознавање говора користи тиниаср мотор отвореног кода од дкараусх (Апацхе-2.0) и ТиниАСР модела који се налазе на Хуггинг Фаце-у под ТелеграмМессенгер-ом; ИмпТрак.ТиниАср.Нет је Апацхе-2.0 компаније ИмпТрак; Силеро ВАД (МИТ). ИмпТрак не поседује мотор и моделе нити их обучава. Прецизност варира у зависности од језика, акцента, микрофона и окружења. Увек прегледајте транскрипте пре слања. Имена трећих страна припадају њиховим власницима."
+ },
+ "hr": {
+  "allPacks": "Svih 38 jezičnih paketa",
+  "allShort": "Svih 38",
+  "alt": "Birač jezičnog paketa ImpTrax Voice Typing",
+  "fig": "Jezični paketi ImpTrax Voice Typing — rekreacija sučelja.",
+  "byline": "Napisao Munawar Abadullah, ImpTrax Architecture · 30. prosinca 2026. · ImpTrax Voice Typing 0.1.0.0",
+  "disclaimer": "* Prepoznavanje govora koristi open-source tinyasr motor dkaraush (Apache-2.0) i TinyASR modele koji se nalaze na Hugging Face pod TelegramMessengerom; ImpTrax.TinyAsr.Net je Apache-2.0 tvrtke ImpTrax; Silero VAD (MIT). Motor i modeli nisu u vlasništvu ImpTraxa niti ih je obučavao. Točnost ovisi o jeziku, naglasku, mikrofonu i okruženju. Uvijek pregledajte prijepise prije slanja. Imena trećih strana pripadaju njihovim vlasnicima."
+ },
+ "bs": {
+  "allPacks": "Svih 38 jezičkih paketa",
+  "allShort": "Sve 38",
+  "alt": "ImpTrax birač jezičkog paketa za glasovno kucanje",
+  "fig": "ImpTrax jezički paketi za glasovno kucanje — rekreacija interfejsa.",
+  "byline": "Autor Munawar Abadullah, ImpTrax Architecture · 30. decembar 2026. · ImpTrax kucanje glasom 0.1.0.0",
+  "disclaimer": "* Prepoznavanje govora koristi open-source tinyasr motor od dkaraush (Apache-2.0) i TinyASR modela koji se nalaze na Hugging Face-u pod TelegramMessenger-om; ImpTrax.TinyAsr.Net je Apache-2.0 od ImpTraxa; Silero VAD (MIT). ImpTrax ne posjeduje niti obučava motor i modele. Preciznost varira u zavisnosti od jezika, akcenta, mikrofona i okruženja. Uvijek pregledajte transkripte prije slanja. Imena trećih strana pripadaju njihovim vlasnicima."
+ },
+ "sl": {
+  "allPacks": "Vseh 38 jezikovnih paketov",
+  "allShort": "Vseh 38",
+  "alt": "Izbirnik jezikovnega paketa za glasovno tipkanje ImpTrax",
+  "fig": "Jezikovni paketi za glasovno tipkanje ImpTrax — obnovitev vmesnika.",
+  "byline": "Avtor: Munawar Abadullah, ImpTrax Architecture · 30. december 2026 · ImpTrax Voice Typing 0.1.0.0",
+  "disclaimer": "* Prepoznavanje govora uporablja odprtokodni mehanizem tinyasr dkaraush (Apache-2.0) in modele TinyASR, ki gostujejo na Hugging Face pod TelegramMessengerjem; ImpTrax.TinyAsr.Net je Apache-2.0 podjetja ImpTrax; Silero VAD (MIT). Motor in modeli niso v lasti ali šolanju ImpTraxa. Natančnost se razlikuje glede na jezik, naglas, mikrofon in okolje. Pred pošiljanjem vedno preglejte prepise. Imena tretjih oseb pripadajo njihovim lastnikom."
+ },
+ "mk": {
+  "allPacks": "Сите 38 јазични пакети",
+  "allShort": "Сите 38",
+  "alt": "Избирач на јазични пакети за гласовно пишување ImpTrax",
+  "fig": "Јазични пакети за гласовно пишување ImpTrax — рекреација на интерфејсот.",
+  "byline": "Од Munawar Abadullah, ImpTrax Architecture · 30 декември 2026 година · ImpTrax Voice Typing 0.1.0.0",
+  "disclaimer": "* Препознавањето говор го користи моторот со отворен код tinyasr од dkaraush (Apache-2.0) и моделите TinyASR хостирани на Hugging Face под TelegramMessenger; ImpTrax.TinyAsr.Net е Apache-2.0 од ImpTrax; Силеро ВАД (МИТ). Моторот и моделите не се во сопственост или обучени од ImpTrax. Точноста варира во зависност од јазикот, акцентот, микрофонот и околината. Секогаш прегледувајте ги преписите пред да ги испратите. Имињата на трети лица им припаѓаат на нивните сопственици."
+ },
+ "sv": {
+  "allPacks": "Alla 38 språkpaket",
+  "allShort": "Alla 38",
+  "alt": "ImpTrax Voice Typing språkpaketväljare",
+  "fig": "ImpTrax Voice Typing språkpaket — gränssnitt rekreation.",
+  "byline": "Av Munawar Abadullah, ImpTrax Architecture · 30 december 2026 · ImpTrax Voice Typing 0.1.0.0",
+  "disclaimer": "* Taligenkänning använder tinyasr-motorn med öppen källkod av dkaraush (Apache-2.0) och TinyASR-modeller på Hugging Face under TelegramMessenger; ImpTrax.TinyAsr.Net är Apache-2.0 av ImpTrax; Silero VAD (MIT). Motorn och modellerna ägs eller utbildas inte av ImpTrax. Noggrannheten varierar beroende på språk, accent, mikrofon och miljö. Granska alltid utskrifter innan du skickar. Tredjepartsnamn tillhör deras ägare."
+ },
+ "no": {
+  "allPacks": "Alle 38 språkpakker",
+  "allShort": "Alle 38",
+  "alt": "ImpTrax Voice Typing språkpakkevelger",
+  "fig": "ImpTrax Voice Typing språkpakker — grensesnitt rekreasjon.",
+  "byline": "Av Munawar Abadullah, ImpTrax Architecture · 30. desember 2026 · ImpTrax Voice Typing 0.1.0.0",
+  "disclaimer": "* Talegjenkjenning bruker åpen kildekode tinyasr-motoren av dkaraush (Apache-2.0) og TinyASR-modeller som er vert på Hugging Face under TelegramMessenger; ImpTrax.TinyAsr.Net er Apache-2.0 av ImpTrax; Silero VAD (MIT). Motoren og modellene er ikke eid eller opplært av ImpTrax. Nøyaktigheten varierer etter språk, aksent, mikrofon og miljø. Gjennomgå alltid utskrifter før sending. Tredjepartsnavn tilhører deres eiere."
+ },
+ "da": {
+  "allPacks": "Alle 38 sprogpakker",
+  "allShort": "Alle 38",
+  "alt": "ImpTrax Voice Typing sprogpakkevælger",
+  "fig": "ImpTrax Voice Typing sprogpakker — interface rekreation.",
+  "byline": "Af Munawar Abadullah, ImpTrax Architecture · 30. december 2026 · ImpTrax Voice Typing 0.1.0.0",
+  "disclaimer": "* Talegenkendelse bruger open source-tinyasr-motoren af ​​dkaraush (Apache-2.0) og TinyASR-modeller hostet på Hugging Face under TelegramMessenger; ImpTrax.TinyAsr.Net er Apache-2.0 af ImpTrax; Silero VAD (MIT). Motoren og modellerne er ikke ejet eller trænet af ImpTrax. Nøjagtigheden varierer efter sprog, accent, mikrofon og miljø. Gennemgå altid transskriptioner inden afsendelse. Tredjeparts navne tilhører deres ejere."
+ },
+ "is": {
+  "allPacks": "Allir 38 tungumálapakkarnir",
+  "allShort": "Allar 38",
+  "alt": "ImpTrax raddritun tungumálapakkavals",
+  "fig": "ImpTrax raddritun tungumálapakkar - afþreying viðmóts.",
+  "byline": "Eftir Munawar Abadullah, ImpTrax Architecture · 30. desember 2026 · ImpTrax raddritun 0.1.0.0",
+  "disclaimer": "* Talgreining notar opinn uppspretta tinyasr vél frá dkaraush (Apache-2.0) og TinyASR módel sem hýst er á Hugging Face undir TelegramMessenger; ImpTrax.TinyAsr.Net er Apache-2.0 frá ImpTrax; Silero VAD (MIT). Vélin og gerðir eru ekki í eigu eða þjálfaðir af ImpTrax. Nákvæmni er mismunandi eftir tungumáli, hreim, hljóðnema og umhverfi. Skoðaðu alltaf afrit áður en þú sendir. Nöfn þriðja aðila tilheyra eigendum þeirra."
+ },
+ "af": {
+  "allPacks": "Al 38 taalpakke",
+  "allShort": "Al 38",
+  "alt": "ImpTrax Voice Typing taalpakketkieser",
+  "fig": "ImpTrax Voice Typing-taalpakkette — koppelvlakontspanning.",
+  "byline": "Deur Munawar Abadullah, ImpTrax Architecture · 30 Desember 2026 · ImpTrax Voice Typing 0.1.0.0",
+  "disclaimer": "* Spraakherkenning gebruik die oopbron-tinyasr-enjin deur dkaraush (Apache-2.0) en TinyASR-modelle wat op Hugging Face onder TelegramMessenger aangebied word; ImpTrax.TinyAsr.Net is Apache-2.0 deur ImpTrax; Silero VAD (MIT). Die enjin en modelle word nie deur ImpTrax besit of opgelei nie. Akkuraatheid wissel volgens taal, aksent, mikrofoon en omgewing. Hersien altyd transkripsies voordat dit gestuur word. Derdeparty-name behoort aan hul eienaars."
+ },
+ "hy": {
+  "allPacks": "Բոլոր 38 լեզուների փաթեթները",
+  "allShort": "Բոլոր 38",
+  "alt": "ImpTrax Voice Typing լեզվի փաթեթի ընտրիչ",
+  "fig": "ImpTrax Voice Typing լեզվական փաթեթներ — ինտերֆեյսի հանգիստ:",
+  "byline": "Մունավար Աբադուլլահի կողմից, ImpTrax Architecture · 30 Դեկտեմբեր 2026 · ImpTrax Voice Typing 0.1.0.0",
+  "disclaimer": "* Խոսքի ճանաչումը օգտագործում է բաց կոդով tinyasr շարժիչը dkaraush (Apache-2.0) և TinyASR մոդելների կողմից, որոնք տեղակայված են Hugging Face-ում TelegramMessenger-ի ներքո; ImpTrax.TinyAsr.Net-ը Apache-2.0 է ImpTrax-ի կողմից; Silero VAD (MIT): Շարժիչը և մոդելները չեն պատկանում կամ պատրաստված չեն ImpTrax-ի կողմից: Ճշգրտությունը տարբերվում է՝ կախված լեզվից, առոգանությունից, խոսափողից և միջավայրից: Միշտ ստուգեք սղագրությունները ուղարկելուց առաջ: Երրորդ կողմի անունները պատկանում են դրանց տերերին:"
+ },
+ "pa": {
+  "allPacks": "ਸਾਰੇ 38 ਭਾਸ਼ਾ ਪੈਕ",
+  "allShort": "ਸਾਰੇ 38",
+  "alt": "ImpTrax ਵੌਇਸ ਟਾਈਪਿੰਗ ਭਾਸ਼ਾ ਪੈਕ ਚੋਣਕਾਰ",
+  "fig": "ImpTrax ਵੌਇਸ ਟਾਈਪਿੰਗ ਭਾਸ਼ਾ ਪੈਕ - ਇੰਟਰਫੇਸ ਮਨੋਰੰਜਨ।",
+  "byline": "ਮੁਨਵਰ ਅਬਦੁੱਲਾ ਦੁਆਰਾ, ImpTrax ਆਰਕੀਟੈਕਚਰ · 30 ਦਸੰਬਰ 2026 · ImpTrax ਵੌਇਸ ਟਾਈਪਿੰਗ 0.1.0.0",
+  "disclaimer": "* ਬੋਲਣ ਦੀ ਪਛਾਣ ਟੈਲੀਗ੍ਰਾਮ ਮੈਸੇਂਜਰ ਦੇ ਅਧੀਨ ਹੱਗਿੰਗ ਫੇਸ 'ਤੇ ਹੋਸਟ ਕੀਤੇ dkaraush (Apache-2.0) ਅਤੇ TinyASR ਮਾਡਲਾਂ ਦੁਆਰਾ ਓਪਨ-ਸਰੋਤ tinyasr ਇੰਜਣ ਦੀ ਵਰਤੋਂ ਕਰਦੀ ਹੈ; ImpTrax.TinyAsr.Net ImpTrax ਦੁਆਰਾ Apache-2.0 ਹੈ; ਸਿਲੇਰੋ VAD (MIT)। ਇੰਜਣ ਅਤੇ ਮਾਡਲ ਇਮਪਟਰੈਕਸ ਦੁਆਰਾ ਮਾਲਕੀ ਜਾਂ ਸਿਖਲਾਈ ਪ੍ਰਾਪਤ ਨਹੀਂ ਹਨ। ਸ਼ੁੱਧਤਾ ਭਾਸ਼ਾ, ਲਹਿਜ਼ਾ, ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਅਤੇ ਵਾਤਾਵਰਨ ਅਨੁਸਾਰ ਬਦਲਦੀ ਹੈ। ਭੇਜਣ ਤੋਂ ਪਹਿਲਾਂ ਹਮੇਸ਼ਾ ਟ੍ਰਾਂਸਕ੍ਰਿਪਟਾਂ ਦੀ ਸਮੀਖਿਆ ਕਰੋ। ਤੀਜੀ-ਧਿਰ ਦੇ ਨਾਮ ਉਹਨਾਂ ਦੇ ਮਾਲਕਾਂ ਦੇ ਹਨ।"
+ },
+ "si": {
+  "allPacks": "සියලුම භාෂා ඇසුරුම් 38",
+  "allShort": "සියලුම 38",
+  "alt": "ImpTrax Voice Typing භාෂා ඇසුරුම තේරීම",
+  "fig": "ImpTrax Voice Typing භාෂා ඇසුරුම් — අතුරුමුහුණත් විනෝදාස්වාදය.",
+  "byline": "Munawar Abadullah විසින්, ImpTrax Architecture · 30 දෙසැම්බර් 2026 · ImpTrax Voice Typing 0.1.0.0",
+  "disclaimer": "* කථන හඳුනාගැනීම TelegramMessenger යටතේ Hugging Face මත සත්කාරකත්වය සපයන dkaraush (Apache-2.0) සහ TinyASR මාදිලියේ විවෘත මූලාශ්‍ර tinyasr එන්ජිම භාවිතා කරයි; ImpTrax.TinyAsr.Net යනු ImpTrax විසින් Apache-2.0 වේ; සිලෙරෝ VAD (MIT). එන්ජිම සහ මාදිලි ImpTrax සතු හෝ පුහුණු කර නොමැත. භාෂාව, උච්චාරණය, මයික්‍රෆෝනය සහ පරිසරය අනුව නිරවද්‍යතාවය වෙනස් වේ. යැවීමට පෙර සෑම විටම පිටපත් සමාලෝචනය කරන්න. තෙවන පාර්ශ්ව නම් ඒවායේ අයිතිකරුවන්ට අයත් වේ."
+ },
+ "or": {
+  "allPacks": "ସମସ୍ତ 38 ଭାଷା ପ୍ୟାକ୍",
+  "allShort": "ସମସ୍ତ 38",
+  "alt": "ImpTrax ଭଏସ୍ ଟାଇପିଂ ଭାଷା ପ୍ୟାକ୍ ଚୟନକାରୀ",
+  "fig": "ImpTrax ଭଏସ୍ ଟାଇପିଂ ଭାଷା ପ୍ୟାକ୍ - ଇଣ୍ଟରଫେସ୍ ମନୋରଞ୍ଜନ |",
+  "byline": "ମୁନାୱାର ଅବଦୁଲ୍ଲାଙ୍କ ଦ୍ Imp ାରା, ImpTrax ସ୍ଥାପତ୍ୟ · 30 ଡିସେମ୍ବର 2026 · ImpTrax ଭଏସ୍ ଟାଇପିଂ 0.1.0.0",
+  "disclaimer": "* ବକ୍ତବ୍ୟ ସ୍ୱୀକୃତି ଟେଲିଗ୍ରାମ ମେସେଞ୍ଜର ଅଧୀନରେ ହଗିଙ୍ଗ ଫେସରେ ଆୟୋଜିତ dkaraush (Apache-2.0) ଏବଂ TinyASR ମଡେଲ ଦ୍ open ାରା ମୁକ୍ତ ଉତ୍ସ ଟାଇନାସର ଇଞ୍ଜିନ ବ୍ୟବହାର କରେ; ImpTrax.TinyAsr.Net ହେଉଛି ImpTrax ଦ୍ୱାରା Apache-2.0; ସିଲେରୋ VAD (MIT) | ଇଞ୍ଜିନ୍ ଏବଂ ମଡେଲଗୁଡିକ ImpTrax ଦ୍ୱାରା ମାଲିକାନା କିମ୍ବା ତାଲିମପ୍ରାପ୍ତ ନୁହେଁ | ସଠିକତା ଭାଷା, ଉଚ୍ଚାରଣ, ମାଇକ୍ରୋଫୋନ୍ ଏବଂ ପରିବେଶ ଅନୁଯାୟୀ ଭିନ୍ନ ହୋଇଥାଏ | ପଠାଇବା ପୂର୍ବରୁ ସର୍ବଦା ଟ୍ରାନ୍ସକ୍ରିପସନ୍ ସମୀକ୍ଷା କରନ୍ତୁ | ତୃତୀୟ-ପକ୍ଷ ନାମଗୁଡ଼ିକ ସେମାନଙ୍କର ମାଲିକମାନଙ୍କର ଅଟେ |"
+ },
+ "as": {
+  "allPacks": "সকলো ৩৮ টা ভাষাৰ পেক",
+  "allShort": "সকলো ৩৮",
+  "alt": "ImpTrax ভয়েচ টাইপিং ভাষা পেক চয়জাৰ",
+  "fig": "ImpTrax ভয়েচ টাইপিং ভাষা পেকসমূহ — আন্তঃপৃষ্ঠ বিনোদন।",
+  "byline": "মুনাৱাৰ আবাদুল্লাহ, ইম্পট্ৰেক্স আৰ্কিটেকচাৰৰ দ্বাৰা · ৩০ ডিচেম্বৰ ২০২৬ · ইম্পট্ৰেক্স ভয়েচ টাইপিং ০.১.০.০",
+  "disclaimer": "* বাক্য চিনাক্তকৰণে TelegramMessenger ৰ অধীনত Hugging Face ত হ'ষ্ট কৰা dkaraush (Apache-2.0) আৰু TinyASR মডেলৰ দ্বাৰা মুক্ত-উৎস tinyasr ইঞ্জিন ব্যৱহাৰ কৰে; ImpTrax.TinyAsr.Net হৈছে ImpTrax দ্বাৰা Apache-2.0; চিলেৰো ভিএডি (এমআইটি)। ইঞ্জিন আৰু মডেলসমূহ ইম্পট্ৰেক্সৰ মালিকানাধীন বা প্ৰশিক্ষণপ্ৰাপ্ত নহয়। ভাষা, উচ্চাৰণ, মাইক্ৰ’ফোন আৰু পৰিৱেশ অনুসৰি সঠিকতা ভিন্ন হয়। প্ৰেৰণ কৰাৰ আগতে সদায় প্ৰতিলিপি পৰ্যালোচনা কৰক। তৃতীয় পক্ষৰ নামবোৰ মালিকৰ।"
+ },
+ "fi": {
+  "allPacks": "Kaikki 38 kielipakettia",
+  "allShort": "Kaikki 38",
+  "alt": "ImpTrax Voice Typing -kielipaketin valitsin",
+  "fig": "ImpTrax Voice Typing -kielipaketit — käyttöliittymän virkistys.",
+  "byline": "Kirjoittaja Munawar Abadullah, ImpTrax Architecture · 30. joulukuuta 2026 · ImpTrax Voice Typing 0.1.0.0",
+  "disclaimer": "* Puheentunnistus käyttää dkaraushin (Apache-2.0) avoimen lähdekoodin tinyasr-moottoria ja TinyASR-malleja, jotka isännöidään Hugging Facessa TelegramMessengerin alla; ImpTrax.TinyAsr.Net on ImpTraxin Apache-2.0; Silero VAD (MIT). ImpTrax ei omista tai ole kouluttanut moottoria ja malleja. Tarkkuus vaihtelee kielen, aksentin, mikrofonin ja ympäristön mukaan. Tarkista aina tekstit ennen lähettämistä. Kolmannen osapuolen nimet kuuluvat omistajilleen."
+ },
+ "et": {
+  "allPacks": "Kõik 38 keelepaketti",
+  "allShort": "Kõik 38",
+  "alt": "ImpTrax Voice Tiping keelepaketi valija",
+  "fig": "ImpTrax Voice Tiping keelepaketid — liidese loomine.",
+  "byline": "Autor: Munawar Abadullah, ImpTraxi arhitektuur · 30. detsember 2026 · ImpTraxi häälkirjutus 0.1.0.0",
+  "disclaimer": "* Kõnetuvastus kasutab dkaraushi (Apache-2.0) avatud lähtekoodiga Tinyasr-mootorit ja TinyASR-i mudeleid, mida hostitakse Hugging Face'is TelegramMessengeri all; ImpTrax.TinyAsr.Net on ImpTraxi Apache-2.0; Silero VAD (MIT). Mootor ja mudelid ei ole ImpTraxi omanduses ega koolitatud. Täpsus sõltub keelest, aktsendist, mikrofonist ja keskkonnast. Enne saatmist vaadake alati ärakirjad üle. Kolmandate isikute nimed kuuluvad nende omanikele."
+ },
+ "ms": {
+  "allPacks": "Kesemua 38 pek bahasa",
+  "allShort": "Semua 38",
+  "alt": "Pemilih pek bahasa Penaipan Suara ImpTrax",
+  "fig": "Pek bahasa Penaipan Suara ImpTrax — rekreasi antara muka.",
+  "byline": "Oleh Munawar Abadullah, Seni Bina ImpTrax · 30 Disember 2026 · Penaipan Suara ImpTrax 0.1.0.0",
+  "disclaimer": "* Pengecaman pertuturan menggunakan enjin tinyasr sumber terbuka oleh model dkaraush (Apache-2.0) dan TinyASR yang dihoskan pada Wajah Memeluk di bawah TelegramMessenger; ImpTrax.TinyAsr.Net ialah Apache-2.0 oleh ImpTrax; Silero VAD (MIT). Enjin dan model tidak dimiliki atau dilatih oleh ImpTrax. Ketepatan berbeza mengikut bahasa, loghat, mikrofon dan persekitaran. Sentiasa semak transkrip sebelum dihantar. Nama pihak ketiga adalah milik pemiliknya."
+ },
+ "ky": {
+  "allPacks": "Бардык 38 тил пакеттери",
+  "allShort": "Бардык 38",
+  "alt": "ImpTrax Үн менен терүү тил пакетин тандагыч",
+  "fig": "ImpTrax Үн менен терүү тил пакеттери — интерфейстин эс алуусу.",
+  "byline": "Мунавар Абадулла, ImpTrax Architecture · 30 December 2026 · ImpTrax Voice Typing 0.1.0.0",
+  "disclaimer": "* Кепти таануу dkaraush (Apache-2.0) тарабынан ачык булактуу tinyasr кыймылдаткычын жана TelegramMessenger астындагы Hugging Face'де жайгаштырылган TinyASR моделдерин колдонот; ImpTrax.TinyAsr.Net - ImpTrax тарабынан Apache-2.0; Silero VAD (MIT). Кыймылдаткыч жана моделдер ImpTrax компаниясына таандык эмес же окутулбайт. Тактык тилге, акцентке, микрофонго жана чөйрөгө жараша өзгөрөт. Жөнөтүүдөн мурун ар дайым стенограммаларды карап чыгыңыз. Үчүнчү тараптын аттары алардын ээлерине таандык."
+ },
+ "lv": {
+  "allPacks": "Visas 38 valodu pakotnes",
+  "allShort": "Visi 38",
+  "alt": "ImpTrax balss ierakstīšanas valodas pakotnes izvēle",
+  "fig": "ImpTrax Voice Typing valodu pakotnes — interfeisa atpūta.",
+  "byline": "Autors Munawar Abadullah, ImpTrax Architecture · 2026. gada 30. decembris · ImpTrax balss rakstīšana 0.1.0.0",
+  "disclaimer": "* Runas atpazīšana izmanto atvērtā koda tinyasr dzinēju, ko piedāvā dkaraush (Apache-2.0) un TinyASR modeļus, kas mitināti Hugging Face programmā TelegramMessenger; ImpTrax.TinyAsr.Net ir ImpTrax Apache-2.0; Silero VAD (MIT). Dzinējs un modeļi nav ImpTrax īpašumā un nav apmācīti. Precizitāte atšķiras atkarībā no valodas, akcenta, mikrofona un vides. Pirms nosūtīšanas vienmēr pārskatiet stenogrammas. Trešo pušu vārdi pieder to īpašniekiem."
+ },
+ "cs": {
+  "allPacks": "Všech 38 jazykových balíčků",
+  "allShort": "Všech 38",
+  "alt": "ImpTrax Voice Typing Výběr jazykového balíčku",
+  "fig": "Jazykové balíčky pro hlasové psaní ImpTrax — rekreace rozhraní.",
+  "byline": "Od Munawar Abadullah, ImpTrax Architecture · 30. prosince 2026 · ImpTrax Hlasové psaní 0.1.0.0",
+  "disclaimer": "* Rozpoznávání řeči využívá open-source tinyasr engine od dkaraush (Apache-2.0) a modely TinyASR hostované na Hugging Face pod TelegramMessenger; ImpTrax.TinyAsr.Net je Apache-2.0 od ImpTrax; Silero VAD (MIT). Motor a modely nejsou ve vlastnictví ani vyškoleny společností ImpTrax. Přesnost se liší podle jazyka, přízvuku, mikrofonu a prostředí. Před odesláním vždy zkontrolujte přepisy. Jména třetích stran patří jejich vlastníkům."
+ },
+ "sk": {
+  "allPacks": "Všetkých 38 jazykových balíkov",
+  "allShort": "Všetkých 38",
+  "alt": "Výber jazykového balíka hlasového zadávania ImpTrax",
+  "fig": "Jazykové balíky ImpTrax Hlasové písanie – rekreácia rozhrania.",
+  "byline": "Autor Munawar Abadullah, ImpTrax Architecture · 30. december 2026 · ImpTrax Hlasové písanie 0.1.0.0",
+  "disclaimer": "* Rozpoznávanie reči využíva open-source tinyasr engine od dkaraush (Apache-2.0) a modely TinyASR hosťované na Hugging Face pod TelegramMessenger; ImpTrax.TinyAsr.Net je Apache-2.0 od ImpTrax; Silero VAD (MIT). Motor a modely nie sú vo vlastníctve alebo školenia spoločnosti ImpTrax. Presnosť sa líši podľa jazyka, prízvuku, mikrofónu a prostredia. Pred odoslaním vždy skontrolujte prepisy. Názvy tretích strán patria ich vlastníkom."
+ },
+ "sq": {
+  "allPacks": "Të 38 paketat gjuhësore",
+  "allShort": "Të gjitha 38",
+  "alt": "Zgjedhësi i paketës së gjuhës ImpTrax Voice Typing",
+  "fig": "Paketat e gjuhëve ImpTrax Voice Typing — rekreacion i ndërfaqes.",
+  "byline": "Nga Munawar Abadullah, ImpTrax Architecture · 30 dhjetor 2026 · ImpTrax Voice Typing 0.1.0.0",
+  "disclaimer": "* Njohja e të folurit përdor motorin me burim të hapur tinyasr nga modelet dkaraush (Apache-2.0) dhe TinyASR të vendosura në Hugging Face nën TelegramMessenger; ImpTrax.TinyAsr.Net është Apache-2.0 nga ImpTrax; Silero VAD (MIT). Motori dhe modelet nuk janë në pronësi ose të trajnuar nga ImpTrax. Saktësia ndryshon sipas gjuhës, theksit, mikrofonit dhe mjedisit. Gjithmonë rishikoni transkriptet përpara se t'i dërgoni. Emrat e palëve të treta u përkasin pronarëve të tyre."
+ },
+ "te": {
+  "allPacks": "మొత్తం 38 భాషా ప్యాక్‌లు",
+  "allShort": "మొత్తం 38",
+  "alt": "ImpTrax వాయిస్ టైపింగ్ భాష ప్యాక్ ఎంపిక",
+  "fig": "ImpTrax వాయిస్ టైపింగ్ లాంగ్వేజ్ ప్యాక్‌లు — ఇంటర్‌ఫేస్ రిక్రియేషన్.",
+  "byline": "Munawar Abadullah ద్వారా, ImpTrax ఆర్కిటెక్చర్ · 30 డిసెంబర్ 2026 · ImpTrax వాయిస్ టైపింగ్ 0.1.0.0",
+  "disclaimer": "* స్పీచ్ రికగ్నిషన్ dkaraush (Apache-2.0) ద్వారా ఓపెన్ సోర్స్ tinyasr ఇంజిన్‌ను ఉపయోగిస్తుంది మరియు TelegramMessenger కింద హగ్గింగ్ ఫేస్‌లో హోస్ట్ చేయబడిన TinyASR మోడల్స్; ImpTrax.TinyAsr.Net అనేది ImpTrax ద్వారా Apache-2.0; సిలెరో VAD (MIT). ఇంజన్ మరియు మోడల్‌లు ImpTrax యాజమాన్యంలో లేవు లేదా శిక్షణ పొందలేదు. భాష, యాస, మైక్రోఫోన్ మరియు పర్యావరణాన్ని బట్టి ఖచ్చితత్వం మారుతుంది. ఎల్లప్పుడూ ట్రాన్స్‌క్రిప్ట్‌లను పంపే ముందు సమీక్షించండి. మూడవ పక్షం పేర్లు వాటి యజమానులకు చెందినవి."
+ },
+ "kn": {
+  "allPacks": "ಎಲ್ಲಾ 38 ಭಾಷಾ ಪ್ಯಾಕ್‌ಗಳು",
+  "allShort": "ಎಲ್ಲಾ 38",
+  "alt": "ಇಂಪ್‌ಟ್ರಾಕ್ಸ್ ಧ್ವನಿ ಟೈಪಿಂಗ್ ಭಾಷಾ ಪ್ಯಾಕ್ ಆಯ್ಕೆಗಾರ",
+  "fig": "ಇಂಪ್ಟ್ರಾಕ್ಸ್ ಧ್ವನಿ ಟೈಪಿಂಗ್ ಭಾಷಾ ಪ್ಯಾಕ್ಗಳು ​​- ಇಂಟರ್ಫೇಸ್ ಮನರಂಜನೆ.",
+  "byline": "Munawar Abadullah ಅವರಿಂದ, ImpTrax ಆರ್ಕಿಟೆಕ್ಚರ್ · 30 ಡಿಸೆಂಬರ್ 2026 · ImpTrax ಧ್ವನಿ ಟೈಪಿಂಗ್ 0.1.0.0",
+  "disclaimer": "* ಸ್ಪೀಚ್ ರೆಕಗ್ನಿಷನ್ dkaraush (Apache-2.0) ಮೂಲಕ ತೆರೆದ ಮೂಲ tinyasr ಎಂಜಿನ್ ಅನ್ನು ಬಳಸುತ್ತದೆ ಮತ್ತು TelegramMessenger ಅಡಿಯಲ್ಲಿ ಹಗ್ಗಿಂಗ್ ಫೇಸ್‌ನಲ್ಲಿ ಹೋಸ್ಟ್ ಮಾಡಲಾದ TinyASR ಮಾದರಿಗಳು; ImpTrax.TinyAsr.Net ImpTrax ನಿಂದ Apache-2.0 ಆಗಿದೆ; ಸಿಲೆರೊ VAD (MIT). ಇಂಜಿನ್ ಮತ್ತು ಮಾಡೆಲ್‌ಗಳು ಇಂಪ್‌ಟ್ರಾಕ್ಸ್‌ನಿಂದ ಮಾಲೀಕತ್ವ ಹೊಂದಿಲ್ಲ ಅಥವಾ ತರಬೇತಿ ಪಡೆದಿಲ್ಲ. ಭಾಷೆ, ಉಚ್ಚಾರಣೆ, ಮೈಕ್ರೊಫೋನ್ ಮತ್ತು ಪರಿಸರದಿಂದ ನಿಖರತೆ ಬದಲಾಗುತ್ತದೆ. ಕಳುಹಿಸುವ ಮೊದಲು ಪ್ರತಿಲೇಖನಗಳನ್ನು ಯಾವಾಗಲೂ ಪರಿಶೀಲಿಸಿ. ಮೂರನೇ ವ್ಯಕ್ತಿಯ ಹೆಸರುಗಳು ಅವುಗಳ ಮಾಲೀಕರಿಗೆ ಸೇರಿವೆ."
+ },
+ "ml": {
+  "allPacks": "എല്ലാ 38 ഭാഷാ പാക്കുകളും",
+  "allShort": "എല്ലാം 38",
+  "alt": "ImpTrax വോയ്സ് ടൈപ്പിംഗ് ഭാഷാ പായ്ക്ക് തിരഞ്ഞെടുക്കൽ",
+  "fig": "ImpTrax വോയ്സ് ടൈപ്പിംഗ് ഭാഷാ പായ്ക്കുകൾ - ഇൻ്റർഫേസ് വിനോദം.",
+  "byline": "Munawar Abadullah എഴുതിയത്, ImpTrax ആർക്കിടെക്ചർ · 30 ഡിസംബർ 2026 · ImpTrax വോയ്സ് ടൈപ്പിംഗ് 0.1.0.0",
+  "disclaimer": "* സ്പീച്ച് റെക്കഗ്നിഷൻ ടെലിഗ്രാം മെസഞ്ചറിന് കീഴിൽ ഹഗ്ഗിംഗ് ഫേസിൽ ഹോസ്റ്റ് ചെയ്‌തിരിക്കുന്ന dkaraush (Apache-2.0), TinyASR മോഡലുകളുടെ ഓപ്പൺ സോഴ്‌സ് tinyasr എഞ്ചിൻ ഉപയോഗിക്കുന്നു; ImpTrax.TinyAsr.Net ImpTrax-ൻ്റെ Apache-2.0 ആണ്; സിലേറോ VAD (MIT). എഞ്ചിനും മോഡലുകളും ImpTrax-ൻ്റെ ഉടമസ്ഥതയിലുള്ളതോ പരിശീലിപ്പിക്കുന്നതോ അല്ല. ഭാഷ, ഉച്ചാരണം, മൈക്രോഫോൺ, പരിസ്ഥിതി എന്നിവ അനുസരിച്ച് കൃത്യത വ്യത്യാസപ്പെടുന്നു. അയയ്‌ക്കുന്നതിന് മുമ്പ് എല്ലായ്‌പ്പോഴും ട്രാൻസ്‌ക്രിപ്റ്റുകൾ അവലോകനം ചെയ്യുക. മൂന്നാം കക്ഷി പേരുകൾ അവയുടെ ഉടമകളുടേതാണ്."
+ },
+ "ba": {
+  "allPacks": "Бөтә 38 тел пакеты",
+  "allShort": "Барыһы ла 38",
+  "alt": "ImpTrax тауыш тип яҙыу тел пакеты һайлаусы",
+  "fig": "ImpTrax Тауыш Тип тел пакеттары — интерфейс ял.",
+  "byline": "2026 йылдың 30 декабрендә · 0.1.0.0",
+  "disclaimer": "* Телмәрҙе таныу асыҡ сығанаҡлы тиняср двигателен dkaraush (Apache-2.0) һәм TinyASR моделдәре ҡуллана, улар TelegramMessenger аҫтында Hugging Face-та урынлаштырылған; ИмпТракс.ТиниАср.Нет — Апачи-2.0 ИмпТракс тарафынан; Силеро ВАД (МИТ). Двигатель һәм модель милексеһе түгел, йәки ImpTrax өйрәтелгән. Теүәллек телгә, акцентҡа, микрофонға һәм мөхиткә ҡарап төрлөсә. Ебәрер алдынан һәр ваҡыт стенограммаларҙы ҡарап сығығыҙ. Өсөнсө яҡ исемдәре уларҙы хужаларына ҡарай."
+ },
+ "lo": {
+  "allPacks": "ຊຸດພາສາທັງໝົດ 38 ຊຸດ",
+  "allShort": "ທັງໝົດ 38",
+  "alt": "ຕົວເລືອກຊຸດພາສາການພິມດ້ວຍສຽງ ImpTrax",
+  "fig": "ຊຸດພາສາການພິມດ້ວຍສຽງ ImpTrax — ການສ້າງການໂຕ້ຕອບ.",
+  "byline": "ໂດຍ Munawar Abadullah, ImpTrax Architecture · 30 ທັນວາ 2026 · ImpTrax Voice Typing 0.1.0.0",
+  "disclaimer": "* ການຮັບຮູ້ສຽງເວົ້າໃຊ້ເຄື່ອງຈັກ tinyasr ເປີດແຫຼ່ງໂດຍ dkaraush (Apache-2.0) ແລະແບບ TinyASR ທີ່ໂຮດຢູ່ໃນ Hugging Face ພາຍໃຕ້ TelegramMessenger; ImpTrax.TinyAsr.Net ແມ່ນ Apache-2.0 ໂດຍ ImpTrax; Silero VAD (MIT). ເຄື່ອງຈັກແລະແບບຈໍາລອງບໍ່ໄດ້ເປັນເຈົ້າຂອງຫຼືການຝຶກອົບຮົມໂດຍ ImpTrax. ຄວາມຖືກຕ້ອງແຕກຕ່າງກັນໄປຕາມພາສາ, ສຳນຽງ, ໄມໂຄຣໂຟນ ແລະສະພາບແວດລ້ອມ. ກວດເບິ່ງການຖອດຂໍ້ຄວາມກ່ອນສົ່ງ. ຊື່ພາກສ່ວນທີສາມເປັນຂອງເຈົ້າຂອງຂອງເຂົາເຈົ້າ."
+ },
+ "az": {
+  "allPacks": "Bütün 38 dil paketi",
+  "allShort": "Hamısı 38",
+  "alt": "ImpTrax Səslə Yazma dil paketi seçicisi",
+  "fig": "ImpTrax Voice Typing dil paketləri — interfeys istirahəti.",
+  "byline": "Munawar Abadullah, ImpTrax Architecture · 30 dekabr 2026 · ImpTrax Voice Typing 0.1.0.0",
+  "disclaimer": "* Nitqin tanınması dkaraush (Apache-2.0) tərəfindən açıq mənbəli tinyasr mühərrikindən və TelegramMessenger altında Hugging Face-də yerləşdirilən TinyASR modellərindən istifadə edir; ImpTrax.TinyAsr.Net ImpTrax tərəfindən Apache-2.0-dır; Silero VAD (MIT). Mühərrik və modellər ImpTrax-a məxsus deyil və ya təlim keçmir. Dəqiqlik dil, vurğu, mikrofon və mühitə görə dəyişir. Göndərməzdən əvvəl həmişə transkriptləri nəzərdən keçirin. Üçüncü tərəf adları onların sahiblərinə məxsusdur."
  }
 }

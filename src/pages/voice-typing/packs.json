@@ -1,6 +1,6 @@
 [
  {
-  "slug": "hindi-marathi-urdu",
+  "slug": "urdu",
   "lead": "ur",
   "sizeMiB": 30.4,
   "languages": [
@@ -22,7 +22,7 @@
   ]
  },
  {
-  "slug": "english-russian-ukrainian",
+  "slug": "russian",
   "lead": "ru",
   "sizeMiB": 31.9,
   "languages": [
@@ -92,7 +92,7 @@
   ]
  },
  {
-  "slug": "bulgarian-serbian-croatian-bosnian-slovenian-macedonian",
+  "slug": "bulgarian",
   "lead": "bg",
   "sizeMiB": 35.1,
   "languages": [
@@ -165,7 +165,7 @@
   ]
  },
  {
-  "slug": "dutch-swedish-norwegian-danish-icelandic-afrikaans",
+  "slug": "dutch",
   "lead": "nl",
   "sizeMiB": 36.5,
   "languages": [
@@ -202,7 +202,7 @@
   ]
  },
  {
-  "slug": "english-khmer",
+  "slug": "khmer",
   "lead": "km",
   "sizeMiB": 28.7,
   "languages": [
@@ -236,7 +236,7 @@
   ]
  },
  {
-  "slug": "english-spanish-italian-portuguese",
+  "slug": "spanish",
   "lead": "es",
   "sizeMiB": 30.7,
   "languages": [
@@ -263,7 +263,7 @@
   ]
  },
  {
-  "slug": "english-uzbek",
+  "slug": "uzbek",
   "lead": "uz",
   "sizeMiB": 32.6,
   "languages": [
@@ -280,7 +280,7 @@
   ]
  },
  {
-  "slug": "french-german",
+  "slug": "french",
   "lead": "fr",
   "sizeMiB": 30.8,
   "languages": [
@@ -297,7 +297,7 @@
   ]
  },
  {
-  "slug": "georgian-armenian",
+  "slug": "georgian",
   "lead": "ka",
   "languages": [
    [
@@ -324,7 +324,7 @@
   ]
  },
  {
-  "slug": "gujarati-bangla-punjabi-sinhala-odia-assamese",
+  "slug": "gujarati",
   "lead": "gu",
   "languages": [
    [
@@ -372,7 +372,7 @@
   ]
  },
  {
-  "slug": "hungarian-finnish-estonian",
+  "slug": "hungarian",
   "lead": "hu",
   "languages": [
    [
@@ -393,7 +393,7 @@
   ]
  },
  {
-  "slug": "indonesian-malay",
+  "slug": "indonesian",
   "lead": "id",
   "sizeMiB": 29.9,
   "languages": [
@@ -422,7 +422,7 @@
   ]
  },
  {
-  "slug": "kazakh-kyrgyz",
+  "slug": "kazakh",
   "lead": "kk",
   "languages": [
    [
@@ -460,7 +460,7 @@
   ]
  },
  {
-  "slug": "lithuanian-latvian",
+  "slug": "lithuanian",
   "lead": "lt",
   "languages": [
    [
@@ -498,7 +498,7 @@
   ]
  },
  {
-  "slug": "polish-czech-slovak",
+  "slug": "polish",
   "lead": "pl",
   "sizeMiB": 30.3,
   "languages": [
@@ -520,7 +520,7 @@
   ]
  },
  {
-  "slug": "romanian-albanian",
+  "slug": "romanian",
   "lead": "ro",
   "languages": [
    [
@@ -547,7 +547,7 @@
   ]
  },
  {
-  "slug": "tamil-telugu-kannada-malayalam",
+  "slug": "tamil",
   "lead": "ta",
   "languages": [
    [
@@ -573,7 +573,7 @@
   ]
  },
  {
-  "slug": "tatar-bashkir",
+  "slug": "tatar",
   "lead": "tt",
   "languages": [
    [
@@ -589,7 +589,7 @@
   ]
  },
  {
-  "slug": "thai-lao",
+  "slug": "thai",
   "lead": "th",
   "languages": [
    [
@@ -605,7 +605,7 @@
   ]
  },
  {
-  "slug": "turkish-azerbaijani",
+  "slug": "turkish",
   "lead": "tr",
   "languages": [
    [

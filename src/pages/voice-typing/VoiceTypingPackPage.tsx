@@ -73,26 +73,82 @@ export const disclaimerHtml = (ui: PackUiStrings) =>
     .replace(/tinyasr/g, '<a href="https://github.com/dkaraush/tinyasr">tinyasr</a>')
     .replace(/TinyASR/g, '<a href="https://huggingface.co/TelegramMessenger/TinyASR">TinyASR</a>');
 
-const buildPackHtml = (pack: Pack, t: PackStrings, ui: PackUiStrings) => {
-  const lead = pack.languages.find((l) => l.code === pack.lead) ?? pack.languages[0];
+export const SLUG_SUFFIX = "voice-typing-free-windows-app-local-ai";
+export const makeLangSlug = (name: string) =>
+  `${name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}-${SLUG_SUFFIX}`;
+
+export interface LangEntry {
+  code: string;
+  name: string;
+  native: string;
+  slug: string;
+  pack: Pack;
+}
+
+const langMap = new Map<string, LangEntry>();
+packs.forEach((p) =>
+  p.languages.forEach((l) => {
+    if (!langMap.has(l.code)) langMap.set(l.code, { ...l, slug: makeLangSlug(l.name), pack: p });
+  }),
+);
+// Lead languages use their own pack; if a language is lead in two packs (fa), prefer the smaller lead pack.
+packs.forEach((p) => {
+  const lead = p.languages.find((l) => l.code === p.lead);
+  if (!lead) return;
+  const cur = langMap.get(lead.code);
+  if (!cur || cur.pack.lead !== lead.code || p.languages.length < cur.pack.languages.length) {
+    langMap.set(lead.code, { ...lead, slug: makeLangSlug(lead.name), pack: p });
+  }
+});
+
+export const LANGS: LangEntry[] = Array.from(langMap.values()).sort((a, b) => a.name.localeCompare(b.name));
+export const LANG_BY_SLUG: Record<string, LangEntry> = Object.fromEntries(LANGS.map((l) => [l.slug, l]));
+
+const langNavGrid = (currentCode: string | null) =>
+  LANGS.map(
+    (l) =>
+      `<a class="vt-lang-chip" href="/voice-typing/languages/${l.slug}"${
+        l.code === currentCode ? ' aria-current="page"' : ""
+      }><span class="vt-lang-n">${esc(l.native)}</span><span class="vt-lang-e">${esc(l.name)}</span></a>`,
+  ).join("");
+
+/** Bottom-of-page navigation to every language page (used on language pages). */
+export const languageNavHtml = (currentCode: string | null, heading: string) => `
+<nav class="vt-lang-nav" aria-label="${esc(heading)}">
+  <div class="vt-container">
+    <h2>${esc(heading)}</h2>
+    <div class="vt-lang-grid">${langNavGrid(currentCode)}</div>
+  </div>
+</nav>`;
+
+/** Bottom-of-page navigation for the English main page. */
+export const mainLanguageNavHtml = () => `
+<nav class="vt-lang-nav" aria-label="All language pages">
+  <div class="vt-container">
+    <h2>Voice typing in your language</h2>
+    <p class="vt-lede">Every supported language has its own page, written in that language. Choose yours below, or see all 38 downloadable packs on the <a href="/voice-typing/languages">language packs hub</a>.</p>
+    <div class="vt-lang-grid">${langNavGrid(null)}</div>
+  </div>
+</nav>`;
+
+const buildLanguageHtml = (pack: Pack, t: PackStrings, ui: PackUiStrings, lang: PackLang) => {
   const langNames = pack.languages.map((l) => l.native).join(", ");
   const sizeNote = pack.sizeMiB ? ` · ${pack.sizeMiB.toFixed(1)} MiB` : "";
   const includes = pack.languages
     .map((l) => `<li><strong>${esc(l.native)}</strong> <span>(${esc(l.name)})</span></li>`)
     .join("");
-  const others = packs
-    .filter((p) => p.slug !== pack.slug)
-    .slice(0, 8)
-    .map((p) => {
-      const lp = p.languages.find((l) => l.code === p.lead) ?? p.languages[0];
-      return `<a class="vt-pack-chip" href="/voice-typing/languages/${p.slug}">${esc(lp.native)} <span>(${p.languages.length})</span></a>`;
-    })
+  const others = LANGS.filter((l) => l.code !== lang.code)
+    .slice(0, 10)
+    .map(
+      (l) =>
+        `<a class="vt-pack-chip" href="/voice-typing/languages/${l.slug}">${esc(l.native)} <span>(${esc(l.name)})</span></a>`,
+    )
     .join("");
   return `
-<section class="vt-hero" lang="${pack.lead}" dir="${t.dir}">
+<section class="vt-hero" lang="${lang.code}" dir="${t.dir}">
   <div class="vt-container">
     <img class="vt-emblem" src="/voice-typing/assets/ImpTrax-Emblem.png" alt="ImpTrax emblem" width="72" height="72">
-    <p class="vt-eyebrow">ImpTrax Voice Typing · ${esc(lead.native)} · ${esc(lead.name)}</p>
+    <p class="vt-eyebrow">ImpTrax Voice Typing · ${esc(lang.native)} · ${esc(lang.name)}</p>
     <h1>${esc(t.heroTitle)}</h1>
     <p class="vt-hero-sub">${esc(t.heroSub)}</p>
     <div class="vt-cta-row">
@@ -102,7 +158,7 @@ const buildPackHtml = (pack: Pack, t: PackStrings, ui: PackUiStrings) => {
     <p class="vt-meta">ImpTrax Voice Typing 0.1.0.0 · Windows x64 · ${esc(t.offlineNote)}</p>
   </div>
 </section>
-<section class="vt-section" lang="${pack.lead}" dir="${t.dir}">
+<section class="vt-section" lang="${lang.code}" dir="${t.dir}">
   <div class="vt-container">
     <p class="vt-kicker">${esc(t.howTitle)}</p>
     <h2>${esc(t.howTitle)}</h2>
@@ -121,7 +177,7 @@ const buildPackHtml = (pack: Pack, t: PackStrings, ui: PackUiStrings) => {
     </figure>
   </div>
 </section>
-<section class="vt-section vt-band" lang="${pack.lead}" dir="${t.dir}">
+<section class="vt-section vt-band" lang="${lang.code}" dir="${t.dir}">
   <div class="vt-container">
     <p class="vt-kicker">${esc(t.faqTitle)}</p>
     <h2>${esc(t.faqTitle)}</h2>
@@ -139,34 +195,36 @@ const buildPackHtml = (pack: Pack, t: PackStrings, ui: PackUiStrings) => {
     <p>${disclaimerHtml(ui)}</p>
   </aside>
   <p class="vt-author-line">${esc(ui.byline)}</p>
-</div>`;
+</div>
+${languageNavHtml(lang.code, ui.allPacks)}`;
 };
 
 const VoiceTypingPackPage = ({ slug }: { slug: string }) => {
-  const pack = packs.find((p) => p.slug === slug);
-  const t = pack ? packI18n[pack.lead] : undefined;
-  const ui = pack ? packUi[pack.lead] : undefined;
-  if (!pack || !t || !ui) return null;
-  const lead = pack.languages.find((l) => l.code === pack.lead) ?? pack.languages[0];
+  const entry = LANG_BY_SLUG[slug];
+  if (!entry) return null;
+  const t = packI18n[entry.code];
+  const ui = packUi[entry.code];
+  if (!t || !ui) return null;
+  const lang: PackLang = { code: entry.code, name: entry.name, native: entry.native };
   const page: VoiceTypingPageData = {
-    slug: `languages/${pack.slug}`,
-    title: `${lead.native} Voice Typing for Windows | ImpTrax Voice Typing`,
-    description: `${t.heroSub} Download ImpTrax Voice Typing for Windows (x64), version 0.1.0.0.`,
-    crumbLabel: lead.native,
-    lang: pack.lead,
-    html: buildPackHtml(pack, t, ui),
+    slug: `languages/${entry.slug}`,
+    title: `${entry.native} Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing`,
+    description: `${t.heroSub} Free download for Windows (x64), version 0.1.0.0.`,
+    crumbLabel: entry.native,
+    lang: entry.code,
+    html: buildLanguageHtml(entry.pack, t, ui, lang),
     jsonLd: {
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
-      name: `ImpTrax Voice Typing (${lead.name} pack)`,
+      name: `ImpTrax Voice Typing (${entry.name})`,
       applicationCategory: "MultimediaApplication",
       operatingSystem: "Windows x64",
       softwareVersion: "0.1.0.0",
       author: { "@type": "Person", name: "Munawar Abadullah" },
       publisher: { "@type": "Organization", name: "ImpTrax", url: SITE_URL },
-      url: `${SITE_URL}/voice-typing/languages/${pack.slug}`,
+      url: `${SITE_URL}/voice-typing/languages/${entry.slug}`,
       downloadUrl: INSTALLER_URL,
-      inLanguage: pack.languages.map((l) => l.code),
+      inLanguage: entry.pack.languages.map((l) => l.code),
       description: t.heroSub,
     },
   };

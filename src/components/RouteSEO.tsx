@@ -264,310 +264,6 @@ const ROUTE_SEO: Record<string, RouteSEOEntry> = {
     ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
     ogImageAlt: "ImpTrax Voice Typing language packs for Windows",
   },
-  "/voice-typing/languages/hindi-marathi-urdu": {
-    title: "اردو Voice Typing for Windows (Urdu) | ImpTrax Voice Typing",
-    description:
-      "Voice typing in Urdu with ImpTrax Voice Typing for Windows. Pack includes Hindi, Marathi, Urdu. Download the app, download the pack once, and dictate offline by design after setup.",
-    ogType: "website",
-    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing for Windows: Urdu voice typing",
-  },
-  "/voice-typing/languages/english-russian-ukrainian": {
-    title: "Русский Voice Typing for Windows (Russian) | ImpTrax Voice Typing",
-    description:
-      "Voice typing in Russian with ImpTrax Voice Typing for Windows. Pack includes English, Russian, Ukrainian. Download the app, download the pack once, and dictate offline by design after setup.",
-    ogType: "website",
-    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing for Windows: Russian voice typing",
-  },
-  "/voice-typing/languages/amharic": {
-    title: "አማርኛ Voice Typing for Windows (Amharic) | ImpTrax Voice Typing",
-    description:
-      "Voice typing in Amharic with ImpTrax Voice Typing for Windows. Pack includes Amharic. Download the app, download the pack once, and dictate offline by design after setup.",
-    ogType: "website",
-    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing for Windows: Amharic voice typing",
-  },
-  "/voice-typing/languages/arabic": {
-    title: "العربية Voice Typing for Windows (Arabic) | ImpTrax Voice Typing",
-    description:
-      "Voice typing in Arabic with ImpTrax Voice Typing for Windows. Pack includes Arabic. Download the app, download the pack once, and dictate offline by design after setup.",
-    ogType: "website",
-    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing for Windows: Arabic voice typing",
-  },
-  "/voice-typing/languages/bangla": {
-    title: "বাংলা Voice Typing for Windows (Bangla) | ImpTrax Voice Typing",
-    description:
-      "Voice typing in Bangla with ImpTrax Voice Typing for Windows. Pack includes Bangla. Download the app, download the pack once, and dictate offline by design after setup.",
-    ogType: "website",
-    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing for Windows: Bangla voice typing",
-  },
-  "/voice-typing/languages/belarusian": {
-    title: "Беларуская Voice Typing for Windows (Belarusian) | ImpTrax Voice Typing",
-    description:
-      "Voice typing in Belarusian with ImpTrax Voice Typing for Windows. Pack includes Belarusian. Download the app, download the pack once, and dictate offline by design after setup.",
-    ogType: "website",
-    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing for Windows: Belarusian voice typing",
-  },
-  "/voice-typing/languages/bulgarian-serbian-croatian-bosnian-slovenian-macedonian": {
-    title: "Български Voice Typing for Windows (Bulgarian) | ImpTrax Voice Typing",
-    description:
-      "Voice typing in Bulgarian with ImpTrax Voice Typing for Windows. Pack includes Bulgarian, Serbian, Croatian, Bosnian, Slovenian, Macedonian. Download the app, download the pack once, and dictate offline by design after setup.",
-    ogType: "website",
-    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing for Windows: Bulgarian voice typing",
-  },
-  "/voice-typing/languages/burmese": {
-    title: "မြန်မာ Voice Typing for Windows (Burmese) | ImpTrax Voice Typing",
-    description:
-      "Voice typing in Burmese with ImpTrax Voice Typing for Windows. Pack includes Burmese. Download the app, download the pack once, and dictate offline by design after setup.",
-    ogType: "website",
-    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing for Windows: Burmese voice typing",
-  },
-  "/voice-typing/languages/cantonese": {
-    title: "廣東話 Voice Typing for Windows (Cantonese) | ImpTrax Voice Typing",
-    description:
-      "Voice typing in Cantonese with ImpTrax Voice Typing for Windows. Pack includes Cantonese. Download the app, download the pack once, and dictate offline by design after setup.",
-    ogType: "website",
-    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing for Windows: Cantonese voice typing",
-  },
-  "/voice-typing/languages/chinese": {
-    title: "中文 Voice Typing for Windows (Chinese) | ImpTrax Voice Typing",
-    description:
-      "Voice typing in Chinese with ImpTrax Voice Typing for Windows. Pack includes Chinese. Download the app, download the pack once, and dictate offline by design after setup.",
-    ogType: "website",
-    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing for Windows: Chinese voice typing",
-  },
-  "/voice-typing/languages/dutch-swedish-norwegian-danish-icelandic-afrikaans": {
-    title: "Nederlands Voice Typing for Windows (Dutch) | ImpTrax Voice Typing",
-    description:
-      "Voice typing in Dutch with ImpTrax Voice Typing for Windows. Pack includes Dutch, Swedish, Norwegian, Danish, Icelandic, Afrikaans. Download the app, download the pack once, and dictate offline by design after setup.",
-    ogType: "website",
-    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing for Windows: Dutch voice typing",
-  },
-  "/voice-typing/languages/english-khmer": {
-    title: "ខ្មែរ Voice Typing for Windows (Khmer) | ImpTrax Voice Typing",
-    description:
-      "Voice typing in Khmer with ImpTrax Voice Typing for Windows. Pack includes English, Khmer. Download the app, download the pack once, and dictate offline by design after setup.",
-    ogType: "website",
-    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing for Windows: Khmer voice typing",
-  },
-  "/voice-typing/languages/english-persian": {
-    title: "فارسی Voice Typing for Windows (Persian) | ImpTrax Voice Typing",
-    description:
-      "Voice typing in Persian with ImpTrax Voice Typing for Windows. Pack includes English, Persian. Download the app, download the pack once, and dictate offline by design after setup.",
-    ogType: "website",
-    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing for Windows: Persian voice typing",
-  },
-  "/voice-typing/languages/english-spanish-italian-portuguese": {
-    title: "Español Voice Typing for Windows (Spanish) | ImpTrax Voice Typing",
-    description:
-      "Voice typing in Spanish with ImpTrax Voice Typing for Windows. Pack includes English, Spanish, Italian, Portuguese. Download the app, download the pack once, and dictate offline by design after setup.",
-    ogType: "website",
-    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing for Windows: Spanish voice typing",
-  },
-  "/voice-typing/languages/english-uzbek": {
-    title: "Oʻzbek Voice Typing for Windows (Uzbek) | ImpTrax Voice Typing",
-    description:
-      "Voice typing in Uzbek with ImpTrax Voice Typing for Windows. Pack includes English, Uzbek. Download the app, download the pack once, and dictate offline by design after setup.",
-    ogType: "website",
-    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing for Windows: Uzbek voice typing",
-  },
-  "/voice-typing/languages/french-german": {
-    title: "Français Voice Typing for Windows (French) | ImpTrax Voice Typing",
-    description:
-      "Voice typing in French with ImpTrax Voice Typing for Windows. Pack includes French, German. Download the app, download the pack once, and dictate offline by design after setup.",
-    ogType: "website",
-    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing for Windows: French voice typing",
-  },
-  "/voice-typing/languages/georgian-armenian": {
-    title: "ქართული Voice Typing for Windows (Georgian) | ImpTrax Voice Typing",
-    description:
-      "Voice typing in Georgian with ImpTrax Voice Typing for Windows. Pack includes Georgian, Armenian. Download the app, download the pack once, and dictate offline by design after setup.",
-    ogType: "website",
-    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing for Windows: Georgian voice typing",
-  },
-  "/voice-typing/languages/greek": {
-    title: "Ελληνικά Voice Typing for Windows (Greek) | ImpTrax Voice Typing",
-    description:
-      "Voice typing in Greek with ImpTrax Voice Typing for Windows. Pack includes Greek. Download the app, download the pack once, and dictate offline by design after setup.",
-    ogType: "website",
-    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing for Windows: Greek voice typing",
-  },
-  "/voice-typing/languages/gujarati-bangla-punjabi-sinhala-odia-assamese": {
-    title: "ગુજરાતી Voice Typing for Windows (Gujarati) | ImpTrax Voice Typing",
-    description:
-      "Voice typing in Gujarati with ImpTrax Voice Typing for Windows. Pack includes Gujarati, Bangla, Punjabi, Sinhala, Odia, Assamese. Download the app, download the pack once, and dictate offline by design after setup.",
-    ogType: "website",
-    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing for Windows: Gujarati voice typing",
-  },
-  "/voice-typing/languages/hebrew": {
-    title: "עברית Voice Typing for Windows (Hebrew) | ImpTrax Voice Typing",
-    description:
-      "Voice typing in Hebrew with ImpTrax Voice Typing for Windows. Pack includes Hebrew. Download the app, download the pack once, and dictate offline by design after setup.",
-    ogType: "website",
-    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing for Windows: Hebrew voice typing",
-  },
-  "/voice-typing/languages/hungarian-finnish-estonian": {
-    title: "Magyar Voice Typing for Windows (Hungarian) | ImpTrax Voice Typing",
-    description:
-      "Voice typing in Hungarian with ImpTrax Voice Typing for Windows. Pack includes Hungarian, Finnish, Estonian. Download the app, download the pack once, and dictate offline by design after setup.",
-    ogType: "website",
-    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing for Windows: Hungarian voice typing",
-  },
-  "/voice-typing/languages/indonesian-malay": {
-    title: "Bahasa Indonesia Voice Typing for Windows (Indonesian) | ImpTrax Voice Typing",
-    description:
-      "Voice typing in Indonesian with ImpTrax Voice Typing for Windows. Pack includes Indonesian, Malay. Download the app, download the pack once, and dictate offline by design after setup.",
-    ogType: "website",
-    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing for Windows: Indonesian voice typing",
-  },
-  "/voice-typing/languages/japanese": {
-    title: "日本語 Voice Typing for Windows (Japanese) | ImpTrax Voice Typing",
-    description:
-      "Voice typing in Japanese with ImpTrax Voice Typing for Windows. Pack includes Japanese. Download the app, download the pack once, and dictate offline by design after setup.",
-    ogType: "website",
-    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing for Windows: Japanese voice typing",
-  },
-  "/voice-typing/languages/kazakh-kyrgyz": {
-    title: "Қазақша Voice Typing for Windows (Kazakh) | ImpTrax Voice Typing",
-    description:
-      "Voice typing in Kazakh with ImpTrax Voice Typing for Windows. Pack includes Kazakh, Kyrgyz. Download the app, download the pack once, and dictate offline by design after setup.",
-    ogType: "website",
-    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing for Windows: Kazakh voice typing",
-  },
-  "/voice-typing/languages/korean": {
-    title: "한국어 Voice Typing for Windows (Korean) | ImpTrax Voice Typing",
-    description:
-      "Voice typing in Korean with ImpTrax Voice Typing for Windows. Pack includes Korean. Download the app, download the pack once, and dictate offline by design after setup.",
-    ogType: "website",
-    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing for Windows: Korean voice typing",
-  },
-  "/voice-typing/languages/kurdish": {
-    title: "Kurdî Voice Typing for Windows (Kurdish) | ImpTrax Voice Typing",
-    description:
-      "Voice typing in Kurdish with ImpTrax Voice Typing for Windows. Pack includes Kurdish. Download the app, download the pack once, and dictate offline by design after setup.",
-    ogType: "website",
-    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing for Windows: Kurdish voice typing",
-  },
-  "/voice-typing/languages/lithuanian-latvian": {
-    title: "Lietuvių Voice Typing for Windows (Lithuanian) | ImpTrax Voice Typing",
-    description:
-      "Voice typing in Lithuanian with ImpTrax Voice Typing for Windows. Pack includes Lithuanian, Latvian. Download the app, download the pack once, and dictate offline by design after setup.",
-    ogType: "website",
-    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing for Windows: Lithuanian voice typing",
-  },
-  "/voice-typing/languages/mongolian": {
-    title: "Монгол Voice Typing for Windows (Mongolian) | ImpTrax Voice Typing",
-    description:
-      "Voice typing in Mongolian with ImpTrax Voice Typing for Windows. Pack includes Mongolian. Download the app, download the pack once, and dictate offline by design after setup.",
-    ogType: "website",
-    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing for Windows: Mongolian voice typing",
-  },
-  "/voice-typing/languages/persian": {
-    title: "فارسی Voice Typing for Windows (Persian) | ImpTrax Voice Typing",
-    description:
-      "Voice typing in Persian with ImpTrax Voice Typing for Windows. Pack includes Persian. Download the app, download the pack once, and dictate offline by design after setup.",
-    ogType: "website",
-    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing for Windows: Persian voice typing",
-  },
-  "/voice-typing/languages/polish-czech-slovak": {
-    title: "Polski Voice Typing for Windows (Polish) | ImpTrax Voice Typing",
-    description:
-      "Voice typing in Polish with ImpTrax Voice Typing for Windows. Pack includes Polish, Czech, Slovak. Download the app, download the pack once, and dictate offline by design after setup.",
-    ogType: "website",
-    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing for Windows: Polish voice typing",
-  },
-  "/voice-typing/languages/romanian-albanian": {
-    title: "Română Voice Typing for Windows (Romanian) | ImpTrax Voice Typing",
-    description:
-      "Voice typing in Romanian with ImpTrax Voice Typing for Windows. Pack includes Romanian, Albanian. Download the app, download the pack once, and dictate offline by design after setup.",
-    ogType: "website",
-    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing for Windows: Romanian voice typing",
-  },
-  "/voice-typing/languages/tajik": {
-    title: "Тоҷикӣ Voice Typing for Windows (Tajik) | ImpTrax Voice Typing",
-    description:
-      "Voice typing in Tajik with ImpTrax Voice Typing for Windows. Pack includes Tajik. Download the app, download the pack once, and dictate offline by design after setup.",
-    ogType: "website",
-    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing for Windows: Tajik voice typing",
-  },
-  "/voice-typing/languages/tamil-telugu-kannada-malayalam": {
-    title: "தமிழ் Voice Typing for Windows (Tamil) | ImpTrax Voice Typing",
-    description:
-      "Voice typing in Tamil with ImpTrax Voice Typing for Windows. Pack includes Tamil, Telugu, Kannada, Malayalam. Download the app, download the pack once, and dictate offline by design after setup.",
-    ogType: "website",
-    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing for Windows: Tamil voice typing",
-  },
-  "/voice-typing/languages/tatar-bashkir": {
-    title: "Татарча Voice Typing for Windows (Tatar) | ImpTrax Voice Typing",
-    description:
-      "Voice typing in Tatar with ImpTrax Voice Typing for Windows. Pack includes Tatar, Bashkir. Download the app, download the pack once, and dictate offline by design after setup.",
-    ogType: "website",
-    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing for Windows: Tatar voice typing",
-  },
-  "/voice-typing/languages/thai-lao": {
-    title: "ไทย Voice Typing for Windows (Thai) | ImpTrax Voice Typing",
-    description:
-      "Voice typing in Thai with ImpTrax Voice Typing for Windows. Pack includes Thai, Lao. Download the app, download the pack once, and dictate offline by design after setup.",
-    ogType: "website",
-    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing for Windows: Thai voice typing",
-  },
-  "/voice-typing/languages/turkish-azerbaijani": {
-    title: "Türkçe Voice Typing for Windows (Turkish) | ImpTrax Voice Typing",
-    description:
-      "Voice typing in Turkish with ImpTrax Voice Typing for Windows. Pack includes Turkish, Azerbaijani. Download the app, download the pack once, and dictate offline by design after setup.",
-    ogType: "website",
-    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing for Windows: Turkish voice typing",
-  },
-  "/voice-typing/languages/turkmen": {
-    title: "Türkmençe Voice Typing for Windows (Turkmen) | ImpTrax Voice Typing",
-    description:
-      "Voice typing in Turkmen with ImpTrax Voice Typing for Windows. Pack includes Turkmen. Download the app, download the pack once, and dictate offline by design after setup.",
-    ogType: "website",
-    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing for Windows: Turkmen voice typing",
-  },
-  "/voice-typing/languages/vietnamese": {
-    title: "Tiếng Việt Voice Typing for Windows (Vietnamese) | ImpTrax Voice Typing",
-    description:
-      "Voice typing in Vietnamese with ImpTrax Voice Typing for Windows. Pack includes Vietnamese. Download the app, download the pack once, and dictate offline by design after setup.",
-    ogType: "website",
-    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing for Windows: Vietnamese voice typing",
-  },
   "/voice-typing/how-to": {
     title: "How to Use ImpTrax Voice Typing on Windows | ImpTrax",
     description:
@@ -584,29 +280,589 @@ const ROUTE_SEO: Record<string, RouteSEOEntry> = {
     ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
     ogImageAlt: "ImpTrax Voice Typing comparison with Windows dictation tools",
   },
-  "/voice-typing/languages/italian": {
-    title: "Italiano Voice Typing for Windows (Italian) | ImpTrax Voice Typing",
+  "/voice-typing/languages/afrikaans-voice-typing-free-windows-app-local-ai": {
+    title: "Afrikaans Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
     description:
-      "Dettatura vocale in italiano con ImpTrax Voice Typing per Windows. Il pacchetto include inglese, spagnolo, italiano e portoghese.",
+      "ImpTrax Voice Typing verander jou toespraak in teks in die toepassings wat jy reeds op Windows gebruik. Hierdie pakket sluit Nederlands, Sweeds, Noors, Deens, Yslands, Afrikaans in. Free download for Windows (x64).",
     ogType: "website",
     ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing in italiano per Windows",
+    ogImageAlt: "Afrikaans voice typing for Windows — free Windows app with local AI",
   },
-  "/voice-typing/languages/german": {
-    title: "Deutsch Voice Typing for Windows (German) | ImpTrax Voice Typing",
+  "/voice-typing/languages/albanian-voice-typing-free-windows-app-local-ai": {
+    title: "Albanian Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
     description:
-      "Sprachdiktat auf Deutsch mit ImpTrax Voice Typing für Windows. Das Paket enthält Französisch und Deutsch.",
+      "ImpTrax Voice Typing e kthen fjalimin tuaj në tekst në aplikacionet që përdorni tashmë në Windows. Kjo paketë përfshin rumanisht, shqip. Free download for Windows (x64).",
     ogType: "website",
     ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing auf Deutsch für Windows",
+    ogImageAlt: "Albanian voice typing for Windows — free Windows app with local AI",
   },
-  "/voice-typing/languages/portuguese": {
-    title: "Português Voice Typing for Windows (Portuguese) | ImpTrax Voice Typing",
+  "/voice-typing/languages/amharic-voice-typing-free-windows-app-local-ai": {
+    title: "Amharic Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
     description:
-      "Ditado por voz em português com ImpTrax Voice Typing para Windows. O pacote inclui inglês, espanhol, italiano e português.",
+      "ImpTrax Voice Typing ንገራዊዎን ወደ ጽሑፍ ይለውጣል በዊንዶውስ መተግበሪያዎች ውስጥ። ይህ ጥቅል ለአማርኛ ድምጽ ምዝገባን ይሰጣል። Free download for Windows (x64).",
     ogType: "website",
     ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
-    ogImageAlt: "ImpTrax Voice Typing em português para Windows",
+    ogImageAlt: "Amharic voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/arabic-voice-typing-free-windows-app-local-ai": {
+    title: "Arabic Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "يحوّل ImpTrax Voice Typing صوتك إلى نص داخل تطبيقات ويندوز. تتضمن هذه الحزمة العربية مع لغات أخرى. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Arabic voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/armenian-voice-typing-free-windows-app-local-ai": {
+    title: "Armenian Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing-ը ձեր խոսքը վերածում է տեքստի այն հավելվածներում, որոնք արդեն օգտագործում եք Windows-ում: Այս փաթեթը ներառում է վրացերեն, հայերեն: Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Armenian voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/assamese-voice-typing-free-windows-app-local-ai": {
+    title: "Assamese Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax ভইচ টাইপিঙে আপুনি ইতিমধ্যে উইণ্ড'জত ব্যৱহাৰ কৰা এপসমূহত আপোনাৰ বক্তৃতাক লিখনীলৈ ৰূপান্তৰিত কৰে। এই পেকত গুজৰাটী, বাংলা, পাঞ্জাবী, সিংহলী, ওড়িয়া, অসমীয়া আদি অন্তৰ্ভুক্ত। Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Assamese voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/azerbaijani-voice-typing-free-windows-app-local-ai": {
+    title: "Azerbaijani Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing Windows-da artıq istifadə etdiyiniz proqramlarda nitqinizi mətnə ​​çevirir. Bu paketə türk, azərbaycan dilləri daxildir. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Azerbaijani voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/bangla-voice-typing-free-windows-app-local-ai": {
+    title: "Bangla Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing আপনার কথা Windows অ্যাপে লেখায় পরিণত করে। এই প্যাক বাংলা ভাষার জন্য তৈরি। Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Bangla voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/bashkir-voice-typing-free-windows-app-local-ai": {
+    title: "Bashkir Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax тауышлы яҙыу һеҙҙең телмәрҙе текстҡа әйләндерә, һеҙ инде Windows-та ҡулланған ҡушымталарҙа. Был пакетҡа татар, башҡорт теле инә. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Bashkir voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/belarusian-voice-typing-free-windows-app-local-ai": {
+    title: "Belarusian Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing пераўтварае ваш голас у тэкст у дадатках Windows. Гэты пакет прызначаны для беларускай мовы. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Belarusian voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/bosnian-voice-typing-free-windows-app-local-ai": {
+    title: "Bosnian Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing pretvara vaš govor u tekst u aplikacijama koje već koristite na Windows-u. Ovaj paket uključuje bugarski, srpski, hrvatski, bosanski, slovenački, makedonski. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Bosnian voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/bulgarian-voice-typing-free-windows-app-local-ai": {
+    title: "Bulgarian Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing превръща речта ви в текст в приложенията на Windows. Този пакет включва български заедно с пет други балкански езика. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Bulgarian voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/burmese-voice-typing-free-windows-app-local-ai": {
+    title: "Burmese Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing သည် သင့်စကားကို Windows အက်ပ်များတွင် စာသားအဖြစ် ပြောင်းပေးသည်။ ဤအစုသည် မြန်မာဘာသာအတွက် ဖြစ်သည်။ Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Burmese voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/cantonese-voice-typing-free-windows-app-local-ai": {
+    title: "Cantonese Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing 將你的語音轉換成 Windows 應用程式中的文字。此語言包支援廣東話。 Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Cantonese voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/chinese-voice-typing-free-windows-app-local-ai": {
+    title: "Chinese Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing 将你的语音转换为 Windows 应用中的文字。此语言包支持中文。 Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Chinese voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/croatian-voice-typing-free-windows-app-local-ai": {
+    title: "Croatian Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing pretvara vaš govor u tekst u aplikacijama koje već koristite u sustavu Windows. Ovaj paket uključuje bugarski, srpski, hrvatski, bosanski, slovenski i makedonski jezik. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Croatian voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/czech-voice-typing-free-windows-app-local-ai": {
+    title: "Czech Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typeing přemění vaši řeč na text v aplikacích, které již používáte ve Windows. Tento balíček obsahuje polštinu, češtinu, slovenštinu. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Czech voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/danish-voice-typing-free-windows-app-local-ai": {
+    title: "Danish Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing forvandler din tale til tekst i de apps, du allerede bruger på Windows. Denne pakke inkluderer hollandsk, svensk, norsk, dansk, islandsk, afrikaans. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Danish voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/dutch-voice-typing-free-windows-app-local-ai": {
+    title: "Dutch Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing zet je spraak om in tekst in Windows-apps. Dit pakket bevat Nederlands met Zweeds, Noors, Deens, IJslands en Afrikaans. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Dutch voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/english-voice-typing-free-windows-app-local-ai": {
+    title: "English Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing turns your speech into text in the apps you already use on Windows. This pack includes English, Russian, Ukrainian. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "English voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/estonian-voice-typing-free-windows-app-local-ai": {
+    title: "Estonian Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing muudab teie kõne tekstiks rakendustes, mida Windowsis juba kasutate. See pakett sisaldab ungari, soome ja eesti keelt. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Estonian voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/finnish-voice-typing-free-windows-app-local-ai": {
+    title: "Finnish Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing muuttaa puheesi tekstiksi sovelluksissa, joita käytät jo Windowsissa. Tämä paketti sisältää unkaria, suomea ja viroa. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Finnish voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/french-voice-typing-free-windows-app-local-ai": {
+    title: "French Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing transforme votre voix en texte dans vos applications Windows. Ce pack inclut le français et l’allemand. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "French voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/georgian-voice-typing-free-windows-app-local-ai": {
+    title: "Georgian Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing თქვენი მეტყველებას Windows აპლიკაციებში ტექსტად გარდაქმნის. ეს პაკეტი ქართულსა და სომხურს მოიცავს. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Georgian voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/german-voice-typing-free-windows-app-local-ai": {
+    title: "German Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing verwandelt Ihre Sprache in Text in Windows-Anwendungen. Dieses Paket enthält Französisch und Deutsch. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "German voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/greek-voice-typing-free-windows-app-local-ai": {
+    title: "Greek Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "Το ImpTrax Voice Typing μετατρέπει την ομιλία σας σε κείμενο μέσα στις εφαρμογές των Windows. Αυτό το πακέτο υποστηρίζει τα ελληνικά. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Greek voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/gujarati-voice-typing-free-windows-app-local-ai": {
+    title: "Gujarati Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing તમારી વાતને Windows એપ્લિકેશનમાં લખાણમાં ફેરવે છે. આ પૅક ગુજરાતી સાથે બાંગ્લા, પંજાબી, સિંહલા, ઓડિયા અને આસામીને સમાવે છે. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Gujarati voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/hebrew-voice-typing-free-windows-app-local-ai": {
+    title: "Hebrew Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing הופך את הדיבור שלכם לטקסט בתוך יישומי Windows. החבילה הזו מספקת זיהוי דיבור בעברית. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Hebrew voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/hindi-voice-typing-free-windows-app-local-ai": {
+    title: "Hindi Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax वॉयस टाइपिंग आपके भाषण को उन ऐप्स में टेक्स्ट में बदल देती है जिन्हें आप पहले से ही विंडोज़ पर उपयोग करते हैं। इस पैक में हिंदी, मराठी, उर्दू शामिल हैं। Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Hindi voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/hungarian-voice-typing-free-windows-app-local-ai": {
+    title: "Hungarian Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "Az ImpTrax Voice Typing beszédét szöveggé alakítja a Windows-alkalmazásokban. Ez a csomag magyarul, finnül és észtül kínál beszédfelismerést. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Hungarian voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/icelandic-voice-typing-free-windows-app-local-ai": {
+    title: "Icelandic Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax raddritun breytir ræðu þinni í texta í forritunum sem þú notar nú þegar á Windows. Þessi pakki inniheldur hollensku, sænsku, norsku, dönsku, íslensku, afríku. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Icelandic voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/indonesian-voice-typing-free-windows-app-local-ai": {
+    title: "Indonesian Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing mengubah ucapan Anda menjadi teks di aplikasi Windows. Paket ini mencakup Bahasa Indonesia dan Bahasa Melayu. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Indonesian voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/italian-voice-typing-free-windows-app-local-ai": {
+    title: "Italian Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing trasforma la tua voce in testo nelle applicazioni Windows. Questo pacchetto include inglese, spagnolo, italiano e portoghese. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Italian voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/japanese-voice-typing-free-windows-app-local-ai": {
+    title: "Japanese Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing は、あなたの発話を Windows アプリケーション内のテキストに変換します。このパックは日本語をサポートします。 Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Japanese voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/kannada-voice-typing-free-windows-app-local-ai": {
+    title: "Kannada Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax ಧ್ವನಿ ಟೈಪಿಂಗ್ ನೀವು ಈಗಾಗಲೇ Windows ನಲ್ಲಿ ಬಳಸುವ ಅಪ್ಲಿಕೇಶನ್‌ಗಳಲ್ಲಿ ನಿಮ್ಮ ಭಾಷಣವನ್ನು ಪಠ್ಯವಾಗಿ ಪರಿವರ್ತಿಸುತ್ತದೆ. ಈ ಪ್ಯಾಕ್ ತಮಿಳು, ತೆಲುಗು, ಕನ್ನಡ, ಮಲಯಾಳಂ ಒಳಗೊಂಡಿದೆ. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Kannada voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/kazakh-voice-typing-free-windows-app-local-ai": {
+    title: "Kazakh Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing сіздің сөзіңізді Windows қолданбаларында мәтінге айналдырады. Бұл пакет қазақ және қырғыз тілдерін қамтиды. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Kazakh voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/khmer-voice-typing-free-windows-app-local-ai": {
+    title: "Khmer Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing បម្លែង​សំឡេង​របស់​អ្នក​ទៅ​ជា​អត្ថបទ​ក្នុង​កម្មវិធី Windows។ កញ្ចប់​នេះ​រួម​បញ្ចូល​ភាសា​ខ្មែរ និង​ភាសា​អង់គ្លេស។ Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Khmer voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/korean-voice-typing-free-windows-app-local-ai": {
+    title: "Korean Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing은 Windows 앱에서 음성을 텍스트로 변환합니다. 이 팩은 한국어를 지원합니다. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Korean voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/kurdish-voice-typing-free-windows-app-local-ai": {
+    title: "Kurdish Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing axaftina we di sepanan Windows de vediguherîne nivîsê. Ev pakêt kurdî dihewîne. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Kurdish voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/kyrgyz-voice-typing-free-windows-app-local-ai": {
+    title: "Kyrgyz Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Үн менен терүү сөзүңүздү Windows'до мурунтан эле колдонгон колдонмолордо текстке айлантат. Бул пакетте казак, кыргыз. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Kyrgyz voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/lao-voice-typing-free-windows-app-local-ai": {
+    title: "Lao Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ການພິມດ້ວຍສຽງ ImpTrax ປ່ຽນຄຳເວົ້າຂອງທ່ານໃຫ້ເປັນຂໍ້ຄວາມໃນແອັບທີ່ທ່ານໃຊ້ແລ້ວໃນ Windows. ຊຸດນີ້ປະກອບມີໄທ, ລາວ. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Lao voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/latvian-voice-typing-free-windows-app-local-ai": {
+    title: "Latvian Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing pārvērš jūsu runu tekstā programmās, kuras jau izmantojat operētājsistēmā Windows. Šajā iepakojumā ir lietuviešu, latviešu. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Latvian voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/lithuanian-voice-typing-free-windows-app-local-ai": {
+    title: "Lithuanian Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "„ImpTrax Voice Typing“ jūsų kalbą paverčia tekstu „Windows“ programose. Šiame pakete yra lietuvių ir latvių kalbos. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Lithuanian voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/macedonian-voice-typing-free-windows-app-local-ai": {
+    title: "Macedonian Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "Гласовното пишување ImpTrax го претвора вашиот говор во текст во апликациите што веќе ги користите на Windows. Овој пакет вклучува бугарски, српски, хрватски, босански, словенечки, македонски. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Macedonian voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/malay-voice-typing-free-windows-app-local-ai": {
+    title: "Malay Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "Penaipan Suara ImpTrax menukar pertuturan anda menjadi teks dalam apl yang telah anda gunakan pada Windows. Pek ini termasuk bahasa Indonesia, Melayu. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Malay voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/malayalam-voice-typing-free-windows-app-local-ai": {
+    title: "Malayalam Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ഇംട്രാക്‌സ് വോയ്‌സ് ടൈപ്പിംഗ് നിങ്ങളുടെ സംഭാഷണത്തെ നിങ്ങൾ ഇതിനകം Windows-ൽ ഉപയോഗിക്കുന്ന ആപ്പുകളിലെ ടെക്‌സ്‌റ്റാക്കി മാറ്റുന്നു. ഈ പാക്കിൽ തമിഴ്, തെലുങ്ക്, കന്നഡ, മലയാളം എന്നിവ ഉൾപ്പെടുന്നു. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Malayalam voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/marathi-voice-typing-free-windows-app-local-ai": {
+    title: "Marathi Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax व्हॉइस टायपिंग तुम्ही आधीच Windows वर वापरत असलेल्या ॲप्समधील तुमचे भाषण मजकूरात बदलते. या पॅकमध्ये हिंदी, मराठी, उर्दूचा समावेश आहे. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Marathi voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/mongolian-voice-typing-free-windows-app-local-ai": {
+    title: "Mongolian Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing нь таны яриаг Windows программуудад текст болгон хувиргадаг. Энэ багц Монгол хэлний дуу таних боломжийг олгодог. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Mongolian voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/norwegian-voice-typing-free-windows-app-local-ai": {
+    title: "Norwegian Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing gjør talen din om til tekst i appene du allerede bruker på Windows. Denne pakken inkluderer nederlandsk, svensk, norsk, dansk, islandsk, afrikaans. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Norwegian voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/odia-voice-typing-free-windows-app-local-ai": {
+    title: "Odia Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ଇମ୍ପ୍ଟ୍ରାକ୍ସ ଭଏସ୍ ଟାଇପିଂ ୱିଣ୍ଡୋରେ ଆପଣ ପୂର୍ବରୁ ବ୍ୟବହାର କରୁଥିବା ଆପ୍ସରେ ଆପଣଙ୍କ ବକ୍ତବ୍ୟକୁ ପାଠ୍ୟରେ ପରିଣତ କରେ | ଏହି ପ୍ୟାକ୍ରେ ଗୁଜୁରାଟୀ, ବଙ୍ଗଳା, ପଞ୍ଜାବୀ, ସିହ୍ନା, ଓଡିଆ, ଆସାମ ଅନ୍ତର୍ଭୁକ୍ତ | Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Odia voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/persian-voice-typing-free-windows-app-local-ai": {
+    title: "Persian Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing گفتار شما را در برنامه‌های ویندوز به متن تبدیل می‌کند. این بسته فارسی را همراه با انگلیسی ارائه می‌دهد. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Persian voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/polish-voice-typing-free-windows-app-local-ai": {
+    title: "Polish Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing zamienia mowę na tekst w aplikacjach Windows. Ten pakiet obejmuje język polski, czeski i słowacki. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Polish voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/portuguese-voice-typing-free-windows-app-local-ai": {
+    title: "Portuguese Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "O ImpTrax Voice Typing transforma a sua fala em texto nos aplicativos do Windows. Este pacote inclui inglês, espanhol, italiano e português. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Portuguese voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/punjabi-voice-typing-free-windows-app-local-ai": {
+    title: "Punjabi Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax ਵੌਇਸ ਟਾਈਪਿੰਗ ਤੁਹਾਡੇ ਭਾਸ਼ਣ ਨੂੰ ਉਹਨਾਂ ਐਪਸ ਵਿੱਚ ਟੈਕਸਟ ਵਿੱਚ ਬਦਲਦੀ ਹੈ ਜੋ ਤੁਸੀਂ ਪਹਿਲਾਂ ਹੀ ਵਿੰਡੋਜ਼ 'ਤੇ ਵਰਤਦੇ ਹੋ। ਇਸ ਪੈਕ ਵਿੱਚ ਗੁਜਰਾਤੀ, ਬੰਗਲਾ, ਪੰਜਾਬੀ, ਸਿੰਹਾਲਾ, ਉੜੀਆ, ਅਸਾਮੀ ਸ਼ਾਮਲ ਹਨ। Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Punjabi voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/romanian-voice-typing-free-windows-app-local-ai": {
+    title: "Romanian Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing transformă vocea în text în aplicațiile Windows. Acest pachet include română și albaneză. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Romanian voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/russian-voice-typing-free-windows-app-local-ai": {
+    title: "Russian Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing превращает вашу речь в текст прямо в приложениях Windows. Этот пакет включает русский, английский и украинский языки. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Russian voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/serbian-voice-typing-free-windows-app-local-ai": {
+    title: "Serbian Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ИмпТрак куцање гласом претвара ваш говор у текст у апликацијама које већ користите у Виндовс-у. Овај пакет укључује бугарски, српски, хрватски, босански, словеначки, македонски. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Serbian voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/sinhala-voice-typing-free-windows-app-local-ai": {
+    title: "Sinhala Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing ඔබ දැනටමත් Windows හි භාවිතා කරන යෙදුම්වල ඔබේ කථාව පෙළ බවට පත් කරයි. මෙම පැකේජයට ගුජරාටි, බංග්ලා, පන්ජාබි, සිංහල, ඔඩියා, ඇසෑමි ඇතුළත් වේ. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Sinhala voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/slovak-voice-typing-free-windows-app-local-ai": {
+    title: "Slovak Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typeing zmení vašu reč na text v aplikáciách, ktoré už používate v systéme Windows. Tento balík obsahuje poľský, český, slovenský. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Slovak voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/slovenian-voice-typing-free-windows-app-local-ai": {
+    title: "Slovenian Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing pretvori vaš govor v besedilo v aplikacijah, ki jih že uporabljate v sistemu Windows. Ta paket vključuje bolgarščino, srbščino, hrvaščino, bosanščino, slovenščino in makedonščino. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Slovenian voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/spanish-voice-typing-free-windows-app-local-ai": {
+    title: "Spanish Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing convierte tu voz en texto dentro de las aplicaciones de Windows. Este paquete incluye inglés, español, italiano y portugués. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Spanish voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/swedish-voice-typing-free-windows-app-local-ai": {
+    title: "Swedish Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing förvandlar ditt tal till text i de appar du redan använder på Windows. Detta paket innehåller holländska, svenska, norska, danska, isländska, afrikaans. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Swedish voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/tajik-voice-typing-free-windows-app-local-ai": {
+    title: "Tajik Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing гуфтори шуморо дар барномаҳои Windows ба матн табдил медиҳад. Ин баста забони тоҷикиро дар бар мегирад. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Tajik voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/tamil-voice-typing-free-windows-app-local-ai": {
+    title: "Tamil Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing உங்கள் பேச்சை Windows பயன்பாடுகளில் உரையாக மாற்றுகிறது. இந்த தொகுப்பு தமிழ், தெலுங்கு, கன்னடம் மற்றும் மலையாளத்தை உள்ளடக்கியது. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Tamil voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/tatar-voice-typing-free-windows-app-local-ai": {
+    title: "Tatar Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing сезнең сөйләмегезне Windows кушымталарында текстка әйләндерә. Бу пакет татар һәм башкорт телләрен үз эченә ала. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Tatar voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/telugu-voice-typing-free-windows-app-local-ai": {
+    title: "Telugu Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax వాయిస్ టైపింగ్ మీరు ఇప్పటికే Windowsలో ఉపయోగిస్తున్న యాప్‌లలో మీ ప్రసంగాన్ని టెక్స్ట్‌గా మారుస్తుంది. ఈ ప్యాక్‌లో తమిళం, తెలుగు, కన్నడ, మలయాళం ఉన్నాయి. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Telugu voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/thai-voice-typing-free-windows-app-local-ai": {
+    title: "Thai Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing แปลงคำพูดของคุณเป็นข้อความในแอป Windows ชุดนี้รองรับภาษาไทยและภาษาลาว Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Thai voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/turkish-voice-typing-free-windows-app-local-ai": {
+    title: "Turkish Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing konuşmanızı Windows uygulamalarında metne dönüştürür. Bu paket Türkçe ve Azerbaycancayı içerir. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Turkish voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/turkmen-voice-typing-free-windows-app-local-ai": {
+    title: "Turkmen Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing geplän sözüňizi Windows programmalarynda tekste öwürýär. Bu paket türkmen dilini goldaýar. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Turkmen voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/ukrainian-voice-typing-free-windows-app-local-ai": {
+    title: "Ukrainian Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing перетворює ваше мовлення на текст у програмах, які ви вже використовуєте в Windows. Цей пакет містить англійську, російську та українську мови. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Ukrainian voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/urdu-voice-typing-free-windows-app-local-ai": {
+    title: "Urdu Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing آپ کی آواز کو ونڈوز کی ایپلیکیشنز میں متن میں بدلتا ہے۔ یہ پیک اردو کے ساتھ ہندی اور مراٹھی بھی شامل ہے۔ Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Urdu voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/uzbek-voice-typing-free-windows-app-local-ai": {
+    title: "Uzbek Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing nutqingizni Windows ilovalarida matnga aylantiradi. Bu paket ingliz va o‘zbek tillarini o‘z ichiga oladi. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Uzbek voice typing for Windows — free Windows app with local AI",
+  },
+  "/voice-typing/languages/vietnamese-voice-typing-free-windows-app-local-ai": {
+    title: "Vietnamese Voice Typing for Windows — Free Windows App | ImpTrax Voice Typing",
+    description:
+      "ImpTrax Voice Typing chuyển giọng nói của bạn thành văn bản trong các ứng dụng Windows. Gói này hỗ trợ tiếng Việt. Free download for Windows (x64).",
+    ogType: "website",
+    ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
+    ogImageAlt: "Vietnamese voice typing for Windows — free Windows app with local AI",
   },
   "/urdu-dictator": {
     title: "Urdu Voice Typing for Windows - Free Urdu Speech to Text | ImpTrax",
