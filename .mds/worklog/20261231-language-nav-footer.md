@@ -42,5 +42,6 @@
 
 ## Publish trail
 
-- Commit/push: see `git log` 2026-12-31 after `eef59dd`/`dfadf12` (this worklog committed with the change).
+- Commit `fffc45e` on `main` (2026-12-31) — one-click download navigation, `#download-pack` block, `packNavI18n.json`, universal footer Products band, home 4-card products grid, Header active fix, docs.
 - Staging mirror synced to `.PLAN-Files\Inbox\V7-voice-typing\staging\`.
+- Prior commits: `eef59dd` (73 custom pages + images), `dfadf12` (doc hash/skill cross-ref).
