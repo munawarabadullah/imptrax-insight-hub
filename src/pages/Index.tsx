@@ -357,7 +357,12 @@ const Index = () => {
  Free tools built by ImpTrax, a New York-based American software company — inclusive by design across 38 language packs, including English (American and British), French, Italian, Russian, Arabic, Spanish, German, Portuguese, Chinese, Hindi, Urdu and regional languages.
  </p>
  </div>
- <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 ">
+ <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4 ">
+ <a href="/voice-typing" className="group rounded-xl border border-border bg-card p-6 transition-colors hover:border-primary/40 ">
+ <h3 className="mb-2 text-lg font-semibold text-foreground ">ImpTrax Voice Typing</h3>
+ <p className="mb-4 text-sm leading-relaxed text-muted-foreground ">Free Windows voice typing with 38 downloadable language packs and 73 language pages — English (American and British), French, Italian, Russian, Urdu, Arabic, Spanish, German, Chinese, Japanese and more.</p>
+ <span className="text-sm font-medium text-primary ">Explore ImpTrax Voice Typing →</span>
+ </a>
  <a href="/sql-toolbelt" className="group rounded-xl border border-border bg-card p-6 transition-colors hover:border-primary/40 ">
  <h3 className="mb-2 text-lg font-semibold text-foreground ">SQL Toolbelt</h3>
  <p className="mb-4 text-sm leading-relaxed text-muted-foreground ">Free Windows utility for SQL Server: save connections, deploy batches of SQL files, generate object scripts and export DACPAC or BACPAC packages.</p>

@@ -1,5 +1,5 @@
 import VoiceTypingShell from "./VoiceTypingShell";
-import { LANGS, esc, mainLanguageNavHtml } from "./VoiceTypingPackPage";
+import { LANGS, esc } from "./VoiceTypingPackPage";
 import type { VoiceTypingPageData } from "./voiceTypingData";
 
 const SITE_URL = "https://www.imptrax.com";
@@ -7,7 +7,7 @@ const SITE_URL = "https://www.imptrax.com";
 const cards = LANGS.map((l) => {
   const packNames = l.pack.languages.map((x) => x.native).join(", ");
   const size = l.pack.sizeMiB ? ` · ${l.pack.sizeMiB.toFixed(1)} MiB` : "";
-  return `<a class="vt-hub-card" href="/voice-typing/languages/${l.slug}">
+  return `<a class="vt-hub-card" href="/voice-typing/languages/${l.slug}#download-pack">
       <span class="vt-hub-native" lang="${l.code}">${esc(l.native)}</span>
       <span class="vt-hub-name">${esc(l.name)} · Voice Typing</span>
       <span class="vt-hub-meta">${esc(packNames)}${size}</span>
@@ -40,8 +40,7 @@ const html = `
     <p>* Speech recognition in ImpTrax Voice Typing uses the upstream <a href="https://github.com/dkaraush/tinyasr">tinyasr engine by dkaraush</a> (Apache-2.0) and third-party speech-model assets from the <a href="https://huggingface.co/TelegramMessenger/TinyASR">TinyASR collection hosted on Hugging Face under TelegramMessenger</a>. The .NET integration, ImpTrax.TinyAsr.Net, is Apache-2.0 by ImpTrax. Voice activity detection uses Silero VAD (MIT). These engine and model assets are not owned or trained by ImpTrax, and ImpTrax is not affiliated with, sponsored by, or endorsed by dkaraush or Telegram Messenger. ImpTrax develops the Voice Typing application, its interface, integration, and packaging. Individual model files may carry their own license terms; review the license for the model you download. Recognition output can contain errors, and accuracy varies by language, accent, microphone, and environment. Always review and correct transcripts before relying on them. Third-party names belong to their respective owners.</p>
   </aside>
   <p class="vt-author-line">By <strong>Munawar Abadullah</strong>, ImpTrax Architecture · 30 December 2026</p>
-</div>
-${mainLanguageNavHtml()}`;
+</div>`;
 
 const VoiceTypingLanguagesPage = () => {
   const page: VoiceTypingPageData = {

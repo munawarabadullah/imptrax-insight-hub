@@ -2,6 +2,7 @@ import VoiceTypingShell from "./VoiceTypingShell";
 import packsData from "./packs.json";
 import i18nData from "./packI18n.json";
 import uiData from "./packUiI18n.json";
+import navData from "./packNavI18n.json";
 import legacyData from "./legacySlugs.json";
 import type { VoiceTypingPageData } from "./voiceTypingData";
 
@@ -68,6 +69,23 @@ const packs: Pack[] = (packsData as unknown as Array<Record<string, unknown>>).m
 }));
 export const packI18n = i18nData as Record<string, PackStrings>;
 export const packUi = uiData as Record<string, PackUiStrings>;
+
+export interface PackNavStrings {
+  downloadCta: string;
+  packKicker: string;
+  packTitle: string;
+  packLabel: string;
+  packIncludes: string;
+  step1: string;
+  step2: string;
+  step3: string;
+  step4: string;
+  step5: string;
+  packOther: string;
+  navHeading: string;
+  navLede: string;
+}
+export const packNav = navData as Record<string, PackNavStrings>;
 export const LEGACY_SLUGS = legacyData as Record<string, string>;
 
 export const esc = (s: string) =>
@@ -113,16 +131,16 @@ export const LANG_BY_SLUG: Record<string, LangEntry> = Object.fromEntries(LANGS.
 const langNavGrid = (currentCode: string | null) =>
   LANGS.map(
     (l) =>
-      `<a class="vt-lang-chip" href="/voice-typing/languages/${l.slug}"${
+      `<a class="vt-lang-chip" href="/voice-typing/languages/${l.slug}#download-pack"${
         l.code === currentCode ? ' aria-current="page"' : ""
       }><span class="vt-lang-n">${esc(l.native)}</span><span class="vt-lang-e">${esc(l.name)}</span></a>`,
   ).join("");
 
 /** Bottom-of-page navigation to every language page (used on language pages). */
-export const languageNavHtml = (currentCode: string | null, heading: string) => `
+export const languageNavHtml = (currentCode: string | null, heading: string, lede?: string) => `
 <nav class="vt-lang-nav" aria-label="${esc(heading)}">
   <div class="vt-container">
-    <h2>${esc(heading)}</h2>
+    <h2>${esc(heading)}</h2>${lede ? `\n    <p class="vt-lede">${esc(lede)}</p>` : ""}
     <div class="vt-lang-grid">${langNavGrid(currentCode)}</div>
   </div>
 </nav>`;
@@ -220,7 +238,11 @@ const VoiceTypingPackPage = ({ slug }: { slug: string }) => {
     lang: entry.code,
     html: (() => {
       const custom = customLanguageHtml[`./content/languages/${entry.code}.html`];
-      return custom ? custom + languageNavHtml(entry.code, ui.allPacks) : buildLanguageHtml(entry.pack, t, ui, lang);
+      if (custom) {
+        const nav = packNav[entry.code];
+        return custom + languageNavHtml(entry.code, nav?.navHeading || ui.allPacks, nav?.navLede);
+      }
+      return buildLanguageHtml(entry.pack, t, ui, lang);
     })(),
     jsonLd: {
       "@context": "https://schema.org",

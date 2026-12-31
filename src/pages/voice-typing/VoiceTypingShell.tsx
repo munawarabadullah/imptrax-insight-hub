@@ -17,11 +17,21 @@ interface VoiceTypingShellProps {
 const VoiceTypingShell = ({ page }: VoiceTypingShellProps) => {
   const ref = useRef<HTMLDivElement>(null);
   const navigate = useNavigate();
-  const { pathname } = useLocation();
+  const location = useLocation();
+  const { pathname, hash, key } = location;
 
   useEffect(() => {
+    if (hash) {
+      const id = decodeURIComponent(hash.slice(1));
+      const timer = window.setTimeout(() => {
+        const target = document.getElementById(id);
+        if (target) target.scrollIntoView({ block: "start" });
+        else window.scrollTo(0, 0);
+      }, 0);
+      return () => window.clearTimeout(timer);
+    }
     window.scrollTo(0, 0);
-  }, [pathname]);
+  }, [pathname, hash, key]);
 
   useEffect(() => {
     document.title = page.title;

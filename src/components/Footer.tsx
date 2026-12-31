@@ -26,12 +26,14 @@ const Footer = () => {
     { name: "Industry Trends", url:"/industry-trends" },
     { name: "AI Consulting", url:"/ai-consulting" },
     { name: "Schedule Consultation", url:"/schedule-consultation" },
-    { name: "Contact", url:"/schedule-consultation" },
-    { name: "Urdu Dictator (Free App)", url:"/urdu-dictator" },
-    { name: "Voice Typing", url:"/voice-typing" },
-    { name: "SQL Toolbelt (Free App)", url:"/sql-toolbelt" },
-    { name: "TinyASR .NET (Open Source)", url:"/tinyasr-dotnet" },
-    { name: "TinyASR .NET Languages (38 Packs)", url:"/tinyasr-dotnet/languages" }
+    { name: "Contact", url:"/schedule-consultation" }
+  ];
+
+  const products: Array<{ name: string; url: string; meta: string; links?: Array<{ name: string; url: string }> }> = [
+    { name: "Urdu Dictator", url: "/urdu-dictator", meta: "Free Urdu voice typing for Windows" },
+    { name: "ImpTrax Voice Typing", url: "/voice-typing", meta: "Windows voice typing · 38 packs · 73 languages", links: [{ name: "Languages (73)", url: "/voice-typing/languages" }] },
+    { name: "SQL Toolbelt", url: "/sql-toolbelt", meta: "Free SQL Server utility for Windows" },
+    { name: "TinyASR .NET", url: "/tinyasr-dotnet", meta: "Open source .NET speech recognition · 38 packs", links: [{ name: "Languages (38)", url: "/tinyasr-dotnet/languages" }] },
   ];
 
   return (
@@ -39,6 +41,30 @@ const Footer = () => {
       <div className="container mx-auto px-6 ">
         {/* Main Footer */}
         <div className="py-8 ">
+          {/* Products band */}
+          <div className="border-b border-primary-foreground/15 pb-7 mb-7 ">
+            <div className="mb-4 ">
+              <h3 className="text-xs font-bold uppercase tracking-[0.14em] text-primary-foreground/75 ">ImpTrax Products</h3>
+              <p className="text-sm text-primary-foreground/80 mt-1 ">Free tools for Windows and .NET — built in New York.</p>
+            </div>
+            <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4 ">
+              {products.map((product) => (
+                <div key={product.name} className="rounded-xl border border-primary-foreground/20 bg-primary-foreground/10 p-4 ">
+                  <a href={product.url} className="font-semibold text-primary-foreground hover:underline ">
+                    {product.name}
+                  </a>
+                  <p className="text-xs text-primary-foreground/80 leading-snug mt-1 ">{product.meta}</p>
+                  <div className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs font-semibold ">
+                    <a href={product.url} className="text-primary-foreground hover:underline ">Open →</a>
+                    {product.links?.map((link) => (
+                      <a key={link.url} href={link.url} className="font-medium text-primary-foreground/80 hover:text-primary-foreground hover:underline ">· {link.name}</a>
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+
           <div className="grid lg:grid-cols-4 gap-8 ">
             {/* Company Info */}
             <div className="lg:col-span-1 space-y-4 ">
@@ -160,7 +186,7 @@ const Footer = () => {
         <div className="border-t border-primary-foreground/20 py-4 ">
           <div className="flex flex-col sm:flex-row justify-between items-center gap-4 ">
             <div className="text-sm text-primary-foreground/80 ">
-              © 2024 ImpTrax Corporation. All rights reserved.
+              © {new Date().getFullYear()} ImpTrax Corporation. All rights reserved.
             </div>
             <div className="flex flex-wrap gap-6 ">
               <a href="/brandkit" className="text-sm text-primary-foreground/80 hover:text-primary-foreground transition-colors ">

@@ -108,6 +108,16 @@
 .vt-pack-includes{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 22px;max-width:76ch}
 .vt-pack-includes li{background:hsl(var(--background));border:1px solid hsl(var(--border));border-radius:10px;padding:10px 14px;font-size:.95rem}
 .vt-pack-includes span{color:hsl(var(--muted-foreground))}
+.vt-pack-badge{display:inline-block;background:#eefaf1;border:1px solid #07944a;color:#0b6e3c;border-radius:999px;padding:4px 12px;font-weight:700;font-size:.88em;white-space:normal}
+.vt-pack-steps{margin:18px 0 8px;padding-left:26px;list-style:decimal;max-width:76ch;font-size:1rem;line-height:1.55;color:hsl(var(--foreground))}
+.vt-pack-steps li{margin:0 0 8px;padding-left:4px;display:list-item}
+.vt-pack-steps li::marker{font-weight:700;color:hsl(var(--primary))}
+.vt-pack-download{scroll-margin-top:112px}
+.vt-pack-download .vt-cta-row{margin:0 0 20px}
+.vt-pack-download .vt-shot{margin-top:26px}
+.vt-pack-download .vt-small{margin-top:14px}
+.vt-pack-download[dir=rtl] .vt-pack-steps{padding-left:0;padding-right:26px}
+.vt-pack-download[dir=rtl] .vt-pack-steps li{padding-left:0;padding-right:4px}
 .vt-pack-chip-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
 .vt-pack-chip{display:inline-flex;gap:6px;align-items:center;border:1px solid hsl(var(--border));background:hsl(var(--background));border-radius:999px;padding:6px 14px;font-size:.85rem;font-weight:600;text-decoration:none}
 .vt-pack-chip:hover{border-color:hsl(var(--primary));text-decoration:none}

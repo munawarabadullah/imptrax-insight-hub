@@ -12,6 +12,8 @@ const Header = () => {
   const isProductActive =
     pathname === "/urdu-dictator" ||
     pathname.startsWith("/urdu-dictator/") ||
+    pathname === "/voice-typing" ||
+    pathname.startsWith("/voice-typing/") ||
     pathname === "/sql-toolbelt" ||
     pathname.startsWith("/sql-toolbelt/") ||
     pathname === "/tinyasr-dotnet" ||
@@ -49,6 +51,7 @@ const Header = () => {
         { name: 'Our History', url:'/our-history', category: 'About', description: 'Learn about our journey' },
         { name: 'Urdu Dictator', url:'/urdu-dictator', category: 'Products', description: 'Free Urdu voice typing for Windows' },
         { name: 'Voice Typing', url:'/voice-typing', category: 'Products', description: 'Windows voice typing with 38 language packs' },
+        { name: 'Voice Typing Languages', url:'/voice-typing/languages', category: 'Products', description: 'All 73 Voice Typing language pages, each in its own language' },
         { name: 'SQL Toolbelt', url:'/sql-toolbelt', category: 'Products', description: 'Free Windows utility for SQL Server scripts, batch deployment and exports' },
         { name: 'TinyASR .NET', url:'/tinyasr-dotnet', category: 'Products', description: 'Open source .NET speech recognition with 38 language packs' },
         { name: 'TinyASR .NET Languages', url:'/tinyasr-dotnet/languages', category: 'Products', description: 'All 38 TinyASR language packs and 94 language and script codes' },
