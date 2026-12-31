@@ -67,9 +67,16 @@ const VoiceTypingShell = ({ page }: VoiceTypingShellProps) => {
     html.style.scrollBehavior = previous;
   }, [pathname, hash, key, page.html]);
 
-  // If GitHub release data arrives after the first paint, re-align the target.
+  // If GitHub release data arrives after the first paint, re-align the target
+  // only when the hash target is still near the top (a small layout shift);
+  // never yank the visitor back after they have scrolled away.
   useLayoutEffect(() => {
-    scrollInstantlyToHash();
+    if (!hash) return;
+    const id = decodeURIComponent(hash.slice(1));
+    const target = document.getElementById(id);
+    if (!target) return;
+    const top = target.getBoundingClientRect().top;
+    if (top > 112 && top <= 320) scrollInstantlyToHash();
   }, [release]);
 
   useEffect(() => {

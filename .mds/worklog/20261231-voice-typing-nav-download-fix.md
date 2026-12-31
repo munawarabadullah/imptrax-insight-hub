@@ -35,3 +35,17 @@
   - main, how-to, compare, hub download CTAs all = GitHub release page;
   - direct `/voice-typing/languages/telugu-...-local-ai#download-pack` → block at 112px with release-page CTA.
 - GitHub release API: latest tag `v0.1.2.0`, asset `ImpTraxVoiceTyping-x64.exe`.
+
+## Exhaustive 73-page audit (all pages confirmed)
+
+- Static source audit: **73/73** language fragments have one `#download-pack`, hero ghost `#download-pack`, no raw `.exe` URL, both download CTAs on the GitHub release page, all local images exist.
+- Live browser audit (Edge CDP, mocked release API for deterministic cold loads):
+  - **73/73** SPA bottom→language-chip clicks landed on the target page's download block at top `112px`.
+  - **73/73** hero ghost `#download-pack` buttons landed at `112px` after scrolling to top.
+  - **73/73** cold direct loads of `/voice-typing/languages/<slug>#download-pack` settled at `112px` with `v0.1.2.0`.
+  - **73/73** pages have 73 chips all pointing to valid language pages with `#download-pack`; only the current language chip has `aria-current="page"`.
+  - **4/4** other Voice Typing pages (main, hub, how-to, compare) have all download CTAs on the GitHub release page; hub has 73 cards, main has 73 chips.
+  - All VoiceTyping-Releases links in pages use the release page; zero raw `/download/ImpTraxVoiceTyping-x64.exe` links.
+- GitHub release page `.../releases/latest` resolves to tag `v0.1.2.0`; its expanded assets fragment lists `ImpTraxVoiceTyping-x64.exe` (HTTP 200).
+- Release-data re-align guard added: late GitHub API data only re-scrolls when `#download-pack` is still near the top (`112 < top <= 320`), never yanking a visitor who already scrolled away.
+- Report: `C:\Users\Munawar\AppData\Local\Temp\opencode\vt_all_pages_audit.json`.
