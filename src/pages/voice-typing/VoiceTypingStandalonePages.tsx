@@ -27,7 +27,7 @@ export const VoiceTypingHowToPage = () => {
     <div class="vt-step"><span class="vt-step-num">3</span><h3>Dictate anywhere</h3><p>Focus any text field, hold <kbd>Ctrl</kbd>+<kbd>Space</kbd>, speak, and release. Double-tap for hands-free dictation, press the shortcut again to finish, and press <kbd>Esc</kbd> to discard. Sessions are limited to five minutes.</p></div>
   </div>
   <div class="vt-note"><strong>Note on the default shortcut:</strong> Earlier versions defaulted to <kbd>Ctrl</kbd>+<kbd>Pause</kbd>. Because most people use laptops and the Pause key is typically only found on full-size keyboards, we changed the default shortcut to <kbd>Ctrl</kbd>+<kbd>Space</kbd>. You can still customize it anytime under <strong>General → Change Shortcut</strong>.</div>
-  <figure class="vt-shot"><img src="/voice-typing/assets/voice-typing-main.png" alt="ImpTrax Voice Typing General page with model, language, microphone, and shortcut settings"><figcaption>General settings: model pack, dictation language, microphone, and global shortcut (default is now Ctrl+Space; earlier versions used Ctrl+Pause).</figcaption></figure>
+  <figure class="vt-shot"><img src="/voice-typing/assets/voice-typing-main.png" alt="ImpTrax Voice Typing General page with model, language, microphone, and Ctrl+Space shortcut settings"><figcaption>General settings: model pack, dictation language, microphone, and the Ctrl+Space shortcut.</figcaption></figure>
   <figure class="vt-shot"><img src="/voice-typing/assets/voice-typing-recording.png" alt="Playground recording state with Finish and Cancel controls"><figcaption>While recording, Finish transcribes and Cancel discards.</figcaption></figure>
 </div></section>
 <section class="vt-section vt-band"><div class="vt-container">
