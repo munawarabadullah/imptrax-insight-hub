@@ -171,7 +171,7 @@ export const URDU_DICTATOR_PAGES: UrduDictatorPageData[] = [
               "name": "What is the dictation shortcut?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "The default is Ctrl + Pause. Hold it while you speak and release to finish. Double-tap it for hands-free dictation, then press it once more to finish. Press Esc to discard a recording. Each recording can last up to five minutes. You can change the shortcut with Change Shortcut on the General page, which helps if your keyboard has no Pause key."
+                "text": "The default is Ctrl + Space. Hold it while you speak and release to finish. Double-tap it for hands-free dictation, then press it once more to finish. Press Esc to discard a recording. Each recording can last up to five minutes. Earlier versions defaulted to Ctrl + Pause, but because most people use laptops and the Pause key is typically only found on full-size keyboards, we changed the default to Ctrl + Space. You can customize the shortcut anytime with Change Shortcut on the General page."
               }
             },
             {
@@ -192,7 +192,7 @@ export const URDU_DICTATOR_PAGES: UrduDictatorPageData[] = [
     path: "/urdu-dictator/urdu-voice-typing-windows",
     crumbLabel: "Urdu Voice Typing for Windows",
     title: "Urdu Voice Typing for PC: How to Type Urdu by Voice on Windows",
-    description: "Step-by-step guide to Urdu voice typing on a Windows PC. Install the free ImpTrax Urdu Dictator, download the Urdu model, then hold Ctrl+Pause and speak Urdu in Word or any app.",
+    description: "Step-by-step guide to Urdu voice typing on a Windows PC. Install the free ImpTrax Urdu Dictator, download the Urdu model, then hold Ctrl+Space and speak Urdu in Word or any app.",
     canonical: "https://www.imptrax.com/urdu-dictator/urdu-voice-typing-windows",
     ogTitle: "Urdu Voice Typing for PC: How to Type Urdu by Voice on Windows",
     ogType: "article",
@@ -302,8 +302,8 @@ export const URDU_DICTATOR_PAGES: UrduDictatorPageData[] = [
             {
               "@type": "HowToStep",
               "position": 5,
-              "name": "Hold Ctrl+Pause and speak Urdu",
-              "text": "Hold Ctrl + Pause, speak your sentence in Urdu, then release the keys. Wait a brief moment after pressing the shortcut before you start speaking, so the first word is not cut off.",
+              "name": "Hold Ctrl+Space and speak Urdu",
+              "text": "Hold Ctrl + Space, speak your sentence in Urdu, then release the keys. Wait a brief moment after pressing the shortcut before you start speaking, so the first word is not cut off.",
               "url": "https://www.imptrax.com/urdu-dictator/urdu-voice-typing-windows#main"
             },
             {
@@ -361,7 +361,7 @@ export const URDU_DICTATOR_PAGES: UrduDictatorPageData[] = [
               "name": "What is the dictation shortcut?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "The default is Ctrl + Pause. Hold it while you speak and release to finish. Double-tap it for hands-free dictation, then press it once more to finish. Press Esc to discard a recording. Each recording can last up to five minutes. You can change the shortcut with Change Shortcut on the General page, which helps if your keyboard has no Pause key."
+                "text": "The default is Ctrl + Space. Hold it while you speak and release to finish. Double-tap it for hands-free dictation, then press it once more to finish. Press Esc to discard a recording. Each recording can last up to five minutes. Earlier versions defaulted to Ctrl + Pause, but because most people use laptops and the Pause key is typically only found on full-size keyboards, we changed the default to Ctrl + Space. You can customize the shortcut anytime with Change Shortcut on the General page."
               }
             },
             {
@@ -374,10 +374,10 @@ export const URDU_DICTATOR_PAGES: UrduDictatorPageData[] = [
             },
             {
               "@type": "Question",
-              "name": "My keyboard has no Pause key. What can I do?",
+              "name": "Why did the default shortcut change from Ctrl + Pause to Ctrl + Space?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Select Change Shortcut on the General page and press a new combination, for example a key with Ctrl, Alt or Shift. Some laptops need the Fn key to reach Pause."
+                "text": "Earlier versions defaulted to Ctrl + Pause, but because most people use laptops and the Pause key is typically only found on full-size keyboards, we changed the default to Ctrl + Space. You can also select Change Shortcut on the General page at any time to choose any other combination."
               }
             },
             {
@@ -870,7 +870,7 @@ export const URDU_DICTATOR_PAGES: UrduDictatorPageData[] = [
     path: "/urdu-dictator/faq",
     crumbLabel: "FAQ",
     title: "ImpTrax Urdu Dictator FAQ: Free Urdu Voice Typing for Windows",
-    description: "Answers about ImpTrax Urdu Dictator: is it free, does it work offline, privacy, Ctrl+Pause shortcut, mixed Urdu-English, system requirements and the SmartScreen warning.",
+    description: "Answers about ImpTrax Urdu Dictator: is it free, does it work offline, privacy, Ctrl+Space shortcut, mixed Urdu-English, system requirements and the SmartScreen warning.",
     canonical: "https://www.imptrax.com/urdu-dictator/faq",
     ogTitle: "ImpTrax Urdu Dictator FAQ",
     ogType: "article",
@@ -982,7 +982,7 @@ export const URDU_DICTATOR_PAGES: UrduDictatorPageData[] = [
               "name": "What is the dictation shortcut?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "The default is Ctrl + Pause. Hold it while you speak and release to finish. Double-tap it for hands-free dictation, then press it once more to finish. Press Esc to discard a recording. Each recording can last up to five minutes. You can change the shortcut with Change Shortcut on the General page, which helps if your keyboard has no Pause key."
+                "text": "The default is Ctrl + Space. Hold it while you speak and release to finish. Double-tap it for hands-free dictation, then press it once more to finish. Press Esc to discard a recording. Each recording can last up to five minutes. Earlier versions defaulted to Ctrl + Pause, but because most people use laptops and the Pause key is typically only found on full-size keyboards, we changed the default to Ctrl + Space. You can customize the shortcut anytime with Change Shortcut on the General page."
               }
             },
             {

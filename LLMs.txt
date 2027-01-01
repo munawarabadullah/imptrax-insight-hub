@@ -2119,7 +2119,7 @@ Four key industries:
 - Free Windows 10/11 (x64) app by ImpTrax that turns spoken Urdu, mixed Urdu-English and English into text in any app.
 - Built by ImpTrax (New York). Architect: Mubasher Abadullah, CTO and Executive President.
 - Runs Whisper speech recognition locally with the Whisper Urdu Turbo model (834 MiB); works offline after a one-time model download and keeps recordings on the PC.
-- Shortcut: hold Ctrl+Pause to dictate, release to finish; double-tap for hands-free; Esc discards; up to 5 minutes per recording; shortcut changeable.
+- Shortcut: hold Ctrl+Space to dictate (previously Ctrl+Pause in earlier versions; updated because most users are on laptops without a dedicated Pause key), release to finish; double-tap for hands-free; Esc discards; up to 5 minutes per recording; shortcut changeable.
 - Absolutely free: no ads, no paid tier, no upsell. Version 0.1.3.0.
 
 ## Pages (7)
@@ -2192,7 +2192,7 @@ Four key industries:
 ## ImpTrax Voice Typing
 - **Product**: ImpTrax Voice Typing, Windows x64 desktop dictation app by Munawar Abadullah, ImpTrax Architecture.
 - **Routes**: `/voice-typing`, `/voice-typing/how-to`, `/voice-typing/compare`, `/voice-typing/languages` (hub), and 73 language pages `/voice-typing/languages/<language>-voice-typing-free-windows-app-local-ai` (urdu, hindi, english, russian, french, spanish, arabic, japanese, korean, … one page per language, written in that language). Old code slugs and pack slugs redirect permanently to the language pages.
-- **Purpose**: Speak naturally and type across Windows. Hold Ctrl+Pause to dictate, release to finish. 38 downloadable language packs covering English (American and British), French, Italian, Russian, Urdu, and languages worldwide (94 language and script codes across packs). Dictation is designed to work offline after the selected pack is downloaded.
+- **Purpose**: Speak naturally and type across Windows. Hold Ctrl+Space to dictate (previously Ctrl+Pause in earlier versions; updated because most users are on laptops without a dedicated Pause key), release to finish. 38 downloadable language packs covering English (American and British), French, Italian, Russian, Urdu, and languages worldwide (94 language and script codes across packs). Dictation is designed to work offline after the selected pack is downloaded.
 - **Installer**: all download buttons open the GitHub release page https://github.com/ImpTrax/VoiceTyping-Releases/releases/latest, where the ImpTraxVoiceTyping-x64.exe asset is listed for installation; direct asset URL is reserved for structured data. The page reads the version, installer size and SHA-256 from https://api.github.com/repos/ImpTrax/VoiceTyping-Releases/releases/latest.
 - **Attribution**: upstream tinyasr engine by dkaraush (Apache-2.0) and TelegramMessenger/TinyASR model collection; ImpTrax.TinyAsr.Net (Apache-2.0) integration; Silero VAD (MIT). Engine and models are not owned or trained by ImpTrax; pale-blue disclaimer on the page.
 - **Implementation**: routes in `src/App.tsx`; shell `src/pages/voice-typing/VoiceTypingShell.tsx`; data `voiceTypingData.ts`; scoped styles `voiceTyping.css`; content `src/pages/voice-typing/content/voice-typing.html`; assets `public/voice-typing/assets/` (real app screenshots + emblem). Header/Footer/RouteSEO/sitemap entries included.

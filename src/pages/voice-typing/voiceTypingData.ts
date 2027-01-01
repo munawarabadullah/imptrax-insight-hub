@@ -18,7 +18,7 @@ export const voiceTypingPages: VoiceTypingPageData[] = [
     slug: "",
     title: "ImpTrax Voice Typing for Windows | ImpTrax",
     description:
-      "Speak naturally and type across Windows. ImpTrax Voice Typing by Munawar Abadullah offers 38 downloadable language packs, a Ctrl+Pause dictation shortcut, and dictation designed to work offline after pack download.",
+      "Speak naturally and type across Windows. ImpTrax Voice Typing by Munawar Abadullah offers 38 downloadable language packs, a Ctrl+Space dictation shortcut, and dictation designed to work offline after pack download.",
     crumbLabel: "ImpTrax Voice Typing",
     html,
     jsonLd: {

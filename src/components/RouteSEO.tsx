@@ -251,7 +251,7 @@ const ROUTE_SEO: Record<string, RouteSEOEntry> = {
   "/voice-typing": {
     title: "ImpTrax Voice Typing for Windows | ImpTrax",
     description:
-      "Speak naturally and type across Windows. ImpTrax Voice Typing offers 38 downloadable language packs, a Ctrl+Pause dictation shortcut, and dictation designed to work offline after pack download.",
+      "Speak naturally and type across Windows. ImpTrax Voice Typing offers 38 downloadable language packs, a Ctrl+Space dictation shortcut, and dictation designed to work offline after pack download.",
     ogType: "website",
     ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
     ogImageAlt: "ImpTrax Voice Typing for Windows: voice typing with 38 language packs",
@@ -267,7 +267,7 @@ const ROUTE_SEO: Record<string, RouteSEOEntry> = {
   "/voice-typing/how-to": {
     title: "How to Use ImpTrax Voice Typing on Windows | ImpTrax",
     description:
-      "Step-by-step guide to ImpTrax Voice Typing: install, choose a language pack, hold Ctrl+Pause and speak, review the transcript, and troubleshoot common issues.",
+      "Step-by-step guide to ImpTrax Voice Typing: install, choose a language pack, hold Ctrl+Space and speak, review the transcript, and troubleshoot common issues.",
     ogType: "article",
     ogImage: "https://www.imptrax.com/voice-typing/assets/voice-typing-main.png",
     ogImageAlt: "ImpTrax Voice Typing how-to guide for Windows",
@@ -875,7 +875,7 @@ const ROUTE_SEO: Record<string, RouteSEOEntry> = {
   "/urdu-dictator/urdu-voice-typing-windows": {
     title: "Urdu Voice Typing for PC: How to Type Urdu by Voice on Windows",
     description:
-      "Step-by-step guide to Urdu voice typing on a Windows PC. Install the free ImpTrax Urdu Dictator, download the Urdu model, then hold Ctrl+Pause and speak Urdu in Word or any app.",
+      "Step-by-step guide to Urdu voice typing on a Windows PC. Install the free ImpTrax Urdu Dictator, download the Urdu model, then hold Ctrl+Space and speak Urdu in Word or any app.",
     ogType: "article",
     ogImage: "https://www.imptrax.com/urdu-dictator/assets/og-urdu-dictator.png",
     ogImageAlt: "ImpTrax Urdu Dictator: Urdu voice typing for Windows, free and offline",
@@ -907,7 +907,7 @@ const ROUTE_SEO: Record<string, RouteSEOEntry> = {
   "/urdu-dictator/faq": {
     title: "ImpTrax Urdu Dictator FAQ: Free Urdu Voice Typing for Windows",
     description:
-      "Answers about ImpTrax Urdu Dictator: is it free, does it work offline, privacy, Ctrl+Pause shortcut, mixed Urdu-English, system requirements and the SmartScreen warning.",
+      "Answers about ImpTrax Urdu Dictator: is it free, does it work offline, privacy, Ctrl+Space shortcut, mixed Urdu-English, system requirements and the SmartScreen warning.",
     ogType: "article",
     ogImage: "https://www.imptrax.com/urdu-dictator/assets/og-urdu-dictator.png",
     ogImageAlt: "ImpTrax Urdu Dictator: Urdu voice typing for Windows, free and offline",

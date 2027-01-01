@@ -53,6 +53,8 @@
 .vt-step-num { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); font-weight: 800; margin-bottom: 12px; }
 .vt-step h3 { font-size: 1.05rem; margin: 0 0 8px; color: hsl(var(--foreground)); }
 .vt-step p { font-size: 0.94rem; color: hsl(var(--muted-foreground)); margin: 0; }
+.vt-note { border-inline-start: 4px solid hsl(var(--primary)); background: hsl(var(--secondary) / 0.65); border-radius: 12px; padding: 14px 18px; margin: 18px 0 26px; font-size: 0.94rem; color: hsl(var(--foreground) / 0.9); max-width: 76ch; }
+.vt-note strong { color: hsl(var(--foreground)); }
 
 /* screenshots */
 .vt-shot { margin: 30px auto; max-width: 920px; }

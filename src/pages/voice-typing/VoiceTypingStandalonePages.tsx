@@ -16,7 +16,7 @@ export const VoiceTypingHowToPage = () => {
   <img class="vt-emblem" src="/voice-typing/assets/ImpTrax-Emblem.png" alt="ImpTrax emblem" width="72" height="72">
   <p class="vt-eyebrow">ImpTrax Voice Typing · How-to guide</p>
   <h1>How to dictate with ImpTrax Voice Typing</h1>
-  <p class="vt-hero-sub">From install to your first sentence: pick a language pack, hold Ctrl+Pause and speak, then review the transcript before you send it. Works in the Playground first, then in your everyday Windows apps.</p>
+  <p class="vt-hero-sub">From install to your first sentence: pick a language pack, hold Ctrl+Space and speak, then review the transcript before you send it. Works in the Playground first, then in your everyday Windows apps.</p>
   <div class="vt-cta-row"><a class="vt-btn vt-btn-primary" href="${INSTALLER_PAGE_URL}">Download for Windows (x64)</a><a class="vt-btn vt-btn-ghost" href="/voice-typing/languages">Browse 38 language packs</a></div>
 </div></section>
 <section class="vt-section"><div class="vt-container">
@@ -24,9 +24,10 @@ export const VoiceTypingHowToPage = () => {
   <div class="vt-steps">
     <div class="vt-step"><span class="vt-step-num">1</span><h3>Install and pick your pack</h3><p>Run the installer, open the app, and choose <strong>Change model</strong> on the General page. Download the pack for your language once (about 29 to 38 MB). The model then lives on your PC.</p></div>
     <div class="vt-step"><span class="vt-step-num">2</span><h3>Practice in the Playground</h3><p>Open <strong>Playground</strong>, press <strong>Record</strong>, speak a sentence, then <strong>Finish</strong> to transcribe or <strong>Cancel</strong> to discard. Edit the transcript in the box to see how it handles your voice.</p></div>
-    <div class="vt-step"><span class="vt-step-num">3</span><h3>Dictate anywhere</h3><p>Focus any text field, hold <kbd>Ctrl</kbd>+<kbd>Pause</kbd>, speak, and release. Double-tap for hands-free dictation, press the shortcut again to finish, and press <kbd>Esc</kbd> to discard. Sessions are limited to five minutes.</p></div>
+    <div class="vt-step"><span class="vt-step-num">3</span><h3>Dictate anywhere</h3><p>Focus any text field, hold <kbd>Ctrl</kbd>+<kbd>Space</kbd>, speak, and release. Double-tap for hands-free dictation, press the shortcut again to finish, and press <kbd>Esc</kbd> to discard. Sessions are limited to five minutes.</p></div>
   </div>
-  <figure class="vt-shot"><img src="/voice-typing/assets/voice-typing-main.png" alt="ImpTrax Voice Typing General page with model, language, microphone, and shortcut settings"><figcaption>General settings: model pack, dictation language, microphone, and the Ctrl+Pause shortcut.</figcaption></figure>
+  <div class="vt-note"><strong>Note on the default shortcut:</strong> Earlier versions defaulted to <kbd>Ctrl</kbd>+<kbd>Pause</kbd>. Because most people use laptops and the Pause key is typically only found on full-size keyboards, we changed the default shortcut to <kbd>Ctrl</kbd>+<kbd>Space</kbd>. You can still customize it anytime under <strong>General → Change Shortcut</strong>.</div>
+  <figure class="vt-shot"><img src="/voice-typing/assets/voice-typing-main.png" alt="ImpTrax Voice Typing General page with model, language, microphone, and shortcut settings"><figcaption>General settings: model pack, dictation language, microphone, and global shortcut (default is now Ctrl+Space; earlier versions used Ctrl+Pause).</figcaption></figure>
   <figure class="vt-shot"><img src="/voice-typing/assets/voice-typing-recording.png" alt="Playground recording state with Finish and Cancel controls"><figcaption>While recording, Finish transcribes and Cancel discards.</figcaption></figure>
 </div></section>
 <section class="vt-section vt-band"><div class="vt-container">
@@ -34,14 +35,15 @@ export const VoiceTypingHowToPage = () => {
   <div class="vt-table-wrap"><table>
     <thead><tr><th>Action</th><th>How</th><th>Notes</th></tr></thead>
     <tbody>
-      <tr><th>Hold to talk</th><td>Hold Ctrl+Pause, speak, release</td><td>Release finishes and transcribes</td></tr>
-      <tr><th>Hands-free</th><td>Double-tap Ctrl+Pause, speak, press once more to finish</td><td>Good for longer passages</td></tr>
+      <tr><th>Hold to talk</th><td>Hold Ctrl+Space, speak, release</td><td>Release finishes and transcribes</td></tr>
+      <tr><th>Hands-free</th><td>Double-tap Ctrl+Space, speak, press once more to finish</td><td>Good for longer passages</td></tr>
       <tr><th>Discard</th><td>Esc during dictation</td><td>Nothing is entered</td></tr>
-      <tr><th>Change shortcut</th><td>General page, Change Shortcut</td><td>Useful if Ctrl+Pause conflicts with another tool</td></tr>
+      <tr><th>Change shortcut</th><td>General page, Change Shortcut</td><td>Useful if Ctrl+Space conflicts with another tool</td></tr>
       <tr><th>Microphone</th><td>General page microphone selector plus Refresh microphones</td><td>System default is preselected</td></tr>
       <tr><th>Language</th><td>Change model, download a pack, then set Dictation language</td><td>One pack download covers its grouped languages</td></tr>
     </tbody>
   </table></div>
+  <p class="vt-small">Upgrading from an older version? The previous default was <kbd>Ctrl</kbd>+<kbd>Pause</kbd>; we switched to <kbd>Ctrl</kbd>+<kbd>Space</kbd> so laptop users without a dedicated Pause key can dictate right away without rebinding.</p>
   <h2>Optional output helpers</h2>
   <p class="vt-lede">On the Experimental page, all off by default: live text preview while you speak; spoken formatting (“new line”, “open quote”); spoken symbols (“comma”, “hashtag”); filler-word removal for “um” and “uh” without an AI model; and tech-term spelling such as API and GitHub. Turn them on one at a time and practice in the Playground first.</p>
   <figure class="vt-shot"><img src="/voice-typing/assets/voice-typing-experimental.png" alt="Experimental page with live preview, spoken formatting, spoken symbols, filler word removal, and tech terms toggles"><figcaption>Experimental output options in the installed app.</figcaption></figure>
@@ -50,7 +52,7 @@ export const VoiceTypingHowToPage = () => {
   <p class="vt-kicker">Troubleshooting</p><h2>When something does not work</h2>
   <div class="vt-faq">
     <details><summary>“No speech detected” after Finish</summary><p>The microphone did not pick up speech. Check the selected microphone in General settings, move closer to the mic, and try the Playground again. In QA, speaker-played test audio did not reach the selected microphone, which produced this message; a human voice at the microphone works.</p></details>
-    <details><summary>The shortcut does nothing in an app</summary><p>Make sure a text field has focus, dictation is enabled on the General page, and no other tool is capturing Ctrl+Pause. Change the shortcut in settings if it conflicts.</p></details>
+    <details><summary>The shortcut does nothing in an app</summary><p>Make sure a text field has focus, dictation is enabled on the General page, and no other tool is capturing Ctrl+Space. Change the shortcut in settings if it conflicts.</p></details>
     <details><summary>Wrong language comes out</summary><p>Confirm the downloaded pack includes your language and that Dictation language matches what you spoke. Accents and dialects affect results; review every transcript.</p></details>
     <details><summary>Does it work offline?</summary><p>After your pack is downloaded, dictation is designed to work offline.* Installing, downloading packs, and checking for updates use the network when you run them.</p></details>
     <details><summary>How do I update?</summary><p>Open the app and use Check for updates on the General page. It reports whether you already have the latest version.</p></details>
@@ -64,7 +66,7 @@ export const VoiceTypingHowToPage = () => {
     slug: "how-to",
     title: "How to Use ImpTrax Voice Typing on Windows | ImpTrax",
     description:
-      "Step-by-step guide to ImpTrax Voice Typing: install, choose a language pack, hold Ctrl+Pause and speak, review the transcript, and troubleshoot common issues.",
+      "Step-by-step guide to ImpTrax Voice Typing: install, choose a language pack, hold Ctrl+Space and speak, review the transcript, and troubleshoot common issues.",
     crumbLabel: "How to dictate",
     html,
     jsonLd: {
@@ -76,7 +78,7 @@ export const VoiceTypingHowToPage = () => {
       step: [
         { "@type": "HowToStep", name: "Install and pick a language pack", text: "Run the installer, open Change model, and download your language pack once." },
         { "@type": "HowToStep", name: "Practice in the Playground", text: "Press Record, speak, then Finish to transcribe or Cancel to discard." },
-        { "@type": "HowToStep", name: "Dictate anywhere", text: "Focus a text field, hold Ctrl+Pause and speak, release to finish. Esc discards." },
+        { "@type": "HowToStep", name: "Dictate anywhere", text: "Focus a text field, hold Ctrl+Space and speak, release to finish. Esc discards." },
       ],
     },
   };
@@ -98,7 +100,7 @@ export const VoiceTypingComparePage = () => {
     <thead><tr><th></th><th>ImpTrax Voice Typing</th><th>Windows Voice Typing</th><th>Windows Voice Access</th><th>Wispr Flow</th><th>Voice In</th><th>Dragon Professional</th></tr></thead>
     <tbody>
       <tr><th>Form</th><td>Windows desktop app</td><td>Built into Windows (Win+H)</td><td>Built into Windows 11</td><td>Desktop and mobile app</td><td>Browser extension</td><td>Windows professional app</td></tr>
-      <tr><th>Trigger</th><td>Hold Ctrl+Pause; double-tap hands-free</td><td>Win+H in a text field</td><td>Voice commands</td><td>App shortcut</td><td>Browser toolbar button</td><td>Microphone and commands</td></tr>
+      <tr><th>Trigger</th><td>Hold Ctrl+Space; double-tap hands-free</td><td>Win+H in a text field</td><td>Voice commands</td><td>App shortcut</td><td>Browser toolbar button</td><td>Microphone and commands</td></tr>
       <tr><th>Languages</th><td>38 downloadable packs, dozens of languages</td><td>Many languages (Microsoft list)</td><td>Command languages incl. English, French, German, Spanish</td><td>100+ dictation languages (vendor docs)</td><td>50+ languages (vendor page)</td><td>Professional language support by offer</td></tr>
       <tr><th>Offline</th><td>Designed to work offline after pack download*</td><td>Online recognition (Microsoft docs)</td><td>Works offline (Microsoft docs)</td><td>Internet required for transcription (vendor docs)</td><td>Internet required (vendor FAQ)</td><td>Desktop recognition by offer</td></tr>
       <tr><th>Text cleanup</th><td>Optional spoken punctuation, filler removal, tech terms</td><td>Basic dictation formatting</td><td>Voice control editing</td><td>AI cleanup features (vendor docs)</td><td>Basic dictation</td><td>Professional editing, macros, custom vocabulary</td></tr>
