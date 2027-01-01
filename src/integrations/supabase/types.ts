@@ -462,6 +462,7 @@ export type Database = {
           best_time_to_call: string | null
           browser_info: Json | null
           budget_range: string | null
+          captcha_nonce: string | null
           captcha_verified: boolean | null
           city: string | null
           company: string | null
@@ -512,6 +513,7 @@ export type Database = {
           best_time_to_call?: string | null
           browser_info?: Json | null
           budget_range?: string | null
+          captcha_nonce?: string | null
           captcha_verified?: boolean | null
           city?: string | null
           company?: string | null
@@ -561,6 +563,7 @@ export type Database = {
           best_time_to_call?: string | null
           browser_info?: Json | null
           budget_range?: string | null
+          captcha_nonce?: string | null
           captcha_verified?: boolean | null
           city?: string | null
           company?: string | null

@@ -119,10 +119,6 @@ const Leads = () => {
   // Fetch change history for a lead
   const fetchChangeHistory = useCallback(async (leadId: string) => {
     try {
-      console.log('📊 FETCHING CHANGE HISTORY:', {
-        leadId,
-        timestamp: new Date().toISOString()
-      });
       
       const { data, error } = await supabase
         .from('lead_change_log')
@@ -135,11 +131,6 @@ const Leads = () => {
         throw error;
       }
       
-      console.log('✅ CHANGE HISTORY FETCHED:', {
-        leadId,
-        recordCount: data?.length || 0,
-        records: data?.slice(0, 3) // Show first 3 records for debugging
-      });
       
       setChangeHistory(data || []);
     } catch (error) {
@@ -176,17 +167,14 @@ const Leads = () => {
 
   const fetchLeads = async () => {
     try {
-      console.log('Fetching leads from Supabase...');
       const { data, error } = await supabase
         .from('contact_submissions')
         .select('*')
         .order('created_at', { ascending: false });
       
-      console.log('Supabase response:', { data, error, count: data?.length });
       
       if (error) throw error;
       setLeads(data || []);
-      console.log('Leads state updated with:', data?.length || 0, 'leads');
     } catch (error) {
       console.error('Error fetching leads:', error);
       toast({
@@ -200,8 +188,6 @@ const Leads = () => {
   };
 
   const applyFilters = () => {
-    console.log('Applying filters. Total leads:', leads.length);
-    console.log('Filter criteria:', { searchTerm, statusFilter, urgencyFilter, dateFilter });
     
     let filtered = [...leads];
 
@@ -213,19 +199,16 @@ const Leads = () => {
         lead.email?.toLowerCase().includes(searchTerm.toLowerCase()) ||
         lead.company?.toLowerCase().includes(searchTerm.toLowerCase())
       );
-      console.log('After search filter:', filtered.length);
     }
 
     // Status filter
     if (statusFilter !== 'all') {
       filtered = filtered.filter(lead => lead.lead_status === statusFilter);
-      console.log('After status filter:', filtered.length);
     }
 
     // Urgency filter
     if (urgencyFilter !== 'all') {
       filtered = filtered.filter(lead => lead.urgency === urgencyFilter);
-      console.log('After urgency filter:', filtered.length);
     }
 
     // Date filter
@@ -246,19 +229,12 @@ const Leads = () => {
       }
       
       filtered = filtered.filter(lead => new Date(lead.created_at) >= filterDate);
-      console.log('After date filter:', filtered.length);
     }
 
-    console.log('Final filtered leads count:', filtered.length);
     setFilteredLeads(filtered);
   };
 
   const handleViewLead = (lead: Lead) => {
-    console.log('👁️ VIEW LEAD CLICKED:', {
-      leadId: lead.id,
-      leadData: { ...lead, message: lead.message?.substring(0, 100) + '...' },
-      timestamp: new Date().toISOString()
-    });
     
     setSelectedLead(lead);
     setEditForm(lead);
@@ -266,23 +242,12 @@ const Leads = () => {
     setIsSheetOpen(true);
     
     const newSessionId = Date.now().toString();
-    console.log('🆔 GENERATED NEW SESSION ID:', newSessionId);
     setSessionId(newSessionId);
     setLastSaved(null);
     
-    console.log('📊 VIEW MODE STATE SET:', {
-      isSheetOpen: true,
-      isEditMode: false,
-      sessionId: newSessionId
-    });
   };
 
   const handleEditLead = (lead: Lead) => {
-    console.log('✏️ EDIT LEAD CLICKED:', {
-      leadId: lead.id,
-      leadData: { ...lead, message: lead.message?.substring(0, 100) + '...' },
-      timestamp: new Date().toISOString()
-    });
     
     setSelectedLead(lead);
     setEditForm(lead);
@@ -291,21 +256,11 @@ const Leads = () => {
     
     // CRITICAL FIX: Initialize previousFormRef for auto-save change detection
     previousFormRef.current = { ...lead };
-    console.log('🔧 INITIALIZED PREVIOUS FORM REF:', {
-      leadId: lead.id,
-      previousFormRef: { ...lead, message: lead.message?.substring(0, 100) + '...' }
-    });
     
     const newSessionId = Date.now().toString();
-    console.log('🆔 GENERATED NEW SESSION ID:', newSessionId);
     setSessionId(newSessionId);
     setLastSaved(null);
     
-    console.log('📊 EDIT MODE STATE SET:', {
-      isSheetOpen: true,
-      isEditMode: true,
-      sessionId: newSessionId
-    });
   };
 
   // Function to capture visitor metadata for international users
@@ -350,7 +305,6 @@ const Leads = () => {
       form_completion_time: 0
     };
     
-    console.log('🌍 CAPTURED VISITOR METADATA:', metadata);
     return metadata;
   };
 
@@ -395,26 +349,9 @@ const Leads = () => {
   };
 
   const handleSaveLead = async () => {
-    console.log('💾 MANUAL SAVE INITIATED:', {
-      selectedLead: selectedLead?.id,
-      hasEditForm: !!editForm,
-      isEditMode,
-      timestamp: new Date().toISOString()
-    });
     
     // DEBUG: Check authentication state and user role
     try {
-      console.log('🔐 AUTHENTICATION STATE:', {
-        user: user ? {
-          id: user.id,
-          email: user.email,
-          role: user.role,
-          user_metadata: user.user_metadata,
-          app_metadata: user.app_metadata
-        } : null,
-        userRole,
-        authLoading
-      });
       
       if (!user) {
         console.error('❌ USER NOT AUTHENTICATED');
@@ -426,13 +363,8 @@ const Leads = () => {
         return;
       }
       
-      console.log('👤 USER ROLE CHECK:', {
-        userRole,
-        userId: user.id
-      });
       
       // Test database permissions and connection
-      console.log('🧪 TESTING DATABASE PERMISSIONS AND CONNECTION');
       
       // Test 1: Basic read permission
       const { data: testData, error: testError } = await supabase
@@ -440,19 +372,8 @@ const Leads = () => {
         .select('id')
         .limit(1);
         
-      console.log('📊 READ PERMISSION TEST:', {
-        canRead: !testError,
-        testError: testError ? {
-          message: testError.message,
-          details: testError.details,
-          hint: testError.hint,
-          code: testError.code
-        } : null,
-        testDataCount: testData?.length || 0
-      });
       
       // Test 2: Write permission (insert test)
-      console.log('✍️ TESTING WRITE PERMISSIONS');
       const testRecord = {
         name: 'TEST_RECORD_DELETE_ME',
         email: 'test@test.com',
@@ -468,54 +389,20 @@ const Leads = () => {
         .select()
         .single();
         
-      console.log('📝 WRITE PERMISSION TEST:', {
-        canWrite: !insertTestError,
-        insertTestError: insertTestError ? {
-          message: insertTestError.message,
-          details: insertTestError.details,
-          hint: insertTestError.hint,
-          code: insertTestError.code
-        } : null,
-        insertedId: insertTestData?.id
-      });
       
       // Clean up test record if it was created
       if (insertTestData?.id) {
-        console.log('🧹 CLEANING UP TEST RECORD');
         const { error: deleteError } = await supabase
           .from('contact_submissions')
           .delete()
           .eq('id', insertTestData.id);
           
-        console.log('🗑️ TEST RECORD CLEANUP:', {
-          cleanupSuccess: !deleteError,
-          deleteError: deleteError ? {
-            message: deleteError.message,
-            details: deleteError.details,
-            hint: deleteError.hint,
-            code: deleteError.code
-          } : null
-        });
       }
       
       // Test 3: Supabase client configuration
-      console.log('⚙️ SUPABASE CLIENT CONFIG:', {
-        supabaseUrl: supabase.supabaseUrl,
-        supabaseKey: supabase.supabaseKey ? '***HIDDEN***' : 'NOT SET',
-        authHeaders: supabase.auth.headers
-      });
       
       // Test 4: Current session details
       const { data: sessionData, error: sessionError } = await supabase.auth.getSession();
-      console.log('🔑 SESSION DETAILS:', {
-        hasSession: !!sessionData.session,
-        sessionError,
-        userId: sessionData.session?.user?.id,
-        userEmail: sessionData.session?.user?.email,
-        accessToken: sessionData.session?.access_token ? '***HIDDEN***' : 'NOT SET',
-        tokenType: sessionData.session?.token_type,
-        expiresAt: sessionData.session?.expires_at
-      });
       
     } catch (debugError) {
       console.error('💥 DEBUG ERROR:', debugError);
@@ -528,13 +415,8 @@ const Leads = () => {
     while (saveAttempts < maxRetries) {
       try {
         saveAttempts++;
-        console.log(`🔄 MANUAL SAVE ATTEMPT ${saveAttempts}/${maxRetries}`);
         
         if (selectedLead) {
-          console.log('📝 UPDATING EXISTING LEAD:', {
-            leadId: selectedLead.id,
-            formData: { ...editForm, message: editForm.message?.substring(0, 100) + '...' }
-          });
           
           // Update existing lead
           const { error } = await supabase
@@ -550,10 +432,8 @@ const Leads = () => {
             throw error;
           }
           
-          console.log('✅ LEAD UPDATED SUCCESSFULLY');
           
           // Log the manual save operation
-          console.log('📋 LOGGING MANUAL SAVE TO CDC');
           await logChange(selectedLead.id, 'UPDATE', 'manual_save');
           
           // Update the selected lead with new data
@@ -569,9 +449,6 @@ const Leads = () => {
             description: "Lead updated successfully",
           });
         } else {
-          console.log('➕ CREATING NEW LEAD:', {
-            formData: { ...editForm, message: editForm.message?.substring(0, 100) + '...' }
-          });
           
           // Create new lead
           const { data, error } = await supabase
@@ -585,11 +462,9 @@ const Leads = () => {
             throw error;
           }
           
-          console.log('✅ LEAD CREATED SUCCESSFULLY:', data?.id);
           
           // Log the creation
           if (data) {
-            console.log('📋 LOGGING CREATION TO CDC');
             await logChange(data.id, 'CREATE');
           }
           
@@ -600,16 +475,13 @@ const Leads = () => {
         }
         
         // Refresh the leads list
-        console.log('🔄 REFRESHING LEADS LIST AFTER MANUAL SAVE');
         await fetchLeads();
         
         // Refresh change history if we have a selected lead
         if (selectedLead?.id) {
-          console.log('📊 REFRESHING CHANGE HISTORY AFTER MANUAL SAVE');
           await fetchChangeHistory(selectedLead.id);
         }
         
-        console.log('🚪 CLOSING SHEET AFTER SUCCESSFUL SAVE');
         setIsSheetOpen(false);
         break; // Success, exit retry loop
         
@@ -642,21 +514,8 @@ const Leads = () => {
 
   // Auto-save function with comprehensive error handling
   const autoSave = useCallback(async (formData: Partial<Lead>) => {
-    console.log('💾 AUTO-SAVE FUNCTION CALLED:', {
-      selectedLeadId: selectedLead?.id,
-      isEditMode,
-      hasFormData: !!formData,
-      timestamp: new Date().toISOString()
-    });
     
     // DEBUG: Check authentication state for auto-save
-    console.log('🔐 AUTO-SAVE AUTH CHECK:', {
-      hasUser: !!user,
-      userId: user?.id,
-      userEmail: user?.email,
-      userRole,
-      authLoading
-    });
     
     if (!user) {
       console.error('❌ AUTO-SAVE FAILED: USER NOT AUTHENTICATED');
@@ -672,10 +531,6 @@ const Leads = () => {
       return;
     }
     
-    console.log('🔄 STARTING AUTO-SAVE:', {
-      leadId: selectedLead.id,
-      formData: { ...formData, message: formData.message?.substring(0, 100) + '...' }
-    });
     setIsAutoSaving(true);
     
     let saveAttempts = 0;
@@ -701,10 +556,8 @@ const Leads = () => {
         }
       });
       
-      console.log('📊 DETECTED CHANGES:', changes);
       
       if (changes.length === 0) {
-        console.log('ℹ️ NO CHANGES DETECTED - SKIPPING AUTO-SAVE');
         return;
       }
       
@@ -712,10 +565,8 @@ const Leads = () => {
       while (saveAttempts < maxRetries) {
         try {
           saveAttempts++;
-          console.log(`🔄 AUTO-SAVE ATTEMPT ${saveAttempts}/${maxRetries}`);
           
           // Update the lead
-          console.log('📝 UPDATING LEAD IN DATABASE');
           const { error } = await supabase
             .from('contact_submissions')
             .update({
@@ -729,10 +580,8 @@ const Leads = () => {
             throw error;
           }
           
-          console.log('✅ LEAD UPDATED SUCCESSFULLY');
           
           // Log each change
-          console.log('📋 LOGGING CHANGES TO CDC');
           for (const change of changes) {
             await logChange(
               selectedLead.id,
@@ -750,14 +599,11 @@ const Leads = () => {
           setSelectedLead({ ...selectedLead, ...formData });
           
           // Refresh the leads list
-          console.log('🔄 REFRESHING LEADS LIST');
           await fetchLeads();
           
           // Refresh change history
-          console.log('📊 REFRESHING CHANGE HISTORY');
           await fetchChangeHistory(selectedLead.id);
           
-          console.log('✅ AUTO-SAVE COMPLETED SUCCESSFULLY');
           break; // Success, exit retry loop
           
         } catch (error) {
@@ -779,7 +625,6 @@ const Leads = () => {
       });
     } finally {
       setIsAutoSaving(false);
-      console.log('🏁 AUTO-SAVE FUNCTION COMPLETED');
     }
   }, [selectedLead, isEditMode, logChange, fetchLeads, fetchChangeHistory, toast]);
 
@@ -794,11 +639,9 @@ const Leads = () => {
 
   // Comprehensive database test function
   const testDatabaseAccess = async () => {
-    console.log('🧪 Starting comprehensive database access test...');
     
     try {
       // Test 1: Check authentication status
-      console.log('🔐 Testing authentication status...');
       const { data: { user }, error: authError } = await supabase.auth.getUser();
       
       if (authError) {
@@ -812,7 +655,6 @@ const Leads = () => {
       }
       
       if (!user) {
-        console.log('⚠️ No authenticated user found');
         toast({
           title: "Authentication Required",
           description: "No authenticated user - please log in",
@@ -821,10 +663,8 @@ const Leads = () => {
         return;
       }
       
-      console.log('✅ User authenticated:', user.email, 'Role:', user.user_metadata?.role || 'No role set');
       
       // Test 2: Read from contact_submissions table
-      console.log('📖 Testing read access to contact_submissions...');
       const { data: readData, error: readError } = await supabase
         .from('contact_submissions')
         .select('id, first_name, last_name, email, created_at')
@@ -840,10 +680,8 @@ const Leads = () => {
         return;
       }
       
-      console.log('✅ Read test successful:', readData?.length || 0, 'records found');
       
       // Test 3: Test write access with a dummy record
-      console.log('✏️ Testing write access...');
       const testRecord = {
         first_name: 'Test',
         last_name: 'User',
@@ -871,12 +709,10 @@ const Leads = () => {
         return;
       }
       
-      console.log('✅ Insert test successful:', insertData);
       const testId = insertData[0]?.id;
       
       // Test 4: Test update access
       if (testId) {
-        console.log('🔄 Testing update access...');
         const { data: updateData, error: updateError } = await supabase
           .from('contact_submissions')
           .update({ lead_status: 'qualified' })
@@ -891,11 +727,9 @@ const Leads = () => {
             variant: "destructive",
           });
         } else {
-          console.log('✅ Update test successful:', updateData);
         }
         
         // Test 5: Clean up test record
-        console.log('🧹 Cleaning up test record...');
         const { error: deleteError } = await supabase
           .from('contact_submissions')
           .delete()
@@ -904,7 +738,6 @@ const Leads = () => {
         if (deleteError) {
           console.error('❌ Cleanup failed:', deleteError);
         } else {
-          console.log('✅ Test record cleaned up successfully');
         }
       }
       
@@ -913,7 +746,6 @@ const Leads = () => {
         description: "Database access test completed successfully!",
         variant: "default",
       });
-      console.log('🎉 All database tests completed successfully!');
       
     } catch (error) {
       console.error('💥 Database test failed with exception:', error);
@@ -951,26 +783,12 @@ const Leads = () => {
 
   // Enhanced form change handler
   const handleFormChange = useCallback((field: string, value: any) => {
-    console.log('🔄 FORM CHANGE DEBUG:', {
-      field,
-      value,
-      selectedLead: selectedLead?.id,
-      isEditMode,
-      timestamp: new Date().toISOString()
-    });
     
     const newForm = { ...editForm, [field]: value };
-    console.log('📝 UPDATING FORM:', {
-      field,
-      oldValue: editForm[field],
-      newValue: value,
-      newForm
-    });
     
     setEditForm(newForm);
     
     if (isEditMode && selectedLead?.id) {
-      console.log('🚀 TRIGGERING AUTO-SAVE FOR FIELD CHANGE');
       debouncedAutoSave(newForm);
     } else {
       console.warn('⚠️ AUTO-SAVE NOT TRIGGERED:', {
@@ -1227,22 +1045,11 @@ const Leads = () => {
 
       {/* Edit/View Sheet */}
       <Sheet open={isSheetOpen} onOpenChange={(open) => {
-          console.log('📋 SHEET STATE CHANGING:', {
-            isOpen: open,
-            previousState: isSheetOpen,
-            timestamp: new Date().toISOString()
-          });
           setIsSheetOpen(open);
         }}>
           <SheetContent 
             className="w-[1200px] max-w-none overflow-y-auto"
             onOpenAutoFocus={() => {
-              console.log('🎯 SHEET CONTENT FOCUSED - WIDTH CLASSES APPLIED:', {
-                widthClasses: 'w-[1800px] sm:w-[2200px] lg:w-[2800px] xl:w-[3200px]',
-                isEditMode,
-                selectedLead: selectedLead?.id,
-                timestamp: new Date().toISOString()
-              });
             }}
           >
           <SheetHeader>

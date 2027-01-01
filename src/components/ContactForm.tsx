@@ -10,7 +10,7 @@ import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { toast } from "sonner"
 import { getComprehensiveTrackingData, trackEvent } from "@/utils/tracking"
-import { PatternCaptcha } from "@/components/PatternCaptcha"
+import { PatternCaptcha, type CaptchaProof } from "@/components/PatternCaptcha"
 import { supabase } from "@/integrations/supabase/client"
 import { useState } from "react"
 
@@ -21,10 +21,11 @@ const formSchema = z.object({
  phone: z.string().optional(),
  company: z.string().min(2, "Company name must be at least 2 characters"),
  jobTitle: z.string().optional(),
- website: z.string().optional().refine((val) => {
+ website: z.string().max(255, "Website address is too long").optional().refine((val) => {
  if (!val || val === "") return true;
  // Allow URLs with or without protocol
- const urlPattern = /^(https?:\/\/)?([\da-z\.-]+)\.([a-z\.]{2,6})([\/\w \.-]*)*\/?$/;
+ // No nested repetition: checks in linear time even for long, malformed input
+ const urlPattern = /^(https?:\/\/)?[\da-z.-]+\.[a-z.]{2,6}[/\w .-]*$/;
  return urlPattern.test(val);
  }, "Please enter a valid website URL (e.g., www.example.com)"),
  companySize: z.string().min(1, "Please select company size"),
@@ -43,6 +44,19 @@ const formSchema = z.object({
 export const ContactForm = () => {
  const [isSubmitting, setIsSubmitting] = useState(false);
  const [captchaVerified, setCaptchaVerified] = useState(false);
+ const [captchaProof, setCaptchaProof] = useState<CaptchaProof | null>(null);
+ const [captchaKey, setCaptchaKey] = useState(0);
+
+ const handleCaptchaVerify = (verified: boolean, proof?: CaptchaProof) => {
+ setCaptchaVerified(verified && !!proof);
+ setCaptchaProof(verified && proof ? proof : null);
+ };
+
+ const resetCaptcha = () => {
+ setCaptchaVerified(false);
+ setCaptchaProof(null);
+ setCaptchaKey((key) => key + 1);
+ };
  const [formStartTime] = useState(Date.now());
 
  const form = useForm<z.infer<typeof formSchema>>({
@@ -70,7 +84,7 @@ export const ContactForm = () => {
  })
 
  const onSubmit = async (values: z.infer<typeof formSchema>) => {
- if (!captchaVerified) {
+ if (!captchaVerified || !captchaProof) {
  toast.error("Please complete the security verification first.")
  return;
  }
@@ -99,7 +113,8 @@ export const ContactForm = () => {
  },
  sessionInfo: trackingData.session,
  formCompletionTime,
- captchaVerified
+ captchaToken: captchaProof.token,
+ captchaSelection: captchaProof.selection
  };
 
  // Submit to edge function
@@ -116,17 +131,24 @@ export const ContactForm = () => {
  formCompletionTime
  });
 
- console.log('Form submitted successfully:', data);
-
  toast.success("Thank you! Your consultation request has been submitted successfully. We'll contact you within 24 hours.")
 
  // Reset form and captcha
  form.reset();
- setCaptchaVerified(false);
+ resetCaptcha();
 
  } catch (error) {
- console.error('Form submission error:', error);
- toast.error("There was an error submitting your form. Please try again.");
+ // A verification proof works only once, so always ask for a fresh one after a failure
+ let code: string | undefined;
+ try {
+ code = (await (error as { context?: Response })?.context?.json())?.code;
+ } catch {
+ code = undefined;
+ }
+ resetCaptcha();
+ toast.error(code === 'captcha'
+ ? "The security verification expired. Please complete it again and resubmit."
+ : "There was an error submitting your form. Please try again.");
  } finally {
  setIsSubmitting(false);
  }
@@ -548,7 +570,8 @@ export const ContactForm = () => {
  {/* Security Verification */}
  <div className="pt-6 border-t border-border ">
  <PatternCaptcha
- onVerify={setCaptchaVerified}
+ key={captchaKey}
+ onVerify={handleCaptchaVerify}
  className="mb-6"
  />
  </div>
