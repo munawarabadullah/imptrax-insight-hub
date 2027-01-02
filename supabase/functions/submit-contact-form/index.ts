@@ -1,6 +1,6 @@
 import { createClient } from 'npm:@supabase/supabase-js@2'
 import { corsHeaders } from 'npm:@supabase/supabase-js@2/cors'
-import { z } from 'npm:zod@3'
+import { z } from 'npm:zod@4.6.6'
 
 // ---------------------------------------------------------------------------
 // Captcha: the server issues a signed colour-grid challenge and checks the
